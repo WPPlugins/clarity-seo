@@ -219,6 +219,48 @@ function clarity_seo_settings_page() {
         </form>
     </div>
     <?php
+    // Polite one-time review notice (only on settings page)
+$activation_time = get_option('clarity_seo_activation_time', 0);
+if (!$activation_time) {
+    update_option('clarity_seo_activation_time', time());
+    $activation_time = time();
+}
+
+$review_dismissed = get_user_meta(get_current_user_id(), 'clarity_seo_review_dismissed', true);
+$days_since_activation = (time() - $activation_time) / DAY_IN_SECONDS;
+
+if ($days_since_activation > 10 && !$review_dismissed) {
+    ?>
+    <div class="notice notice-info is-dismissible clarity-seo-review-notice">
+        <p>
+            <?php esc_html_e('Hi! Thanks for using Clarity SEO. If it helps your site rank better, would you mind leaving a quick review? It really helps the plugin grow.', 'clarity-seo'); ?>
+            <br>
+            <a href="https://wordpress.org/support/plugin/clarity-seo/reviews/#new-post" target="_blank" rel="noopener">
+                <?php esc_html_e('Sure, I\'d love to!', 'clarity-seo'); ?>
+            </a> &nbsp; | &nbsp;
+            <a href="#" class="clarity-seo-dismiss-review">
+                <?php esc_html_e('I already did', 'clarity-seo'); ?>
+            </a> &nbsp; | &nbsp;
+            <a href="#" class="clarity-seo-dismiss-review">
+                <?php esc_html_e('Maybe later', 'clarity-seo'); ?>
+            </a>
+        </p>
+    </div>
+
+    <script>
+    jQuery(document).ready(function($){
+        $('.clarity-seo-dismiss-review').on('click', function(e){
+            e.preventDefault();
+            $.post(ajaxurl, {
+                action: 'clarity_seo_dismiss_review',
+                nonce: '<?php echo wp_create_nonce('clarity_seo_review_nonce'); ?>'
+            });
+            $(this).closest('.notice').fadeOut();
+        });
+    });
+    </script>
+    <?php
+}
 }
 
 // Bulk find/replace alt in settings

@@ -6,7 +6,7 @@ Plugin Name: Clarity SEO
 
 Description: Adds unique meta tags and Schema.org markup per page, with automatic pre-filling, sitemap and robots.txt. Now with expanded features to outperform competitors: 20+ schema types, advanced redirections, image SEO, local SEO, keyword tracking, and more.
 
-Version: 2.2.3
+Version: 2.2.4
 
 Author: PluginJoy
 
@@ -287,3 +287,9 @@ if (!wp_next_scheduled('clarity_seo_email_reports')) {
     wp_schedule_event(time(), 'weekly', 'clarity_seo_email_reports'); // Weekly like Rank Math free
 
 }
+
+add_action('wp_ajax_clarity_seo_dismiss_review', function(){
+    check_ajax_referer('clarity_seo_review_nonce');
+    update_user_meta(get_current_user_id(), 'clarity_seo_review_dismissed', 1);
+    wp_send_json_success();
+});
