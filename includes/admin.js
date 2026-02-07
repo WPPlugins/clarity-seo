@@ -6,8 +6,6 @@
 
     const { useEffect } = wp.element;
 
-
-
     // Helper function to check if it's the front page
 
     function isFrontPage() {
@@ -19,8 +17,6 @@
         return postId === homePageId;
 
     }
-
-
 
     registerPlugin('clarity-seo', {
 
@@ -38,8 +34,6 @@
 
             const { editPost } = useDispatch('core/editor');
 
-
-
             useEffect(() => {
 
                 // Automatically pre-fill if fields are empty or content changes
@@ -49,8 +43,6 @@
                 let metaDescription = postExcerpt || '';
 
                 let schemaService = postExcerpt || '';
-
-
 
                 // Extract content from HTML block or paragraph
 
@@ -74,8 +66,6 @@
 
                 }
 
-
-
                 // Fallback for frontpage
 
                 if (!metaDescription && isFrontPage()) {
@@ -86,13 +76,9 @@
 
                 }
 
-
-
                 const metaKeywords = clarity_seo_admin_data.defaultKeywords + (postTitle && !isFrontPage() ? ', ' + postTitle.toLowerCase().replace(/\s+/g, ', ') : '');
 
                 const ogImage = postFeaturedImage ? wp.data.select('core').getMedia(postFeaturedImage)?.source_url : clarity_seo_admin_data.defaultOgImage;
-
-
 
                 // Update meta fields if they are empty
 
@@ -108,8 +94,6 @@
 
                 if (!meta._clarity_seo_service) newMeta._clarity_seo_service = schemaService;
 
-
-
                 if (Object.keys(newMeta).length > 0) {
 
                     editPost({ meta: { ...meta, ...newMeta } });
@@ -118,23 +102,14 @@
 
             }, [postTitle, postExcerpt, postContent, postFeaturedImage, meta]);
 
-
-
-            // New: Load Google Trends in metabox (simple embed or API call)
-
+            // Google Trends integration placeholder
             useEffect(() => {
-
                 const trendsDiv = document.getElementById('clarity-seo-trends');
-
-                if (trendsDiv) {
-
-                    trendsDiv.innerHTML = '<iframe src="https://trends.google.com/trends/embed/explore/TIMESERIES?req=%7B%22comparisonItem%22%3A%5B%7B%22keyword%22%3A%22seo%22%2C%22geo%22%3A%22%22%2C%22time%22%3A%22today%205-y%22%7D%5D%2C%22category%22%3A0%2C%22property%22%3A%22%22%7D" width="300" height="200"></iframe>';
-
+                if (trendsDiv && meta._clarity_seo_focus_keywords) {
+                    const kw = encodeURIComponent(meta._clarity_seo_focus_keywords);
+                    trendsDiv.innerHTML = '<p style="margin-top:8px;"><a href="https://trends.google.com/trends/explore?q=' + kw + '" target="_blank" rel="noopener">📊 Check Google Trends for "' + meta._clarity_seo_focus_keywords + '"</a></p>';
                 }
-
-            }, []);
-
-
+            }, [meta._clarity_seo_focus_keywords]);
 
             return null; // Metabox is added via PHP
 

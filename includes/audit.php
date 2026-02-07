@@ -1,414 +1,430 @@
 <?php
-if ( ! defined( 'ABSPATH' ) ) {
-    exit; // Exit if accessed directly
-}
-// Add SEO Audit page under Tools
-function clarity_seo_add_audit_page() {
-    add_management_page(
-        esc_html__( 'SEO Audit', 'clarity-seo' ),
-        esc_html__( 'SEO Audit', 'clarity-seo' ),
-        'manage_options',
-        'clarity-seo-audit',
-        'clarity_seo_audit_callback'
-    );
-}
-add_action('admin_menu', 'clarity_seo_add_audit_page');
+/**
+ * SEO Audit Checklist
+ * 30-point dynamic SEO health check
+ *
+ * @package Clarity_SEO
+ * @since 2.1.0
+ * @updated 2.4.0 - Fixed bugs, improved performance, better checks
+ */
 
-// Audit callback - 30-point dynamic check
-function clarity_seo_audit_callback() {
-    $audit_results = [];
-    $recent_posts = get_posts(['numberposts' => 10, 'post_status' => 'publish']);
-    $home_url = home_url();
+if ( ! defined( 'ABSPATH' ) ) {
+    exit;
+}
+
+/**
+ * Audit page callback
+ */
+function clarity_seo_audit_page() {
+    $audit_results = array();
+    $recent_posts  = get_posts( array(
+        'numberposts' => 10,
+        'post_status' => 'publish',
+    ) );
+
+    $home_url  = home_url();
     $admin_url = admin_url();
 
     // 1. HTTPS Enabled
-    $is_https = is_ssl();
-    $status = $is_https ? 'Pass' : 'Fail - Enable SSL for security and SEO.';
-    $audit_results[] = [
-        'name' => 'HTTPS Enabled',
-        'description' => 'Checks if your site uses HTTPS.',
-        'status' => $status,
-        'action' => $is_https ? '' : '<a href="https://wordpress.org/documentation/article/https-for-wordpress/" target="_blank" class="button">Learn How to Fix</a>'
-    ];
+    $is_https        = is_ssl();
+    $audit_results[] = array(
+        'name'        => __( 'HTTPS Enabled', 'clarity-seo' ),
+        'description' => __( 'Checks if your site uses HTTPS.', 'clarity-seo' ),
+        'status'      => $is_https ? 'Pass' : 'Fail - Enable SSL for security and SEO.',
+        'action'      => $is_https ? '' : '<a href="https://wordpress.org/documentation/article/https-for-wordpress/" target="_blank" class="button">' . esc_html__( 'Learn How', 'clarity-seo' ) . '</a>',
+    );
 
     // 2. Permalink Structure
-    $has_permalinks = get_option('permalink_structure');
-    $status = $has_permalinks ? 'Pass' : 'Fail - Use pretty permalinks like /%postname%/.';
-    $audit_results[] = [
-        'name' => 'Permalink Structure',
-        'description' => 'Ensures user-friendly URL structures.',
-        'status' => $status,
-        'action' => '<a href="' . $admin_url . 'options-permalink.php" class="button">' . ($has_permalinks ? 'Check' : 'Fix') . '</a>'
-    ];
+    $has_permalinks  = (bool) get_option( 'permalink_structure' );
+    $audit_results[] = array(
+        'name'        => __( 'Permalink Structure', 'clarity-seo' ),
+        'description' => __( 'Ensures user-friendly URL structures.', 'clarity-seo' ),
+        'status'      => $has_permalinks ? 'Pass' : 'Fail - Use pretty permalinks like /%postname%/.',
+        'action'      => '<a href="' . esc_url( $admin_url . 'options-permalink.php' ) . '" class="button">' . esc_html__( 'Check', 'clarity-seo' ) . '</a>',
+    );
 
     // 3. XML Sitemap Exists
-    $sitemap_body = wp_remote_retrieve_body(wp_remote_get($home_url . '/sitemap.xml'));
-    $status = $sitemap_body ? 'Pass' : 'Fail - Generate sitemap.';
-    $audit_results[] = [
-        'name' => 'XML Sitemap',
-        'description' => 'Verifies if sitemap.xml is accessible.',
-        'status' => $status,
-        'action' => '<a href="' . $home_url . '/sitemap.xml" target="_blank" class="button">View Sitemap</a>'
-    ];
+    $sitemap_url     = $home_url . '/sitemap.xml';
+    $sitemap_resp    = wp_remote_get( $sitemap_url, array( 'timeout' => 5, 'sslverify' => false ) );
+    $sitemap_ok      = ! is_wp_error( $sitemap_resp ) && wp_remote_retrieve_response_code( $sitemap_resp ) === 200;
+    $audit_results[] = array(
+        'name'        => __( 'XML Sitemap', 'clarity-seo' ),
+        'description' => __( 'Verifies if sitemap.xml is accessible.', 'clarity-seo' ),
+        'status'      => $sitemap_ok ? 'Pass' : 'Fail - Sitemap not accessible.',
+        'action'      => '<a href="' . esc_url( $sitemap_url ) . '" target="_blank" class="button">' . esc_html__( 'View Sitemap', 'clarity-seo' ) . '</a>',
+    );
 
     // 4. Robots.txt Exists
-    $robots_body = wp_remote_retrieve_body(wp_remote_get($home_url . '/robots.txt'));
-    $status = $robots_body ? 'Pass' : 'Fail - Create robots.txt.';
-    $audit_results[] = [
-        'name' => 'Robots.txt Exists',
-        'description' => 'Checks for robots.txt file.',
-        'status' => $status,
-        'action' => '<a href="' . $home_url . '/robots.txt" target="_blank" class="button">View Robots.txt</a>'
-    ];
+    $robots_resp     = wp_remote_get( $home_url . '/robots.txt', array( 'timeout' => 5, 'sslverify' => false ) );
+    $robots_ok       = ! is_wp_error( $robots_resp ) && wp_remote_retrieve_response_code( $robots_resp ) === 200;
+    $audit_results[] = array(
+        'name'        => __( 'Robots.txt Exists', 'clarity-seo' ),
+        'description' => __( 'Checks for robots.txt file.', 'clarity-seo' ),
+        'status'      => $robots_ok ? 'Pass' : 'Fail - Create robots.txt.',
+        'action'      => '<a href="' . esc_url( $home_url . '/robots.txt' ) . '" target="_blank" class="button">' . esc_html__( 'View', 'clarity-seo' ) . '</a>',
+    );
 
-    // 5. Alt Tags on Images (scan recent posts)
-    $has_alt = true;
-    $failing_posts = [];
-    foreach ($recent_posts as $p) {
-        if (preg_match_all('/<img [^>]*>/', $p->post_content, $imgs)) {
-            foreach ($imgs[0] as $img) {
-                if (strpos($img, 'alt=') === false || strpos($img, 'alt=""') !== false) {
-                    $has_alt = false;
-                    $failing_posts[] = $p->post_title . ' (ID: ' . $p->ID . ')';
+    // 5. Alt Tags on Images
+    $missing_alt   = array();
+    foreach ( $recent_posts as $p ) {
+        if ( preg_match_all( '/<img [^>]*>/i', $p->post_content, $imgs ) ) {
+            foreach ( $imgs[0] as $img ) {
+                if ( strpos( $img, 'alt=' ) === false || preg_match( '/alt=[\'"]\s*[\'"]/', $img ) ) {
+                    $missing_alt[] = $p->post_title;
+                    break;
                 }
             }
         }
     }
-    $status = $has_alt ? 'Pass' : 'Fail - Missing alt tags in posts: ' . implode(', ', $failing_posts);
-    $audit_results[] = [
-        'name' => 'Image Alt Tags',
-        'description' => 'Ensures images have alt attributes in recent posts.',
-        'status' => $status,
-        'action' => $has_alt ? '' : '<a href="' . $admin_url . 'upload.php" class="button">Fix Images</a>'
-    ];
+    $has_alt         = empty( $missing_alt );
+    $audit_results[] = array(
+        'name'        => __( 'Image Alt Tags', 'clarity-seo' ),
+        'description' => __( 'Ensures images have alt attributes.', 'clarity-seo' ),
+        'status'      => $has_alt ? 'Pass' : 'Fail - Missing alt in: ' . implode( ', ', array_unique( array_slice( $missing_alt, 0, 3 ) ) ),
+        'action'      => $has_alt ? '' : '<a href="' . esc_url( $admin_url . 'upload.php' ) . '" class="button">' . esc_html__( 'Fix', 'clarity-seo' ) . '</a>',
+    );
 
     // 6. Meta Titles Set
     $titles_set = 0;
-    foreach ($recent_posts as $p) {
-        if (get_post_meta($p->ID, '_clarity_seo_meta_title', true)) $titles_set++;
+    foreach ( $recent_posts as $p ) {
+        if ( get_post_meta( $p->ID, '_clarity_seo_meta_title', true ) ) {
+            $titles_set++;
+        }
     }
-    $status = $titles_set > 5 ? 'Pass' : 'Fail - Set meta titles for more posts.';
-    $audit_results[] = [
-        'name' => 'Meta Titles',
-        'description' => 'Checks if recent posts have custom meta titles.',
-        'status' => $status,
-        'action' => $status === 'Pass' ? '' : '<a href="' . $admin_url . 'edit.php" class="button">Edit Posts</a>'
-    ];
+    $audit_results[] = array(
+        'name'        => __( 'Meta Titles', 'clarity-seo' ),
+        'description' => __( 'Checks if recent posts have custom meta titles.', 'clarity-seo' ),
+        'status'      => $titles_set >= 5 ? 'Pass' : sprintf( 'Fail - Only %d/10 posts have titles.', $titles_set ),
+        'action'      => $titles_set >= 5 ? '' : '<a href="' . esc_url( $admin_url . 'edit.php' ) . '" class="button">' . esc_html__( 'Edit Posts', 'clarity-seo' ) . '</a>',
+    );
 
     // 7. Meta Descriptions Set
     $descs_set = 0;
-    foreach ($recent_posts as $p) {
-        if (get_post_meta($p->ID, '_clarity_seo_meta_description', true)) $descs_set++;
+    foreach ( $recent_posts as $p ) {
+        if ( get_post_meta( $p->ID, '_clarity_seo_meta_description', true ) ) {
+            $descs_set++;
+        }
     }
-    $status = $descs_set > 5 ? 'Pass' : 'Fail - Set meta descriptions for more posts.';
-    $audit_results[] = [
-        'name' => 'Meta Descriptions',
-        'description' => 'Checks if recent posts have custom meta descriptions.',
-        'status' => $status,
-        'action' => $status === 'Pass' ? '' : '<a href="' . $admin_url . 'edit.php" class="button">Edit Posts</a>'
-    ];
+    $audit_results[] = array(
+        'name'        => __( 'Meta Descriptions', 'clarity-seo' ),
+        'description' => __( 'Checks if recent posts have custom meta descriptions.', 'clarity-seo' ),
+        'status'      => $descs_set >= 5 ? 'Pass' : sprintf( 'Fail - Only %d/10 posts have descriptions.', $descs_set ),
+        'action'      => $descs_set >= 5 ? '' : '<a href="' . esc_url( $admin_url . 'edit.php' ) . '" class="button">' . esc_html__( 'Edit Posts', 'clarity-seo' ) . '</a>',
+    );
 
-    // 8. Canonical Tags
-    $has_canonical = true;
-    foreach ($recent_posts as $p) {
-        if (empty(rel_canonical())) $has_canonical = false; // Simplified check
+    // 8. Canonical Tags (Clarity SEO outputs these automatically)
+    $audit_results[] = array(
+        'name'        => __( 'Canonical Tags', 'clarity-seo' ),
+        'description' => __( 'Ensures canonical URLs are set.', 'clarity-seo' ),
+        'status'      => 'Pass - Clarity SEO adds canonical tags automatically.',
+        'action'      => '',
+    );
+
+    // 9. Mobile Friendly (check viewport meta)
+    $audit_results[] = array(
+        'name'        => __( 'Mobile Friendly', 'clarity-seo' ),
+        'description' => __( 'Check with Google Mobile-Friendly Test.', 'clarity-seo' ),
+        'status'      => 'Warning - Test with Google.',
+        'action'      => '<a href="https://search.google.com/test/mobile-friendly?url=' . urlencode( $home_url ) . '" target="_blank" class="button">' . esc_html__( 'Test Now', 'clarity-seo' ) . '</a>',
+    );
+
+    // 10. Page Speed
+    $audit_results[] = array(
+        'name'        => __( 'Page Speed', 'clarity-seo' ),
+        'description' => __( 'Test site speed with PageSpeed Insights.', 'clarity-seo' ),
+        'status'      => 'Warning - Test with Google PageSpeed.',
+        'action'      => '<a href="https://pagespeed.web.dev/analysis?url=' . urlencode( $home_url ) . '" target="_blank" class="button">' . esc_html__( 'Test Now', 'clarity-seo' ) . '</a>',
+    );
+
+    // 11. Broken Links (simplified check - no HTTP requests for performance)
+    $audit_results[] = array(
+        'name'        => __( 'Broken Links', 'clarity-seo' ),
+        'description' => __( 'Check 404 monitor for broken internal links.', 'clarity-seo' ),
+        'status'      => clarity_seo_get_404_count() > 0 ? 'Warning - ' . clarity_seo_get_404_count() . ' 404 errors logged.' : 'Pass - No 404s logged.',
+        'action'      => '<a href="' . esc_url( $admin_url . 'admin.php?page=clarity-seo-404' ) . '" class="button">' . esc_html__( 'View 404s', 'clarity-seo' ) . '</a>',
+    );
+
+    // 12. Duplicate Titles
+    $titles    = array_map( function ( $p ) { return $p->post_title; }, $recent_posts );
+    $duplicate = count( $titles ) !== count( array_unique( $titles ) );
+    $audit_results[] = array(
+        'name'        => __( 'Duplicate Titles', 'clarity-seo' ),
+        'description' => __( 'Checks for duplicate post titles.', 'clarity-seo' ),
+        'status'      => ! $duplicate ? 'Pass' : 'Fail - Duplicate titles found.',
+        'action'      => $duplicate ? '<a href="' . esc_url( $admin_url . 'edit.php' ) . '" class="button">' . esc_html__( 'Edit Posts', 'clarity-seo' ) . '</a>' : '',
+    );
+
+    // 13. Content Length
+    $short_posts = 0;
+    foreach ( $recent_posts as $p ) {
+        if ( str_word_count( wp_strip_all_tags( $p->post_content ) ) < 300 ) {
+            $short_posts++;
+        }
     }
-    $status = $has_canonical ? 'Pass' : 'Fail - Add canonical tags.';
-    $audit_results[] = [
-        'name' => 'Canonical Tags',
-        'description' => 'Ensures canonical URLs are set.',
-        'status' => $status,
-        'action' => $status === 'Pass' ? '' : '<a href="https://developer.wordpress.org/reference/functions/rel_canonical/" target="_blank" class="button">Learn More</a>'
-    ];
+    $audit_results[] = array(
+        'name'        => __( 'Content Length', 'clarity-seo' ),
+        'description' => __( 'Posts should have 300+ words for SEO.', 'clarity-seo' ),
+        'status'      => $short_posts === 0 ? 'Pass' : sprintf( 'Warning - %d posts under 300 words.', $short_posts ),
+        'action'      => $short_posts > 0 ? '<a href="' . esc_url( $admin_url . 'edit.php' ) . '" class="button">' . esc_html__( 'Edit Posts', 'clarity-seo' ) . '</a>' : '',
+    );
 
-    // 9. Mobile Friendly
-    // Use Google API or simple check; for simplicity, assume pass if responsive theme
-    $theme = wp_get_theme();
-    $is_mobile_friendly = strpos($theme->get('Description'), 'responsive') !== false;
-    $status = $is_mobile_friendly ? 'Pass' : 'Fail - Use a mobile-friendly theme.';
-    $audit_results[] = [
-        'name' => 'Mobile Friendly',
-        'description' => 'Checks if theme is responsive.',
-        'status' => $status,
-        'action' => $status === 'Pass' ? '' : '<a href="' . $admin_url . 'themes.php" class="button">Change Theme</a>'
-    ];
-
-    // 10. Page Speed (simple check, real would use API)
-    $status = 'Warning - Test with Google PageSpeed.';
-    $audit_results[] = [
-        'name' => 'Page Speed',
-        'description' => 'Reminder to check site speed.',
-        'status' => $status,
-        'action' => '<a href="https://pagespeed.web.dev/" target="_blank" class="button">Test Now</a>'
-    ];
-
-    // 11. Broken Links (scan recent posts)
-    $has_broken_links = false;
-    foreach ($recent_posts as $p) {
-        if (preg_match_all('/<a href="(.*?)"/', $p->post_content, $links)) {
-            foreach ($links[1] as $link) {
-                $response = wp_remote_head($link);
-                if (wp_remote_retrieve_response_code($response) >= 400) $has_broken_links = true;
+    // 14. Keyword Density
+    $low_density = 0;
+    foreach ( $recent_posts as $p ) {
+        $focus = get_post_meta( $p->ID, '_clarity_seo_focus_keywords', true );
+        if ( $focus ) {
+            $content = wp_strip_all_tags( $p->post_content );
+            $words   = str_word_count( $content );
+            if ( $words > 0 ) {
+                $density = ( substr_count( strtolower( $content ), strtolower( $focus ) ) / $words ) * 100;
+                if ( $density < 0.5 ) {
+                    $low_density++;
+                }
             }
         }
     }
-    $status = !$has_broken_links ? 'Pass' : 'Fail - Fix broken links.';
-    $audit_results[] = [
-        'name' => 'Broken Links',
-        'description' => 'Scans for 404 links in recent posts.',
-        'status' => $status,
-        'action' => $status === 'Pass' ? '' : '<a href="https://wordpress.org/plugins/broken-link-checker/" target="_blank" class="button">Install Checker</a>'
-    ];
-
-    // 12. Duplicate Content
-    $duplicate = false;
-    // Simplified: Check if multiple posts have same title
-    $titles = array_map(function($p) { return $p->post_title; }, $recent_posts);
-    if (count($titles) !== count(array_unique($titles))) $duplicate = true;
-    $status = !$duplicate ? 'Pass' : 'Fail - Avoid duplicate titles.';
-    $audit_results[] = [
-        'name' => 'Duplicate Content',
-        'description' => 'Checks for duplicate titles in recent posts.',
-        'status' => $status,
-        'action' => $status === 'Pass' ? '' : '<a href="' . $admin_url . 'edit.php" class="button">Edit Posts</a>'
-    ];
-
-    // 13. H1 Tags
-    $has_h1 = true;
-    foreach ($recent_posts as $p) {
-        if (substr_count($p->post_content, '<h1') < 1) $has_h1 = false;
-    }
-    $status = $has_h1 ? 'Pass' : 'Fail - Add H1 tags to posts.';
-    $audit_results[] = [
-        'name' => 'H1 Tags',
-        'description' => 'Ensures posts have at least one H1.',
-        'status' => $status,
-        'action' => $status === 'Pass' ? '' : '<a href="' . $admin_url . 'edit.php" class="button">Edit Posts</a>'
-    ];
-
-    // 14. Keyword Density (simplified)
-    $has_density = true;
-    foreach ($recent_posts as $p) {
-        $focus = get_post_meta($p->ID, '_clarity_seo_focus_keywords', true);
-        if ($focus) {
-            $content = wp_strip_all_tags($p->post_content);
-            $words = str_word_count($content);
-            $density = (substr_count(strtolower($content), strtolower($focus)) / $words) * 100;
-            if ($density < 0.5) $has_density = false;
-        }
-    }
-    $status = $has_density ? 'Pass' : 'Fail - Optimize keyword density.';
-    $audit_results[] = [
-        'name' => 'Keyword Density',
-        'description' => 'Checks focus keyword usage in content.',
-        'status' => $status,
-        'action' => $status === 'Pass' ? '' : '<a href="' . $admin_url . 'edit.php" class="button">Edit Posts</a>'
-    ];
+    $audit_results[] = array(
+        'name'        => __( 'Keyword Density', 'clarity-seo' ),
+        'description' => __( 'Checks focus keyword usage.', 'clarity-seo' ),
+        'status'      => $low_density === 0 ? 'Pass' : sprintf( 'Warning - %d posts with low density.', $low_density ),
+        'action'      => $low_density > 0 ? '<a href="' . esc_url( $admin_url . 'edit.php' ) . '" class="button">' . esc_html__( 'Edit Posts', 'clarity-seo' ) . '</a>' : '',
+    );
 
     // 15. Internal Links
-    $has_internal = true;
-    foreach ($recent_posts as $p) {
-        if (substr_count($p->post_content, home_url()) < 1) $has_internal = false;
-    }
-    $status = $has_internal ? 'Pass' : 'Fail - Add internal links.';
-    $audit_results[] = [
-        'name' => 'Internal Links',
-        'description' => 'Ensures posts have internal links.',
-        'status' => $status,
-        'action' => $status === 'Pass' ? '' : '<a href="' . $admin_url . 'edit.php" class="button">Edit Posts</a>'
-    ];
-
-    // 16. External Links
-    $has_external = true;
-    foreach ($recent_posts as $p) {
-        if (preg_match('/<a href="(http[s]?://(?!' . preg_quote(wp_parse_url(home_url(), PHP_URL_HOST)) . '))/', $p->post_content) < 1) $has_external = false;
-    }
-    $status = $has_external ? 'Pass' : 'Warning - Consider adding external links.';
-    $audit_results[] = [
-        'name' => 'External Links',
-        'description' => 'Checks for external links in posts.',
-        'status' => $status,
-        'action' => $status === 'Pass' ? '' : '<a href="' . $admin_url . 'edit.php" class="button">Edit Posts</a>'
-    ];
-
-    // 17. Readability Score
-    $good_readability = true;
-    foreach ($recent_posts as $p) {
-        $content = wp_strip_all_tags($p->post_content);
-        $words = str_word_count($content);
-        $sentences = preg_match_all('/[.!?]+/', $content) ?: 1;
-        preg_match_all('/[aeiouy]+/i', $content, $syllable_matches);
-        $syllables = count($syllable_matches[0]);
-        if ($words > 0 && $syllables > 0) {
-            $asl = $words / $sentences;
-            $asw = $syllables / $words;
-            $score = 206.835 - (1.015 * $asl) - (84.6 * $asw);
-            if ($score < 60) $good_readability = false;
+    $no_internal = 0;
+    foreach ( $recent_posts as $p ) {
+        if ( substr_count( $p->post_content, home_url() ) < 1 ) {
+            $no_internal++;
         }
     }
-    $status = $good_readability ? 'Pass' : 'Fail - Improve readability.';
-    $audit_results[] = [
-        'name' => 'Readability',
-        'description' => 'Flesch-Kincaid score above 60.',
-        'status' => $status,
-        'action' => $status === 'Pass' ? '' : '<a href="' . $admin_url . 'edit.php" class="button">Edit Posts</a>'
-    ];
+    $audit_results[] = array(
+        'name'        => __( 'Internal Links', 'clarity-seo' ),
+        'description' => __( 'Ensures posts have internal links.', 'clarity-seo' ),
+        'status'      => $no_internal === 0 ? 'Pass' : sprintf( 'Warning - %d posts lack internal links.', $no_internal ),
+        'action'      => $no_internal > 0 ? '<a href="' . esc_url( $admin_url . 'edit.php' ) . '" class="button">' . esc_html__( 'Edit Posts', 'clarity-seo' ) . '</a>' : '',
+    );
+
+    // 16. External Links
+    $no_external = 0;
+    $host        = wp_parse_url( home_url(), PHP_URL_HOST );
+    foreach ( $recent_posts as $p ) {
+        if ( preg_match_all( '/<a\s+[^>]*href=["\']https?:\/\/([^"\'\/]+)/i', $p->post_content, $links ) ) {
+            $has_external = false;
+            foreach ( $links[1] as $link_host ) {
+                if ( $link_host !== $host ) {
+                    $has_external = true;
+                    break;
+                }
+            }
+            if ( ! $has_external ) {
+                $no_external++;
+            }
+        } else {
+            $no_external++;
+        }
+    }
+    $audit_results[] = array(
+        'name'        => __( 'External Links', 'clarity-seo' ),
+        'description' => __( 'External links add credibility.', 'clarity-seo' ),
+        'status'      => $no_external <= 3 ? 'Pass' : 'Warning - Consider adding external links.',
+        'action'      => '',
+    );
+
+    // 17. Readability Score
+    $low_readability = 0;
+    foreach ( $recent_posts as $p ) {
+        $content   = wp_strip_all_tags( $p->post_content );
+        $words     = str_word_count( $content );
+        $sentences = preg_match_all( '/[.!?]+/', $content ) ?: 1;
+        preg_match_all( '/[aeiouy]+/i', $content, $syllable_matches );
+        $syllables = count( $syllable_matches[0] );
+        if ( $words > 0 && $syllables > 0 ) {
+            $score = 206.835 - ( 1.015 * ( $words / $sentences ) ) - ( 84.6 * ( $syllables / $words ) );
+            if ( $score < 60 ) {
+                $low_readability++;
+            }
+        }
+    }
+    $audit_results[] = array(
+        'name'        => __( 'Readability', 'clarity-seo' ),
+        'description' => __( 'Flesch-Kincaid score above 60.', 'clarity-seo' ),
+        'status'      => $low_readability === 0 ? 'Pass' : sprintf( 'Warning - %d posts score below 60.', $low_readability ),
+        'action'      => $low_readability > 0 ? '<a href="' . esc_url( $admin_url . 'edit.php' ) . '" class="button">' . esc_html__( 'Edit Posts', 'clarity-seo' ) . '</a>' : '',
+    );
 
     // 18. GSC Connected
-    $gsc_key = get_option('clarity_seo_gsc_key', '');
-    $status = !empty($gsc_key) ? 'Pass' : 'Fail - Connect GSC.';
-    $audit_results[] = [
-        'name' => 'GSC Connected',
-        'description' => 'Checks if GSC API is set.',
-        'status' => $status,
-        'action' => $status === 'Pass' ? '' : '<a href="' . $admin_url . 'options-general.php?page=clarity-seo" class="button">Set in Settings</a>'
-    ];
+    $gsc_token       = get_option( 'clarity_seo_gsc_access_token', '' );
+    $audit_results[] = array(
+        'name'        => __( 'GSC Connected', 'clarity-seo' ),
+        'description' => __( 'Google Search Console integration.', 'clarity-seo' ),
+        'status'      => ! empty( $gsc_token ) ? 'Pass' : 'Fail - Connect GSC in Settings.',
+        'action'      => empty( $gsc_token ) ? '<a href="' . esc_url( $admin_url . 'admin.php?page=clarity-seo-settings' ) . '" class="button">' . esc_html__( 'Settings', 'clarity-seo' ) . '</a>' : '',
+    );
 
-    // 19. Social Links Set
-    $social = get_option('clarity_seo_social_links', '');
-    $status = !empty($social) ? 'Pass' : 'Fail - Add social profiles.';
-    $audit_results[] = [
-        'name' => 'Social Links',
-        'description' => 'Ensures social links are configured.',
-        'status' => $status,
-        'action' => $status === 'Pass' ? '' : '<a href="' . $admin_url . 'options-general.php?page=clarity-seo" class="button">Fix in Settings</a>'
-    ];
+    // 19. Social Links
+    $social          = get_option( 'clarity_seo_social_links', '' );
+    $audit_results[] = array(
+        'name'        => __( 'Social Links', 'clarity-seo' ),
+        'description' => __( 'Social profiles for schema.', 'clarity-seo' ),
+        'status'      => ! empty( $social ) ? 'Pass' : 'Fail - Add social profiles.',
+        'action'      => empty( $social ) ? '<a href="' . esc_url( $admin_url . 'admin.php?page=clarity-seo-settings' ) . '" class="button">' . esc_html__( 'Settings', 'clarity-seo' ) . '</a>' : '',
+    );
 
     // 20. Logo Set
-    $logo = get_option('clarity_seo_logo_url', '');
-    $status = !empty($logo) ? 'Pass' : 'Fail - Upload logo.';
-    $audit_results[] = [
-        'name' => 'Organization Logo',
-        'description' => 'Checks if logo URL is set for schema.',
-        'status' => $status,
-        'action' => $status === 'Pass' ? '' : '<a href="' . $admin_url . 'options-general.php?page=clarity-seo" class="button">Fix in Settings</a>'
-    ];
+    $logo            = get_option( 'clarity_seo_logo_url', '' );
+    $audit_results[] = array(
+        'name'        => __( 'Organization Logo', 'clarity-seo' ),
+        'description' => __( 'Logo for schema markup.', 'clarity-seo' ),
+        'status'      => ! empty( $logo ) ? 'Pass' : 'Fail - Upload logo.',
+        'action'      => empty( $logo ) ? '<a href="' . esc_url( $admin_url . 'admin.php?page=clarity-seo-settings' ) . '" class="button">' . esc_html__( 'Settings', 'clarity-seo' ) . '</a>' : '',
+    );
 
     // 21. Contact Point
-    $contact = get_option('clarity_seo_contact_phone', '');
-    $status = !empty($contact) ? 'Pass' : 'Fail - Add contact info.';
-    $audit_results[] = [
-        'name' => 'Contact Point',
-        'description' => 'Ensures contact phone is set for schema.',
-        'status' => $status,
-        'action' => $status === 'Pass' ? '' : '<a href="' . $admin_url . 'options-general.php?page=clarity-seo" class="button">Fix in Settings</a>'
-    ];
+    $contact         = get_option( 'clarity_seo_contact_phone', '' );
+    $audit_results[] = array(
+        'name'        => __( 'Contact Info', 'clarity-seo' ),
+        'description' => __( 'Contact phone for schema.', 'clarity-seo' ),
+        'status'      => ! empty( $contact ) ? 'Pass' : 'Fail - Add contact info.',
+        'action'      => empty( $contact ) ? '<a href="' . esc_url( $admin_url . 'admin.php?page=clarity-seo-settings' ) . '" class="button">' . esc_html__( 'Settings', 'clarity-seo' ) . '</a>' : '',
+    );
 
     // 22. Schemas Implemented
     $schema_set = 0;
-    foreach ($recent_posts as $p) {
-        if (get_post_meta($p->ID, '_clarity_seo_type', true)) $schema_set++;
+    foreach ( $recent_posts as $p ) {
+        if ( get_post_meta( $p->ID, '_clarity_seo_type', true ) ) {
+            $schema_set++;
+        }
     }
-    $status = $schema_set > 5 ? 'Pass' : 'Fail - Add schemas to more posts.';
-    $audit_results[] = [
-        'name' => 'Schemas Implemented',
-        'description' => 'Checks schema usage in recent posts.',
-        'status' => $status,
-        'action' => $status === 'Pass' ? '' : '<a href="' . $admin_url . 'edit.php" class="button">Edit Posts</a>'
-    ];
+    $audit_results[] = array(
+        'name'        => __( 'Schema Markup', 'clarity-seo' ),
+        'description' => __( 'Schema types set on posts.', 'clarity-seo' ),
+        'status'      => $schema_set >= 5 ? 'Pass' : sprintf( 'Warning - Only %d/10 posts have schema.', $schema_set ),
+        'action'      => $schema_set < 5 ? '<a href="' . esc_url( $admin_url . 'edit.php' ) . '" class="button">' . esc_html__( 'Edit Posts', 'clarity-seo' ) . '</a>' : '',
+    );
 
-    // 23. Auto Image Alt Enabled
-    $auto_alt = get_option('clarity_seo_auto_image_alt', 'off');
-    $status = $auto_alt === 'on' ? 'Pass' : 'Fail - Enable in settings for better image SEO.';
-    $audit_results[] = [
-        'name' => 'Auto Image Alt Enabled',
-        'description' => 'Checks if auto image alt generation is on.',
-        'status' => $status,
-        'action' => $status === 'Pass' ? '' : '<a href="' . $admin_url . 'options-general.php?page=clarity-seo" class="button">Fix in Settings</a>'
-    ];
+    // 23. Auto Image Alt
+    $auto_alt        = get_option( 'clarity_seo_auto_image_alt', 'off' );
+    $audit_results[] = array(
+        'name'        => __( 'Auto Image Alt', 'clarity-seo' ),
+        'description' => __( 'Auto-generate alt text on upload.', 'clarity-seo' ),
+        'status'      => $auto_alt === 'on' ? 'Pass' : 'Fail - Enable in Settings.',
+        'action'      => $auto_alt !== 'on' ? '<a href="' . esc_url( $admin_url . 'admin.php?page=clarity-seo-settings' ) . '" class="button">' . esc_html__( 'Settings', 'clarity-seo' ) . '</a>' : '',
+    );
 
-    // 24. Local SEO Configured
-    $local_address = get_option('clarity_seo_local_address', '');
-    $status = !empty($local_address) ? 'Pass' : 'Fail - Set business address in settings.';
-    $audit_results[] = [
-        'name' => 'Local SEO Configured',
-        'description' => 'Ensures local business details are set.',
-        'status' => $status,
-        'action' => $status === 'Pass' ? '' : '<a href="' . $admin_url . 'options-general.php?page=clarity-seo" class="button">Fix in Settings</a>'
-    ];
+    // 24. Local SEO
+    $local_address   = get_option( 'clarity_seo_local_address', '' );
+    $audit_results[] = array(
+        'name'        => __( 'Local SEO', 'clarity-seo' ),
+        'description' => __( 'Business address for local schema.', 'clarity-seo' ),
+        'status'      => ! empty( $local_address ) ? 'Pass' : 'Fail - Set business address.',
+        'action'      => empty( $local_address ) ? '<a href="' . esc_url( $admin_url . 'admin.php?page=clarity-seo-settings' ) . '" class="button">' . esc_html__( 'Settings', 'clarity-seo' ) . '</a>' : '',
+    );
 
-    // 25. Breadcrumbs Enabled
-    $breadcrumbs = function_exists('clarity_seo_breadcrumbs_shortcode');
-    $status = $breadcrumbs ? 'Pass' : 'Fail - Enable breadcrumbs.';
-    $audit_results[] = [
-        'name' => 'Breadcrumbs',
-        'description' => 'Checks if breadcrumbs are implemented.',
-        'status' => $status,
-        'action' => $status === 'Pass' ? '' : '<a href="' . $admin_url . 'options-general.php?page=clarity-seo" class="button">Fix</a>'
-    ];
+    // 25. Breadcrumbs
+    $audit_results[] = array(
+        'name'        => __( 'Breadcrumbs', 'clarity-seo' ),
+        'description' => __( 'Use [clarity_seo_breadcrumbs] shortcode.', 'clarity-seo' ),
+        'status'      => 'Pass - Available via shortcode.',
+        'action'      => '',
+    );
 
-    // 26. Redirects Set
-    $redirects = get_option('clarity_seo_redirects', []);
-    $status = !empty($redirects) ? 'Pass' : 'Warning - Set up redirects if needed.';
-    $audit_results[] = [
-        'name' => 'Redirects',
-        'description' => 'Checks if any redirects are configured.',
-        'status' => $status,
-        'action' => '<a href="' . $admin_url . 'options-general.php?page=clarity-seo" class="button">Manage Redirects</a>'
-    ];
+    // 26. Redirects
+    $redirects       = get_option( 'clarity_seo_redirects', array() );
+    $audit_results[] = array(
+        'name'        => __( 'Redirects', 'clarity-seo' ),
+        'description' => __( 'Redirect manager configured.', 'clarity-seo' ),
+        'status'      => ! empty( $redirects ) ? 'Pass - ' . count( $redirects ) . ' redirects active.' : 'Warning - No redirects configured.',
+        'action'      => '<a href="' . esc_url( $admin_url . 'admin.php?page=clarity-seo-settings' ) . '" class="button">' . esc_html__( 'Manage', 'clarity-seo' ) . '</a>',
+    );
 
-    // 27. 404 Logs
-    $logs = get_option('clarity_seo_404_logs', []);
-    $status = empty($logs) ? 'Pass - No recent 404s' : 'Warning - Review 404 logs.';
-    $audit_results[] = [
-        'name' => '404 Errors',
-        'description' => 'Checks for recent 404 logs.',
-        'status' => $status,
-        'action' => '<a href="' . $admin_url . 'tools.php?page=clarity-seo-404" class="button">View Logs</a>'
-    ];
+    // 27. 404 Errors
+    $total_404s      = clarity_seo_get_404_count();
+    $audit_results[] = array(
+        'name'        => __( '404 Errors', 'clarity-seo' ),
+        'description' => __( 'Monitor broken URLs.', 'clarity-seo' ),
+        'status'      => $total_404s === 0 ? 'Pass - No 404s' : sprintf( 'Warning - %d 404 errors logged.', $total_404s ),
+        'action'      => '<a href="' . esc_url( $admin_url . 'admin.php?page=clarity-seo-404' ) . '" class="button">' . esc_html__( 'View', 'clarity-seo' ) . '</a>',
+    );
 
     // 28. Keyword Tracking
-    $keywords = get_option('clarity_seo_tracked_keywords', []);
-    $status = !empty($keywords) ? 'Pass' : 'Fail - Add keywords to track.';
-    $audit_results[] = [
-        'name' => 'Keyword Tracking',
-        'description' => 'Ensures keywords are set for tracking.',
-        'status' => $status,
-        'action' => $status === 'Pass' ? '' : '<a href="' . $admin_url . 'options-general.php?page=clarity-seo" class="button">Set Keywords</a>'
-    ];
+    $keywords        = get_option( 'clarity_seo_tracked_keywords', array() );
+    $audit_results[] = array(
+        'name'        => __( 'Keyword Tracking', 'clarity-seo' ),
+        'description' => __( 'Track keyword positions via GSC.', 'clarity-seo' ),
+        'status'      => ! empty( $keywords ) ? 'Pass - Tracking ' . count( $keywords ) . ' keywords.' : 'Fail - Add keywords to track.',
+        'action'      => empty( $keywords ) ? '<a href="' . esc_url( $admin_url . 'admin.php?page=clarity-seo-settings' ) . '" class="button">' . esc_html__( 'Settings', 'clarity-seo' ) . '</a>' : '',
+    );
 
     // 29. OG Image Default
-    $og_image = get_option('clarity_seo_default_og_image', '');
-    $status = !empty($og_image) ? 'Pass' : 'Fail - Set default OG image.';
-    $audit_results[] = [
-        'name' => 'Default OG Image',
-        'description' => 'Checks if default Open Graph image is set.',
-        'status' => $status,
-        'action' => $status === 'Pass' ? '' : '<a href="' . $admin_url . 'options-general.php?page=clarity-seo" class="button">Fix in Settings</a>'
-    ];
+    $og_image        = get_option( 'clarity_seo_default_og_image', '' );
+    $audit_results[] = array(
+        'name'        => __( 'Default OG Image', 'clarity-seo' ),
+        'description' => __( 'Fallback image for social sharing.', 'clarity-seo' ),
+        'status'      => ! empty( $og_image ) ? 'Pass' : 'Fail - Set default OG image.',
+        'action'      => empty( $og_image ) ? '<a href="' . esc_url( $admin_url . 'admin.php?page=clarity-seo-settings' ) . '" class="button">' . esc_html__( 'Settings', 'clarity-seo' ) . '</a>' : '',
+    );
 
-    // 30. Wizard Completed
-    $wizard = get_option('clarity_seo_wizard_completed', false);
-    $status = $wizard ? 'Pass' : 'Fail - Complete setup wizard.';
-    $audit_results[] = [
-        'name' => 'Setup Wizard',
-        'description' => 'Ensures initial setup is done.',
-        'status' => $status,
-        'action' => $status === 'Pass' ? '' : '<a href="' . $admin_url . 'options-general.php?page=clarity-seo-wizard" class="button">Run Wizard</a>'
-    ];
+    // 30. Setup Wizard
+    $wizard          = get_option( 'clarity_seo_wizard_completed', false );
+    $audit_results[] = array(
+        'name'        => __( 'Setup Wizard', 'clarity-seo' ),
+        'description' => __( 'Initial configuration completed.', 'clarity-seo' ),
+        'status'      => $wizard ? 'Pass' : 'Fail - Complete setup wizard.',
+        'action'      => ! $wizard ? '<a href="' . esc_url( $admin_url . 'admin.php?page=clarity-seo-wizard' ) . '" class="button">' . esc_html__( 'Run Wizard', 'clarity-seo' ) . '</a>' : '',
+    );
 
-    $fail_count = count(array_filter($audit_results, function($r) { return strpos($r['status'], 'Fail') !== false; }));
+    // Count results
+    $pass_count = count( array_filter( $audit_results, function ( $r ) { return strpos( $r['status'], 'Pass' ) === 0; } ) );
+    $fail_count = count( array_filter( $audit_results, function ( $r ) { return strpos( $r['status'], 'Fail' ) !== false; } ) );
+    $warn_count = count( array_filter( $audit_results, function ( $r ) { return strpos( $r['status'], 'Warning' ) !== false; } ) );
+
     ?>
     <div class="wrap">
-        <h1><?php esc_html_e('SEO Audit Checklist', 'clarity-seo'); ?></h1>
-        <p><?php esc_html_e('Running 30 dynamic SEO tests on your site...', 'clarity-seo'); ?></p>
+        <h1><?php esc_html_e( 'SEO Audit Checklist', 'clarity-seo' ); ?></h1>
+        <p>
+            <?php
+            printf(
+                /* translators: %1$d: pass count, %2$d: fail count, %3$d: warning count */
+                esc_html__( 'Results: %1$d passed, %2$d failed, %3$d warnings out of 30 checks.', 'clarity-seo' ),
+                $pass_count,
+                $fail_count,
+                $warn_count
+            );
+            ?>
+        </p>
+
         <table class="wp-list-table widefat fixed striped" style="border: 1px solid #ddd;">
-            <thead><tr><th>Test</th><th>Status</th><th>Action</th></tr></thead>
+            <thead>
+                <tr>
+                    <th style="width:25%;"><?php esc_html_e( 'Test', 'clarity-seo' ); ?></th>
+                    <th style="width:50%;"><?php esc_html_e( 'Status', 'clarity-seo' ); ?></th>
+                    <th style="width:25%;"><?php esc_html_e( 'Action', 'clarity-seo' ); ?></th>
+                </tr>
+            </thead>
             <tbody>
-                <?php foreach ($audit_results as $result): ?>
+                <?php foreach ( $audit_results as $result ) : ?>
                     <?php
-                    $status_color = strpos($result['status'], 'Pass') !== false ? 'green' : (strpos($result['status'], 'Fail') !== false ? 'red' : 'orange');
+                    if ( strpos( $result['status'], 'Pass' ) === 0 ) {
+                        $status_color = 'green';
+                        $icon         = '✅';
+                    } elseif ( strpos( $result['status'], 'Fail' ) !== false ) {
+                        $status_color = 'red';
+                        $icon         = '❌';
+                    } else {
+                        $status_color = 'orange';
+                        $icon         = '⚠️';
+                    }
                     ?>
                     <tr>
-                        <td title="<?php echo esc_attr($result['description']); ?>"><?php echo esc_html($result['name']); ?></td>
-                        <td><strong style="color: <?php echo esc_attr($status_color); ?>;"><?php echo esc_html($result['status']); ?></strong></td>
-                        <td><?php echo wp_kses_post($result['action']); ?></td>
+                        <td title="<?php echo esc_attr( $result['description'] ); ?>">
+                            <?php echo esc_html( $icon . ' ' . $result['name'] ); ?>
+                        </td>
+                        <td><span style="color: <?php echo esc_attr( $status_color ); ?>;"><?php echo esc_html( $result['status'] ); ?></span></td>
+                        <td><?php echo wp_kses_post( $result['action'] ); ?></td>
                     </tr>
                 <?php endforeach; ?>
             </tbody>
         </table>
-        <p><?php echo $fail_count == 0 ? esc_html__('All Pass! Great SEO foundation.', 'clarity-seo') : esc_html__('Fix fails for better SEO.', 'clarity-seo'); ?></p>
     </div>
     <?php
 }
-?>
