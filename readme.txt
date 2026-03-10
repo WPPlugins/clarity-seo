@@ -3,7 +3,7 @@ Contributors: aacers
 Tags: seo, schema, meta tags, sitemap, redirects
 Requires at least: 5.8
 Tested up to: 6.9
-Stable tag: 2.5.0
+Stable tag: 2.6.0
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -173,7 +173,7 @@ The 404 monitor logs IP addresses and user agents for diagnostic purposes. This 
 
 == Changelog ==
 
-= 2.5.0 =
+= 2.6.0 =
 * **New**: Google SERP preview in metabox — see how your page looks in search results as you type
 * **New**: SEO Score column in Posts/Pages list — color-coded 0-100 score visible at a glance
 * **New**: Quick Optimize tool on Dashboard — one-click bulk generation of missing meta titles and descriptions
@@ -274,7 +274,7 @@ The 404 monitor logs IP addresses and user agents for diagnostic purposes. This 
 
 == Upgrade Notice ==
 
-= 2.5.0 =
+= 2.6.0 =
 SERP preview in editor, SEO score column in post lists, one-click bulk meta generation, schema toggles, full Rank Math import, redirect manager UI. Sitemap excludes noindexed pages. Recommended for all users.
 
 = 2.4.0 =

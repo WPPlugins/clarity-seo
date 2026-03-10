@@ -12,9 +12,9 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
-define( 'CLARITY_SEO_PRO_URL', 'https://sitebirds.com/from-wordpress/' );
+define( 'CLARITY_SEO_PRO_URL', 'https://sitebirds.com' );
 define( 'CLARITY_SEO_SITE_URL', 'https://pluginjoy.com' );
-define( 'CLARITY_SEO_SITEBIRDS_URL', 'https://sitebirds.com/from-wordpress/' );
+define( 'CLARITY_SEO_SITEBIRDS_URL', 'https://sitebirds.com' );
 
 /**
  * Add main admin menu
@@ -333,19 +333,21 @@ function clarity_seo_dashboard_page() {
 /**
  * Beyond WordPress page — SiteBirds comparison & funnel
  */
+
+/**
+ * Beyond WordPress page — SiteBirds comparison & funnel
+ */
 function clarity_seo_pro_page() {
     $sitebirds_url = CLARITY_SEO_SITEBIRDS_URL;
     $site_url      = CLARITY_SEO_SITE_URL;
 
-    // Pull live audit data for personalized comparison
+    // Pull live audit data
     $total_404s  = clarity_seo_get_404_count();
     $total_posts = wp_count_posts( 'post' )->publish + wp_count_posts( 'page' )->publish;
 
-    // Count posts missing meta data
     $recent = get_posts( array( 'numberposts' => 20, 'post_status' => 'publish' ) );
-    $missing_meta  = 0;
-    $missing_alt   = 0;
-    $low_readability = 0;
+    $missing_meta = 0;
+    $missing_alt  = 0;
     foreach ( $recent as $p ) {
         if ( ! get_post_meta( $p->ID, '_clarity_seo_meta_title', true ) ) {
             $missing_meta++;
@@ -359,129 +361,147 @@ function clarity_seo_pro_page() {
             }
         }
     }
-    $seo_health = max( 0, 100 - ( $missing_meta * 3 ) - ( $total_404s > 0 ? 15 : 0 ) - ( $missing_alt * 5 ) );
+    $seo_issues = $missing_meta + $missing_alt + ( $total_404s > 0 ? 1 : 0 );
     ?>
-    <div class="clarity-seo-wrap">
-        <div class="clarity-header">
-            <div class="clarity-header-content">
-                <div class="clarity-logo">
-                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" fill="#7C3AED" opacity="0.1"/><circle cx="20" cy="20" r="12" fill="#7C3AED" opacity="0.3"/><circle cx="20" cy="20" r="7" fill="#7C3AED"/></svg>
-                    <h1><?php esc_html_e( 'Beyond WordPress', 'clarity-seo' ); ?></h1>
-                </div>
-                <div class="clarity-version">
-                    <a href="<?php echo esc_url( $site_url ); ?>" target="_blank" class="pluginjoy-link">by <strong>PluginJoy</strong></a>
-                </div>
-            </div>
-        </div>
-        <div class="clarity-container">
+    <style>
+        .sb-page { margin:20px 0 0 -20px; background:linear-gradient(180deg,#F8FAFC 0%,#EEF2FF 100%); min-height:100vh; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+        .sb-wrap { max-width:960px; margin:0 auto; padding:40px; }
+        .sb-hero { text-align:center; padding:48px 40px; background:white; border-radius:20px; box-shadow:0 1px 3px rgba(0,0,0,0.08); margin-bottom:28px; position:relative; overflow:hidden; }
+        .sb-hero::before { content:''; position:absolute; top:0; left:0; right:0; height:4px; background:linear-gradient(90deg,#7C3AED,#3B82F6,#06B6D4); }
+        .sb-logo { display:inline-block; margin-bottom:20px; }
+        .sb-hero h2 { font-size:28px; font-weight:700; color:#111827; margin:0 0 16px; line-height:1.3; }
+        .sb-hero h2 span { color:#7C3AED; }
+        .sb-hero .sb-subtitle { font-size:16px; color:#6B7280; max-width:600px; margin:0 auto 32px; line-height:1.7; }
+        .sb-cta { display:inline-flex; align-items:center; gap:10px; background:linear-gradient(135deg,#7C3AED 0%,#6D28D9 100%); color:white; font-weight:600; padding:16px 36px; border-radius:12px; font-size:16px; text-decoration:none; transition:all 0.2s; border:none; cursor:pointer; }
+        .sb-cta:hover { transform:translateY(-2px); box-shadow:0 8px 24px rgba(124,58,237,0.35); color:white; }
+        .sb-cta-secondary { background:linear-gradient(135deg,#F59E0B 0%,#D97706 100%); }
+        .sb-cta-secondary:hover { box-shadow:0 8px 24px rgba(245,158,11,0.35); }
+        .sb-stats { display:flex; gap:16px; justify-content:center; margin:28px 0 0; flex-wrap:wrap; }
+        .sb-stat { background:#F9FAFB; border:1px solid #E5E7EB; border-radius:10px; padding:14px 22px; text-align:center; min-width:120px; }
+        .sb-stat-val { font-size:22px; font-weight:700; color:#111827; }
+        .sb-stat-lbl { font-size:12px; color:#6B7280; margin-top:2px; }
+        .sb-stat-warn .sb-stat-val { color:#D97706; }
+        .sb-card { background:white; border-radius:16px; padding:40px; margin-bottom:24px; box-shadow:0 1px 3px rgba(0,0,0,0.06); border:1px solid #E5E7EB; }
+        .sb-card h3 { font-size:20px; font-weight:700; color:#111827; margin:0 0 24px; text-align:center; }
+        .sb-grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+        .sb-col { padding:28px; border-radius:14px; }
+        .sb-col-wp { background:#FEF3C7; border:2px solid #FDE68A; }
+        .sb-col-sb { background:#EDE9FE; border:2px solid #C4B5FD; }
+        .sb-col h4 { font-size:15px; font-weight:700; margin:0 0 16px; display:flex; align-items:center; gap:8px; }
+        .sb-col-wp h4 { color:#92400E; }
+        .sb-col-sb h4 { color:#5B21B6; }
+        .sb-col ul { list-style:none; padding:0; margin:0; }
+        .sb-col li { padding:6px 0; font-size:14px; color:#374151; display:flex; align-items:flex-start; gap:8px; line-height:1.5; }
+        .sb-col-wp li::before { content:'⚙️'; flex-shrink:0; }
+        .sb-col-sb li::before { content:'✨'; flex-shrink:0; }
+        .sb-migrate { text-align:center; padding:48px; background:linear-gradient(135deg,#EDE9FE 0%,#E0E7FF 100%); border:2px solid #C4B5FD; }
+        .sb-migrate h3 { color:#5B21B6; }
+        .sb-footer { text-align:center; padding:20px; color:#9CA3AF; font-size:13px; }
+        .sb-footer a { color:#7C3AED; text-decoration:none; }
+        .sb-keepwp { text-align:center; background:#F9FAFB; border:2px dashed #D1D5DB; padding:24px; }
+        .sb-keepwp p { margin:0; color:#6B7280; font-size:14px; line-height:1.6; }
+        @media (max-width:768px) { .sb-grid{grid-template-columns:1fr;} .sb-wrap{padding:20px;} .sb-hero{padding:32px 24px;} }
+    </style>
 
-            <!-- Personalized Intro -->
-            <div class="clarity-card clarity-pro-hero" style="text-align:center;">
-                <h2><?php esc_html_e( 'You\'re doing a great job with SEO.', 'clarity-seo' ); ?><br><?php esc_html_e( 'But what if it was all automatic?', 'clarity-seo' ); ?></h2>
-                <p style="max-width:700px;margin:16px auto 28px;">
-                    <?php esc_html_e( 'You manage', 'clarity-seo' ); ?> <strong><?php echo esc_html( $total_posts ); ?></strong> <?php esc_html_e( 'pages, configure meta tags, maintain schema markup, handle redirects, and monitor 404 errors — all manually.', 'clarity-seo' ); ?>
-                    <br><br>
-                    <?php esc_html_e( 'SiteBirds is an AI platform where all of this is built in from the start. No plugins to install, no conflicts to debug, no maintenance. Just a site that\'s optimized by default.', 'clarity-seo' ); ?>
+    <div class="sb-page">
+        <div class="sb-wrap">
+
+            <!-- Hero with SiteBirds wings logo -->
+            <div class="sb-hero">
+                <div class="sb-logo">
+                    <svg width="64" height="48" viewBox="0 0 64 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M32 8C28 8 20 12 14 20C10 25.5 6 28 2 30C6 30.5 12 29 18 26C14 32 12 38 12 42C16 38 22 33 28 30C28 34 29 38 30 42C31 38 32 34 32 30C32 34 33 38 34 42C35 38 36 34 36 30C42 33 48 38 52 42C52 38 50 32 46 26C52 29 58 30.5 62 30C58 28 54 25.5 50 20C44 12 36 8 32 8Z" fill="#7C3AED" opacity="0.15"/>
+                        <path d="M32 12C29 12 22 15.5 17 22C14 26 10.5 28.5 7 30C10.5 30 15 28.5 20 26C17 31 15.5 36 15.5 39.5C19 36 24 32 29 29.5C29 33 29.5 36 30.5 39.5C31.5 36 32 33 32 29.5C32 33 32.5 36 33.5 39.5C34.5 36 35 33 35 29.5C40 32 45 36 48.5 39.5C48.5 36 47 31 44 26C49 28.5 53.5 30 57 30C53.5 28.5 50 26 47 22C42 15.5 35 12 32 12Z" fill="#7C3AED" opacity="0.4"/>
+                        <path d="M32 16C30 16 25 18.5 21 23.5C19 26 16.5 28 13 29C16 28.8 19.5 27.5 23 25.5C21 29 19.5 33 19.5 36C22.5 33.5 26.5 30.5 30 29C30 32 30.5 34.5 31 37C31.5 34.5 32 32 32 29C32 32 32.5 34.5 33 37C33.5 34.5 34 32 34 29C37.5 30.5 41.5 33.5 44.5 36C44.5 33 43 29 41 25.5C44.5 27.5 48 28.8 51 29C47.5 28 45 26 43 23.5C39 18.5 34 16 32 16Z" fill="#7C3AED"/>
+                    </svg>
+                </div>
+                <h2><?php esc_html_e( 'What if your SEO was', 'clarity-seo' ); ?> <span><?php esc_html_e( 'fully automatic', 'clarity-seo' ); ?></span>?</h2>
+                <p class="sb-subtitle">
+                    <?php esc_html_e( 'SiteBirds is an AI-powered platform where meta tags, schema, sitemaps, accessibility, and even an AI chatbot are built in from day one. No plugins, no conflicts, no maintenance.', 'clarity-seo' ); ?>
                 </p>
+                <a href="<?php echo esc_url( $sitebirds_url ); ?>" target="_blank" class="sb-cta">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 4L8.59 5.41L12.17 9H2V11H12.17L8.59 14.59L10 16L16 10L10 4Z" fill="white"/></svg>
+                    <?php esc_html_e( 'Try SiteBirds Free', 'clarity-seo' ); ?>
+                </a>
+                <p style="margin-top:12px;font-size:13px;color:#9CA3AF;"><?php esc_html_e( 'No credit card required', 'clarity-seo' ); ?></p>
 
-                <?php if ( $seo_health < 80 ) : ?>
-                <div style="background:#FEF3C7;border:2px solid #F59E0B;border-radius:12px;padding:20px;max-width:500px;margin:0 auto 28px;text-align:left;">
-                    <strong style="color:#92400E;"><?php esc_html_e( '📊 Your current SEO health:', 'clarity-seo' ); ?> <?php echo esc_html( $seo_health ); ?>/100</strong>
-                    <ul style="margin:12px 0 0;padding-left:20px;color:#78350F;">
-                        <?php if ( $missing_meta > 0 ) : ?>
-                            <li><?php printf( esc_html__( '%d pages missing custom meta titles', 'clarity-seo' ), $missing_meta ); ?></li>
-                        <?php endif; ?>
-                        <?php if ( $total_404s > 0 ) : ?>
-                            <li><?php printf( esc_html__( '%d unresolved 404 errors', 'clarity-seo' ), $total_404s ); ?></li>
-                        <?php endif; ?>
-                        <?php if ( $missing_alt > 0 ) : ?>
-                            <li><?php printf( esc_html__( '%d pages with missing alt tags', 'clarity-seo' ), $missing_alt ); ?></li>
-                        <?php endif; ?>
-                    </ul>
-                    <p style="margin:12px 0 0;font-size:13px;color:#92400E;"><em><?php esc_html_e( 'On SiteBirds, new sites score 95+ on all these checks automatically.', 'clarity-seo' ); ?></em></p>
+                <?php if ( $seo_issues > 0 ) : ?>
+                <div class="sb-stats">
+                    <div class="sb-stat"><div class="sb-stat-val"><?php echo esc_html( $total_posts ); ?></div><div class="sb-stat-lbl"><?php esc_html_e( 'pages managed', 'clarity-seo' ); ?></div></div>
+                    <?php if ( $missing_meta > 0 ) : ?>
+                    <div class="sb-stat sb-stat-warn"><div class="sb-stat-val"><?php echo esc_html( $missing_meta ); ?></div><div class="sb-stat-lbl"><?php esc_html_e( 'missing meta titles', 'clarity-seo' ); ?></div></div>
+                    <?php endif; ?>
+                    <?php if ( $total_404s > 0 ) : ?>
+                    <div class="sb-stat sb-stat-warn"><div class="sb-stat-val"><?php echo esc_html( $total_404s ); ?></div><div class="sb-stat-lbl"><?php esc_html_e( '404 errors', 'clarity-seo' ); ?></div></div>
+                    <?php endif; ?>
+                    <?php if ( $missing_alt > 0 ) : ?>
+                    <div class="sb-stat sb-stat-warn"><div class="sb-stat-val"><?php echo esc_html( $missing_alt ); ?></div><div class="sb-stat-lbl"><?php esc_html_e( 'missing alt tags', 'clarity-seo' ); ?></div></div>
+                    <?php endif; ?>
                 </div>
+                <p style="margin-top:14px;font-size:13px;color:#7C3AED;font-weight:500;"><em><?php esc_html_e( 'On SiteBirds, new sites score 95+ on all SEO checks — automatically.', 'clarity-seo' ); ?></em></p>
                 <?php endif; ?>
-
-                <div class="pro-hero-actions">
-                    <a href="<?php echo esc_url( $sitebirds_url ); ?>" target="_blank" class="clarity-btn clarity-btn-upgrade clarity-btn-lg"><span class="dashicons dashicons-migrate"></span> <?php esc_html_e( 'Try SiteBirds Free', 'clarity-seo' ); ?></a>
-                </div>
             </div>
 
-            <!-- Side by Side Comparison -->
-            <div class="clarity-card">
-                <h3 style="text-align:center;font-size:22px;margin-bottom:24px;"><?php esc_html_e( 'WordPress + Plugins vs. SiteBirds AI Platform', 'clarity-seo' ); ?></h3>
-                <table class="clarity-pro-table">
-                    <thead>
-                        <tr>
-                            <th class="feature-col"><?php esc_html_e( 'Task', 'clarity-seo' ); ?></th>
-                            <th class="plan-col plan-free"><?php esc_html_e( 'WordPress', 'clarity-seo' ); ?></th>
-                            <th class="plan-col plan-pro"><?php esc_html_e( 'SiteBirds', 'clarity-seo' ); ?> ✨</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr class="section-header"><td colspan="3"><?php esc_html_e( '🎯 SEO & Meta Tags', 'clarity-seo' ); ?></td></tr>
-                        <tr><td><?php esc_html_e( 'Meta titles & descriptions', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( 'Manual per page', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( 'AI-generated automatically', 'clarity-seo' ); ?></td></tr>
-                        <tr><td><?php esc_html_e( 'Open Graph & social tags', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( 'Plugin required', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( 'Built in', 'clarity-seo' ); ?></td></tr>
-                        <tr><td><?php esc_html_e( 'Schema.org markup', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( 'Plugin + config', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( 'Automatic per page type', 'clarity-seo' ); ?></td></tr>
-                        <tr><td><?php esc_html_e( 'XML sitemap', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( 'Plugin required', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( 'Always up to date', 'clarity-seo' ); ?></td></tr>
-                        <tr><td><?php esc_html_e( 'Canonical URLs', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( 'Plugin required', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( 'Built in', 'clarity-seo' ); ?></td></tr>
-                        <tr><td><?php esc_html_e( 'Image alt text optimization', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( 'Manual / filename-based', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( 'AI-generated per image', 'clarity-seo' ); ?></td></tr>
-
-                        <tr class="section-header"><td colspan="3"><?php esc_html_e( '🤖 AI Features', 'clarity-seo' ); ?></td></tr>
-                        <tr><td><?php esc_html_e( 'AI chatbot for visitors', 'clarity-seo' ); ?></td><td class="check">—</td><td class="check"><?php esc_html_e( 'Trained on your business', 'clarity-seo' ); ?></td></tr>
-                        <tr><td><?php esc_html_e( 'AI content suggestions', 'clarity-seo' ); ?></td><td class="check">—</td><td class="check">✅</td></tr>
-                        <tr><td><?php esc_html_e( 'AI lead capture', 'clarity-seo' ); ?></td><td class="check">—</td><td class="check"><?php esc_html_e( 'Smart lead forms in chat', 'clarity-seo' ); ?></td></tr>
-                        <tr><td><?php esc_html_e( 'Multilingual AI support', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( 'Translation plugin needed', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( '7 languages built in', 'clarity-seo' ); ?></td></tr>
-
-                        <tr class="section-header"><td colspan="3"><?php esc_html_e( '⚙️ Technical & Maintenance', 'clarity-seo' ); ?></td></tr>
-                        <tr><td><?php esc_html_e( 'Hosting', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( 'Separate hosting plan', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( 'Included', 'clarity-seo' ); ?></td></tr>
-                        <tr><td><?php esc_html_e( 'SSL certificate', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( 'Manual setup', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( 'Automatic', 'clarity-seo' ); ?></td></tr>
-                        <tr><td><?php esc_html_e( 'Updates & security', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( 'WP + plugin updates', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( 'Fully managed', 'clarity-seo' ); ?></td></tr>
-                        <tr><td><?php esc_html_e( 'Plugin conflicts', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( 'Common problem', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( 'No plugins needed', 'clarity-seo' ); ?></td></tr>
-                        <tr><td><?php esc_html_e( 'Page speed', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( 'Depends on setup', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( 'Optimized by default', 'clarity-seo' ); ?></td></tr>
-                        <tr><td><?php esc_html_e( 'Accessibility (WCAG)', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( 'Theme-dependent', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( 'Built in', 'clarity-seo' ); ?></td></tr>
-
-                        <tr class="section-header"><td colspan="3"><?php esc_html_e( '💰 Cost & Time', 'clarity-seo' ); ?></td></tr>
-                        <tr><td><?php esc_html_e( 'Setup time', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( 'Hours to days', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( '~5 minutes', 'clarity-seo' ); ?></td></tr>
-                        <tr><td><?php esc_html_e( 'Ongoing maintenance', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( 'Weekly', 'clarity-seo' ); ?></td><td class="check"><?php esc_html_e( 'Zero', 'clarity-seo' ); ?></td></tr>
-                        <tr>
-                            <td><?php esc_html_e( 'Monthly cost', 'clarity-seo' ); ?><br><small><?php esc_html_e( 'Hosting + domain + SEO plugin', 'clarity-seo' ); ?></small></td>
-                            <td class="check"><?php esc_html_e( '€15–50+/mo', 'clarity-seo' ); ?></td>
-                            <td class="check"><strong><?php esc_html_e( 'From €9.95/mo', 'clarity-seo' ); ?></strong><br><small><?php esc_html_e( 'Everything included', 'clarity-seo' ); ?></small></td>
-                        </tr>
-                    </tbody>
-                </table>
+            <!-- Side by Side -->
+            <div class="sb-card">
+                <h3><?php esc_html_e( 'WordPress + Plugins vs. SiteBirds', 'clarity-seo' ); ?></h3>
+                <div class="sb-grid">
+                    <div class="sb-col sb-col-wp">
+                        <h4>🔧 WordPress</h4>
+                        <ul>
+                            <li><?php esc_html_e( 'Install & configure SEO plugin', 'clarity-seo' ); ?></li>
+                            <li><?php esc_html_e( 'Write meta titles per page', 'clarity-seo' ); ?></li>
+                            <li><?php esc_html_e( 'Set up schema manually', 'clarity-seo' ); ?></li>
+                            <li><?php esc_html_e( 'Manage hosting & SSL', 'clarity-seo' ); ?></li>
+                            <li><?php esc_html_e( 'Update WP, theme & plugins', 'clarity-seo' ); ?></li>
+                            <li><?php esc_html_e( 'Fix plugin conflicts', 'clarity-seo' ); ?></li>
+                            <li><?php esc_html_e( 'No AI chatbot', 'clarity-seo' ); ?></li>
+                            <li><?php esc_html_e( '€15–50+/mo for hosting + tools', 'clarity-seo' ); ?></li>
+                        </ul>
+                    </div>
+                    <div class="sb-col sb-col-sb">
+                        <h4><svg width="18" height="14" viewBox="0 0 64 48" fill="none"><path d="M32 16C30 16 25 18.5 21 23.5C19 26 16.5 28 13 29C16 28.8 19.5 27.5 23 25.5C21 29 19.5 33 19.5 36C22.5 33.5 26.5 30.5 30 29C30 32 30.5 34.5 31 37C31.5 34.5 32 32 32 29C32 32 32.5 34.5 33 37C33.5 34.5 34 32 34 29C37.5 30.5 41.5 33.5 44.5 36C44.5 33 43 29 41 25.5C44.5 27.5 48 28.8 51 29C47.5 28 45 26 43 23.5C39 18.5 34 16 32 16Z" fill="#5B21B6"/></svg> SiteBirds</h4>
+                        <ul>
+                            <li><?php esc_html_e( 'SEO built in — zero config', 'clarity-seo' ); ?></li>
+                            <li><?php esc_html_e( 'AI generates meta tags', 'clarity-seo' ); ?></li>
+                            <li><?php esc_html_e( 'Schema automatic per page type', 'clarity-seo' ); ?></li>
+                            <li><?php esc_html_e( 'Hosting & SSL included', 'clarity-seo' ); ?></li>
+                            <li><?php esc_html_e( 'Fully managed — zero updates', 'clarity-seo' ); ?></li>
+                            <li><?php esc_html_e( 'No plugins — no conflicts', 'clarity-seo' ); ?></li>
+                            <li><?php esc_html_e( 'AI chatbot trained on your business', 'clarity-seo' ); ?></li>
+                            <li><?php esc_html_e( 'From €9.95/mo — everything included', 'clarity-seo' ); ?></li>
+                        </ul>
+                    </div>
+                </div>
             </div>
 
             <!-- Migration CTA -->
-            <div class="clarity-card" style="text-align:center;padding:48px;">
-                <h3 style="font-size:24px;margin-bottom:12px;"><?php esc_html_e( 'Already have a website? Migrate in minutes.', 'clarity-seo' ); ?></h3>
-                <p style="color:#6B7280;max-width:600px;margin:0 auto 28px;">
-                    <?php esc_html_e( 'SiteBirds can clone your existing WordPress site — design, content, and branding — and rebuild it on our AI platform. Enter your URL, and see the result in under 5 minutes.', 'clarity-seo' ); ?>
+            <div class="sb-card sb-migrate">
+                <h3><?php esc_html_e( 'Already have a website? Migrate in 5 minutes.', 'clarity-seo' ); ?></h3>
+                <p style="color:#5B21B6;max-width:550px;margin:0 auto 24px;line-height:1.6;">
+                    <?php esc_html_e( 'SiteBirds clones your existing site — design, content, branding — and rebuilds it on our AI platform. Just enter your URL.', 'clarity-seo' ); ?>
                 </p>
-                <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
-                    <a href="<?php echo esc_url( $sitebirds_url ); ?>" target="_blank" class="clarity-btn clarity-btn-upgrade clarity-btn-lg"><span class="dashicons dashicons-migrate"></span> <?php esc_html_e( 'Try SiteBirds Free', 'clarity-seo' ); ?></a>
-                </div>
-                <p style="margin-top:16px;font-size:13px;color:#9CA3AF;"><?php esc_html_e( 'No credit card required. Free plan available.', 'clarity-seo' ); ?></p>
+                <a href="<?php echo esc_url( $sitebirds_url ); ?>" target="_blank" class="sb-cta sb-cta-secondary">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 4L8.59 5.41L12.17 9H2V11H12.17L8.59 14.59L10 16L16 10L10 4Z" fill="white"/></svg>
+                    <?php esc_html_e( 'Try SiteBirds Free', 'clarity-seo' ); ?>
+                </a>
             </div>
 
-            <!-- Keep WordPress note -->
-            <div class="clarity-card" style="background:#F9FAFB;border:2px dashed #D1D5DB;">
-                <p style="text-align:center;margin:0;color:#6B7280;">
-                    <?php esc_html_e( '💡 Not ready to switch? No worries — Clarity SEO is and will remain 100% free. We\'ll keep improving it for you.', 'clarity-seo' ); ?>
-                    <br>
-                    <a href="https://wordpress.org/plugins/clarity-seo/#reviews" target="_blank" style="color:#7C3AED;"><?php esc_html_e( 'Leave us a ⭐ review on WordPress.org', 'clarity-seo' ); ?></a>
-                </p>
-            </div>
-
-            <div class="clarity-card clarity-footer">
+            <!-- Keep WP note -->
+            <div class="sb-card sb-keepwp">
                 <p>
-                    <?php printf( esc_html__( 'Clarity SEO by %s', 'clarity-seo' ), '<a href="' . esc_url( $site_url ) . '" target="_blank"><strong>PluginJoy</strong></a>' ); ?>
-                    <span class="separator">•</span>
-                    <a href="<?php echo esc_url( $sitebirds_url ); ?>" target="_blank"><?php esc_html_e( 'sitebirds.com', 'clarity-seo' ); ?></a>
-                    <span class="separator">•</span>
-                    <a href="https://wordpress.org/support/plugin/clarity-seo/" target="_blank"><?php esc_html_e( 'Support', 'clarity-seo' ); ?></a>
+                    <?php esc_html_e( '💡 Not ready to switch? No worries — Clarity SEO is free forever.', 'clarity-seo' ); ?>
+                    <br>
+                    <a href="https://wordpress.org/plugins/clarity-seo/#reviews" target="_blank"><?php esc_html_e( 'Leave us a ⭐ review on WordPress.org', 'clarity-seo' ); ?></a>
                 </p>
+            </div>
+
+            <div class="sb-footer">
+                <?php printf( esc_html__( 'Clarity SEO by %s', 'clarity-seo' ), '<a href="' . esc_url( $site_url ) . '" target="_blank"><strong>PluginJoy</strong></a>' ); ?>
+                &nbsp;•&nbsp;
+                <a href="<?php echo esc_url( $sitebirds_url ); ?>" target="_blank">sitebirds.com</a>
+                &nbsp;•&nbsp;
+                <a href="https://wordpress.org/support/plugin/clarity-seo/" target="_blank"><?php esc_html_e( 'Support', 'clarity-seo' ); ?></a>
             </div>
         </div>
     </div>

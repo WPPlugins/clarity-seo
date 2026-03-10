@@ -40,7 +40,7 @@ function clarity_seo_create_tables() {
     dbDelta( $sql );
 
     // Store DB version for future migrations
-    update_option( 'clarity_seo_db_version', '2.5.0' );
+    update_option( 'clarity_seo_db_version', '2.6.0' );
 
     // Migrate old data from options if exists
     clarity_seo_migrate_404_logs();
