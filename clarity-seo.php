@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Clarity SEO
  * Description: Lightweight SEO plugin with meta tags, Schema.org markup, dynamic sitemap, redirects, and more.
- * Version: 2.4.0
+ * Version: 2.5.0
  * Author: PluginJoy
  * Author URI: https://pluginjoy.com
  * Contributors: aacers
@@ -21,7 +21,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 // Plugin constants
-define( 'CLARITY_SEO_VERSION', '2.4.0' );
+define( 'CLARITY_SEO_VERSION', '2.5.0' );
 define( 'CLARITY_SEO_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'CLARITY_SEO_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 define( 'CLARITY_SEO_PLUGIN_FILE', __FILE__ );
@@ -216,6 +216,35 @@ function clarity_seo_add_meta_tags() {
 add_action( 'wp_head', 'clarity_seo_add_meta_tags', 1 );
 
 /**
+ * Filter the document title to use Clarity SEO meta title
+ *
+ * @param array $title_parts Title parts array.
+ * @return array Modified title parts.
+ */
+function clarity_seo_document_title( $title_parts ) {
+    if ( ! is_singular() ) {
+        return $title_parts;
+    }
+
+    global $post;
+
+    if ( ! $post ) {
+        return $title_parts;
+    }
+
+    $meta_title = get_post_meta( $post->ID, '_clarity_seo_meta_title', true );
+
+    if ( ! empty( $meta_title ) ) {
+        $title_parts['title']   = $meta_title;
+        $title_parts['site']    = '';
+        $title_parts['tagline'] = '';
+    }
+
+    return $title_parts;
+}
+add_filter( 'document_title_parts', 'clarity_seo_document_title' );
+
+/**
  * Redirect handling
  */
 add_action( 'template_redirect', 'clarity_seo_handle_redirects' );
@@ -236,6 +265,83 @@ add_action( 'wp_ajax_clarity_seo_dismiss_review', function () {
     check_ajax_referer( 'clarity_seo_review_nonce' );
     update_user_meta( get_current_user_id(), 'clarity_seo_review_dismissed', 1 );
     wp_send_json_success();
+} );
+
+/**
+ * AJAX handler for bulk generating missing meta titles/descriptions
+ */
+add_action( 'wp_ajax_clarity_seo_bulk_generate', function () {
+    check_ajax_referer( 'clarity_seo_bulk_generate_nonce' );
+
+    if ( ! current_user_can( 'manage_options' ) ) {
+        wp_send_json_error( __( 'Unauthorized', 'clarity-seo' ) );
+    }
+
+    $site_name     = get_bloginfo( 'name' );
+    $titles_done   = 0;
+    $descs_done    = 0;
+    $total_checked = 0;
+
+    $post_types = array( 'post', 'page' );
+    if ( post_type_exists( 'product' ) ) {
+        $post_types[] = 'product';
+    }
+
+    $offset = 0;
+    $batch  = 50;
+
+    do {
+        $posts = get_posts( array(
+            'post_type'   => $post_types,
+            'post_status' => 'publish',
+            'numberposts' => $batch,
+            'offset'      => $offset,
+            'fields'      => 'ids',
+        ) );
+
+        if ( empty( $posts ) ) {
+            break;
+        }
+
+        foreach ( $posts as $pid ) {
+            $total_checked++;
+
+            // Generate title if missing
+            if ( ! get_post_meta( $pid, '_clarity_seo_meta_title', true ) ) {
+                $title = get_the_title( $pid );
+                if ( $title ) {
+                    $generated = $title . ' - ' . $site_name;
+                    update_post_meta( $pid, '_clarity_seo_meta_title', sanitize_text_field( $generated ) );
+                    $titles_done++;
+                }
+            }
+
+            // Generate description if missing
+            if ( ! get_post_meta( $pid, '_clarity_seo_meta_description', true ) ) {
+                $post_obj = get_post( $pid );
+                $desc     = '';
+
+                if ( ! empty( $post_obj->post_excerpt ) ) {
+                    $desc = wp_trim_words( $post_obj->post_excerpt, 25, '...' );
+                } elseif ( ! empty( $post_obj->post_content ) ) {
+                    $desc = wp_trim_words( wp_strip_all_tags( $post_obj->post_content ), 25, '...' );
+                }
+
+                if ( $desc ) {
+                    update_post_meta( $pid, '_clarity_seo_meta_description', sanitize_textarea_field( $desc ) );
+                    $descs_done++;
+                }
+            }
+        }
+
+        $offset += $batch;
+    } while ( count( $posts ) === $batch );
+
+    wp_send_json_success( array(
+        'checked' => $total_checked,
+        'titles'  => $titles_done,
+        'descs'   => $descs_done,
+    ) );
 } );
 
 /**
@@ -268,3 +374,78 @@ function clarity_seo_plugin_action_links( $links ) {
     return $links;
 }
 add_filter( 'plugin_action_links_' . plugin_basename( __FILE__ ), 'clarity_seo_plugin_action_links' );
+
+/**
+ * Show review prompt after 7 days of use (on Clarity SEO pages only)
+ */
+function clarity_seo_review_notice() {
+    if ( ! current_user_can( 'manage_options' ) ) {
+        return;
+    }
+
+    // Only show on Clarity SEO admin pages
+    $screen = get_current_screen();
+    if ( ! $screen || strpos( $screen->id, 'clarity-seo' ) === false ) {
+        return;
+    }
+
+    // Check if dismissed
+    if ( get_user_meta( get_current_user_id(), 'clarity_seo_review_dismissed', true ) ) {
+        return;
+    }
+
+    // Check if 7 days have passed since activation
+    $activation_time = get_option( 'clarity_seo_activation_time', 0 );
+    if ( ! $activation_time || ( time() - $activation_time ) < ( 7 * DAY_IN_SECONDS ) ) {
+        return;
+    }
+    ?>
+    <div class="notice notice-info is-dismissible clarity-seo-review-notice" style="padding:12px 16px;border-left-color:#7C3AED;">
+        <p style="font-size:14px;margin:0 0 8px;">
+            <strong><?php esc_html_e( '🎉 You\'ve been using Clarity SEO for a week!', 'clarity-seo' ); ?></strong>
+        </p>
+        <p style="margin:0 0 10px;color:#4B5563;">
+            <?php esc_html_e( 'If it\'s helping your site rank better, would you mind leaving a quick review? It really helps other WordPress users find us.', 'clarity-seo' ); ?>
+        </p>
+        <p style="margin:0;">
+            <a href="https://wordpress.org/support/plugin/clarity-seo/reviews/#new-post" target="_blank" class="button button-primary" style="margin-right:8px;">
+                <?php esc_html_e( '⭐ Leave a Review', 'clarity-seo' ); ?>
+            </a>
+            <button type="button" class="button button-secondary clarity-seo-dismiss-review">
+                <?php esc_html_e( 'Maybe Later', 'clarity-seo' ); ?>
+            </button>
+        </p>
+    </div>
+    <script>
+    (function(){
+        var btn = document.querySelector('.clarity-seo-dismiss-review');
+        if (!btn) return;
+        btn.addEventListener('click', function(){
+            var notice = btn.closest('.clarity-seo-review-notice');
+            if (notice) notice.style.display = 'none';
+            var data = new FormData();
+            data.append('action', 'clarity_seo_dismiss_review');
+            data.append('_ajax_nonce', '<?php echo esc_js( wp_create_nonce( 'clarity_seo_review_nonce' ) ); ?>');
+            fetch(ajaxurl, {method:'POST', body:data});
+        });
+        // Also handle the X dismiss button
+        var notice = document.querySelector('.clarity-seo-review-notice');
+        if (notice) {
+            var observer = new MutationObserver(function(mutations){
+                mutations.forEach(function(m){
+                    if (notice.style.display === 'none' || !document.contains(notice)) {
+                        var data = new FormData();
+                        data.append('action', 'clarity_seo_dismiss_review');
+                        data.append('_ajax_nonce', '<?php echo esc_js( wp_create_nonce( 'clarity_seo_review_nonce' ) ); ?>');
+                        fetch(ajaxurl, {method:'POST', body:data});
+                        observer.disconnect();
+                    }
+                });
+            });
+            observer.observe(notice.parentNode, {childList:true, attributes:true, subtree:true});
+        }
+    })();
+    </script>
+    <?php
+}
+add_action( 'admin_notices', 'clarity_seo_review_notice' );

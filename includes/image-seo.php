@@ -10,7 +10,13 @@ function clarity_seo_auto_image_alt($metadata, $attachment_id) {
     }
 
     $attachment = get_post($attachment_id);
-    if (!$attachment || !empty($attachment->post_title)) {
+    if (!$attachment) {
+        return $metadata;
+    }
+
+    // Only auto-generate if alt text is not already set
+    $existing_alt = get_post_meta($attachment_id, '_wp_attachment_image_alt', true);
+    if (!empty($existing_alt)) {
         return $metadata;
     }
 

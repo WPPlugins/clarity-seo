@@ -37,6 +37,11 @@ function clarity_seo_generate_sitemap() {
     ] );
 
     foreach ( $pages as $page ) {
+        // Skip noindexed posts
+        if ( get_post_meta( $page->ID, '_clarity_seo_noindex', true ) ) {
+            continue;
+        }
+
         $permalink   = get_permalink( $page->ID );
         $lastmod     = get_the_modified_date( 'c', $page->ID );
         $priority    = ( $page->ID == get_option( 'page_on_front' ) ) ? '1.0' : ( $page->post_type === 'product' ? '0.7' : '0.8' );
@@ -69,7 +74,7 @@ function clarity_seo_generate_sitemap() {
         <news:news>
             <news:publication>
                 <news:name><?php bloginfo( 'name' ); ?></news:name>
-                <news:language>en</news:language>
+                <news:language><?php echo esc_attr( substr( get_locale(), 0, 2 ) ); ?></news:language>
             </news:publication>
             <news:publication_date><?php echo esc_attr( $lastmod ); ?></news:publication_date>
             <news:title><?php echo esc_attr( get_the_title( $page->ID ) ); ?></news:title>

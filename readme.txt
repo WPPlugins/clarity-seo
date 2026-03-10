@@ -3,18 +3,18 @@ Contributors: aacers
 Tags: seo, schema, meta tags, sitemap, redirects
 Requires at least: 5.8
 Tested up to: 6.9
-Stable tag: 2.4.0
+Stable tag: 2.5.0
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Lightweight, fast SEO plugin for WordPress — meta tags, Schema.org markup, XML sitemap, 301 redirects, 404 monitor, image SEO, breadcrumbs, and more. All in under 100KB.
+Lightweight, fast SEO plugin for WordPress — meta tags, Schema.org markup, XML sitemap, 301 redirects, 404 monitor, image SEO, breadcrumbs, and more. Zero frontend overhead.
 
 == Description ==
 
 **Clarity SEO** is a fast, lightweight WordPress SEO plugin that delivers professional-grade optimization tools without the bloat. Everything you need to rank better — nothing you don't.
 
-Built for speed and simplicity, Clarity SEO adds under 100KB to your site while providing features that rival plugins ten times its size. No upsells, no unnecessary complexity, just clean SEO tools that work.
+Built for speed and simplicity, Clarity SEO adds zero JavaScript or CSS to your frontend while providing features that rival plugins ten times its size. No upsells, no unnecessary complexity, just clean SEO tools that work.
 
 = 🎯 Core Features =
 
@@ -25,7 +25,10 @@ Automatically generates meta title, description, keywords, and Open Graph tags f
 Rich structured data for WebPage, Article, BlogPosting, FAQPage, VideoObject, LocalBusiness, Product, and custom types. Supports multiple schema types per page. Organization schema with logo, contact, and social profiles.
 
 **Dynamic XML Sitemap**
-Automatically generated `/sitemap.xml` with proper priorities, change frequencies, image tags, video support, and Google News tags for blog posts. Includes all public post types and taxonomy terms.
+Automatically generated `/sitemap.xml` with proper priorities, change frequencies, image tags, video support, and Google News tags for blog posts. Includes all public post types and taxonomy terms. Noindexed pages are automatically excluded.
+
+**Document Title Integration**
+Clarity SEO integrates with WordPress `document_title_parts` to set your custom meta title as the actual browser tab title — no separate title tag plugin needed.
 
 **Readability Analysis**
 Real-time Flesch-Kincaid readability score in the editor. Aim for 60+ for optimal readability. Get actionable tips to improve your content.
@@ -34,15 +37,18 @@ Real-time Flesch-Kincaid readability score in the editor. Aim for 60+ for optima
 Set focus keywords per post and get real-time keyword density analysis. Optimal range indicator helps you avoid over- or under-optimization. Internal linking suggestions based on your focus keywords.
 
 **SEO Score**
-Visual 0-100 SEO score per post based on meta title, description, keywords, density, and readability. See at a glance which posts need attention.
+Visual 0-100 SEO score per post based on meta title, description, keywords, density, and readability. See at a glance which posts need attention. Color-coded SEO score column visible directly in your Posts and Pages list.
+
+**Google SERP Preview**
+See exactly how your page will appear in Google search results — right inside the editor. The preview updates live as you type your meta title and description.
 
 = 🔧 Advanced Tools =
 
 **301 Redirect Manager**
-Create redirects with simple URL matching or regex patterns. Easily redirect old URLs to new ones. Built-in validation for regex patterns.
+Create redirects with simple URL matching or regex patterns. Easily redirect old URLs to new ones. Built-in validation for regex patterns. Full management UI with add/delete in the Settings page.
 
 **404 Monitor**
-Automatic logging of 404 errors with hit count, timestamps, referrer tracking, and user agent data. Uses a dedicated database table for zero performance impact on your options table. Export to CSV, paginated interface, and automatic cleanup of old logs.
+Automatic logging of 404 errors with hit count, timestamps, referrer tracking, and user agent data. Uses a dedicated database table for zero performance impact on your options table. Expanded bot/scanner filtering to reduce noise. Export to CSV, paginated interface, and automatic cleanup of old logs.
 
 **Image SEO**
 Auto-generate alt text and titles from filenames on upload. Bulk find-and-replace tool for existing image alt text (processes up to 500 images per batch).
@@ -54,7 +60,7 @@ Add business address, geo coordinates, and contact information for LocalBusiness
 Connect via OAuth2 access token to fetch top-performing pages and URL inspection status. Cached API calls to respect quotas.
 
 **Keyword Position Tracking**
-Track keyword rankings over time via GSC Search Analytics API. Weekly email reports with position, impressions, and click data.
+Track keyword rankings over time via GSC Search Analytics API. Weekly email reports with position, impressions, and click data. History automatically trimmed to 90 entries per keyword.
 
 **SEO Audit Checklist**
 30-point automated health check covering HTTPS, permalinks, sitemap, robots.txt, meta tags, schema, alt tags, readability, content length, internal links, and more. Actionable fix links for every issue.
@@ -66,16 +72,23 @@ Schema-enhanced breadcrumbs via `[clarity_seo_breadcrumbs]` shortcode. Supports 
 Quick onboarding wizard to configure your organization name, logo, social profiles, contact info, and global defaults in one step.
 
 **Noindex / Nofollow**
-Per-post control to exclude specific pages from search engine indexing.
+Per-post control to exclude specific pages from search engine indexing. Noindexed pages are automatically excluded from the XML sitemap.
 
 **Import from Yoast / Rank Math**
-One-click import of meta titles and descriptions from Yoast SEO or Rank Math.
+Import meta titles, descriptions, and focus keywords from Yoast SEO or Rank Math. Processes in batches of 100 for safe handling of large sites. Existing Clarity SEO data is never overwritten.
+
+**Bulk Meta Generation**
+One-click tool on the Dashboard to auto-generate missing meta titles and descriptions for all published content. Titles use your post title + site name pattern; descriptions are extracted from excerpts or content.
+
+**Schema Toggles**
+Enable or disable individual schema types (Organization, FAQ, Video, Multiple) directly from the Settings page.
 
 = 🚀 Performance First =
 
 * Custom database table for 404 logs — no wp_options bloat
 * Transient caching for GSC API calls
-* Minimal footprint: under 100KB total plugin size
+* Keyword history auto-trimmed to prevent unbounded option growth
+* Minimal footprint: zero frontend JS/CSS, no external API calls
 * No external API calls on frontend (everything is self-contained)
 * Admin scripts only load on relevant pages
 
@@ -114,7 +127,7 @@ Yes. The SEO metabox appears on product pages, schema markup supports Product ty
 
 = Will it conflict with Yoast SEO or Rank Math? =
 
-It's best to deactivate other SEO plugins before using Clarity SEO to avoid duplicate meta tags and schema markup. You can import your existing meta titles and descriptions from Yoast or Rank Math via the Import tool.
+It's best to deactivate other SEO plugins before using Clarity SEO to avoid duplicate meta tags and schema markup. You can import your existing meta titles and descriptions from Yoast or Rank Math via the Import tool on the Settings page.
 
 = How do I add Clarity SEO to custom post types? =
 
@@ -135,7 +148,7 @@ You need a valid OAuth2 access token from the Google API Console with Search Con
 
 = Can I exclude a page from search engines? =
 
-Yes. In the Clarity SEO metabox on any post or page, check the "Noindex / Nofollow" checkbox. This adds a `<meta name="robots" content="noindex, nofollow">` tag to that page.
+Yes. In the Clarity SEO metabox on any post or page, check the "Noindex / Nofollow" checkbox. This adds a `<meta name="robots" content="noindex, nofollow">` tag to that page and automatically excludes it from the XML sitemap.
 
 = How do breadcrumbs work? =
 
@@ -143,7 +156,7 @@ Add the shortcode `[clarity_seo_breadcrumbs]` to your theme template or any page
 
 = Where can I find the XML sitemap? =
 
-Your sitemap is automatically available at `yourdomain.com/sitemap.xml`. It includes all public post types, taxonomy terms, images, and video/news tags.
+Your sitemap is automatically available at `yourdomain.com/sitemap.xml`. It includes all public post types, taxonomy terms, images, and video/news tags. Noindexed pages are excluded.
 
 = Does this plugin store personal data? =
 
@@ -153,12 +166,36 @@ The 404 monitor logs IP addresses and user agents for diagnostic purposes. This 
 
 1. SEO Metabox in Gutenberg editor with readability score, keyword density, and SEO score
 2. Dashboard with site statistics and quick actions
-3. Settings page with redirect manager and bulk image tools
+3. Settings page with redirect manager, schema toggles, and import tools
 4. SEO Audit checklist with 30 automated tests
 5. 404 Monitor with pagination and CSV export
 6. Dynamic XML sitemap output
 
 == Changelog ==
+
+= 2.5.0 =
+* **New**: Google SERP preview in metabox — see how your page looks in search results as you type
+* **New**: SEO Score column in Posts/Pages list — color-coded 0-100 score visible at a glance
+* **New**: Quick Optimize tool on Dashboard — one-click bulk generation of missing meta titles and descriptions
+* **New**: Review prompt after 7 days — dismissible, only on Clarity SEO pages, respects user choice
+* **New**: Document title integration — meta titles now set as the browser tab title via `document_title_parts` filter
+* **New**: Schema toggle controls on Settings page — enable/disable Organization, FAQ, Video, and Multiple schema types
+* **New**: Import section on Settings page with Yoast/Rank Math source selector
+* **New**: Redirect Manager UI on Settings page — view, add, and delete 301 redirects inline
+* **Improved**: Import from Yoast now includes descriptions and focus keywords (was title-only)
+* **Improved**: Import from Rank Math fully implemented (titles, descriptions, focus keywords)
+* **Improved**: Import processes in batches of 100 for safe handling of large sites
+* **Improved**: Import never overwrites existing Clarity SEO data
+* **Improved**: Sitemap now excludes noindexed posts automatically
+* **Improved**: News sitemap language uses site locale instead of hardcoded 'en'
+* **Improved**: Image SEO auto-alt now correctly triggers on upload (was blocked by existing title check)
+* **Improved**: Keyword history auto-trimmed to 90 entries per keyword to prevent unbounded growth
+* **Improved**: 404 logger expanded skip patterns — filters .php, .sql, .bak, .zip, wp-config, wp-cron, .DS_Store, favicon.ico
+* **Improved**: 404 Monitor page uses centralized count function instead of raw SQL
+* **Improved**: Settings page version badge uses dynamic constant instead of hardcoded string
+* **Security**: Settings page now verifies `current_user_can('manage_options')` before saving
+* **Fixed**: Unused $wpdb variable removed from 404 Monitor page
+* WordPress 6.9 compatibility verified
 
 = 2.4.0 =
 * **New**: Noindex / Nofollow option per post — exclude pages from search engines
@@ -236,6 +273,9 @@ The 404 monitor logs IP addresses and user agents for diagnostic purposes. This 
 * Initial release
 
 == Upgrade Notice ==
+
+= 2.5.0 =
+SERP preview in editor, SEO score column in post lists, one-click bulk meta generation, schema toggles, full Rank Math import, redirect manager UI. Sitemap excludes noindexed pages. Recommended for all users.
 
 = 2.4.0 =
 New features: noindex option, improved breadcrumbs, better schema markup. Multiple bug fixes including schema type comparison and duplicate handlers. Recommended for all users.

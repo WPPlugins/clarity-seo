@@ -58,6 +58,10 @@ function clarity_seo_track_keywords() {
             'impressions' => $impressions,
             'clicks' => $clicks
         ];
+        // Keep only last 90 entries per keyword (~3 months of weekly data)
+        if ( count( $history[$kw] ) > 90 ) {
+            $history[$kw] = array_slice( $history[$kw], -90 );
+        }
     }
     update_option('clarity_seo_keyword_history', $history);
 }

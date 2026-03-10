@@ -95,9 +95,7 @@ function clarity_seo_404_callback() {
     
     $logs = clarity_seo_get_404_logs($per_page, $offset);
     
-    global $wpdb;
-    $table_name = $wpdb->prefix . 'clarity_seo_404_logs';
-    $total_items = $wpdb->get_var("SELECT COUNT(*) FROM $table_name");
+    $total_items = clarity_seo_get_404_count();
     $total_pages = ceil($total_items / $per_page);
     
     ?>

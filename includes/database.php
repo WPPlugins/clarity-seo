@@ -40,7 +40,7 @@ function clarity_seo_create_tables() {
     dbDelta( $sql );
 
     // Store DB version for future migrations
-    update_option( 'clarity_seo_db_version', '2.4.0' );
+    update_option( 'clarity_seo_db_version', '2.5.0' );
 
     // Migrate old data from options if exists
     clarity_seo_migrate_404_logs();
@@ -99,9 +99,9 @@ function clarity_seo_log_404( $url ) {
     // Sanitize and limit URL length
     $url = substr( sanitize_text_field( $url ), 0, 2048 );
 
-    // Skip common bot/junk requests
-    $skip_extensions = array( '.map', '.env', '.git', 'wp-login', 'xmlrpc' );
-    foreach ( $skip_extensions as $ext ) {
+    // Skip common bot/junk/scanner requests
+    $skip_patterns = array( '.map', '.env', '.git', 'wp-login', 'xmlrpc', '.php', 'wp-cron', '.sql', '.bak', '.zip', 'wp-config', '.DS_Store', 'favicon.ico' );
+    foreach ( $skip_patterns as $ext ) {
         if ( strpos( $url, $ext ) !== false ) {
             return;
         }

@@ -139,6 +139,38 @@ function clarity_seo_metabox_callback( $post ) {
         <small><?php printf( esc_html__( '%d characters (recommended: 120-160)', 'clarity-seo' ), strlen( $meta_description ) ); ?></small>
     </p>
 
+    <!-- SERP Preview -->
+    <?php
+    $preview_title = $meta_title;
+    if ( empty( $preview_title ) ) {
+        $preview_title = get_the_title( $post->ID ) . ' - ' . get_bloginfo( 'name' );
+    }
+    $preview_desc = $meta_description;
+    if ( empty( $preview_desc ) ) {
+        $preview_desc = wp_trim_words( get_the_excerpt( $post->ID ), 25, '...' );
+        if ( empty( $preview_desc ) && ! empty( $post->post_content ) ) {
+            $preview_desc = wp_trim_words( wp_strip_all_tags( $post->post_content ), 25, '...' );
+        }
+    }
+    $preview_url    = get_permalink( $post->ID );
+    $preview_domain = wp_parse_url( $preview_url, PHP_URL_HOST );
+    $preview_path   = wp_parse_url( $preview_url, PHP_URL_PATH );
+    if ( empty( $preview_desc ) ) {
+        $preview_desc = __( 'Add a meta description to see a preview here.', 'clarity-seo' );
+    }
+    ?>
+    <div id="clarity-serp-preview" style="background:#fff;border:1px solid #dadce0;border-radius:8px;padding:12px 14px;margin:8px 0 12px;">
+        <p style="margin:0 0 2px;font-size:11px;color:#4d5156;font-family:Arial,sans-serif;line-height:1.3;">
+            <?php echo esc_html( $preview_domain . $preview_path ); ?>
+        </p>
+        <p id="clarity-serp-title" style="margin:0 0 3px;font-size:15px;color:#1a0dab;font-family:Arial,sans-serif;line-height:1.3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">
+            <?php echo esc_html( mb_strimwidth( $preview_title, 0, 60, '...' ) ); ?>
+        </p>
+        <p id="clarity-serp-desc" style="margin:0;font-size:12px;color:#4d5156;font-family:Arial,sans-serif;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">
+            <?php echo esc_html( mb_strimwidth( $preview_desc, 0, 160, '...' ) ); ?>
+        </p>
+    </div>
+
     <p>
         <label for="clarity_seo_meta_keywords"><?php esc_html_e( 'Meta Keywords:', 'clarity-seo' ); ?></label><br>
         <input type="text" id="clarity_seo_meta_keywords" name="clarity_seo_meta_keywords" value="<?php echo esc_attr( $meta_keywords ); ?>" style="width: 100%;">
@@ -209,6 +241,48 @@ function clarity_seo_metabox_callback( $post ) {
     <?php endif; ?>
 
     <div id="clarity-seo-trends"></div>
+
+    <script>
+    (function(){
+        var titleInput = document.getElementById('clarity_seo_meta_title');
+        var descInput = document.getElementById('clarity_seo_meta_description');
+        var serpTitle = document.getElementById('clarity-serp-title');
+        var serpDesc = document.getElementById('clarity-serp-desc');
+
+        if (!titleInput || !descInput || !serpTitle || !serpDesc) return;
+
+        var defaultTitle = <?php echo wp_json_encode( get_the_title( $post->ID ) . ' - ' . get_bloginfo( 'name' ) ); ?>;
+        var defaultDesc = <?php echo wp_json_encode( $preview_desc ); ?>;
+
+        function truncate(str, max) {
+            return str.length > max ? str.substring(0, max) + '...' : str;
+        }
+
+        function updatePreview() {
+            var t = titleInput.value || defaultTitle;
+            var d = descInput.value || defaultDesc;
+            serpTitle.textContent = truncate(t, 60);
+            serpDesc.textContent = truncate(d, 160);
+
+            // Update character counters
+            var titleSmall = titleInput.parentNode.querySelector('small');
+            var descSmall = descInput.parentNode.querySelector('small');
+            if (titleSmall) {
+                var tLen = titleInput.value.length;
+                titleSmall.textContent = tLen + ' <?php echo esc_js( __( 'characters', 'clarity-seo' ) ); ?>';
+                titleSmall.style.color = (tLen > 60 || (tLen > 0 && tLen < 30)) ? '#dc3232' : '';
+            }
+            if (descSmall) {
+                var dLen = descInput.value.length;
+                descSmall.textContent = dLen + ' <?php echo esc_js( __( 'characters (recommended: 120-160)', 'clarity-seo' ) ); ?>';
+                descSmall.style.color = (dLen > 160 || (dLen > 0 && dLen < 70)) ? '#dc3232' : '';
+            }
+        }
+
+        titleInput.addEventListener('input', updatePreview);
+        descInput.addEventListener('input', updatePreview);
+    })();
+    </script>
     <?php
 }
 
@@ -269,3 +343,112 @@ function clarity_seo_save_meta( $post_id ) {
     }
 }
 add_action( 'save_post', 'clarity_seo_save_meta' );
+
+/**
+ * Calculate SEO score for a post
+ *
+ * @param int $post_id Post ID.
+ * @return int SEO score 0-100.
+ */
+function clarity_seo_calculate_score( $post_id ) {
+    $score = 0;
+
+    if ( get_post_meta( $post_id, '_clarity_seo_meta_title', true ) ) {
+        $score += 20;
+    }
+    if ( get_post_meta( $post_id, '_clarity_seo_meta_description', true ) ) {
+        $score += 20;
+    }
+    if ( get_post_meta( $post_id, '_clarity_seo_meta_keywords', true ) ) {
+        $score += 20;
+    }
+
+    // Keyword density
+    $focus    = get_post_meta( $post_id, '_clarity_seo_focus_keywords', true );
+    $post_obj = get_post( $post_id );
+    if ( $focus && $post_obj ) {
+        $content = wp_strip_all_tags( $post_obj->post_content );
+        $words   = str_word_count( $content );
+        if ( $words > 0 ) {
+            $density = ( substr_count( strtolower( $content ), strtolower( $focus ) ) / $words ) * 100;
+            if ( $density >= 0.5 && $density <= 2.5 ) {
+                $score += 20;
+            }
+        }
+    }
+
+    // Readability
+    if ( $post_obj ) {
+        $content   = wp_strip_all_tags( $post_obj->post_content );
+        $words     = str_word_count( $content );
+        $sentences = preg_match_all( '/[.!?]+/', $content ) ?: 1;
+        preg_match_all( '/[aeiouy]+/i', $content, $syl );
+        $syllables = count( $syl[0] );
+        if ( $words > 0 && $syllables > 0 ) {
+            $readability = 206.835 - ( 1.015 * ( $words / $sentences ) ) - ( 84.6 * ( $syllables / $words ) );
+            if ( $readability >= 60 ) {
+                $score += 20;
+            }
+        }
+    }
+
+    return $score;
+}
+
+/**
+ * Add SEO Score column to post/page list tables
+ *
+ * @param array $columns Existing columns.
+ * @return array Modified columns.
+ */
+function clarity_seo_add_score_column( $columns ) {
+    $columns['clarity_seo_score'] = __( 'SEO', 'clarity-seo' );
+    return $columns;
+}
+add_filter( 'manage_posts_columns', 'clarity_seo_add_score_column' );
+add_filter( 'manage_pages_columns', 'clarity_seo_add_score_column' );
+
+/**
+ * Render SEO Score column content
+ *
+ * @param string $column  Column name.
+ * @param int    $post_id Post ID.
+ */
+function clarity_seo_render_score_column( $column, $post_id ) {
+    if ( 'clarity_seo_score' !== $column ) {
+        return;
+    }
+
+    $score = clarity_seo_calculate_score( $post_id );
+
+    if ( $score >= 70 ) {
+        $color = '#00a32a';
+        $bg    = '#edfaef';
+    } elseif ( $score >= 40 ) {
+        $color = '#dba617';
+        $bg    = '#fef8e7';
+    } else {
+        $color = '#d63638';
+        $bg    = '#fcecec';
+    }
+
+    printf(
+        '<span style="display:inline-block;padding:2px 8px;border-radius:4px;font-weight:600;font-size:12px;color:%s;background:%s;">%d</span>',
+        esc_attr( $color ),
+        esc_attr( $bg ),
+        $score
+    );
+}
+add_action( 'manage_posts_custom_column', 'clarity_seo_render_score_column', 10, 2 );
+add_action( 'manage_pages_custom_column', 'clarity_seo_render_score_column', 10, 2 );
+
+/**
+ * Set SEO column width
+ */
+function clarity_seo_score_column_style() {
+    $screen = get_current_screen();
+    if ( $screen && 'edit' === $screen->base ) {
+        echo '<style>.column-clarity_seo_score{width:55px;text-align:center;}</style>';
+    }
+}
+add_action( 'admin_head', 'clarity_seo_score_column_style' );

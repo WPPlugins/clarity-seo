@@ -8,7 +8,7 @@ function clarity_seo_settings_page() {
     $gsc_token = get_option('clarity_seo_gsc_access_token', '');
     $gsc_site = get_option('clarity_seo_gsc_site_url', '');
     
-    if ( isset( $_POST['submit'] ) || isset( $_POST['add_redirect'] ) || isset( $_POST['delete_redirect'] ) ) {
+    if ( ( isset( $_POST['submit'] ) || isset( $_POST['add_redirect'] ) || isset( $_POST['delete_redirect'] ) ) && current_user_can( 'manage_options' ) ) {
         check_admin_referer( 'clarity_seo_settings_nonce' );
         if ( isset( $_POST['default_keywords'] ) ) update_option( 'clarity_seo_default_keywords', sanitize_text_field( wp_unslash( $_POST['default_keywords'] ) ) );
         if ( isset( $_POST['default_og_image'] ) ) update_option( 'clarity_seo_default_og_image', esc_url_raw( wp_unslash( $_POST['default_og_image'] ) ) );
@@ -79,7 +79,7 @@ function clarity_seo_settings_page() {
                     <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" fill="#7C3AED" opacity="0.1"/><circle cx="20" cy="20" r="12" fill="#7C3AED" opacity="0.3"/><circle cx="20" cy="20" r="7" fill="#7C3AED"/></svg>
                     <h1>Settings</h1>
                 </div>
-                <span class="clarity-set-badge">v2.4.0</span>
+                <span class="clarity-set-badge">v<?php echo esc_html( CLARITY_SEO_VERSION ); ?></span>
             </div>
         </div>
         <div class="clarity-set-wrap">
@@ -153,6 +153,38 @@ function clarity_seo_settings_page() {
                             <option value="off" <?php selected(get_option('clarity_seo_auto_image_alt', 'off'), 'off'); ?>>Off</option>
                         </select>
                     </div>
+                    <div class="clarity-set-row">
+                        <div class="clarity-set-fld">
+                            <label class="clarity-set-lbl"><?php esc_html_e( 'Organization Schema', 'clarity-seo' ); ?></label>
+                            <select name="enable_organization" class="clarity-set-sel">
+                                <option value="on" <?php selected(get_option('clarity_seo_enable_organization', 'on'), 'on'); ?>><?php esc_html_e( 'Enabled', 'clarity-seo' ); ?></option>
+                                <option value="off" <?php selected(get_option('clarity_seo_enable_organization', 'on'), 'off'); ?>><?php esc_html_e( 'Disabled', 'clarity-seo' ); ?></option>
+                            </select>
+                        </div>
+                        <div class="clarity-set-fld">
+                            <label class="clarity-set-lbl"><?php esc_html_e( 'FAQ Schema', 'clarity-seo' ); ?></label>
+                            <select name="enable_faq" class="clarity-set-sel">
+                                <option value="on" <?php selected(get_option('clarity_seo_enable_faq', 'on'), 'on'); ?>><?php esc_html_e( 'Enabled', 'clarity-seo' ); ?></option>
+                                <option value="off" <?php selected(get_option('clarity_seo_enable_faq', 'on'), 'off'); ?>><?php esc_html_e( 'Disabled', 'clarity-seo' ); ?></option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="clarity-set-row">
+                        <div class="clarity-set-fld">
+                            <label class="clarity-set-lbl"><?php esc_html_e( 'Video Schema', 'clarity-seo' ); ?></label>
+                            <select name="enable_video" class="clarity-set-sel">
+                                <option value="on" <?php selected(get_option('clarity_seo_enable_video', 'on'), 'on'); ?>><?php esc_html_e( 'Enabled', 'clarity-seo' ); ?></option>
+                                <option value="off" <?php selected(get_option('clarity_seo_enable_video', 'on'), 'off'); ?>><?php esc_html_e( 'Disabled', 'clarity-seo' ); ?></option>
+                            </select>
+                        </div>
+                        <div class="clarity-set-fld">
+                            <label class="clarity-set-lbl"><?php esc_html_e( 'Multiple Schema Types', 'clarity-seo' ); ?></label>
+                            <select name="enable_multiple" class="clarity-set-sel">
+                                <option value="on" <?php selected(get_option('clarity_seo_enable_multiple', 'on'), 'on'); ?>><?php esc_html_e( 'Enabled', 'clarity-seo' ); ?></option>
+                                <option value="off" <?php selected(get_option('clarity_seo_enable_multiple', 'on'), 'off'); ?>><?php esc_html_e( 'Disabled', 'clarity-seo' ); ?></option>
+                            </select>
+                        </div>
+                    </div>
                     <div class="clarity-set-fld">
                         <label class="clarity-set-lbl">Tracked Keywords</label>
                         <input type="text" name="tracked_keywords" value="<?php echo esc_attr(implode(', ', get_option('clarity_seo_tracked_keywords', []))); ?>" class="clarity-set-inp">
@@ -171,6 +203,112 @@ function clarity_seo_settings_page() {
                         <input type="text" name="gsc_site_url" value="<?php echo esc_attr($gsc_site); ?>" class="clarity-set-inp" placeholder="sc-domain:example.com">
                         <span class="clarity-set-help">Format: sc-domain:example.com</span>
                     </div>
+                </div>
+
+                <div class="clarity-set-sec">
+                    <h2><span class="dashicons dashicons-download"></span>Import SEO Data</h2>
+                    <p style="color:#6B7280;margin-bottom:20px;"><?php esc_html_e( 'Import meta titles, descriptions, and focus keywords from another SEO plugin. Existing Clarity SEO data will not be overwritten.', 'clarity-seo' ); ?></p>
+                    <div class="clarity-set-row">
+                        <div class="clarity-set-fld">
+                            <label class="clarity-set-lbl"><?php esc_html_e( 'Import Source', 'clarity-seo' ); ?></label>
+                            <select name="import_source" class="clarity-set-sel">
+                                <option value="yoast">Yoast SEO</option>
+                                <option value="rankmath">Rank Math</option>
+                            </select>
+                        </div>
+                        <div class="clarity-set-fld" style="display:flex;align-items:flex-end;">
+                            <button type="submit" name="clarity_seo_import" value="1" class="button button-secondary" onclick="return confirm('<?php echo esc_js( __( 'Import SEO data? Existing Clarity SEO fields will not be overwritten.', 'clarity-seo' ) ); ?>');"><?php esc_html_e( 'Import Now', 'clarity-seo' ); ?></button>
+                        </div>
+                    </div>
+                    <?php settings_errors( 'clarity_seo' ); ?>
+                </div>
+
+                <div class="clarity-set-sec">
+                    <h2><span class="dashicons dashicons-admin-generic"></span><?php esc_html_e( 'Quick Tools', 'clarity-seo' ); ?></h2>
+                    <p style="color:#6B7280;margin-bottom:20px;"><?php esc_html_e( 'Auto-generate meta titles and descriptions for all published posts and pages that don\'t have them yet.', 'clarity-seo' ); ?></p>
+                    <div id="clarity-bulk-generate-wrap">
+                        <button type="button" id="clarity-bulk-generate-btn" class="button button-secondary">
+                            <?php esc_html_e( 'Generate Missing Meta Data', 'clarity-seo' ); ?>
+                        </button>
+                        <span id="clarity-bulk-generate-status" style="margin-left:12px;color:#6B7280;"></span>
+                    </div>
+                    <script>
+                    (function(){
+                        var btn = document.getElementById('clarity-bulk-generate-btn');
+                        var status = document.getElementById('clarity-bulk-generate-status');
+                        if (!btn) return;
+                        btn.addEventListener('click', function(){
+                            if (!confirm('<?php echo esc_js( __( 'Generate meta titles and descriptions for all posts missing them?', 'clarity-seo' ) ); ?>')) return;
+                            btn.disabled = true;
+                            status.textContent = '<?php echo esc_js( __( 'Processing...', 'clarity-seo' ) ); ?>';
+                            var data = new FormData();
+                            data.append('action', 'clarity_seo_bulk_generate');
+                            data.append('_ajax_nonce', '<?php echo esc_js( wp_create_nonce( 'clarity_seo_bulk_generate_nonce' ) ); ?>');
+                            fetch(ajaxurl, {method:'POST', body:data})
+                                .then(function(r){return r.json();})
+                                .then(function(r){
+                                    if (r.success) {
+                                        status.style.color = '#00a32a';
+                                        status.textContent = '<?php echo esc_js( __( 'Done!', 'clarity-seo' ) ); ?> ' + r.data.titles + ' <?php echo esc_js( __( 'titles,', 'clarity-seo' ) ); ?> ' + r.data.descs + ' <?php echo esc_js( __( 'descriptions generated.', 'clarity-seo' ) ); ?> (' + r.data.checked + ' <?php echo esc_js( __( 'posts checked', 'clarity-seo' ) ); ?>)';
+                                    } else {
+                                        status.style.color = '#d63638';
+                                        status.textContent = '<?php echo esc_js( __( 'Error occurred.', 'clarity-seo' ) ); ?>';
+                                    }
+                                    btn.disabled = false;
+                                })
+                                .catch(function(){
+                                    status.style.color = '#d63638';
+                                    status.textContent = '<?php echo esc_js( __( 'Request failed.', 'clarity-seo' ) ); ?>';
+                                    btn.disabled = false;
+                                });
+                        });
+                    })();
+                    </script>
+                </div>
+
+                <div class="clarity-set-sec">
+                    <h2><span class="dashicons dashicons-randomize"></span>301 Redirects</h2>
+                    <?php $redirects = get_option('clarity_seo_redirects', []); ?>
+                    <?php if ( ! empty( $redirects ) ) : ?>
+                        <table class="wp-list-table widefat fixed striped" style="margin-bottom: 24px;">
+                            <thead>
+                                <tr>
+                                    <th><?php esc_html_e( 'From URL', 'clarity-seo' ); ?></th>
+                                    <th><?php esc_html_e( 'To URL', 'clarity-seo' ); ?></th>
+                                    <th style="width:100px;"><?php esc_html_e( 'Action', 'clarity-seo' ); ?></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <?php foreach ( $redirects as $from => $to ) : ?>
+                                    <tr>
+                                        <td><code><?php echo esc_html( $from ); ?></code></td>
+                                        <td><code><?php echo esc_html( $to ); ?></code></td>
+                                        <td>
+                                            <button type="submit" name="delete_redirect" value="1" class="button button-small" onclick="document.getElementById('old_url_to_delete').value='<?php echo esc_attr( $from ); ?>';">
+                                                <?php esc_html_e( 'Delete', 'clarity-seo' ); ?>
+                                            </button>
+                                        </td>
+                                    </tr>
+                                <?php endforeach; ?>
+                            </tbody>
+                        </table>
+                    <?php else : ?>
+                        <p style="color:#6B7280;margin-bottom:24px;"><?php esc_html_e( 'No redirects configured yet.', 'clarity-seo' ); ?></p>
+                    <?php endif; ?>
+                    <input type="hidden" id="old_url_to_delete" name="old_url_to_delete" value="">
+                    <div class="clarity-set-row">
+                        <div class="clarity-set-fld">
+                            <label class="clarity-set-lbl"><?php esc_html_e( 'From URL (path or regex)', 'clarity-seo' ); ?></label>
+                            <input type="text" name="old_url" class="clarity-set-inp" placeholder="/old-page/">
+                        </div>
+                        <div class="clarity-set-fld">
+                            <label class="clarity-set-lbl"><?php esc_html_e( 'To URL', 'clarity-seo' ); ?></label>
+                            <input type="url" name="new_url" class="clarity-set-inp" placeholder="https://example.com/new-page/">
+                        </div>
+                    </div>
+                    <p style="margin-top:12px;">
+                        <button type="submit" name="add_redirect" value="1" class="button button-secondary"><?php esc_html_e( 'Add Redirect', 'clarity-seo' ); ?></button>
+                    </p>
                 </div>
 
                 <div class="clarity-set-save">
