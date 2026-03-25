@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Clarity SEO
  * Description: Lightweight SEO plugin with meta tags, Schema.org markup, dynamic sitemap, redirects, and more.
- * Version: 2.6.0
+ * Version: 2.7.0
  * Author: PluginJoy
  * Author URI: https://pluginjoy.com
  * Contributors: aacers
@@ -21,7 +21,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 // Plugin constants
-define( 'CLARITY_SEO_VERSION', '2.6.0' );
+define( 'CLARITY_SEO_VERSION', '2.7.0' );
 define( 'CLARITY_SEO_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'CLARITY_SEO_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 define( 'CLARITY_SEO_PLUGIN_FILE', __FILE__ );

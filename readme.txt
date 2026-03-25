@@ -3,7 +3,7 @@ Contributors: aacers
 Tags: seo, schema, meta tags, sitemap, redirects
 Requires at least: 5.8
 Tested up to: 6.9
-Stable tag: 2.6.0
+Stable tag: 2.7.0
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -92,6 +92,18 @@ Enable or disable individual schema types (Organization, FAQ, Video, Multiple) d
 * No external API calls on frontend (everything is self-contained)
 * Admin scripts only load on relevant pages
 
+
+
+= Clarity + SiteBirds =
+
+Clarity SEO is your lightweight WordPress SEO foundation. SiteBirds is the next layer for website scanning, visitor questions, lead capture, bookings, quote requests, and broader website improvements.
+
+Inside the plugin you can open a SiteBirds scan with your current website URL already filled in, so it is easy to see how both products complement each other.
+
+* Clarity SEO keeps your WordPress SEO essentials in shape
+* SiteBirds scans your current website and shows where visitors miss answers or actions
+* Start with the scan at sitebirds.com and keep using Clarity SEO in WordPress
+
 = 🤝 Compatibility =
 
 * WordPress 5.8+ through 6.9
@@ -106,6 +118,7 @@ Enable or disable individual schema types (Organization, FAQ, Video, Multiple) d
 2. Activate the plugin through the **Plugins** menu in WordPress.
 3. Go to **Clarity SEO → Setup Wizard** to configure your global settings.
 4. Go to **Clarity SEO → Settings** for advanced configuration.
+5. Open **Clarity SEO → Clarity + SiteBirds** to launch a SiteBirds scan for your current website.
 5. Edit any post or page — the Clarity SEO metabox appears in the sidebar.
 
 = Quick Start =
@@ -172,6 +185,13 @@ The 404 monitor logs IP addresses and user agents for diagnostic purposes. This 
 6. Dynamic XML sitemap output
 
 == Changelog ==
+
+= 2.7.0 =
+* **New**: Added the Clarity + SiteBirds companion page inside wp-admin
+* **New**: SiteBirds wizard link now opens with your current website URL, site name, admin email, locale, theme, and plugin count prepared
+* **New**: Local SiteBirds scan summary detects overlapping plugin groups and estimated savings opportunities
+* **Improved**: Dashboard messaging now presents Clarity SEO and SiteBirds as complementary products for any website
+* **Improved**: Added sitebirds.com references in the readme and plugin flow
 
 = 2.6.0 =
 * **New**: Google SERP preview in metabox — see how your page looks in search results as you type
