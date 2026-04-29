@@ -325,9 +325,10 @@ function clarity_seo_dashboard_page() {
             <div class="clarity-card clarity-pro-teaser">
                 <div class="pro-teaser-content">
                     <div class="pro-teaser-text">
-                        <span class="pro-badge">PRO</span>
-                        <h3><?php esc_html_e( 'Built for the AI search era. Get Clarity SEO Pro.', 'clarity-seo' ); ?></h3>
-                        <p><?php esc_html_e( 'Unlock AI Meta Suggestions, AI Visibility Tracking across ChatGPT, Claude, Gemini and Perplexity, advanced schema, and priority support — all in the same lightweight plugin you already love.', 'clarity-seo' ); ?></p>
+                        <span class="pro-badge">PRO · AI INCLUDED</span>
+                        <h3><?php esc_html_e( 'Premium AI included. Click and it works.', 'clarity-seo' ); ?></h3>
+                        <p><?php esc_html_e( 'No OpenAI or Claude account needed. Pro includes monthly AI credits powered by Claude Sonnet 4.6 (top-tier quality). AI Meta Suggestions, AI Visibility Tracker, advanced schema, and priority support — for non-technical users too.', 'clarity-seo' ); ?></p>
+                        <p style="margin-top:8px;font-size:13px;color:#7C3AED;font-weight:600;"><?php esc_html_e( 'From €4.95/mo · 50 AI credits/mo included · top up any time', 'clarity-seo' ); ?></p>
                     </div>
                     <div class="pro-teaser-action">
                         <a href="<?php echo esc_url( clarity_seo_pro_upgrade_url( 'dashboard_teaser' ) ); ?>" target="_blank" class="clarity-btn clarity-btn-upgrade"><span class="dashicons dashicons-star-filled"></span> <?php esc_html_e( 'Get Clarity SEO Pro', 'clarity-seo' ); ?></a>

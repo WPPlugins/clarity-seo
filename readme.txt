@@ -3,7 +3,7 @@ Contributors: aacers
 Tags: seo, schema, sitemap, meta tags, ai seo
 Requires at least: 5.8
 Tested up to: 6.9
-Stable tag: 2.8.2
+Stable tag: 2.8.3
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -105,19 +105,36 @@ Enable or disable individual schema types (Organization, FAQ, Video, Multiple) d
 
 
 
-= ⭐ Clarity SEO Pro =
+= ⭐ Clarity SEO Pro — Premium AI Included =
 
-Want to take your SEO further? **[Clarity SEO Pro](https://pluginjoy.com/product/clarity-seo/)** unlocks the AI-first features that keep your site competitive in the AI search era:
+Want to take your SEO further? **[Clarity SEO Pro](https://pluginjoy.com/product/clarity-seo/)** unlocks the AI-first features that keep your site competitive in the AI search era. **No API keys needed — premium AI is included.**
 
-* **AI Meta Suggestions** — AI-written meta titles and descriptions, optimised for click-through
-* **AI Visibility Tracker** — see how your site appears in ChatGPT, Claude, Gemini, and Perplexity for your target queries, with weekly reports
-* **Advanced Schema Pack** — Recipe, HowTo, Event, Course, Job, Software schema types
-* **Multi-language SEO** — hreflang automation and AI translation hints
-* **WooCommerce SEO Pro** — dynamic variables and variant-aware product schema
-* **Bulk operations** — AI-assisted bulk meta editing and bulk schema apply
-* **Priority support** — direct dev access, 24-hour response
+= ✨ Click and it works =
 
-Available on PluginJoy with annual subscription or lifetime license. 30-day money-back guarantee. [See pricing →](https://pluginjoy.com/product/clarity-seo/)
+* **No OpenAI / Claude account needed.** Pro subscription includes monthly AI credits. Click "Generate" — done.
+* **Powered by Claude Sonnet 4.6** (top-tier AI quality, not a budget model). Same engine the pros use.
+* **Need more?** Buy 100, 500, or 2000 extra credits any time. Credits never expire.
+
+= Pro features =
+
+* **AI Meta Suggestions** — AI-written meta titles and descriptions, optimised for click-through. 1 credit per generation (3 titles + 3 descriptions).
+* **AI Visibility Tracker** — see how your site appears in ChatGPT, Claude, Gemini, and Perplexity for your target queries, with weekly reports. 1 credit per query check.
+* **Advanced Schema Pack** — Recipe, HowTo, Event, Course, Job, Software schema types.
+* **Multi-language SEO** — hreflang automation and AI translation hints.
+* **WooCommerce SEO Pro** — dynamic variables and variant-aware product schema.
+* **Bulk operations** — AI-assisted bulk meta editing and bulk schema apply.
+* **Priority support** — direct dev access, 24-hour response.
+
+= 💎 Pro pricing — credits per month included =
+
+* **Solo** (1 site): €4.95/mo or €49/yr — **50 AI credits/mo**
+* **Pro** (5 sites): €9.95/mo or €99/yr — **200 AI credits/mo**
+* **Agency** (20 sites): €24.95/mo or €249/yr — **1000 AI credits/mo**
+* **Lifetime tiers** also available — pay once, use forever
+
+Top-up packs: 100 credits €4.95 · 500 credits €19.95 · 2000 credits €69.95.
+
+30-day money-back guarantee. [See full pricing →](https://pluginjoy.com/product/clarity-seo/)
 
 = 🤝 Companion product: SiteBirds =
 
@@ -204,6 +221,11 @@ The 404 monitor logs IP addresses and user agents for diagnostic purposes. This 
 6. Dynamic XML sitemap output
 
 == Changelog ==
+
+= 2.8.3 =
+* **New**: Updated Pro upsell — Clarity SEO Pro now includes premium AI (Claude Sonnet 4.6) with monthly credits, no API keys needed
+* **Improved**: Marketing messaging — "click and it works" sales line for non-technical users
+* **Improved**: Dashboard upgrade card now highlights included AI credits
 
 = 2.8.2 =
 * **New**: When Pro license is active, the "Upgrade to Pro" submenu and dashboard CTAs disappear automatically
