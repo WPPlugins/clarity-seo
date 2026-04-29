@@ -1,9 +1,9 @@
-=== Clarity SEO — AI-Ready WordPress SEO Plugin ===
+=== Clarity SEO — AI-Ready SEO Plugin ===
 Contributors: aacers
 Tags: seo, schema, sitemap, meta tags, ai seo
 Requires at least: 5.8
 Tested up to: 6.9
-Stable tag: 2.8.0
+Stable tag: 2.8.1
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -204,6 +204,10 @@ The 404 monitor logs IP addresses and user agents for diagnostic purposes. This 
 6. Dynamic XML sitemap output
 
 == Changelog ==
+
+= 2.8.1 =
+* **Fixed**: Plugin title cleaned to comply with WordPress.org plugin guidelines (removed trademarked terms, kept descriptor)
+* **Improved**: Description rewritten without trademarked references
 
 = 2.8.0 =
 * **New**: AI-first positioning — Clarity SEO is now built for the AI search era (ChatGPT, Claude, Gemini, Perplexity)
