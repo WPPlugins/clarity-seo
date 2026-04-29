@@ -1380,3 +1380,8 @@
 .clarity-pro-footer{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;padding:12px 0 6px;color:#6b7280;font-size:13px;}
 .clarity-pro-footer a{color:#7c3aed;text-decoration:none;}
 @media (max-width:900px){.clarity-pro-hero,.clarity-pro-grid,.clarity-pro-grid-3{grid-template-columns:1fr;}.clarity-pro-shell{padding:20px;}.clarity-pro-hero h1{font-size:24px;}}
+
+/* Pro Active state (added 2.8.2) */
+.clarity-pro-active{background:linear-gradient(135deg,#dcfce7 0%,#f0fdf4 100%);border:1px solid #86efac !important;}
+.clarity-pro-active h3{color:#065f46;}
+.clarity-pro-badge-active{background:#10b981 !important;color:#fff !important;}

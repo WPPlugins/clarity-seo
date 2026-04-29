@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Clarity SEO
- * Description: Lightweight WordPress SEO plugin built for the AI search era — meta tags, Schema.org, sitemap, redirects, and AI-readiness, all under 100KB.
- * Version: 2.8.1
+ * Description: Lightweight SEO plugin built for the AI search era — meta tags, Schema.org, sitemap, redirects, and AI-readiness, all under 100KB.
+ * Version: 2.8.2
  * Author: PluginJoy
  * Author URI: https://pluginjoy.com
  * Contributors: aacers
@@ -21,7 +21,17 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 // Plugin constants
-define( 'CLARITY_SEO_VERSION', '2.8.1' );
+define( 'CLARITY_SEO_VERSION', '2.8.2' );
+
+/**
+ * Helper: is the Pro license active right now?
+ *
+ * @since 2.8.2
+ * @return bool
+ */
+function clarity_seo_is_pro_active() {
+    return function_exists( 'clarity_seo_pro_is_license_active' ) && clarity_seo_pro_is_license_active();
+}
 define( 'CLARITY_SEO_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'CLARITY_SEO_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 define( 'CLARITY_SEO_PLUGIN_FILE', __FILE__ );

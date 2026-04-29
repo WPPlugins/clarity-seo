@@ -37,15 +37,18 @@ function clarity_seo_add_admin_menu() {
     add_submenu_page( 'clarity-seo', __( '404 Monitor', 'clarity-seo' ), '<span class="dashicons dashicons-warning" style="font-size:16px;width:16px;height:16px;margin-right:5px;"></span>' . __( '404 Monitor', 'clarity-seo' ), 'manage_options', 'clarity-seo-404', 'clarity_seo_404_callback' );
     add_submenu_page( 'clarity-seo', __( 'Setup Wizard', 'clarity-seo' ), '<span class="dashicons dashicons-lightbulb" style="font-size:16px;width:16px;height:16px;margin-right:5px;"></span>' . __( 'Setup Wizard', 'clarity-seo' ), 'manage_options', 'clarity-seo-wizard', 'clarity_seo_wizard_callback' );
 
-    // Upgrade to Pro - highlighted
-    add_submenu_page(
-        'clarity-seo',
-        __( 'Upgrade to Pro', 'clarity-seo' ),
-        '<span class="dashicons dashicons-star-filled" style="font-size:16px;width:16px;height:16px;margin-right:5px;color:#F59E0B;"></span><span style="color:#7C3AED;font-weight:600;">' . __( 'Upgrade to Pro', 'clarity-seo' ) . '</span>',
-        'manage_options',
-        'clarity-seo-pro',
-        'clarity_seo_pro_page'
-    );
+    // When Pro license is active: hide "Upgrade to Pro" entirely.
+    // (Pro plugin registers its own License + Pro Settings + AI Visibility menus instead.)
+    if ( ! clarity_seo_is_pro_active() ) {
+        add_submenu_page(
+            'clarity-seo',
+            __( 'Upgrade to Pro', 'clarity-seo' ),
+            '<span class="dashicons dashicons-star-filled" style="font-size:16px;width:16px;height:16px;margin-right:5px;color:#F59E0B;"></span><span style="color:#7C3AED;font-weight:600;">' . __( 'Upgrade to Pro', 'clarity-seo' ) . '</span>',
+            'manage_options',
+            'clarity-seo-pro',
+            'clarity_seo_pro_page'
+        );
+    }
 }
 add_action( 'admin_menu', 'clarity_seo_add_admin_menu', 9 );
 
@@ -216,7 +219,9 @@ function clarity_seo_dashboard_page() {
                     <a href="<?php echo esc_url( admin_url( 'admin.php?page=clarity-seo-settings' ) ); ?>" class="clarity-btn clarity-btn-primary"><span class="dashicons dashicons-admin-settings"></span> <?php esc_html_e( 'Settings', 'clarity-seo' ); ?></a>
                     <a href="<?php echo esc_url( admin_url( 'admin.php?page=clarity-seo-wizard' ) ); ?>" class="clarity-btn clarity-btn-secondary"><span class="dashicons dashicons-lightbulb"></span> <?php esc_html_e( 'Setup Wizard', 'clarity-seo' ); ?></a>
                     <a href="<?php echo esc_url( admin_url( 'admin.php?page=clarity-seo-audit' ) ); ?>" class="clarity-btn clarity-btn-secondary"><span class="dashicons dashicons-analytics"></span> <?php esc_html_e( 'SEO Audit', 'clarity-seo' ); ?></a>
+                    <?php if ( ! clarity_seo_is_pro_active() ) : ?>
                     <a href="<?php echo esc_url( admin_url( 'admin.php?page=clarity-seo-pro' ) ); ?>" class="clarity-btn clarity-btn-pro"><span class="dashicons dashicons-star-filled"></span> <?php esc_html_e( 'Upgrade to Pro', 'clarity-seo' ); ?></a>
+                    <?php endif; ?>
                 </div>
             </div>
 
@@ -300,6 +305,22 @@ function clarity_seo_dashboard_page() {
                 </div>
             </div>
 
+            <?php if ( clarity_seo_is_pro_active() ) : ?>
+            <!-- Pro Active Badge -->
+            <div class="clarity-card clarity-pro-active">
+                <div class="pro-teaser-content">
+                    <div class="pro-teaser-text">
+                        <span class="pro-badge clarity-pro-badge-active">✓ PRO ACTIVE</span>
+                        <h3><?php esc_html_e( 'Clarity SEO Pro is unlocked on this site', 'clarity-seo' ); ?></h3>
+                        <p><?php esc_html_e( 'AI Meta Suggestions, AI Visibility Tracker, Advanced Schema and priority support are now active. Open any post to see the AI metabox in the sidebar, or visit AI Visibility to set up tracking.', 'clarity-seo' ); ?></p>
+                    </div>
+                    <div class="pro-teaser-action">
+                        <a href="<?php echo esc_url( admin_url( 'admin.php?page=clarity-seo-pro-aivis' ) ); ?>" class="clarity-btn clarity-btn-primary"><span class="dashicons dashicons-chart-line"></span> <?php esc_html_e( 'Open AI Visibility', 'clarity-seo' ); ?></a>
+                        <a href="<?php echo esc_url( admin_url( 'admin.php?page=clarity-seo-pro-license' ) ); ?>" class="pro-learn-more"><?php esc_html_e( 'License details →', 'clarity-seo' ); ?></a>
+                    </div>
+                </div>
+            </div>
+            <?php else : ?>
             <!-- Upgrade to Pro Teaser -->
             <div class="clarity-card clarity-pro-teaser">
                 <div class="pro-teaser-content">
@@ -314,6 +335,7 @@ function clarity_seo_dashboard_page() {
                     </div>
                 </div>
             </div>
+            <?php endif; ?>
 
             <div class="clarity-card clarity-footer">
                 <p>

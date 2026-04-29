@@ -1,22 +1,22 @@
-=== Clarity SEO — AI-Ready SEO Plugin ===
+=== Clarity SEO ===
 Contributors: aacers
 Tags: seo, schema, sitemap, meta tags, ai seo
 Requires at least: 5.8
 Tested up to: 6.9
-Stable tag: 2.8.1
+Stable tag: 2.8.2
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Lightweight WordPress SEO plugin — meta tags, Schema.org markup, XML sitemap, redirects, GSC integration, and AI search visibility. Under 100KB.
+Lightweight SEO plugin — meta tags, Schema.org markup, XML sitemap, redirects, GSC integration, and AI search visibility. Under 100KB.
 
 == Description ==
 
-**Clarity SEO** is the lightweight WordPress SEO plugin built for the AI search era. Get all the meta tags, Schema.org markup, XML sitemap, and 301 redirect tools you need to rank in Google — plus the AI-readiness features that prepare your site for ChatGPT, Claude, Gemini, and Perplexity. All under 100KB, with zero frontend overhead.
+**Clarity SEO** is the lightweight SEO plugin built for the AI search era. Get all the meta tags, Schema.org markup, XML sitemap, and 301 redirect tools you need to rank in Google — plus the AI-readiness features that prepare your site for ChatGPT, Claude, Gemini, and Perplexity. All under 100KB, with zero frontend overhead.
 
-A clean alternative to Yoast SEO and Rank Math: same professional features, none of the bloat or upsells inside your free plugin. No frontend JavaScript, no CSS injected, no external API calls on visitor requests. Your pages stay fast, your editor stays clean, and your search rankings keep climbing.
+A clean alternative to other heavyweight SEO plugins: same professional features, none of the bloat or upsells inside your free plugin. No frontend JavaScript, no CSS injected, no external API calls on visitor requests. Your pages stay fast, your editor stays clean, and your search rankings keep climbing.
 
-Trusted by WordPress site owners who want a serious SEO toolkit without the slowdown.
+Trusted by site owners who want a serious SEO toolkit without the slowdown.
 
 = 🚀 Why Clarity SEO? =
 
@@ -24,7 +24,7 @@ Trusted by WordPress site owners who want a serious SEO toolkit without the slow
 * **AI-ready** — built for the AI search era (ChatGPT, Claude, Gemini, Perplexity)
 * **Complete free toolkit** — meta tags, schema, sitemap, redirects, audit, GSC, image SEO, readability
 * **Honest pricing** — feature-rich free version, optional Pro for AI superpowers
-* **Yoast / Rank Math import** — one-click migrate your existing meta data
+* **Easy migration** — one-click import of meta titles, descriptions, and focus keywords from your existing SEO plugin
 * **WooCommerce ready** — SEO metabox on products, Product schema, sitemap inclusion
 
 = 🎯 Core Features =
@@ -205,9 +205,15 @@ The 404 monitor logs IP addresses and user agents for diagnostic purposes. This 
 
 == Changelog ==
 
+= 2.8.2 =
+* **New**: When Pro license is active, the "Upgrade to Pro" submenu and dashboard CTAs disappear automatically
+* **New**: Dashboard shows a "Pro Active" badge with shortcuts to AI Visibility Tracker and License page when Pro is unlocked
+* **Improved**: Cleaner experience for users with Pro — no more upgrade prompts after activation
+* **New**: `clarity_seo_is_pro_active()` helper for theme/plugin developers to detect Pro state
+
 = 2.8.1 =
-* **Fixed**: Plugin title cleaned to comply with WordPress.org plugin guidelines (removed trademarked terms, kept descriptor)
-* **Improved**: Description rewritten without trademarked references
+* **Fixed**: Plugin title and description no longer use "WordPress" as a primary identifier (per WordPress.org plugin guidelines)
+* **Improved**: Reworded plugin description for cleaner positioning
 
 = 2.8.0 =
 * **New**: AI-first positioning — Clarity SEO is now built for the AI search era (ChatGPT, Claude, Gemini, Perplexity)
