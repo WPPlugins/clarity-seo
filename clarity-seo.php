@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Clarity SEO
- * Description: Lightweight SEO plugin with meta tags, Schema.org markup, dynamic sitemap, redirects, and more.
- * Version: 2.7.0
+ * Description: Lightweight WordPress SEO plugin built for the AI search era — meta tags, Schema.org, sitemap, redirects, and AI-readiness, all under 100KB.
+ * Version: 2.8.0
  * Author: PluginJoy
  * Author URI: https://pluginjoy.com
  * Contributors: aacers
@@ -21,7 +21,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 // Plugin constants
-define( 'CLARITY_SEO_VERSION', '2.7.0' );
+define( 'CLARITY_SEO_VERSION', '2.8.0' );
 define( 'CLARITY_SEO_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'CLARITY_SEO_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 define( 'CLARITY_SEO_PLUGIN_FILE', __FILE__ );
@@ -376,7 +376,10 @@ function clarity_seo_plugin_action_links( $links ) {
 add_filter( 'plugin_action_links_' . plugin_basename( __FILE__ ), 'clarity_seo_plugin_action_links' );
 
 /**
- * Show review prompt after 7 days of use (on Clarity SEO pages only)
+ * Show review prompt after 7 days of use (on Clarity SEO pages only).
+ *
+ * @since 2.6.0
+ * @updated 2.8.0 - Auto-dismiss on review click, added "Already reviewed" option, improved styling
  */
 function clarity_seo_review_notice() {
     if ( ! current_user_can( 'manage_options' ) ) {
@@ -399,51 +402,64 @@ function clarity_seo_review_notice() {
     if ( ! $activation_time || ( time() - $activation_time ) < ( 7 * DAY_IN_SECONDS ) ) {
         return;
     }
+
+    $review_url = 'https://wordpress.org/support/plugin/clarity-seo/reviews/#new-post';
+    $nonce      = wp_create_nonce( 'clarity_seo_review_nonce' );
     ?>
-    <div class="notice notice-info is-dismissible clarity-seo-review-notice" style="padding:12px 16px;border-left-color:#7C3AED;">
-        <p style="font-size:14px;margin:0 0 8px;">
+    <div class="notice notice-info is-dismissible clarity-seo-review-notice" style="padding:14px 18px;border-left-color:#7C3AED;border-left-width:4px;background:linear-gradient(135deg,#faf5ff 0%,#fff 100%);">
+        <p style="font-size:15px;margin:0 0 6px;">
             <strong><?php esc_html_e( '🎉 You\'ve been using Clarity SEO for a week!', 'clarity-seo' ); ?></strong>
         </p>
-        <p style="margin:0 0 10px;color:#4B5563;">
-            <?php esc_html_e( 'If it\'s helping your site rank better, would you mind leaving a quick review? It really helps other WordPress users find us.', 'clarity-seo' ); ?>
+        <p style="margin:0 0 12px;color:#4B5563;line-height:1.55;">
+            <?php esc_html_e( 'If Clarity SEO is helping your site rank, a quick 5-star review on WordPress.org would mean the world to us — it\'s the single biggest thing that helps other people discover the plugin.', 'clarity-seo' ); ?>
         </p>
-        <p style="margin:0;">
-            <a href="https://wordpress.org/support/plugin/clarity-seo/reviews/#new-post" target="_blank" class="button button-primary" style="margin-right:8px;">
-                <?php esc_html_e( '⭐ Leave a Review', 'clarity-seo' ); ?>
+        <p style="margin:0;display:flex;gap:8px;flex-wrap:wrap;">
+            <a href="<?php echo esc_url( $review_url ); ?>" target="_blank" rel="noopener" class="button button-primary clarity-seo-review-cta" style="background:#7C3AED;border-color:#7C3AED;">
+                ⭐ <?php esc_html_e( 'Leave a 5-star review', 'clarity-seo' ); ?>
             </a>
-            <button type="button" class="button button-secondary clarity-seo-dismiss-review">
-                <?php esc_html_e( 'Maybe Later', 'clarity-seo' ); ?>
+            <button type="button" class="button button-secondary clarity-seo-already-reviewed">
+                <?php esc_html_e( 'I already reviewed', 'clarity-seo' ); ?>
+            </button>
+            <button type="button" class="button button-link clarity-seo-dismiss-review" style="color:#6B7280;">
+                <?php esc_html_e( 'Maybe later', 'clarity-seo' ); ?>
             </button>
         </p>
     </div>
     <script>
     (function(){
-        var btn = document.querySelector('.clarity-seo-dismiss-review');
-        if (!btn) return;
-        btn.addEventListener('click', function(){
-            var notice = btn.closest('.clarity-seo-review-notice');
-            if (notice) notice.style.display = 'none';
+        var notice = document.querySelector('.clarity-seo-review-notice');
+        if (!notice) return;
+
+        function dismiss() {
+            if (notice.dataset.dismissed) return;
+            notice.dataset.dismissed = '1';
+            notice.style.display = 'none';
             var data = new FormData();
             data.append('action', 'clarity_seo_dismiss_review');
-            data.append('_ajax_nonce', '<?php echo esc_js( wp_create_nonce( 'clarity_seo_review_nonce' ) ); ?>');
+            data.append('_ajax_nonce', '<?php echo esc_js( $nonce ); ?>');
             fetch(ajaxurl, {method:'POST', body:data});
-        });
-        // Also handle the X dismiss button
-        var notice = document.querySelector('.clarity-seo-review-notice');
-        if (notice) {
-            var observer = new MutationObserver(function(mutations){
-                mutations.forEach(function(m){
-                    if (notice.style.display === 'none' || !document.contains(notice)) {
-                        var data = new FormData();
-                        data.append('action', 'clarity_seo_dismiss_review');
-                        data.append('_ajax_nonce', '<?php echo esc_js( wp_create_nonce( 'clarity_seo_review_nonce' ) ); ?>');
-                        fetch(ajaxurl, {method:'POST', body:data});
-                        observer.disconnect();
-                    }
-                });
-            });
-            observer.observe(notice.parentNode, {childList:true, attributes:true, subtree:true});
         }
+
+        // Auto-dismiss when user clicks "Leave a review" — they're going to do it now
+        var cta = notice.querySelector('.clarity-seo-review-cta');
+        if (cta) cta.addEventListener('click', function(){ setTimeout(dismiss, 200); });
+
+        // "Already reviewed" — dismiss permanently
+        var already = notice.querySelector('.clarity-seo-already-reviewed');
+        if (already) already.addEventListener('click', dismiss);
+
+        // "Maybe later" — dismiss permanently
+        var later = notice.querySelector('.clarity-seo-dismiss-review');
+        if (later) later.addEventListener('click', dismiss);
+
+        // The X button (WP core) triggers the same dismiss
+        var observer = new MutationObserver(function(){
+            if (notice.style.display === 'none' || !document.contains(notice)) {
+                dismiss();
+                observer.disconnect();
+            }
+        });
+        observer.observe(notice.parentNode, {childList:true, attributes:true, subtree:true});
     })();
     </script>
     <?php

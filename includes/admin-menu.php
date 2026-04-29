@@ -1,100 +1,21 @@
 <?php
 /**
  * Admin Menu & Dashboard
- * Admin interface with Clarity + SiteBirds companion page
+ * Admin interface with Upgrade to Pro page and dashboard
  *
  * @package Clarity_SEO
  * @since 2.3.0
- * @updated 2.7.0 - Added SiteBirds scan companion page and refreshed dashboard messaging
+ * @updated 2.8.0 - Replaced SiteBirds upgrade-path with Clarity SEO Pro upgrade-path on PluginJoy
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
-define( 'CLARITY_SEO_PRO_URL', 'https://sitebirds.com' );
 define( 'CLARITY_SEO_SITE_URL', 'https://pluginjoy.com' );
+define( 'CLARITY_SEO_PRO_URL', 'https://pluginjoy.com/product/clarity-seo/' );
 define( 'CLARITY_SEO_SITEBIRDS_URL', 'https://sitebirds.com' );
 
-
-function clarity_seo_sitebirds_logo_svg() {
-    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" aria-hidden="true"><rect width="100" height="100" rx="18" fill="#6366F1"></rect><path d="M15 65 C15 65, 25 25, 65 15 C55 30, 52 45, 55 55 C45 52, 35 55, 15 65Z" fill="#fff" opacity="0.4"></path><path d="M25 70 C25 70, 35 35, 70 25 C62 38, 58 50, 60 60 C50 57, 42 58, 25 70Z" fill="#fff" opacity="0.65"></path><path d="M35 75 C35 75, 45 42, 78 32 C70 44, 65 55, 66 64 C58 61, 50 62, 35 75Z" fill="#fff" opacity="0.95"></path></svg>';
-}
-
-function clarity_seo_sitebirds_prefill() {
-    $theme = wp_get_theme();
-    $active_plugins = (array) get_option( 'active_plugins', array() );
-
-    return array(
-        'source'               => 'clarity_seo_plugin',
-        'platform'             => 'wordpress',
-        'site_url'             => home_url( '/' ),
-        'url'                  => home_url( '/' ),
-        'website_url'          => home_url( '/' ),
-        'site_name'            => get_bloginfo( 'name' ),
-        'name'                 => get_bloginfo( 'name' ),
-        'email'                => get_bloginfo( 'admin_email' ),
-        'admin_email'          => get_bloginfo( 'admin_email' ),
-        'locale'               => determine_locale(),
-        'timezone'             => wp_timezone_string() ?: 'UTC',
-        'theme_name'           => $theme ? $theme->get( 'Name' ) : '',
-        'theme_slug'           => $theme ? $theme->get_stylesheet() : '',
-        'active_plugins_count' => count( $active_plugins ),
-        'plugin_count'         => count( $active_plugins ),
-    );
-}
-
-function clarity_seo_sitebirds_wizard_url() {
-    return add_query_arg( clarity_seo_sitebirds_prefill(), CLARITY_SEO_SITEBIRDS_URL . '/wizard' );
-}
-
-function clarity_seo_sitebirds_scan_summary() {
-    $active_plugins = (array) get_option( 'active_plugins', array() );
-    $groups = array(
-        'forms' => array( 'label' => 'Forms', 'plugins' => array( 'contact-form-7', 'gravityforms', 'wpforms-lite', 'formidable', 'fluentform', 'ninja-forms' ), 'saving' => 15 ),
-        'chat' => array( 'label' => 'Live chat', 'plugins' => array( 'tawkto-live-chat', 'tidio-live-chat', 'crisp', 'hubspot', 'drift' ), 'saving' => 19 ),
-        'seo' => array( 'label' => 'Extra SEO layers', 'plugins' => array( 'wordpress-seo', 'seo-by-rank-math', 'all-in-one-seo-pack', 'seo-press' ), 'saving' => 19 ),
-        'schema' => array( 'label' => 'Schema helpers', 'plugins' => array( 'schema-and-structured-data-for-wp', 'wp-schema-pro' ), 'saving' => 12 ),
-        'bookings' => array( 'label' => 'Bookings', 'plugins' => array( 'amelia', 'simply-schedule-appointments', 'booking-calendar', 'easy-appointments' ), 'saving' => 25 ),
-        'analytics' => array( 'label' => 'Analytics dashboards', 'plugins' => array( 'google-site-kit', 'monsterinsights', 'ga-google-analytics' ), 'saving' => 12 ),
-        'accessibility' => array( 'label' => 'Accessibility add-ons', 'plugins' => array( 'one-click-accessibility', 'pojo-accessibility', 'wp-accessibility', 'a11y-enhancer' ), 'saving' => 9 ),
-    );
-
-    $matches = array();
-    $estimated = 0;
-    foreach ( $active_plugins as $plugin_file ) {
-        $slug = dirname( $plugin_file );
-        foreach ( $groups as $group_key => $group ) {
-            if ( in_array( $slug, $group['plugins'], true ) ) {
-                if ( ! isset( $matches[ $group_key ] ) ) {
-                    $matches[ $group_key ] = array(
-                        'label' => $group['label'],
-                        'slug' => $slug,
-                        'saving' => $group['saving'],
-                    );
-                    $estimated += (int) $group['saving'];
-                }
-            }
-        }
-    }
-
-    $posts = (int) wp_count_posts( 'post' )->publish;
-    $pages = (int) wp_count_posts( 'page' )->publish;
-    $content = $posts + $pages;
-    $score = 72;
-    $score += min( 12, $content > 0 ? 6 : 0 );
-    $score += min( 8, count( $matches ) * 2 );
-    $score = min( 96, $score );
-
-    return array(
-        'score' => $score,
-        'matches' => array_values( $matches ),
-        'replaceable_count' => count( $matches ),
-        'estimated_saving' => $estimated,
-        'content_count' => $content,
-        'plugin_count' => count( $active_plugins ),
-    );
-}
 
 /**
  * Add main admin menu
@@ -116,11 +37,11 @@ function clarity_seo_add_admin_menu() {
     add_submenu_page( 'clarity-seo', __( '404 Monitor', 'clarity-seo' ), '<span class="dashicons dashicons-warning" style="font-size:16px;width:16px;height:16px;margin-right:5px;"></span>' . __( '404 Monitor', 'clarity-seo' ), 'manage_options', 'clarity-seo-404', 'clarity_seo_404_callback' );
     add_submenu_page( 'clarity-seo', __( 'Setup Wizard', 'clarity-seo' ), '<span class="dashicons dashicons-lightbulb" style="font-size:16px;width:16px;height:16px;margin-right:5px;"></span>' . __( 'Setup Wizard', 'clarity-seo' ), 'manage_options', 'clarity-seo-wizard', 'clarity_seo_wizard_callback' );
 
-    // Beyond WordPress - highlighted
+    // Upgrade to Pro - highlighted
     add_submenu_page(
         'clarity-seo',
-        __( 'Clarity + SiteBirds', 'clarity-seo' ),
-        '<span class="dashicons dashicons-migrate" style="font-size:16px;width:16px;height:16px;margin-right:5px;color:#6366F1;"></span><span style="color:#6366F1;font-weight:600;">' . __( 'Clarity + SiteBirds', 'clarity-seo' ) . '</span>',
+        __( 'Upgrade to Pro', 'clarity-seo' ),
+        '<span class="dashicons dashicons-star-filled" style="font-size:16px;width:16px;height:16px;margin-right:5px;color:#F59E0B;"></span><span style="color:#7C3AED;font-weight:600;">' . __( 'Upgrade to Pro', 'clarity-seo' ) . '</span>',
         'manage_options',
         'clarity-seo-pro',
         'clarity_seo_pro_page'
@@ -295,7 +216,7 @@ function clarity_seo_dashboard_page() {
                     <a href="<?php echo esc_url( admin_url( 'admin.php?page=clarity-seo-settings' ) ); ?>" class="clarity-btn clarity-btn-primary"><span class="dashicons dashicons-admin-settings"></span> <?php esc_html_e( 'Settings', 'clarity-seo' ); ?></a>
                     <a href="<?php echo esc_url( admin_url( 'admin.php?page=clarity-seo-wizard' ) ); ?>" class="clarity-btn clarity-btn-secondary"><span class="dashicons dashicons-lightbulb"></span> <?php esc_html_e( 'Setup Wizard', 'clarity-seo' ); ?></a>
                     <a href="<?php echo esc_url( admin_url( 'admin.php?page=clarity-seo-audit' ) ); ?>" class="clarity-btn clarity-btn-secondary"><span class="dashicons dashicons-analytics"></span> <?php esc_html_e( 'SEO Audit', 'clarity-seo' ); ?></a>
-                    <a href="<?php echo esc_url( admin_url( 'admin.php?page=clarity-seo-pro' ) ); ?>" class="clarity-btn clarity-btn-pro"><span class="dashicons dashicons-migrate"></span> <?php esc_html_e( 'Clarity + SiteBirds', 'clarity-seo' ); ?></a>
+                    <a href="<?php echo esc_url( admin_url( 'admin.php?page=clarity-seo-pro' ) ); ?>" class="clarity-btn clarity-btn-pro"><span class="dashicons dashicons-star-filled"></span> <?php esc_html_e( 'Upgrade to Pro', 'clarity-seo' ); ?></a>
                 </div>
             </div>
 
@@ -379,17 +300,17 @@ function clarity_seo_dashboard_page() {
                 </div>
             </div>
 
-            <!-- SiteBirds Teaser -->
+            <!-- Upgrade to Pro Teaser -->
             <div class="clarity-card clarity-pro-teaser">
                 <div class="pro-teaser-content">
                     <div class="pro-teaser-text">
-                        <span class="pro-badge">AI</span>
-                        <h3><?php esc_html_e( 'What If SEO Was Handled Automatically?', 'clarity-seo' ); ?></h3>
-                        <p><?php esc_html_e( 'You\'re doing great with Clarity SEO — but imagine a platform where meta tags, schema, sitemaps, accessibility, and AI chatbots are all built in from day one. No plugins, no conflicts, no maintenance.', 'clarity-seo' ); ?></p>
+                        <span class="pro-badge">PRO</span>
+                        <h3><?php esc_html_e( 'Built for the AI search era. Get Clarity SEO Pro.', 'clarity-seo' ); ?></h3>
+                        <p><?php esc_html_e( 'Unlock AI Meta Suggestions, AI Visibility Tracking across ChatGPT, Claude, Gemini and Perplexity, advanced schema, and priority support — all in the same lightweight plugin you already love.', 'clarity-seo' ); ?></p>
                     </div>
                     <div class="pro-teaser-action">
-                        <a href="<?php echo esc_url( CLARITY_SEO_SITEBIRDS_URL ); ?>" target="_blank" class="clarity-btn clarity-btn-upgrade"><span class="dashicons dashicons-migrate"></span> <?php esc_html_e( 'Discover SiteBirds', 'clarity-seo' ); ?></a>
-                        <a href="<?php echo esc_url( admin_url( 'admin.php?page=clarity-seo-pro' ) ); ?>" class="pro-learn-more"><?php esc_html_e( 'See the comparison →', 'clarity-seo' ); ?></a>
+                        <a href="<?php echo esc_url( clarity_seo_pro_upgrade_url( 'dashboard_teaser' ) ); ?>" target="_blank" class="clarity-btn clarity-btn-upgrade"><span class="dashicons dashicons-star-filled"></span> <?php esc_html_e( 'Get Clarity SEO Pro', 'clarity-seo' ); ?></a>
+                        <a href="<?php echo esc_url( admin_url( 'admin.php?page=clarity-seo-pro' ) ); ?>" class="pro-learn-more"><?php esc_html_e( 'See Free vs Pro →', 'clarity-seo' ); ?></a>
                     </div>
                 </div>
             </div>
@@ -411,148 +332,143 @@ function clarity_seo_dashboard_page() {
 }
 
 /**
- * Clarity + SiteBirds page — companion scan and activation flow.
+ * Build a tracked Pro upgrade URL with referrer context.
+ *
+ * @param string $source Where the click originated (button/page slug).
+ * @return string The full URL to the PluginJoy Clarity SEO Pro product page.
+ */
+function clarity_seo_pro_upgrade_url( $source = 'plugin' ) {
+    return add_query_arg( array(
+        'ref'    => 'clarity_seo_plugin',
+        'source' => sanitize_key( $source ),
+        'v'      => CLARITY_SEO_VERSION,
+        'site'   => rawurlencode( home_url( '/' ) ),
+    ), CLARITY_SEO_PRO_URL );
+}
+
+/**
+ * Upgrade to Pro page — pitches Clarity SEO Pro on PluginJoy and links the user there.
  */
 function clarity_seo_pro_page() {
+    $pro_url       = clarity_seo_pro_upgrade_url( 'pro_page' );
     $sitebirds_url = CLARITY_SEO_SITEBIRDS_URL;
     $site_url      = CLARITY_SEO_SITE_URL;
-    $wizard_url    = clarity_seo_sitebirds_wizard_url();
-    $prefill       = clarity_seo_sitebirds_prefill();
-    $scan          = clarity_seo_sitebirds_scan_summary();
-    $audit_items   = array();
-
-    if ( function_exists( 'clarity_seo_get_audit_results' ) ) {
-        $audit_items = (array) clarity_seo_get_audit_results();
-    }
-
-    $quick_wins = array();
-    foreach ( $audit_items as $item ) {
-        if ( ! empty( $item['status'] ) && 'fail' === $item['status'] ) {
-            $quick_wins[] = $item;
-        }
-    }
-    $quick_wins = array_slice( $quick_wins, 0, 4 );
     ?>
-    <div class="clarity-sitebirds-page">
-        <div class="clarity-sitebirds-shell">
-            <section class="clarity-sitebirds-hero">
-                <div class="clarity-sitebirds-hero-copy">
-                    <span class="clarity-sitebirds-kicker"><?php esc_html_e( 'Clarity keeps your WordPress SEO sharp. SiteBirds adds the next layer.', 'clarity-seo' ); ?></span>
-                    <h1><?php esc_html_e( 'Use Clarity for on-page SEO. Use SiteBirds to turn your website into a better lead machine.', 'clarity-seo' ); ?></h1>
-                    <p><?php esc_html_e( 'Clarity SEO handles the WordPress essentials you control today. SiteBirds scans your site, captures missed questions, improves actions, and helps more visitors become customers without replacing your current website.', 'clarity-seo' ); ?></p>
-                    <div class="clarity-sitebirds-actions">
-                        <a href="<?php echo esc_url( $wizard_url ); ?>" target="_blank" rel="noopener" class="clarity-sitebirds-btn clarity-sitebirds-btn-primary"><?php esc_html_e( 'Start SiteBirds scan', 'clarity-seo' ); ?></a>
-                        <a href="<?php echo esc_url( $sitebirds_url ); ?>" target="_blank" rel="noopener" class="clarity-sitebirds-btn clarity-sitebirds-btn-secondary"><?php esc_html_e( 'Visit sitebirds.com', 'clarity-seo' ); ?></a>
+    <div class="clarity-pro-page">
+        <div class="clarity-pro-shell">
+
+            <!-- Hero -->
+            <section class="clarity-pro-hero">
+                <div class="clarity-pro-hero-copy">
+                    <span class="clarity-pro-kicker"><?php esc_html_e( 'Clarity SEO Pro', 'clarity-seo' ); ?></span>
+                    <h1><?php esc_html_e( 'The lightweight WordPress SEO plugin — built for the AI search era.', 'clarity-seo' ); ?></h1>
+                    <p><?php esc_html_e( 'Get AI Meta Suggestions, AI Visibility tracking across ChatGPT, Claude, Gemini and Perplexity, advanced schema, multi-language SEO, and priority support. Same lightweight footprint, much sharper toolkit.', 'clarity-seo' ); ?></p>
+                    <div class="clarity-pro-actions">
+                        <a href="<?php echo esc_url( $pro_url ); ?>" target="_blank" rel="noopener" class="clarity-pro-btn clarity-pro-btn-primary"><span class="dashicons dashicons-star-filled"></span> <?php esc_html_e( 'Get Clarity SEO Pro', 'clarity-seo' ); ?></a>
+                        <a href="<?php echo esc_url( admin_url( 'admin.php?page=clarity-seo-audit' ) ); ?>" class="clarity-pro-btn clarity-pro-btn-ghost"><?php esc_html_e( 'Run free SEO audit first', 'clarity-seo' ); ?></a>
                     </div>
-                    <div class="clarity-sitebirds-meta">
-                        <span><?php esc_html_e( 'Current website', 'clarity-seo' ); ?>: <strong><?php echo esc_html( $prefill['site_url'] ); ?></strong></span>
-                        <span><?php esc_html_e( 'Theme', 'clarity-seo' ); ?>: <strong><?php echo esc_html( $prefill['theme_name'] ?: 'WordPress' ); ?></strong></span>
-                        <span><?php esc_html_e( 'Active plugins', 'clarity-seo' ); ?>: <strong><?php echo esc_html( (string) $scan['plugin_count'] ); ?></strong></span>
+                    <div class="clarity-pro-meta">
+                        <span><?php esc_html_e( '✓ All free features included', 'clarity-seo' ); ?></span>
+                        <span><?php esc_html_e( '✓ 30-day money-back guarantee', 'clarity-seo' ); ?></span>
+                        <span><?php esc_html_e( '✓ Priority support', 'clarity-seo' ); ?></span>
                     </div>
                 </div>
-                <div class="clarity-sitebirds-hero-logo"><?php echo clarity_seo_sitebirds_logo_svg(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div>
+                <div class="clarity-pro-hero-art">
+                    <svg width="160" height="160" viewBox="0 0 160 160" fill="none" aria-hidden="true">
+                        <circle cx="80" cy="80" r="72" fill="#7C3AED" opacity="0.08"/>
+                        <circle cx="80" cy="80" r="52" fill="#7C3AED" opacity="0.18"/>
+                        <circle cx="80" cy="80" r="32" fill="#7C3AED"/>
+                        <path d="M80 60 L86 76 L102 78 L90 90 L94 106 L80 98 L66 106 L70 90 L58 78 L74 76 Z" fill="#FBBF24"/>
+                    </svg>
+                </div>
             </section>
 
-            <section class="clarity-sitebirds-grid">
-                <article class="clarity-sitebirds-card">
-                    <div class="clarity-sitebirds-card-head">
-                        <h2><?php esc_html_e( 'What Clarity already covers well', 'clarity-seo' ); ?></h2>
-                        <span class="clarity-sitebirds-pill"><?php esc_html_e( 'Keep this on', 'clarity-seo' ); ?></span>
-                    </div>
-                    <ul class="clarity-sitebirds-list">
-                        <li><?php esc_html_e( 'Meta titles, descriptions, schema and sitemap for WordPress content', 'clarity-seo' ); ?></li>
-                        <li><?php esc_html_e( '404 monitoring, redirects and image SEO improvements', 'clarity-seo' ); ?></li>
-                        <li><?php esc_html_e( 'A lightweight SEO workflow inside wp-admin', 'clarity-seo' ); ?></li>
-                    </ul>
-                </article>
-
-                <article class="clarity-sitebirds-card clarity-sitebirds-card-dark">
-                    <div class="clarity-sitebirds-card-head">
-                        <h2><?php esc_html_e( 'What SiteBirds adds on top', 'clarity-seo' ); ?></h2>
-                        <span class="clarity-sitebirds-pill clarity-sitebirds-pill-dark"><?php esc_html_e( 'Site-wide layer', 'clarity-seo' ); ?></span>
-                    </div>
-                    <ul class="clarity-sitebirds-list clarity-sitebirds-list-dark">
-                        <li><?php esc_html_e( 'Website scan with your current URL already filled in', 'clarity-seo' ); ?></li>
-                        <li><?php esc_html_e( 'Visitor question handling, lead capture, quote requests and bookings', 'clarity-seo' ); ?></li>
-                        <li><?php esc_html_e( 'A broader website growth layer that complements Clarity instead of replacing it', 'clarity-seo' ); ?></li>
-                    </ul>
-                </article>
-            </section>
-
-            <section class="clarity-sitebirds-grid clarity-sitebirds-grid-tight">
-                <article class="clarity-sitebirds-card clarity-sitebirds-card-accent">
-                    <div class="clarity-sitebirds-card-head">
-                        <h2><?php esc_html_e( 'SiteBirds scan for this website', 'clarity-seo' ); ?></h2>
-                        <span class="clarity-sitebirds-score"><?php echo esc_html( (string) $scan['score'] ); ?>/100</span>
-                    </div>
-                    <div class="clarity-sitebirds-stats">
-                        <div><strong><?php echo esc_html( (string) $scan['replaceable_count'] ); ?></strong><span><?php esc_html_e( 'replaceable plugin groups', 'clarity-seo' ); ?></span></div>
-                        <div><strong>€<?php echo esc_html( (string) $scan['estimated_saving'] ); ?></strong><span><?php esc_html_e( 'possible monthly tool saving', 'clarity-seo' ); ?></span></div>
-                        <div><strong><?php echo esc_html( (string) $scan['content_count'] ); ?></strong><span><?php esc_html_e( 'published pages and posts', 'clarity-seo' ); ?></span></div>
-                    </div>
-                    <?php if ( ! empty( $scan['matches'] ) ) : ?>
-                        <table class="clarity-sitebirds-table">
-                            <thead><tr><th><?php esc_html_e( 'Detected area', 'clarity-seo' ); ?></th><th><?php esc_html_e( 'Plugin slug', 'clarity-seo' ); ?></th><th><?php esc_html_e( 'Typical cost', 'clarity-seo' ); ?></th></tr></thead>
-                            <tbody>
-                            <?php foreach ( $scan['matches'] as $match ) : ?>
-                                <tr>
-                                    <td><?php echo esc_html( $match['label'] ); ?></td>
-                                    <td><code><?php echo esc_html( $match['slug'] ); ?></code></td>
-                                    <td>€<?php echo esc_html( (string) $match['saving'] ); ?>/mo</td>
-                                </tr>
-                            <?php endforeach; ?>
-                            </tbody>
-                        </table>
-                    <?php else : ?>
-                        <p class="clarity-sitebirds-note"><?php esc_html_e( 'No overlapping plugin groups detected on this site yet. That usually means SiteBirds would act as a net-new growth layer rather than replacing existing tools.', 'clarity-seo' ); ?></p>
-                    <?php endif; ?>
-                    <div class="clarity-sitebirds-card-footer">
-                        <a href="<?php echo esc_url( $wizard_url ); ?>" target="_blank" rel="noopener" class="clarity-sitebirds-btn clarity-sitebirds-btn-primary"><?php esc_html_e( 'Open SiteBirds wizard', 'clarity-seo' ); ?></a>
-                    </div>
-                </article>
-
-                <article class="clarity-sitebirds-card">
-                    <div class="clarity-sitebirds-card-head">
-                        <h2><?php esc_html_e( 'Quick wins from Clarity right now', 'clarity-seo' ); ?></h2>
-                        <span class="clarity-sitebirds-pill"><?php esc_html_e( 'Actionable today', 'clarity-seo' ); ?></span>
-                    </div>
-                    <?php if ( ! empty( $quick_wins ) ) : ?>
-                        <ul class="clarity-sitebirds-list">
-                            <?php foreach ( $quick_wins as $item ) : ?>
-                                <li><?php echo esc_html( wp_strip_all_tags( $item['label'] ?? '' ) ); ?></li>
-                            <?php endforeach; ?>
+            <!-- Free vs Pro -->
+            <section class="clarity-pro-section">
+                <h2><?php esc_html_e( 'What you already have. What Pro adds.', 'clarity-seo' ); ?></h2>
+                <div class="clarity-pro-grid">
+                    <article class="clarity-pro-card">
+                        <header>
+                            <span class="clarity-pro-pill clarity-pro-pill-free"><?php esc_html_e( 'Free', 'clarity-seo' ); ?></span>
+                            <h3><?php esc_html_e( 'The lightweight foundation', 'clarity-seo' ); ?></h3>
+                        </header>
+                        <ul class="clarity-pro-list">
+                            <li><?php esc_html_e( 'Meta tags, Open Graph & Twitter Cards', 'clarity-seo' ); ?></li>
+                            <li><?php esc_html_e( 'Schema.org markup (16+ types)', 'clarity-seo' ); ?></li>
+                            <li><?php esc_html_e( 'Dynamic XML sitemap', 'clarity-seo' ); ?></li>
+                            <li><?php esc_html_e( '301 redirect manager + 404 monitor', 'clarity-seo' ); ?></li>
+                            <li><?php esc_html_e( 'Readability & focus keywords', 'clarity-seo' ); ?></li>
+                            <li><?php esc_html_e( 'Google Search Console integration', 'clarity-seo' ); ?></li>
+                            <li><?php esc_html_e( '30-point SEO audit', 'clarity-seo' ); ?></li>
+                            <li><?php esc_html_e( 'Yoast & Rank Math import', 'clarity-seo' ); ?></li>
                         </ul>
-                    <?php else : ?>
-                        <p class="clarity-sitebirds-note"><?php esc_html_e( 'Your Clarity setup looks healthy. Use SiteBirds to add the next layer of lead capture and website assistance.', 'clarity-seo' ); ?></p>
-                    <?php endif; ?>
-                    <div class="clarity-sitebirds-card-footer">
-                        <a href="<?php echo esc_url( admin_url( 'admin.php?page=clarity-seo-audit' ) ); ?>" class="clarity-sitebirds-btn clarity-sitebirds-btn-ghost"><?php esc_html_e( 'Open SEO audit', 'clarity-seo' ); ?></a>
+                    </article>
+                    <article class="clarity-pro-card clarity-pro-card-accent">
+                        <header>
+                            <span class="clarity-pro-pill clarity-pro-pill-pro"><?php esc_html_e( 'Pro', 'clarity-seo' ); ?></span>
+                            <h3><?php esc_html_e( 'AI-first SEO superpowers', 'clarity-seo' ); ?></h3>
+                        </header>
+                        <ul class="clarity-pro-list clarity-pro-list-pro">
+                            <li><strong><?php esc_html_e( 'AI Meta Suggestions', 'clarity-seo' ); ?></strong> — <?php esc_html_e( 'titles & descriptions written for you', 'clarity-seo' ); ?></li>
+                            <li><strong><?php esc_html_e( 'AI Visibility Tracker', 'clarity-seo' ); ?></strong> — <?php esc_html_e( 'see how you appear in ChatGPT, Claude, Gemini, Perplexity', 'clarity-seo' ); ?></li>
+                            <li><strong><?php esc_html_e( 'Advanced Schema Pack', 'clarity-seo' ); ?></strong> — <?php esc_html_e( 'Recipe, HowTo, Event, Course, Job, Software', 'clarity-seo' ); ?></li>
+                            <li><strong><?php esc_html_e( 'Multi-language SEO', 'clarity-seo' ); ?></strong> — <?php esc_html_e( 'hreflang automation + AI translation hints', 'clarity-seo' ); ?></li>
+                            <li><strong><?php esc_html_e( 'WooCommerce SEO Pro', 'clarity-seo' ); ?></strong> — <?php esc_html_e( 'dynamic variables + variant-aware schema', 'clarity-seo' ); ?></li>
+                            <li><strong><?php esc_html_e( 'Bulk operations', 'clarity-seo' ); ?></strong> — <?php esc_html_e( 'AI-bulk meta edit, bulk schema apply', 'clarity-seo' ); ?></li>
+                            <li><strong><?php esc_html_e( 'Priority support', 'clarity-seo' ); ?></strong> — <?php esc_html_e( '24h response, direct dev access', 'clarity-seo' ); ?></li>
+                        </ul>
+                        <div class="clarity-pro-card-footer">
+                            <a href="<?php echo esc_url( $pro_url ); ?>" target="_blank" rel="noopener" class="clarity-pro-btn clarity-pro-btn-primary"><?php esc_html_e( 'See Pro pricing', 'clarity-seo' ); ?></a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Why upgrade -->
+            <section class="clarity-pro-section">
+                <h2><?php esc_html_e( 'Why upgrade to Pro?', 'clarity-seo' ); ?></h2>
+                <div class="clarity-pro-grid clarity-pro-grid-3">
+                    <div class="clarity-pro-card">
+                        <h3>🤖 <?php esc_html_e( 'AI is the new search', 'clarity-seo' ); ?></h3>
+                        <p><?php esc_html_e( 'A growing share of search now happens inside ChatGPT, Claude, Gemini and Perplexity. Most SEO plugins are still optimising for Google only. Pro tracks and improves your visibility across all of them.', 'clarity-seo' ); ?></p>
                     </div>
-                </article>
-            </section>
-
-            <section class="clarity-sitebirds-card">
-                <div class="clarity-sitebirds-card-head">
-                    <h2><?php esc_html_e( 'How the handoff works', 'clarity-seo' ); ?></h2>
-                    <span class="clarity-sitebirds-pill"><?php esc_html_e( 'Simple flow', 'clarity-seo' ); ?></span>
-                </div>
-                <div class="clarity-sitebirds-steps">
-                    <div><strong>1.</strong><span><?php esc_html_e( 'Clarity keeps your WordPress SEO foundation in shape.', 'clarity-seo' ); ?></span></div>
-                    <div><strong>2.</strong><span><?php esc_html_e( 'SiteBirds opens with your current site URL already prepared.', 'clarity-seo' ); ?></span></div>
-                    <div><strong>3.</strong><span><?php esc_html_e( 'You scan what your website is missing and decide if you want the extra growth layer.', 'clarity-seo' ); ?></span></div>
-                </div>
-                <div class="clarity-sitebirds-card-footer">
-                    <a href="<?php echo esc_url( $wizard_url ); ?>" target="_blank" rel="noopener" class="clarity-sitebirds-btn clarity-sitebirds-btn-primary"><?php esc_html_e( 'Start with the scan', 'clarity-seo' ); ?></a>
-                    <a href="<?php echo esc_url( $sitebirds_url ); ?>" target="_blank" rel="noopener" class="clarity-sitebirds-btn clarity-sitebirds-btn-secondary"><?php esc_html_e( 'Learn more at sitebirds.com', 'clarity-seo' ); ?></a>
+                    <div class="clarity-pro-card">
+                        <h3>⚡ <?php esc_html_e( 'Same speed, more power', 'clarity-seo' ); ?></h3>
+                        <p><?php esc_html_e( 'Clarity SEO is under 100KB and adds zero JS/CSS to your frontend. Pro keeps that promise — all heavy lifting happens in admin or scheduled jobs, never on visitor requests.', 'clarity-seo' ); ?></p>
+                    </div>
+                    <div class="clarity-pro-card">
+                        <h3>🛟 <?php esc_html_e( 'Priority support', 'clarity-seo' ); ?></h3>
+                        <p><?php esc_html_e( 'Direct line to the developer with 24-hour response on business days. Setup help, custom schema questions, edge cases — we have you covered.', 'clarity-seo' ); ?></p>
+                    </div>
                 </div>
             </section>
 
-            <footer class="clarity-sitebirds-footer">
+            <!-- CTA -->
+            <section class="clarity-pro-cta">
+                <div class="clarity-pro-cta-inner">
+                    <h2><?php esc_html_e( 'Ready to rank in Google AND in ChatGPT?', 'clarity-seo' ); ?></h2>
+                    <p><?php esc_html_e( 'Get Clarity SEO Pro from PluginJoy. Annual subscription with all updates, or lifetime license. 30-day money-back guarantee.', 'clarity-seo' ); ?></p>
+                    <a href="<?php echo esc_url( $pro_url ); ?>" target="_blank" rel="noopener" class="clarity-pro-btn clarity-pro-btn-primary clarity-pro-btn-large"><span class="dashicons dashicons-star-filled"></span> <?php esc_html_e( 'Get Clarity SEO Pro on PluginJoy', 'clarity-seo' ); ?></a>
+                </div>
+            </section>
+
+            <!-- Companion product (small) -->
+            <section class="clarity-pro-companion">
+                <div class="clarity-pro-companion-text">
+                    <strong><?php esc_html_e( 'Looking for AI chatbot, lead capture and bookings on top of your site?', 'clarity-seo' ); ?></strong>
+                    <span><?php esc_html_e( 'Try our companion product SiteBirds — a separate layer that complements Clarity SEO without replacing it.', 'clarity-seo' ); ?></span>
+                </div>
+                <a href="<?php echo esc_url( $sitebirds_url ); ?>" target="_blank" rel="noopener" class="clarity-pro-btn clarity-pro-btn-ghost"><?php esc_html_e( 'Visit sitebirds.com', 'clarity-seo' ); ?></a>
+            </section>
+
+            <footer class="clarity-pro-footer">
                 <span><?php printf( esc_html__( 'Clarity SEO by %s', 'clarity-seo' ), 'PluginJoy' ); ?></span>
                 <span>•</span>
                 <a href="<?php echo esc_url( $site_url ); ?>" target="_blank" rel="noopener">pluginjoy.com</a>
                 <span>•</span>
-                <a href="<?php echo esc_url( $sitebirds_url ); ?>" target="_blank" rel="noopener">sitebirds.com</a>
+                <a href="https://wordpress.org/support/plugin/clarity-seo/" target="_blank" rel="noopener"><?php esc_html_e( 'Support', 'clarity-seo' ); ?></a>
+                <span>•</span>
+                <a href="https://wordpress.org/plugins/clarity-seo/#reviews" target="_blank" rel="noopener"><?php esc_html_e( 'Leave a review', 'clarity-seo' ); ?></a>
             </footer>
         </div>
     </div>

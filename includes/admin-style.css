@@ -1334,3 +1334,49 @@
 .clarity-sitebirds-footer{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;padding:12px 0 6px;color:#6b7280;font-size:13px;}
 .clarity-sitebirds-footer a{color:#4f46e5;text-decoration:none;}
 @media (max-width:900px){.clarity-sitebirds-hero,.clarity-sitebirds-grid,.clarity-sitebirds-steps,.clarity-sitebirds-stats{grid-template-columns:1fr;}.clarity-sitebirds-shell{padding:20px;}.clarity-sitebirds-hero h1{max-width:none;font-size:28px;}}
+
+/* ============================================================
+   Upgrade to Pro page (added 2.8.0)
+   ============================================================ */
+.clarity-pro-page{margin:20px 20px 40px 0;}
+.clarity-pro-shell{max-width:1100px;background:linear-gradient(180deg,#faf5ff 0%,#f9fafb 60%);padding:32px;border-radius:24px;display:grid;gap:32px;}
+.clarity-pro-hero{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center;background:#fff;padding:32px;border-radius:20px;box-shadow:0 10px 30px rgba(124,58,237,0.08);border:1px solid #ede9fe;}
+.clarity-pro-kicker{display:inline-block;background:linear-gradient(135deg,#7c3aed,#a855f7);color:#fff;padding:6px 14px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;}
+.clarity-pro-hero h1{margin:14px 0 12px;font-size:32px;line-height:1.2;color:#111827;max-width:620px;}
+.clarity-pro-hero p{margin:0 0 22px;color:#4b5563;line-height:1.65;font-size:16px;max-width:620px;}
+.clarity-pro-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:18px;}
+.clarity-pro-btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:12px;font-weight:600;text-decoration:none;border:1px solid transparent;transition:all .18s ease;font-size:14px;}
+.clarity-pro-btn-primary{background:linear-gradient(135deg,#7c3aed,#a855f7);color:#fff;box-shadow:0 4px 12px rgba(124,58,237,.25);}
+.clarity-pro-btn-primary:hover{background:linear-gradient(135deg,#6d28d9,#9333ea);color:#fff;transform:translateY(-1px);box-shadow:0 6px 16px rgba(124,58,237,.35);}
+.clarity-pro-btn-ghost{background:#fff;color:#374151;border-color:#d1d5db;}
+.clarity-pro-btn-ghost:hover{background:#f9fafb;color:#111827;border-color:#9ca3af;}
+.clarity-pro-btn-large{padding:16px 32px;font-size:16px;}
+.clarity-pro-meta{display:flex;gap:18px;flex-wrap:wrap;color:#6b7280;font-size:13px;}
+.clarity-pro-section{background:#fff;padding:28px;border-radius:20px;border:1px solid #ede9fe;}
+.clarity-pro-section h2{margin:0 0 22px;color:#111827;font-size:24px;}
+.clarity-pro-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+.clarity-pro-grid-3{grid-template-columns:repeat(3,minmax(0,1fr));}
+.clarity-pro-card{background:#f9fafb;border:1px solid #e5e7eb;border-radius:16px;padding:22px;display:flex;flex-direction:column;}
+.clarity-pro-card-accent{background:linear-gradient(135deg,#faf5ff,#f3e8ff);border-color:#ddd6fe;}
+.clarity-pro-card header{display:flex;align-items:center;gap:10px;margin-bottom:14px;flex-wrap:wrap;}
+.clarity-pro-card h3{margin:0;color:#111827;font-size:18px;}
+.clarity-pro-pill{display:inline-block;padding:4px 12px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;}
+.clarity-pro-pill-free{background:#e5e7eb;color:#374151;}
+.clarity-pro-pill-pro{background:linear-gradient(135deg,#7c3aed,#a855f7);color:#fff;}
+.clarity-pro-list{list-style:none;margin:0;padding:0;display:grid;gap:10px;}
+.clarity-pro-list li{position:relative;padding-left:24px;color:#374151;line-height:1.55;font-size:14px;}
+.clarity-pro-list li:before{content:"✓";position:absolute;left:0;top:0;color:#10b981;font-weight:700;}
+.clarity-pro-list-pro li:before{color:#7c3aed;}
+.clarity-pro-card-footer{margin-top:auto;padding-top:16px;}
+.clarity-pro-cta{background:linear-gradient(135deg,#7c3aed,#5b21b6);border-radius:24px;padding:48px 32px;text-align:center;color:#fff;}
+.clarity-pro-cta h2{color:#fff;margin:0 0 14px;font-size:28px;}
+.clarity-pro-cta p{color:#e9d5ff;margin:0 0 24px;font-size:16px;}
+.clarity-pro-cta .clarity-pro-btn-primary{background:#fff;color:#7c3aed;}
+.clarity-pro-cta .clarity-pro-btn-primary:hover{background:#faf5ff;color:#5b21b6;}
+.clarity-pro-companion{display:flex;justify-content:space-between;align-items:center;gap:16px;background:#fff;padding:18px 22px;border-radius:14px;border:1px solid #e5e7eb;flex-wrap:wrap;}
+.clarity-pro-companion-text{display:flex;flex-direction:column;gap:2px;color:#374151;}
+.clarity-pro-companion-text strong{color:#111827;font-size:14px;}
+.clarity-pro-companion-text span{font-size:13px;color:#6b7280;}
+.clarity-pro-footer{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;padding:12px 0 6px;color:#6b7280;font-size:13px;}
+.clarity-pro-footer a{color:#7c3aed;text-decoration:none;}
+@media (max-width:900px){.clarity-pro-hero,.clarity-pro-grid,.clarity-pro-grid-3{grid-template-columns:1fr;}.clarity-pro-shell{padding:20px;}.clarity-pro-hero h1{font-size:24px;}}

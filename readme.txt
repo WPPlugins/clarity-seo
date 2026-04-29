@@ -1,20 +1,31 @@
-=== Clarity SEO ===
+=== Clarity SEO — AI-Ready WordPress SEO Plugin ===
 Contributors: aacers
-Tags: seo, schema, meta tags, sitemap, redirects
+Tags: seo, schema, sitemap, meta tags, ai seo
 Requires at least: 5.8
 Tested up to: 6.9
-Stable tag: 2.7.0
+Stable tag: 2.8.0
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Lightweight, fast SEO plugin for WordPress — meta tags, Schema.org markup, XML sitemap, 301 redirects, 404 monitor, image SEO, breadcrumbs, and more. Zero frontend overhead.
+Lightweight WordPress SEO plugin — meta tags, Schema.org markup, XML sitemap, redirects, GSC integration, and AI search visibility. Under 100KB.
 
 == Description ==
 
-**Clarity SEO** is a fast, lightweight WordPress SEO plugin that delivers professional-grade optimization tools without the bloat. Everything you need to rank better — nothing you don't.
+**Clarity SEO** is the lightweight WordPress SEO plugin built for the AI search era. Get all the meta tags, Schema.org markup, XML sitemap, and 301 redirect tools you need to rank in Google — plus the AI-readiness features that prepare your site for ChatGPT, Claude, Gemini, and Perplexity. All under 100KB, with zero frontend overhead.
 
-Built for speed and simplicity, Clarity SEO adds zero JavaScript or CSS to your frontend while providing features that rival plugins ten times its size. No upsells, no unnecessary complexity, just clean SEO tools that work.
+A clean alternative to Yoast SEO and Rank Math: same professional features, none of the bloat or upsells inside your free plugin. No frontend JavaScript, no CSS injected, no external API calls on visitor requests. Your pages stay fast, your editor stays clean, and your search rankings keep climbing.
+
+Trusted by WordPress site owners who want a serious SEO toolkit without the slowdown.
+
+= 🚀 Why Clarity SEO? =
+
+* **Lightweight** — under 100KB, zero frontend JS/CSS, faster Core Web Vitals
+* **AI-ready** — built for the AI search era (ChatGPT, Claude, Gemini, Perplexity)
+* **Complete free toolkit** — meta tags, schema, sitemap, redirects, audit, GSC, image SEO, readability
+* **Honest pricing** — feature-rich free version, optional Pro for AI superpowers
+* **Yoast / Rank Math import** — one-click migrate your existing meta data
+* **WooCommerce ready** — SEO metabox on products, Product schema, sitemap inclusion
 
 = 🎯 Core Features =
 
@@ -94,15 +105,23 @@ Enable or disable individual schema types (Organization, FAQ, Video, Multiple) d
 
 
 
-= Clarity + SiteBirds =
+= ⭐ Clarity SEO Pro =
 
-Clarity SEO is your lightweight WordPress SEO foundation. SiteBirds is the next layer for website scanning, visitor questions, lead capture, bookings, quote requests, and broader website improvements.
+Want to take your SEO further? **[Clarity SEO Pro](https://pluginjoy.com/product/clarity-seo/)** unlocks the AI-first features that keep your site competitive in the AI search era:
 
-Inside the plugin you can open a SiteBirds scan with your current website URL already filled in, so it is easy to see how both products complement each other.
+* **AI Meta Suggestions** — AI-written meta titles and descriptions, optimised for click-through
+* **AI Visibility Tracker** — see how your site appears in ChatGPT, Claude, Gemini, and Perplexity for your target queries, with weekly reports
+* **Advanced Schema Pack** — Recipe, HowTo, Event, Course, Job, Software schema types
+* **Multi-language SEO** — hreflang automation and AI translation hints
+* **WooCommerce SEO Pro** — dynamic variables and variant-aware product schema
+* **Bulk operations** — AI-assisted bulk meta editing and bulk schema apply
+* **Priority support** — direct dev access, 24-hour response
 
-* Clarity SEO keeps your WordPress SEO essentials in shape
-* SiteBirds scans your current website and shows where visitors miss answers or actions
-* Start with the scan at sitebirds.com and keep using Clarity SEO in WordPress
+Available on PluginJoy with annual subscription or lifetime license. 30-day money-back guarantee. [See pricing →](https://pluginjoy.com/product/clarity-seo/)
+
+= 🤝 Companion product: SiteBirds =
+
+Looking for an AI chatbot, lead capture, and bookings layer on top of your WordPress site? Try our companion product [SiteBirds](https://sitebirds.com) — a separate website growth layer that complements Clarity SEO without replacing it.
 
 = 🤝 Compatibility =
 
@@ -114,12 +133,12 @@ Inside the plugin you can open a SiteBirds scan with your current website URL al
 
 == Installation ==
 
-1. Upload the `clarity-seo` folder to `/wp-content/plugins/`.
+1. Upload the `clarity-seo` folder to `/wp-content/plugins/`, or install directly from the WordPress Plugins screen.
 2. Activate the plugin through the **Plugins** menu in WordPress.
-3. Go to **Clarity SEO → Setup Wizard** to configure your global settings.
-4. Go to **Clarity SEO → Settings** for advanced configuration.
-5. Open **Clarity SEO → Clarity + SiteBirds** to launch a SiteBirds scan for your current website.
-5. Edit any post or page — the Clarity SEO metabox appears in the sidebar.
+3. Go to **Clarity SEO → Setup Wizard** to configure your global settings (organization, social profiles, default OG image).
+4. Go to **Clarity SEO → Settings** for advanced configuration (schema toggles, redirects, GSC integration, imports).
+5. Edit any post or page — the Clarity SEO metabox appears in the sidebar with readability, focus keywords, SERP preview, and SEO score.
+6. Want AI-powered features? Visit **Clarity SEO → Upgrade to Pro** to unlock AI Meta Suggestions, AI Visibility Tracker, and more.
 
 = Quick Start =
 
@@ -185,6 +204,16 @@ The 404 monitor logs IP addresses and user agents for diagnostic purposes. This 
 6. Dynamic XML sitemap output
 
 == Changelog ==
+
+= 2.8.0 =
+* **New**: AI-first positioning — Clarity SEO is now built for the AI search era (ChatGPT, Claude, Gemini, Perplexity)
+* **New**: "Upgrade to Pro" page in wp-admin with clear Free vs Pro comparison
+* **New**: Tracked upgrade links to [Clarity SEO Pro on PluginJoy](https://pluginjoy.com/product/clarity-seo/) with referrer context
+* **Improved**: Plugin description rewritten for sharper positioning and improved discoverability
+* **Improved**: Dashboard upgrade card now points to Clarity SEO Pro instead of SiteBirds (SiteBirds remains as small companion product link)
+* **Improved**: Submenu renamed "Clarity + SiteBirds" → "Upgrade to Pro" with clearer call-to-action
+* **Improved**: Tags refreshed to better reflect plugin positioning
+* WordPress 6.9 compatibility verified
 
 = 2.7.0 =
 * **New**: Added the Clarity + SiteBirds companion page inside wp-admin
