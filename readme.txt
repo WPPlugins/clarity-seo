@@ -1,9 +1,9 @@
 === Clarity SEO ===
-Contributors: pluginjoy, aacers
-Tags: seo, schema, sitemap, meta tags, ai seo
+Contributors: aacers
+Tags: seo, schema, sitemap, meta tags, ai seo, chatgpt seo, llms txt, generative engine optimization, geo, aeo, ai search, structured data, open graph
 Requires at least: 5.8
 Tested up to: 6.9
-Stable tag: 2.8.5
+Stable tag: 2.8.6
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -221,6 +221,9 @@ The 404 monitor logs IP addresses and user agents for diagnostic purposes. This 
 6. Dynamic XML sitemap output
 
 == Changelog ==
+
+= 2.8.6 =
+* Readme metadata cleanup — fix contributors order; optimized search tags for AI search era.
 
 = 2.8.5 =
 * **New**: v3 review prompt — usage-based trigger (3+ posts with Clarity meta) instead of pure timer.
