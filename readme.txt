@@ -1,9 +1,9 @@
 === Clarity SEO ===
-Contributors: aacers
+Contributors: pluginjoy, aacers
 Tags: seo, schema, sitemap, meta tags, ai seo
 Requires at least: 5.8
 Tested up to: 6.9
-Stable tag: 2.8.3
+Stable tag: 2.8.5
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -221,6 +221,18 @@ The 404 monitor logs IP addresses and user agents for diagnostic purposes. This 
 6. Dynamic XML sitemap output
 
 == Changelog ==
+
+= 2.8.5 =
+* **New**: v3 review prompt — usage-based trigger (3+ posts with Clarity meta) instead of pure timer.
+* **New**: Subtle review prompt inside the post editor — most users live in Gutenberg, not on Clarity admin pages.
+* **New**: `clarity_seo_user_won` action — fires the review prompt right after a real success event (e.g. AI generate).
+* **New**: Backfill of activation_time for older installs that never recorded one — they now see the prompt.
+* **Improved**: Direct 5-star review URL pre-selects the rating on WordPress.org, lowering friction.
+* **Improved**: Review prompt now also shows on the post-edit screen, not only on Clarity SEO admin pages.
+
+= 2.8.4 =
+* Spanish (es_ES) translation added — full plugin UI translated.
+* Plugin now properly loads text domain for translation files.
 
 = 2.8.3 =
 * **New**: Updated Pro upsell — Clarity SEO Pro now includes premium AI (Claude Sonnet 4.6) with monthly credits, no API keys needed

@@ -2,10 +2,10 @@
 /**
  * Plugin Name: Clarity SEO
  * Description: Lightweight SEO plugin built for the AI search era — meta tags, Schema.org, sitemap, redirects, and AI-readiness, all under 100KB.
- * Version: 2.8.3
+ * Version: 2.8.5
  * Author: PluginJoy
  * Author URI: https://pluginjoy.com
- * Contributors: aacers
+ * Contributors: pluginjoy, aacers
  * License: GPL v2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: clarity-seo
@@ -19,9 +19,15 @@
 if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
+// Load translations
+add_action( 'init', 'clarity_seo_load_textdomain' );
+function clarity_seo_load_textdomain() {
+    load_plugin_textdomain( 'clarity-seo', false, dirname( plugin_basename( __FILE__ ) ) . '/languages' );
+}
+
 
 // Plugin constants
-define( 'CLARITY_SEO_VERSION', '2.8.3' );
+define( 'CLARITY_SEO_VERSION', '2.8.4' );
 
 /**
  * Helper: is the Pro license active right now?
@@ -386,34 +392,107 @@ function clarity_seo_plugin_action_links( $links ) {
 add_filter( 'plugin_action_links_' . plugin_basename( __FILE__ ), 'clarity_seo_plugin_action_links' );
 
 /**
- * Show review prompt after 7 days of use (on Clarity SEO pages only).
- *
- * @since 2.6.0
- * @updated 2.8.0 - Auto-dismiss on review click, added "Already reviewed" option, improved styling
+ * v3 review system (since 2.8.5):
+ *  - Backfills activation_time for installs that pre-date the field.
+ *  - Usage gate: 7 days passed AND user has saved Clarity meta on 3+ posts.
+ *  - Shows on Clarity SEO admin pages OR post edit screens (Gutenberg metabox prompt).
+ *  - Success-event hook: do_action('clarity_seo_user_won') → trigger immediate prompt.
+ *  - Direct rate=5 review URL.
  */
+
+/**
+ * Backfill activation_time for installs upgraded from versions that didn't track it well,
+ * and bump the meta-save counter when a post saves a Clarity meta field.
+ *
+ * @since 2.8.5
+ */
+function clarity_seo_v3_init() {
+    // If activation_time is missing OR set to "0", and this isn't a brand-new install
+    // (we have any saved meta indicating real usage), backfill 30 days ago.
+    $activation_time = (int) get_option( 'clarity_seo_activation_time', 0 );
+    if ( ! $activation_time ) {
+        // If any post has Clarity meta, the install has been used → backfill to 30d ago.
+        $any = get_posts( array(
+            'post_type'   => 'any',
+            'post_status' => 'any',
+            'numberposts' => 1,
+            'fields'      => 'ids',
+            'meta_query'  => array(
+                'relation' => 'OR',
+                array( 'key' => '_clarity_seo_meta_title', 'compare' => 'EXISTS' ),
+                array( 'key' => '_clarity_seo_meta_description', 'compare' => 'EXISTS' ),
+                array( 'key' => '_clarity_seo_focus_keywords', 'compare' => 'EXISTS' ),
+            ),
+        ) );
+        if ( ! empty( $any ) ) {
+            update_option( 'clarity_seo_activation_time', time() - ( 30 * DAY_IN_SECONDS ) );
+        } else {
+            update_option( 'clarity_seo_activation_time', time() );
+        }
+    }
+}
+add_action( 'admin_init', 'clarity_seo_v3_init', 5 );
+
+/**
+ * Increment "posts with meta" counter on save.
+ *
+ * @since 2.8.5
+ */
+function clarity_seo_v3_track_meta_save( $meta_id, $object_id, $meta_key, $_meta_value ) {
+    if ( ! is_string( $meta_key ) ) { return; }
+    if ( strpos( $meta_key, '_clarity_seo_' ) !== 0 ) { return; }
+    // Track at the per-post level so we count distinct posts, not edits.
+    $seen = (array) get_post_meta( $object_id, '_clarity_seo_v3_engaged', true );
+    if ( empty( $seen ) ) {
+        update_post_meta( $object_id, '_clarity_seo_v3_engaged', 1 );
+        $count = (int) get_option( 'clarity_seo_engaged_posts', 0 );
+        update_option( 'clarity_seo_engaged_posts', $count + 1 );
+    }
+}
+add_action( 'updated_post_meta', 'clarity_seo_v3_track_meta_save', 10, 4 );
+add_action( 'added_post_meta', 'clarity_seo_v3_track_meta_save', 10, 4 );
+
+/**
+ * Trigger an "instant" review prompt right after a success event (e.g. AI Generate).
+ *
+ * @since 2.8.5
+ */
+function clarity_seo_user_won_handler() {
+    if ( ! current_user_can( 'manage_options' ) ) { return; }
+    update_user_meta( get_current_user_id(), 'clarity_seo_v3_review_eager', 1 );
+}
+add_action( 'clarity_seo_user_won', 'clarity_seo_user_won_handler' );
+
+/**
+ * Should we show the review prompt to this admin right now?
+ * Returns true / false. Centralized so admin notice + metabox use the same logic.
+ *
+ * @since 2.8.5
+ */
+function clarity_seo_v3_should_show_review() {
+    if ( ! current_user_can( 'manage_options' ) ) { return false; }
+    $uid = get_current_user_id();
+    if ( get_user_meta( $uid, 'clarity_seo_review_dismissed', true ) ) { return false; }
+    // Eager mode: success event fired → show immediately, regardless of timer/usage.
+    if ( get_user_meta( $uid, 'clarity_seo_v3_review_eager', true ) ) { return true; }
+    // Usage gate: time + meaningful posts.
+    $activation_time = (int) get_option( 'clarity_seo_activation_time', 0 );
+    if ( ! $activation_time || ( time() - $activation_time ) < ( 7 * DAY_IN_SECONDS ) ) { return false; }
+    $engaged = (int) get_option( 'clarity_seo_engaged_posts', 0 );
+    return $engaged >= 3;
+}
+
 function clarity_seo_review_notice() {
-    if ( ! current_user_can( 'manage_options' ) ) {
-        return;
-    }
+    if ( ! clarity_seo_v3_should_show_review() ) { return; }
 
-    // Only show on Clarity SEO admin pages
+    // Show on Clarity SEO admin pages OR on post edit screens (so Gutenberg users see it).
     $screen = get_current_screen();
-    if ( ! $screen || strpos( $screen->id, 'clarity-seo' ) === false ) {
-        return;
-    }
+    if ( ! $screen ) { return; }
+    $on_clarity   = strpos( $screen->id, 'clarity-seo' ) !== false;
+    $on_post_edit = in_array( $screen->base, array( 'post', 'edit' ), true );
+    if ( ! $on_clarity && ! $on_post_edit ) { return; }
 
-    // Check if dismissed
-    if ( get_user_meta( get_current_user_id(), 'clarity_seo_review_dismissed', true ) ) {
-        return;
-    }
-
-    // Check if 7 days have passed since activation
-    $activation_time = get_option( 'clarity_seo_activation_time', 0 );
-    if ( ! $activation_time || ( time() - $activation_time ) < ( 7 * DAY_IN_SECONDS ) ) {
-        return;
-    }
-
-    $review_url = 'https://wordpress.org/support/plugin/clarity-seo/reviews/#new-post';
+    $review_url = 'https://wordpress.org/support/plugin/clarity-seo/reviews/?rate=5#new-post';
     $nonce      = wp_create_nonce( 'clarity_seo_review_nonce' );
     ?>
     <div class="notice notice-info is-dismissible clarity-seo-review-notice" style="padding:14px 18px;border-left-color:#7C3AED;border-left-width:4px;background:linear-gradient(135deg,#faf5ff 0%,#fff 100%);">
@@ -475,3 +554,27 @@ function clarity_seo_review_notice() {
     <?php
 }
 add_action( 'admin_notices', 'clarity_seo_review_notice' );
+
+/**
+ * Subtle review prompt link inside the Clarity SEO Gutenberg metabox / classic editor sidebar.
+ * This is the highest-leverage placement because most users live in the editor, not on
+ * Clarity admin pages. Shown only when usage gate has been crossed.
+ *
+ * @since 2.8.5
+ */
+function clarity_seo_v3_metabox_review_prompt() {
+    if ( ! clarity_seo_v3_should_show_review() ) { return; }
+    if ( get_user_meta( get_current_user_id(), 'clarity_seo_review_dismissed', true ) ) { return; }
+    $url = 'https://wordpress.org/support/plugin/clarity-seo/reviews/?rate=5#new-post';
+    ?>
+    <div id="clarity-seo-metabox-review" style="margin-top:14px;padding:10px 12px;background:linear-gradient(135deg,#faf5ff,#fff);border:1px solid #e9d5ff;border-radius:8px;font-size:12px;color:#4B5563;line-height:1.5;">
+        <span style="display:inline-block;margin-right:6px;">⭐</span>
+        <?php esc_html_e( 'Helpful? A 5-star review on WordPress.org would mean the world.', 'clarity-seo' ); ?>
+        <a href="<?php echo esc_url( $url ); ?>" target="_blank" rel="noopener" style="color:#7C3AED;font-weight:600;text-decoration:none;margin-left:4px;">
+            <?php esc_html_e( 'Leave a review →', 'clarity-seo' ); ?>
+        </a>
+    </div>
+    <?php
+}
+add_action( 'clarity_seo_after_metabox', 'clarity_seo_v3_metabox_review_prompt' );
+add_action( 'edit_form_after_editor', 'clarity_seo_v3_metabox_review_prompt' );
