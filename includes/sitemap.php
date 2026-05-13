@@ -138,13 +138,37 @@ function clarity_seo_generate_sitemap() {
 }
 add_action( 'init', 'clarity_seo_generate_sitemap' );
 
-// Virtual robots.txt
+// Virtual robots.txt — explicitly welcomes AI search crawlers (2.8.7+)
 function clarity_seo_generate_robots_txt( $output, $public ) {
-    if ( $public ) {
-        $output .= "User-agent: *\n";
-        $output .= "Allow: /\n";
-        $output .= "Sitemap: " . esc_url( home_url( '/sitemap.xml' ) ) . "\n";
+    if ( ! $public ) {
+        return $output;
     }
+    $output .= "User-agent: *\n";
+    $output .= "Allow: /\n";
+    $output .= "Sitemap: " . esc_url( home_url( '/sitemap.xml' ) ) . "\n";
+    $output .= "\n# AI search crawlers — welcomed by Clarity SEO\n";
+    $ai_bots = array(
+        'GPTBot',          // OpenAI
+        'ChatGPT-User',    // ChatGPT browsing
+        'OAI-SearchBot',   // OpenAI SearchGPT
+        'Claude-Web',      // Anthropic
+        'ClaudeBot',       // Anthropic
+        'anthropic-ai',    // Anthropic legacy
+        'PerplexityBot',   // Perplexity
+        'Perplexity-User', // Perplexity browsing
+        'Google-Extended', // Google AI training
+        'Applebot-Extended', // Apple Intelligence
+        'Bytespider',      // ByteDance (Doubao)
+        'CCBot',           // Common Crawl (used by many LLMs)
+    );
+    $allow_ai = apply_filters( 'clarity_seo_allow_ai_crawlers', true );
+    foreach ( $ai_bots as $bot ) {
+        $output .= "User-agent: {$bot}\n";
+        $output .= ( $allow_ai ? "Allow: /\n\n" : "Disallow: /\n\n" );
+    }
+    // Inform AI crawlers about the structured llms.txt summary
+    $output .= "# llms.txt — site summary for AI crawlers (https://llmstxt.org/)\n";
+    $output .= "# Discover at: " . esc_url( home_url( '/llms.txt' ) ) . "\n";
     return $output;
 }
 add_filter( 'robots_txt', 'clarity_seo_generate_robots_txt', 10, 2 );

@@ -3,7 +3,7 @@ Contributors: aacers
 Tags: seo, schema, sitemap, meta tags, ai seo, chatgpt seo, llms txt, generative engine optimization, geo, aeo, ai search, structured data, open graph
 Requires at least: 5.8
 Tested up to: 6.9
-Stable tag: 2.8.6
+Stable tag: 2.8.7
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -221,6 +221,13 @@ The 404 monitor logs IP addresses and user agents for diagnostic purposes. This 
 6. Dynamic XML sitemap output
 
 == Changelog ==
+
+= 2.8.7 =
+* **AI-search-era unlock**: auto-generated **/llms.txt** endpoint (llmstxt.org standard) — your site is now discoverable by ChatGPT, Claude, Gemini and Perplexity without them having to crawl every page.
+* **AI crawler welcome**: robots.txt now explicitly allows GPTBot, ClaudeBot, PerplexityBot, Google-Extended, Applebot-Extended and 7 more — filterable via `clarity_seo_allow_ai_crawlers`.
+* **Fix**: duplicate canonical tag on every page — Clarity now properly removes WP core canonical so only one canonical URL is emitted (Google webmaster guideline compliance).
+* **Fix**: duplicate sitemap conflict — disables WordPress 5.5+ core /wp-sitemap.xml when Clarity is active, so /sitemap.xml is canonical.
+* **Fix**: meta keywords no longer leaks the page slug ("home") when no explicit keywords are set — only outputs when there's actual SEO value.
 
 = 2.8.6 =
 * Readme metadata cleanup — fix contributors order; optimized search tags for AI search era.

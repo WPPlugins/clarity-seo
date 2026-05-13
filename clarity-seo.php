@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Clarity SEO
  * Description: Lightweight SEO plugin built for the AI search era — meta tags, Schema.org, sitemap, redirects, and AI-readiness, all under 100KB.
-* Version:     2.8.6
+* Version:     2.8.7
  * Author: PluginJoy
  * Author URI: https://pluginjoy.com
  * Contributors: pluginjoy, aacers
@@ -88,6 +88,95 @@ function clarity_seo_deactivate() {
 register_deactivation_hook( __FILE__, 'clarity_seo_deactivate' );
 
 /**
+ * AI-search-era cleanup: take ownership of canonical, sitemap, and AI crawler signals.
+ * Removes duplicate WordPress core output so Clarity is the single source of truth.
+ *
+ * @since 2.8.7
+ */
+function clarity_seo_take_ownership() {
+    // 1. Stop WP core from emitting a duplicate canonical tag — Clarity emits its own at priority 1.
+    remove_action( 'wp_head', 'rel_canonical' );
+
+    // 2. Disable WordPress 5.5+ core sitemap (/wp-sitemap.xml) so Clarity's /sitemap.xml is canonical.
+    add_filter( 'wp_sitemaps_enabled', '__return_false' );
+}
+add_action( 'init', 'clarity_seo_take_ownership', 5 );
+
+/**
+ * Generate /llms.txt — emerging standard (llmstxt.org) for AI crawlers.
+ * Lets ChatGPT, Claude, Gemini and Perplexity discover what your site is about
+ * without crawling every page. This is the defining AI-search-era SEO signal in 2026.
+ *
+ * @since 2.8.7
+ */
+function clarity_seo_register_llms_txt() {
+    add_rewrite_rule( '^llms\.txt$', 'index.php?clarity_llms_txt=1', 'top' );
+}
+add_action( 'init', 'clarity_seo_register_llms_txt' );
+
+function clarity_seo_query_vars( $vars ) {
+    $vars[] = 'clarity_llms_txt';
+    return $vars;
+}
+add_filter( 'query_vars', 'clarity_seo_query_vars' );
+
+function clarity_seo_serve_llms_txt() {
+    if ( ! get_query_var( 'clarity_llms_txt' ) ) {
+        return;
+    }
+    nocache_headers();
+    header( 'Content-Type: text/plain; charset=' . get_option( 'blog_charset' ) );
+    header( 'X-Robots-Tag: index, follow', true );
+
+    $site_name = wp_strip_all_tags( get_bloginfo( 'name' ) );
+    $tagline   = wp_strip_all_tags( get_bloginfo( 'description' ) );
+    $home      = esc_url_raw( home_url( '/' ) );
+
+    echo "# {$site_name}\n\n";
+    if ( $tagline ) {
+        echo "> {$tagline}\n\n";
+    }
+    echo "Canonical site: {$home}\n";
+    echo "Generated: " . gmdate( 'c' ) . "\n";
+    echo "Generator: Clarity SEO " . CLARITY_SEO_VERSION . "\n\n";
+
+    // Top-level pages
+    echo "## Key pages\n\n";
+    $pages = get_pages( array(
+        'sort_column'  => 'menu_order,post_title',
+        'parent'       => 0,
+        'number'       => 25,
+        'post_status'  => 'publish',
+    ) );
+    foreach ( (array) $pages as $p ) {
+        $title = wp_strip_all_tags( $p->post_title );
+        $url   = get_permalink( $p->ID );
+        echo "- [{$title}]({$url})\n";
+    }
+
+    // Recent posts (signal of activity + content depth)
+    echo "\n## Recent posts\n\n";
+    $posts = get_posts( array(
+        'numberposts' => 15,
+        'post_status' => 'publish',
+        'orderby'     => 'date',
+        'order'       => 'DESC',
+    ) );
+    foreach ( (array) $posts as $post ) {
+        $title   = wp_strip_all_tags( $post->post_title );
+        $url     = get_permalink( $post->ID );
+        $excerpt = wp_trim_words( wp_strip_all_tags( $post->post_excerpt ? $post->post_excerpt : $post->post_content ), 20 );
+        echo "- [{$title}]({$url}): {$excerpt}\n";
+    }
+
+    echo "\n## Sitemap\n\n";
+    echo "Full sitemap: " . esc_url_raw( home_url( '/sitemap.xml' ) ) . "\n";
+
+    exit;
+}
+add_action( 'template_redirect', 'clarity_seo_serve_llms_txt' );
+
+/**
  * Enqueue admin scripts only on relevant pages
  *
  * @param string $hook Current admin page hook.
@@ -168,16 +257,15 @@ function clarity_seo_add_meta_tags() {
         }
     }
 
-    // Keywords fallbacks
+    // Keywords fallbacks — only use explicit values. The page-title fallback was emitting
+    // generic slugs like "home" which looks unprofessional in source view. Google has ignored
+    // meta keywords since 2009, so no SEO loss from being strict here.
     if ( empty( $meta_keywords ) ) {
         $default_kw = clarity_seo_get_setting( 'default_keywords', '' );
         $parts      = array();
 
         if ( $default_kw ) {
             $parts[] = $default_kw;
-        }
-        if ( ! is_front_page() ) {
-            $parts[] = strtolower( get_the_title( $post->ID ) );
         }
         if ( ! empty( $focus_keywords ) ) {
             $parts[] = $focus_keywords;
