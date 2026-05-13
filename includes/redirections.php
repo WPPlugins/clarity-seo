@@ -100,8 +100,7 @@ function clarity_seo_404_callback() {
     
     ?>
     <div class="wrap">
-        <h1><?php esc_html_e('404 Monitor', 'clarity-seo'); ?></h1>
-        <p><?php esc_html_e('Track 404 errors to identify broken links and create redirects.', 'clarity-seo'); ?></p>
+        <?php clarity_seo_render_admin_header( __( '404 Monitor', 'clarity-seo' ), __( 'Track broken URLs and create 301 redirects with regex support.', 'clarity-seo' ) ); ?>
         
         <?php if (!empty($logs)) : ?>
             <div class="tablenav top">

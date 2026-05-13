@@ -39,12 +39,59 @@ function clarity_seo_add_metabox() {
 add_action( 'add_meta_boxes', 'clarity_seo_add_metabox' );
 
 /**
+ * When the editor is opened with #clarity-seo-metabox (or ?clarity_focus=1),
+ * scroll to + briefly pulse the Clarity SEO panel so users see exactly which
+ * box to fill in. Closes the audit → fix loop visually.
+ */
+function clarity_seo_metabox_autoopen_script() {
+    $screen = get_current_screen();
+    if ( ! $screen || ! in_array( $screen->base, array( 'post' ), true ) ) return;
+    ?>
+    <style>
+        @keyframes clarity-pulse {
+            0%   { box-shadow: 0 0 0 0 rgba(99,102,241,0.55); }
+            70%  { box-shadow: 0 0 0 12px rgba(99,102,241,0); }
+            100% { box-shadow: 0 0 0 0 rgba(99,102,241,0); }
+        }
+        #clarity_seo_metabox.clarity-pulse { animation: clarity-pulse 1.4s ease-out 3; border: 1px solid #6366F1 !important; border-radius: 8px !important; }
+    </style>
+    <script>
+    (function(){
+        function focusClarityBox(){
+            var box = document.getElementById('clarity_seo_metabox');
+            if (!box) return;
+            box.scrollIntoView({behavior:'smooth', block:'center'});
+            box.classList.add('clarity-pulse');
+            setTimeout(function(){ box.classList.remove('clarity-pulse'); }, 4500);
+        }
+        var hash = (location.hash || '').toLowerCase();
+        var q = new URLSearchParams(location.search);
+        var wants = hash === '#clarity-seo-metabox' || q.get('clarity_focus') === '1';
+        if (!wants) return;
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', focusClarityBox);
+        } else {
+            setTimeout(focusClarityBox, 250);
+        }
+    })();
+    </script>
+    <?php
+}
+add_action( 'admin_head-post.php',     'clarity_seo_metabox_autoopen_script' );
+add_action( 'admin_head-post-new.php', 'clarity_seo_metabox_autoopen_script' );
+
+/**
  * Metabox callback
  *
  * @param WP_Post $post Current post object.
  */
 function clarity_seo_metabox_callback( $post ) {
     wp_nonce_field( 'clarity_seo_save_meta', 'clarity_seo_nonce' );
+
+    // v2.9.0 — Render dual SEO + AI Search score block at top of metabox.
+    if ( function_exists( 'clarity_seo_render_dual_score' ) ) {
+        clarity_seo_render_dual_score( $post->ID );
+    }
 
     $meta_title       = get_post_meta( $post->ID, '_clarity_seo_meta_title', true );
     $meta_description = get_post_meta( $post->ID, '_clarity_seo_meta_description', true );
@@ -128,15 +175,21 @@ function clarity_seo_metabox_callback( $post ) {
     ?>
 
     <p>
-        <label for="clarity_seo_meta_title"><?php esc_html_e( 'Meta Title:', 'clarity-seo' ); ?></label><br>
-        <input type="text" id="clarity_seo_meta_title" name="clarity_seo_meta_title" value="<?php echo esc_attr( $meta_title ); ?>" style="width: 100%;">
-        <small><?php printf( esc_html__( '%d characters', 'clarity-seo' ), strlen( $meta_title ) ); ?></small>
+        <label for="clarity_seo_meta_title" style="font-weight:600;"><?php esc_html_e( 'Meta Title', 'clarity-seo' ); ?></label>
+        <input type="text" id="clarity_seo_meta_title" name="clarity_seo_meta_title" value="<?php echo esc_attr( $meta_title ); ?>" style="width: 100%;margin-top:4px;" maxlength="200" data-clarity-counter="title" data-good-min="30" data-good-max="60">
+        <small id="clarity-title-counter" style="display:flex;justify-content:space-between;color:#6B7280;font-size:11px;margin-top:4px;">
+            <span class="clarity-counter-text"><?php echo (int) strlen( $meta_title ); ?> <?php esc_html_e( 'characters', 'clarity-seo' ); ?></span>
+            <span class="clarity-counter-hint"><?php esc_html_e( 'sweet spot: 30–60', 'clarity-seo' ); ?></span>
+        </small>
     </p>
 
     <p>
-        <label for="clarity_seo_meta_description"><?php esc_html_e( 'Meta Description:', 'clarity-seo' ); ?></label><br>
-        <textarea id="clarity_seo_meta_description" name="clarity_seo_meta_description" style="width: 100%;" rows="3"><?php echo esc_textarea( $meta_description ); ?></textarea>
-        <small><?php printf( esc_html__( '%d characters (recommended: 120-160)', 'clarity-seo' ), strlen( $meta_description ) ); ?></small>
+        <label for="clarity_seo_meta_description" style="font-weight:600;"><?php esc_html_e( 'Meta Description', 'clarity-seo' ); ?></label>
+        <textarea id="clarity_seo_meta_description" name="clarity_seo_meta_description" style="width: 100%;margin-top:4px;" rows="3" maxlength="300" data-clarity-counter="desc" data-good-min="120" data-good-max="160"><?php echo esc_textarea( $meta_description ); ?></textarea>
+        <small id="clarity-desc-counter" style="display:flex;justify-content:space-between;color:#6B7280;font-size:11px;margin-top:4px;">
+            <span class="clarity-counter-text"><?php echo (int) strlen( $meta_description ); ?> <?php esc_html_e( 'characters', 'clarity-seo' ); ?></span>
+            <span class="clarity-counter-hint"><?php esc_html_e( 'sweet spot: 120–160', 'clarity-seo' ); ?></span>
+        </small>
     </p>
 
     <!-- SERP Preview -->
@@ -159,17 +212,96 @@ function clarity_seo_metabox_callback( $post ) {
         $preview_desc = __( 'Add a meta description to see a preview here.', 'clarity-seo' );
     }
     ?>
-    <div id="clarity-serp-preview" style="background:#fff;border:1px solid #dadce0;border-radius:8px;padding:12px 14px;margin:8px 0 12px;">
-        <p style="margin:0 0 2px;font-size:11px;color:#4d5156;font-family:Arial,sans-serif;line-height:1.3;">
-            <?php echo esc_html( $preview_domain . $preview_path ); ?>
-        </p>
-        <p id="clarity-serp-title" style="margin:0 0 3px;font-size:15px;color:#1a0dab;font-family:Arial,sans-serif;line-height:1.3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">
-            <?php echo esc_html( mb_strimwidth( $preview_title, 0, 60, '...' ) ); ?>
-        </p>
-        <p id="clarity-serp-desc" style="margin:0;font-size:12px;color:#4d5156;font-family:Arial,sans-serif;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">
-            <?php echo esc_html( mb_strimwidth( $preview_desc, 0, 160, '...' ) ); ?>
-        </p>
+    <div id="clarity-serp-wrap" style="margin:10px 0 14px;"
+         data-fallback-title="<?php echo esc_attr( get_the_title( $post->ID ) . ' - ' . get_bloginfo( 'name' ) ); ?>"
+         data-fallback-desc="<?php echo esc_attr( wp_trim_words( wp_strip_all_tags( $post->post_content ?: get_the_excerpt( $post->ID ) ), 28, '...' ) ); ?>"
+         data-url-domain="<?php echo esc_attr( $preview_domain ); ?>"
+         data-url-path="<?php echo esc_attr( $preview_path ); ?>"
+         data-focus-kw="<?php echo esc_attr( $focus_keywords ); ?>">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;">
+            <strong style="font-size:11px;letter-spacing:0.5px;text-transform:uppercase;color:#6B7280;"><?php esc_html_e( 'Google preview', 'clarity-seo' ); ?></strong>
+            <span class="clarity-serp-toggle" style="display:inline-flex;background:#F3F4F6;border-radius:6px;padding:2px;font-size:11px;">
+                <button type="button" data-serp-mode="desktop" class="is-active" style="border:0;background:#FFFFFF;padding:3px 10px;border-radius:4px;font-weight:600;cursor:pointer;color:#0F0820;box-shadow:0 1px 2px rgba(0,0,0,0.06);"><?php esc_html_e( 'Desktop', 'clarity-seo' ); ?></button>
+                <button type="button" data-serp-mode="mobile" style="border:0;background:transparent;padding:3px 10px;border-radius:4px;font-weight:500;cursor:pointer;color:#6B7280;"><?php esc_html_e( 'Mobile', 'clarity-seo' ); ?></button>
+            </span>
+        </div>
+        <div id="clarity-serp-preview" data-serp-mode="desktop" style="background:#fff;border:1px solid #dadce0;border-radius:8px;padding:12px 14px;">
+            <p style="margin:0 0 2px;font-size:12px;color:#4d5156;font-family:arial,sans-serif;line-height:1.3;">
+                <span id="clarity-serp-url"><?php echo esc_html( $preview_domain . $preview_path ); ?></span>
+            </p>
+            <h3 id="clarity-serp-title" style="margin:2px 0 4px;font-size:20px;font-weight:400;color:#1a0dab;font-family:arial,sans-serif;line-height:1.3;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer;">
+                <?php echo esc_html( $preview_title ); ?>
+            </h3>
+            <p id="clarity-serp-desc" style="margin:0;font-size:14px;color:#4d5156;font-family:arial,sans-serif;line-height:1.55;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">
+                <?php echo esc_html( $preview_desc ); ?>
+            </p>
+        </div>
     </div>
+    <script>
+    (function(){
+        var wrap = document.getElementById('clarity-serp-wrap');
+        if (!wrap) return;
+        var titleField = document.getElementById('clarity_seo_meta_title');
+        var descField  = document.getElementById('clarity_seo_meta_description');
+        var serpTitle  = document.getElementById('clarity-serp-title');
+        var serpDesc   = document.getElementById('clarity-serp-desc');
+        var serpBox    = document.getElementById('clarity-serp-preview');
+        var titleCt    = document.querySelector('#clarity-title-counter .clarity-counter-text');
+        var descCt     = document.querySelector('#clarity-desc-counter .clarity-counter-text');
+
+        function escape(s){ return (s||'').replace(/[&<>]/g, function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c];}); }
+        function highlight(text, kw){
+            if (!kw || !text) return escape(text);
+            var rx = new RegExp('('+kw.replace(/[.*+?^${}()|[\\]\\\\]/g,'\\\\$&')+')','ig');
+            return escape(text).replace(rx, '<b>$1</b>');
+        }
+        function updatePreview(){
+            var fkw = wrap.dataset.focusKw || '';
+            var t = (titleField.value || wrap.dataset.fallbackTitle || '').trim();
+            var d = (descField.value || wrap.dataset.fallbackDesc || '').trim();
+            // Google typically truncates around 580px wide on desktop; ~60 chars is the safe rule.
+            serpTitle.innerHTML = highlight(t, fkw);
+            serpDesc.innerHTML  = highlight(d, fkw);
+        }
+        function updateCounter(el, counter, goodMin, goodMax){
+            var len = el.value.length;
+            counter.textContent = len + ' characters';
+            var c = '#6B7280';
+            if (len === 0) c = '#9CA3AF';
+            else if (len < goodMin) c = '#D97706';
+            else if (len > goodMax) c = '#EF4444';
+            else c = '#10B981';
+            counter.parentElement.style.color = c;
+        }
+        function onInput(){
+            updatePreview();
+            updateCounter(titleField, titleCt, parseInt(titleField.dataset.goodMin,10), parseInt(titleField.dataset.goodMax,10));
+            updateCounter(descField,  descCt,  parseInt(descField.dataset.goodMin,10),  parseInt(descField.dataset.goodMax,10));
+        }
+        titleField.addEventListener('input', onInput);
+        descField.addEventListener('input', onInput);
+        onInput();
+
+        // Desktop / mobile toggle
+        wrap.querySelectorAll('.clarity-serp-toggle button').forEach(function(btn){
+            btn.addEventListener('click', function(){
+                var mode = btn.dataset.serpMode;
+                wrap.querySelectorAll('.clarity-serp-toggle button').forEach(function(b){
+                    var on = b===btn;
+                    b.classList.toggle('is-active', on);
+                    b.style.background = on ? '#FFFFFF' : 'transparent';
+                    b.style.color = on ? '#0F0820' : '#6B7280';
+                    b.style.fontWeight = on ? '600' : '500';
+                    b.style.boxShadow = on ? '0 1px 2px rgba(0,0,0,0.06)' : 'none';
+                });
+                serpBox.style.maxWidth = mode==='mobile' ? '380px' : '100%';
+                serpBox.style.padding  = mode==='mobile' ? '10px 12px' : '12px 14px';
+                serpTitle.style.fontSize = mode==='mobile' ? '17px' : '20px';
+                serpDesc.style.fontSize  = mode==='mobile' ? '13px' : '14px';
+            });
+        });
+    })();
+    </script>
 
     <p>
         <label for="clarity_seo_meta_keywords"><?php esc_html_e( 'Meta Keywords:', 'clarity-seo' ); ?></label><br>

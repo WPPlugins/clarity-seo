@@ -49,16 +49,16 @@ function clarity_seo_settings_page() {
         .clarity-set-head-inner { display: flex; justify-content: space-between; align-items: center; max-width: 1000px; margin: 0 auto; }
         .clarity-set-logo { display: flex; align-items: center; gap: 16px; }
         .clarity-set-logo h1 { margin: 0; font-size: 28px; font-weight: 700; color: #111827; }
-        .clarity-set-badge { background: #F5F3FF; color: #7C3AED; padding: 6px 12px; border-radius: 6px; font-size: 13px; font-weight: 600; }
+        .clarity-set-badge { background: #F5F3FF; color: #6366F1; padding: 6px 12px; border-radius: 6px; font-size: 13px; font-weight: 600; }
         .clarity-set-wrap { max-width: 1000px; margin: 0 auto; padding: 0 40px 40px; }
         .clarity-set-sec { background: white; border-radius: 16px; padding: 40px; margin-bottom: 28px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); border: 2px solid #F3F4F6; }
         .clarity-set-sec h2 { display: flex; align-items: center; gap: 14px; margin: 0 0 32px 0; padding-bottom: 24px; border-bottom: 2px solid #F3F4F6; font-size: 22px; font-weight: 700; color: #111827; }
-        .clarity-set-sec h2 .dashicons { font-size: 28px; width: 28px; height: 28px; color: #7C3AED; }
+        .clarity-set-sec h2 .dashicons { font-size: 28px; width: 28px; height: 28px; color: #6366F1; }
         .clarity-set-fld { margin-bottom: 28px; }
         .clarity-set-fld:last-child { margin-bottom: 0; }
         .clarity-set-lbl { display: block; font-weight: 600; color: #111827; margin-bottom: 12px; font-size: 15px; }
         .clarity-set-inp, .clarity-set-txt, .clarity-set-sel { display: block; width: 100%; padding: 14px 18px; border: 2px solid #D1D5DB; border-radius: 10px; font-size: 15px; font-family: inherit; background: white; box-sizing: border-box; transition: all 0.2s; }
-        .clarity-set-inp:focus, .clarity-set-txt:focus, .clarity-set-sel:focus { outline: none; border-color: #7C3AED; box-shadow: 0 0 0 4px rgba(124,58,237,0.15); }
+        .clarity-set-inp:focus, .clarity-set-txt:focus, .clarity-set-sel:focus { outline: none; border-color: #6366F1; box-shadow: 0 0 0 4px rgba(99,102,241,0.15); }
         .clarity-set-txt { resize: vertical; min-height: 100px; line-height: 1.6; }
         .clarity-set-help { display: block; color: #6B7280; font-size: 14px; margin-top: 10px; line-height: 1.5; }
         .clarity-set-row { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 28px; }
@@ -72,19 +72,23 @@ function clarity_seo_settings_page() {
             .clarity-set-wrap { padding: 0 20px 20px; }
         }
     </style>
-    <div class="clarity-set-page">
-        <div class="clarity-set-head">
-            <div class="clarity-set-head-inner">
-                <div class="clarity-set-logo">
-                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" fill="#7C3AED" opacity="0.1"/><circle cx="20" cy="20" r="12" fill="#7C3AED" opacity="0.3"/><circle cx="20" cy="20" r="7" fill="#7C3AED"/></svg>
-                    <h1>Settings</h1>
-                </div>
-                <span class="clarity-set-badge">v<?php echo esc_html( CLARITY_SEO_VERSION ); ?></span>
-            </div>
-        </div>
+    <div class="wrap clarity-set-page">
+        <?php clarity_seo_render_admin_header( __( 'Settings', 'clarity-seo' ), __( 'Configure default SEO, schema, Google Search Console and AI search behavior.', 'clarity-seo' ) ); ?>
         <div class="clarity-set-wrap">
             <form method="post">
                 <?php wp_nonce_field('clarity_seo_settings_nonce'); ?>
+                <?php
+                clarity_seo_render_tabs_nav(array(
+                    array('id'=>'general',  'label'=>__('General','clarity-seo'),     'icon'=>'admin-settings'),
+                    array('id'=>'schema',   'label'=>__('Schema & Local','clarity-seo'),'icon'=>'screenoptions'),
+                    array('id'=>'gsc',      'label'=>__('Search Console','clarity-seo'),'icon'=>'chart-line'),
+                    array('id'=>'redirects','label'=>__('Redirects','clarity-seo'),   'icon'=>'randomize'),
+                    // External tab — navigates straight to the 404 Monitor admin page.
+                    array('id'=>'monitor',  'label'=>__('404 Monitor','clarity-seo'), 'icon'=>'warning', 'href'=>admin_url('admin.php?page=clarity-seo-404')),
+                    array('id'=>'tools',    'label'=>__('Tools','clarity-seo'),       'icon'=>'admin-generic'),
+                ));
+                ?>
+                <div class="clarity-tab-panel is-active" id="general">
                 
                 <div class="clarity-set-sec">
                     <h2><span class="dashicons dashicons-admin-settings"></span>Basic SEO Settings</h2>
@@ -131,6 +135,7 @@ function clarity_seo_settings_page() {
                     </div>
                 </div>
 
+                </div><div class="clarity-tab-panel" id="schema">
                 <div class="clarity-set-sec">
                     <h2><span class="dashicons dashicons-location"></span>Local SEO</h2>
                     <div class="clarity-set-fld">
@@ -192,19 +197,111 @@ function clarity_seo_settings_page() {
                     </div>
                 </div>
 
+                </div><div class="clarity-tab-panel" id="gsc">
                 <div class="clarity-set-sec">
-                    <h2><span class="dashicons dashicons-chart-line"></span>Google Search Console</h2>
-                    <div class="clarity-set-fld">
-                        <label class="clarity-set-lbl">Access Token</label>
-                        <input type="text" name="gsc_access_token" value="<?php echo esc_attr($gsc_token); ?>" class="clarity-set-inp">
-                    </div>
-                    <div class="clarity-set-fld">
-                        <label class="clarity-set-lbl">Site URL</label>
-                        <input type="text" name="gsc_site_url" value="<?php echo esc_attr($gsc_site); ?>" class="clarity-set-inp" placeholder="sc-domain:example.com">
-                        <span class="clarity-set-help">Format: sc-domain:example.com</span>
-                    </div>
+                    <h2><span class="dashicons dashicons-chart-line"></span><?php esc_html_e( 'Google Search Console', 'clarity-seo' ); ?></h2>
+
+                    <p style="color:#475569;font-size:15px;line-height:1.55;margin:0 0 22px;max-width:680px;">
+                        <?php esc_html_e( 'See your real keyword positions, impressions and clicks inside Clarity — without writing a single line of code.', 'clarity-seo' ); ?>
+                    </p>
+
+                    <?php
+                    // Detect Google Site Kit (Google's own free plugin handles GSC OAuth out of the box).
+                    // Note: Search Console is a CORE Site Kit module — not listed in active_modules.
+                    // It's "connected" when its settings option has a non-empty propertyID.
+                    $site_kit_active     = is_plugin_active( 'google-site-kit/google-site-kit.php' );
+                    $site_kit_installed  = file_exists( WP_PLUGIN_DIR . '/google-site-kit/google-site-kit.php' );
+                    $site_kit_gsc_module = false;
+                    $site_kit_property   = '';
+                    if ( $site_kit_active ) {
+                        $sk_sc_settings    = get_option( 'googlesitekit_search-console_settings', array() );
+                        $site_kit_property = is_array( $sk_sc_settings ) && ! empty( $sk_sc_settings['propertyID'] ) ? (string) $sk_sc_settings['propertyID'] : '';
+                        $site_kit_gsc_module = (bool) $site_kit_property;
+                    }
+                    ?>
+
+                    <?php if ( $site_kit_active && $site_kit_gsc_module ) : ?>
+                        <!-- Path 1: Site Kit is active AND GSC module is connected — best case, nothing to do. -->
+                        <div style="display:flex;align-items:center;gap:14px;padding:18px 22px;background:#ECFDF5;border:1px solid #A7F3D0;border-radius:12px;margin-bottom:16px;">
+                            <span class="dashicons dashicons-yes-alt" style="color:#10B981;font-size:28px;width:28px;height:28px;flex-shrink:0;"></span>
+                            <div style="flex:1;">
+                                <strong style="color:#065F46;display:block;font-size:15px;"><?php esc_html_e( 'Search Console is connected to Google Site Kit', 'clarity-seo' ); ?></strong>
+                                <span style="color:#065F46;opacity:.85;font-size:13px;"><?php printf( esc_html__( 'Property %s. View your keyword performance in the Site Kit dashboard.', 'clarity-seo' ), '<code style="background:rgba(255,255,255,0.6);padding:2px 6px;border-radius:4px;font-size:12px;">' . esc_html( $site_kit_property ) . '</code>' ); ?></span>
+                            </div>
+                            <a href="<?php echo esc_url( admin_url( 'admin.php?page=googlesitekit-search-console' ) ); ?>" class="clarity-button" style="flex-shrink:0;"><?php esc_html_e( 'Open Site Kit dashboard', 'clarity-seo' ); ?></a>
+                        </div>
+
+                        <!-- Full GSC mini-dashboard with sub-tabs: Overview / Keywords / Pages / Countries / Rank tracker -->
+                        <?php if ( function_exists( 'clarity_seo_render_gsc_subdashboard' ) ) clarity_seo_render_gsc_subdashboard(); ?>
+
+                    <?php elseif ( $site_kit_active && ! $site_kit_gsc_module ) : ?>
+                        <!-- Path 2: Site Kit active but GSC module not yet enabled. -->
+                        <div style="background:#EEF2FF;border:1px solid #C7D2FE;border-radius:12px;padding:22px 24px;margin-bottom:24px;">
+                            <h3 style="margin:0 0 8px;font-size:16px;font-weight:700;color:#0F0820;"><?php esc_html_e( '1 step away from keyword tracking', 'clarity-seo' ); ?></h3>
+                            <p style="margin:0 0 14px;color:#475569;font-size:14px;line-height:1.55;"><?php esc_html_e( 'You have Google Site Kit installed. Connect its Search Console module — Clarity reads from it automatically.', 'clarity-seo' ); ?></p>
+                            <a href="<?php echo esc_url( admin_url( 'admin.php?page=googlesitekit-settings' ) ); ?>" class="clarity-button"><?php esc_html_e( 'Open Site Kit settings →', 'clarity-seo' ); ?></a>
+                        </div>
+
+                    <?php elseif ( $site_kit_installed ) : ?>
+                        <!-- Path 3: Site Kit installed but not active. -->
+                        <div style="background:#EEF2FF;border:1px solid #C7D2FE;border-radius:12px;padding:22px 24px;margin-bottom:24px;">
+                            <h3 style="margin:0 0 8px;font-size:16px;font-weight:700;color:#0F0820;"><?php esc_html_e( '1 step away from keyword tracking', 'clarity-seo' ); ?></h3>
+                            <p style="margin:0 0 14px;color:#475569;font-size:14px;line-height:1.55;"><?php esc_html_e( 'Google Site Kit is installed but not activated. Activate it and Clarity pulls Search Console data for you automatically.', 'clarity-seo' ); ?></p>
+                            <a href="<?php echo esc_url( admin_url( 'plugins.php' ) ); ?>" class="clarity-button"><?php esc_html_e( 'Activate Site Kit →', 'clarity-seo' ); ?></a>
+                        </div>
+
+                    <?php else : ?>
+                        <!-- Path 4: No Site Kit. Recommend installing it. -->
+                        <div style="background:linear-gradient(135deg,#EEF2FF,#FAFBFF);border:1px solid #C7D2FE;border-radius:14px;padding:24px 26px;margin-bottom:20px;">
+                            <div style="display:flex;align-items:center;gap:14px;margin-bottom:14px;">
+                                <span style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px;background:#FFFFFF;border:1px solid #C7D2FE;flex-shrink:0;">
+                                    <svg width="24" height="24" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+                                </span>
+                                <div style="flex:1;">
+                                    <h3 style="margin:0;font-size:16px;font-weight:700;color:#0F0820;letter-spacing:-0.2px;"><?php esc_html_e( 'Use Google Site Kit (recommended)', 'clarity-seo' ); ?></h3>
+                                    <p style="margin:2px 0 0;font-size:13px;color:#475569;line-height:1.5;"><?php esc_html_e( 'Google\'s own free plugin. Sign in with your Google account once — no copying keys, no expiring tokens.', 'clarity-seo' ); ?></p>
+                                </div>
+                            </div>
+                            <p style="margin:0 0 16px;color:#475569;font-size:13px;line-height:1.55;padding-left:58px;">
+                                <strong style="color:#0F0820;"><?php esc_html_e( 'How it works:', 'clarity-seo' ); ?></strong>
+                                <?php esc_html_e( 'Install Site Kit, click "Sign in with Google", give it Search Console access. Clarity reads the connection from Site Kit — no setup on this page.', 'clarity-seo' ); ?>
+                            </p>
+                            <div style="padding-left:58px;">
+                                <a href="<?php echo esc_url( admin_url( 'plugin-install.php?s=Google+Site+Kit&tab=search&type=term' ) ); ?>" class="clarity-button"><?php esc_html_e( 'Install Site Kit (free)', 'clarity-seo' ); ?></a>
+                                <a href="https://wordpress.org/plugins/google-site-kit/" target="_blank" rel="noopener" style="margin-left:12px;color:#4F46E5;font-weight:600;font-size:13px;text-decoration:none;"><?php esc_html_e( 'Learn more →', 'clarity-seo' ); ?></a>
+                            </div>
+                        </div>
+                    <?php endif; ?>
+
+                    <?php if ( ! clarity_seo_is_pro_active() && ! $site_kit_gsc_module ) : ?>
+                        <div style="margin-top:8px;padding:18px 22px;background:linear-gradient(135deg, #FFFBEB, #FFF7ED);border:1px solid #FDE68A;border-radius:14px;display:flex;align-items:center;gap:16px;">
+                            <span class="dashicons dashicons-star-filled" style="color:#F59E0B;font-size:28px;width:28px;height:28px;flex-shrink:0;"></span>
+                            <div style="flex:1;">
+                                <strong style="display:block;color:#0F0820;margin-bottom:3px;font-size:15px;"><?php esc_html_e( 'Even simpler with Clarity Pro', 'clarity-seo' ); ?></strong>
+                                <span style="color:#475569;font-size:13px;line-height:1.55;"><?php esc_html_e( 'One-click "Connect with Google" — no extra plugins. Keyword reports + AI search visibility inside Clarity.', 'clarity-seo' ); ?></span>
+                            </div>
+                            <a href="https://pluginjoy.com/product/clarity-seo/" target="_blank" class="clarity-button" style="flex-shrink:0;"><?php esc_html_e( 'See Pro →', 'clarity-seo' ); ?></a>
+                        </div>
+                    <?php endif; ?>
+
+                    <details style="margin-top:24px;border-top:1px solid #E5E7EB;padding-top:18px;">
+                        <summary style="cursor:pointer;color:#6B7280;font-size:13px;font-weight:600;list-style:none;"><span class="dashicons dashicons-arrow-right" style="font-size:14px;width:14px;height:14px;vertical-align:-2px;"></span> <?php esc_html_e( 'Advanced: paste an access token manually (developers only)', 'clarity-seo' ); ?></summary>
+                        <div style="margin-top:14px;padding:18px;background:#F8FAFC;border:1px solid #E5E7EB;border-radius:10px;">
+                            <p style="margin:0 0 14px;color:#475569;font-size:12px;line-height:1.55;"><?php printf( esc_html__( 'For developers comfortable with OAuth: get a token via the %s using the scope %s, then paste below. Tokens expire after ~1 hour.', 'clarity-seo' ), '<a href="https://developers.google.com/oauthplayground/" target="_blank" rel="noopener">OAuth 2.0 Playground</a>', '<code>https://www.googleapis.com/auth/webmasters.readonly</code>' ); ?></p>
+                            <div class="clarity-set-fld">
+                                <label class="clarity-set-lbl"><?php esc_html_e( 'Access Token', 'clarity-seo' ); ?></label>
+                                <input type="text" name="gsc_access_token" value="<?php echo esc_attr($gsc_token); ?>" class="clarity-set-inp" placeholder="ya29.a0AfH6SMC..." autocomplete="off">
+                            </div>
+                            <div class="clarity-set-fld">
+                                <label class="clarity-set-lbl"><?php esc_html_e( 'Site URL', 'clarity-seo' ); ?></label>
+                                <input type="text" name="gsc_site_url" value="<?php echo esc_attr($gsc_site); ?>" class="clarity-set-inp" placeholder="sc-domain:<?php echo esc_attr( wp_parse_url( home_url(), PHP_URL_HOST ) ); ?>">
+                                <span class="clarity-set-help"><?php esc_html_e( 'Format: sc-domain:yourdomain.com (Domain property) or https://yourdomain.com/ (URL prefix property)', 'clarity-seo' ); ?></span>
+                            </div>
+                        </div>
+                    </details>
                 </div>
 
+                </div><div class="clarity-tab-panel" id="tools">
                 <div class="clarity-set-sec">
                     <h2><span class="dashicons dashicons-download"></span>Import SEO Data</h2>
                     <p style="color:#6B7280;margin-bottom:20px;"><?php esc_html_e( 'Import meta titles, descriptions, and focus keywords from another SEO plugin. Existing Clarity SEO data will not be overwritten.', 'clarity-seo' ); ?></p>
@@ -266,6 +363,7 @@ function clarity_seo_settings_page() {
                     </script>
                 </div>
 
+                </div><div class="clarity-tab-panel" id="redirects">
                 <div class="clarity-set-sec">
                     <h2><span class="dashicons dashicons-randomize"></span>301 Redirects</h2>
                     <?php $redirects = get_option('clarity_seo_redirects', []); ?>
@@ -311,7 +409,7 @@ function clarity_seo_settings_page() {
                     </p>
                 </div>
 
-                <div class="clarity-set-save">
+                </div><div class="clarity-tab-panel" id="monitor"><div class="clarity-set-sec"><h2><span class="dashicons dashicons-warning"></span>404 Monitor</h2><p style="color:#475569;margin:0 0 16px;">View and manage broken links in the dedicated 404 Monitor page.</p><p><a href="<?php echo esc_url( admin_url("admin.php?page=clarity-seo-404") ); ?>" class="clarity-button">Open 404 Monitor →</a></p></div></div><div class="clarity-set-save">
                     <input type="submit" name="submit" value="Save All Settings" class="clarity-set-btn">
                 </div>
             </form>

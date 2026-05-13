@@ -3,7 +3,7 @@ Contributors: aacers
 Tags: seo, schema, sitemap, meta tags, ai seo, chatgpt seo, llms txt, generative engine optimization, geo, aeo, ai search, structured data, open graph
 Requires at least: 5.8
 Tested up to: 6.9
-Stable tag: 2.8.7
+Stable tag: 2.9.0
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -221,6 +221,24 @@ The 404 monitor logs IP addresses and user agents for diagnostic purposes. This 
 6. Dynamic XML sitemap output
 
 == Changelog ==
+
+= 2.9.0 =
+* **NEW — Live Google Search Console dashboard via Site Kit**: real keyword positions, impressions, clicks and CTR live inside Clarity. Detects Google's free Site Kit plugin and pulls data automatically — no API keys, no OAuth setup.
+* **NEW — Search performance chart with date ranges**: dual-line SVG chart of clicks + impressions over 7d / 28d / 3m / 6m / 12m / 16m, with ↑/↓ % deltas vs the previous period on every stat card.
+* **NEW — Free Rank Tracker**: track 5 keywords daily. 30-day position history with sparkline per keyword. Reads from your Search Console connection automatically.
+* **NEW — Top Keywords / Pages / Countries** tables inside the Search Console settings tab, all live data, cached 6h.
+* **NEW — Dual scoring system** in every Gutenberg/Classic metabox — live SEO Score + AI Search Score (both 0-100) with checklist showing exactly what to fix.
+* **NEW — Live SERP preview**: see your meta title and description rendered as a Google result while you type. Desktop / mobile toggle. Character counter goes green / orange / red.
+* **NEW — Closed-loop SEO audit**: 30+ checks now scan your whole site (not just 10 recent posts). Every "Fix this" button filters the post list to exactly the posts that need work, with an explainer notice and a link back to the audit. Edit a post → save → re-audit shows the improvement.
+* **NEW — AI Search Score** grades each post for ChatGPT / Claude / Gemini / Perplexity citation readiness — first SEO plugin on WordPress.org to do this.
+* **NEW — Conflict detector**: warns you if Yoast / Rank Math / AIOSEO / SEOPress / Slim SEO / The SEO Framework / Squirrly is also active, so you don't accidentally double up meta tags.
+* **Redesigned** admin UI — every Clarity page now uses one unified hero, Clarity logo wings icon in the sidebar, indigo brand color throughout.
+* **Settings page now uses tabs** — General · Schema & Local · Search Console · Redirects · 404 Monitor · Tools — same UX as the Pro section.
+* **Setup Wizard rewritten** with a 3-step structure, Apple-clear form fields, and clear next-step CTAs on completion.
+* **Improved**: Dashboard smart-status now reads "X of 6 things set up" with a live donut. Stat cards link directly into the right Settings tab.
+* **Fix**: meta coverage no longer reports >100% on sites with revisions / autosaves; full-site stats are cached 1h and invalidate automatically when you save a post.
+* **Fix**: Setup Wizard "complete" state was never recognised due to an option-name mismatch — banner now disappears after you finish the wizard.
+* **Performance**: full plugin ships under 160KB zipped. No external JS libraries — every chart and widget is pure inline SVG.
 
 = 2.8.7 =
 * **AI-search-era unlock**: auto-generated **/llms.txt** endpoint (llmstxt.org standard) — your site is now discoverable by ChatGPT, Claude, Gemini and Perplexity without them having to crawl every page.

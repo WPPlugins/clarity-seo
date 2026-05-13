@@ -27,15 +27,26 @@ function clarity_seo_add_admin_menu() {
         'manage_options',
         'clarity-seo',
         'clarity_seo_dashboard_page',
-        'data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHZpZXdCb3g9IjAgMCAyMCAyMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48Y2lyY2xlIGN4PSIxMCIgY3k9IjEwIiByPSI4IiBmaWxsPSIjN0MzQUVEIi8+PGNpcmNsZSBjeD0iMTAiIGN5PSIxMCIgcj0iNSIgZmlsbD0id2hpdGUiLz48L3N2Zz4=',
+        // 3 sails matching the Clarity logo composition — SVG data URI so WP
+        // applies the standard menu color filter (grey by default, white when
+        // active/hovered). Same visual style as dashicons.
+        // Wings PNG extracted exactly from the Clarity logo (purple background
+        // removed, 3 layered wings preserved with their original opacities).
+        // CSS filter below tints it grey by default, white when active —
+        // matching WP dashicon behaviour while keeping the EXACT logo shape.
+        plugins_url( 'assets/menu-icon.png', dirname( __FILE__ ) ),
         30
     );
 
-    add_submenu_page( 'clarity-seo', __( 'Dashboard', 'clarity-seo' ), '<span class="dashicons dashicons-dashboard" style="font-size:16px;width:16px;height:16px;margin-right:5px;"></span>' . __( 'Dashboard', 'clarity-seo' ), 'manage_options', 'clarity-seo', 'clarity_seo_dashboard_page' );
-    add_submenu_page( 'clarity-seo', __( 'Settings', 'clarity-seo' ), '<span class="dashicons dashicons-admin-settings" style="font-size:16px;width:16px;height:16px;margin-right:5px;"></span>' . __( 'Settings', 'clarity-seo' ), 'manage_options', 'clarity-seo-settings', 'clarity_seo_settings_page' );
-    add_submenu_page( 'clarity-seo', __( 'SEO Audit', 'clarity-seo' ), '<span class="dashicons dashicons-analytics" style="font-size:16px;width:16px;height:16px;margin-right:5px;"></span>' . __( 'SEO Audit', 'clarity-seo' ), 'manage_options', 'clarity-seo-audit', 'clarity_seo_audit_page' );
-    add_submenu_page( 'clarity-seo', __( '404 Monitor', 'clarity-seo' ), '<span class="dashicons dashicons-warning" style="font-size:16px;width:16px;height:16px;margin-right:5px;"></span>' . __( '404 Monitor', 'clarity-seo' ), 'manage_options', 'clarity-seo-404', 'clarity_seo_404_callback' );
-    add_submenu_page( 'clarity-seo', __( 'Setup Wizard', 'clarity-seo' ), '<span class="dashicons dashicons-lightbulb" style="font-size:16px;width:16px;height:16px;margin-right:5px;"></span>' . __( 'Setup Wizard', 'clarity-seo' ), 'manage_options', 'clarity-seo-wizard', 'clarity_seo_wizard_callback' );
+    // v2.9.2 — slimmed top-level menu: Dashboard + SEO Audit + Settings only.
+    // 404 Monitor, Setup Wizard, Redirects, AI Search and Tools moved INTO Settings tabs.
+    add_submenu_page( 'clarity-seo', __( 'Dashboard', 'clarity-seo' ), __( 'Dashboard', 'clarity-seo' ), 'manage_options', 'clarity-seo', 'clarity_seo_dashboard_page' );
+    add_submenu_page( 'clarity-seo', __( 'SEO Audit', 'clarity-seo' ), __( 'SEO Audit', 'clarity-seo' ), 'manage_options', 'clarity-seo-audit', 'clarity_seo_audit_page' );
+    add_submenu_page( 'clarity-seo', __( 'Settings', 'clarity-seo' ), __( 'Settings', 'clarity-seo' ), 'manage_options', 'clarity-seo-settings', 'clarity_seo_settings_page' );
+
+    // Hidden pages — registered for routing but not shown in sidebar (null parent).
+    add_submenu_page( null, __( '404 Monitor', 'clarity-seo' ), __( '404 Monitor', 'clarity-seo' ), 'manage_options', 'clarity-seo-404', 'clarity_seo_404_callback' );
+    add_submenu_page( null, __( 'Setup Wizard', 'clarity-seo' ), __( 'Setup Wizard', 'clarity-seo' ), 'manage_options', 'clarity-seo-wizard', 'clarity_seo_wizard_callback' );
 
     // When Pro license is active: hide "Upgrade to Pro" entirely.
     // (Pro plugin registers its own License + Pro Settings + AI Visibility menus instead.)
@@ -43,7 +54,7 @@ function clarity_seo_add_admin_menu() {
         add_submenu_page(
             'clarity-seo',
             __( 'Upgrade to Pro', 'clarity-seo' ),
-            '<span class="dashicons dashicons-star-filled" style="font-size:16px;width:16px;height:16px;margin-right:5px;color:#F59E0B;"></span><span style="color:#7C3AED;font-weight:600;">' . __( 'Upgrade to Pro', 'clarity-seo' ) . '</span>',
+            '<span class="dashicons dashicons-star-filled" style="font-size:16px;width:16px;height:16px;margin-right:5px;color:#F59E0B;"></span><span style="color:#6366F1;font-weight:600;">' . __( 'Upgrade to Pro', 'clarity-seo' ) . '</span>',
             'manage_options',
             'clarity-seo-pro',
             'clarity_seo_pro_page'
@@ -51,6 +62,85 @@ function clarity_seo_add_admin_menu() {
     }
 }
 add_action( 'admin_menu', 'clarity_seo_add_admin_menu', 9 );
+
+/**
+ * Globally size + center the Clarity SEO menu icon. WP renders SVG data-URI
+ * icons as the background-image of .wp-menu-image — we override the size
+ * (default 20px → 24px) and tighten vertical padding so the wings sit
+ * centered. Loads on every admin page so the icon looks right everywhere.
+ */
+function clarity_seo_menu_icon_global_css() {
+    echo '<style>
+        /* Clarity SEO menu icon — exact logo wings PNG, tinted via CSS filter.
+           Uses ONLY img-level rules so the container keeps WP\'s default 34px
+           height — otherwise the next menu item (Downloads) gets pushed right. */
+        #toplevel_page_clarity-seo .wp-menu-image img {
+            width: 24px !important;
+            height: 24px !important;
+            padding: 5px 0 !important;
+            margin: 0 !important;
+            opacity: 0.65;
+            filter: brightness(0) invert(80%);
+            transition: opacity .15s, filter .15s;
+            box-sizing: content-box !important;
+        }
+        #toplevel_page_clarity-seo:hover .wp-menu-image img,
+        #toplevel_page_clarity-seo.current .wp-menu-image img,
+        #toplevel_page_clarity-seo.wp-has-current-submenu .wp-menu-image img {
+            opacity: 1;
+            filter: brightness(0) invert(100%);
+        }
+    </style>';
+}
+add_action( 'admin_head', 'clarity_seo_menu_icon_global_css' );
+
+/**
+ * v2.9.0 — Consolidate the Pro plugin's separate submenu pages (Pro License,
+ * Pro Settings, AI Visibility) into a single "Pro" item under Clarity SEO.
+ *
+ * We KEEP the original Pro submenu entries (so WP's capability check still
+ * resolves their slugs) but tag them with a `clarity-pro-hidden` class so CSS
+ * removes them from the sidebar. A new "Pro" entry pointing at the first Pro
+ * page is appended after the free items.
+ */
+function clarity_seo_consolidate_pro_submenu() {
+    if ( ! clarity_seo_is_pro_active() ) return;
+    global $submenu;
+    if ( empty( $submenu['clarity-seo'] ) ) return;
+
+    $free_slugs = array( 'clarity-seo', 'clarity-seo-audit', 'clarity-seo-settings', 'clarity-seo-404', 'clarity-seo-wizard', 'clarity-seo-pro' );
+
+    $first_pro_slug = '';
+    foreach ( $submenu['clarity-seo'] as $key => $item ) {
+        $slug = isset( $item[2] ) ? $item[2] : '';
+        if ( in_array( $slug, $free_slugs, true ) ) continue;
+
+        if ( ! $first_pro_slug ) $first_pro_slug = $slug;
+        // Tag the Pro entry so CSS can hide it (route still works).
+        if ( ! isset( $submenu['clarity-seo'][ $key ][4] ) ) $submenu['clarity-seo'][ $key ][4] = '';
+        $submenu['clarity-seo'][ $key ][4] = trim( $submenu['clarity-seo'][ $key ][4] . ' clarity-pro-hidden' );
+    }
+    if ( ! $first_pro_slug ) return;
+
+    // Append the consolidated "Pro" entry — first Pro page is its target.
+    $submenu['clarity-seo'][] = array(
+        __( 'Pro', 'clarity-seo' ),
+        'manage_options',
+        $first_pro_slug,
+        __( 'Pro', 'clarity-seo' ),
+        'clarity-pro-consolidated',
+    );
+}
+add_action( 'admin_menu', 'clarity_seo_consolidate_pro_submenu', 999 );
+
+/**
+ * Hide the original individual Pro submenu items (License, Pro Settings, AI
+ * Visibility) — they're replaced by the consolidated "Pro" item with tabs.
+ */
+function clarity_seo_pro_consolidated_css() {
+    echo '<style>#adminmenu li.clarity-pro-hidden { display: none !important; }</style>';
+}
+add_action( 'admin_head', 'clarity_seo_pro_consolidated_css' );
 
 function clarity_seo_remove_duplicate_menus() {
     // Remove any duplicates from Tools menu
@@ -198,45 +288,59 @@ function clarity_seo_dashboard_page() {
     $pro_url  = CLARITY_SEO_PRO_URL;
     $site_url = CLARITY_SEO_SITE_URL;
     ?>
-    <div class="clarity-seo-wrap">
-        <div class="clarity-header">
-            <div class="clarity-header-content">
-                <div class="clarity-logo">
-                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" fill="#7C3AED" opacity="0.1"/><circle cx="20" cy="20" r="12" fill="#7C3AED" opacity="0.3"/><circle cx="20" cy="20" r="7" fill="#7C3AED"/></svg>
-                    <h1>Clarity SEO</h1>
-                </div>
-                <div class="clarity-version">
-                    <span class="version-badge">v<?php echo esc_html( CLARITY_SEO_VERSION ); ?> Free</span>
-                    <a href="<?php echo esc_url( $site_url ); ?>" target="_blank" class="pluginjoy-link">by <strong>PluginJoy</strong></a>
-                </div>
-            </div>
-        </div>
+    <div class="wrap clarity-seo-wrap">
+        <?php
+        // v2.9.0 — WP.org banner-style hero
+        clarity_seo_render_admin_header(
+            __( 'Dashboard', 'clarity-seo' ),
+            __( 'Lightweight SEO + AI search visibility — built for the AI search era.', 'clarity-seo' )
+        );
+        ?>
         <div class="clarity-container">
-            <div class="clarity-card clarity-welcome">
-                <h2><?php esc_html_e( 'Welcome to Clarity SEO', 'clarity-seo' ); ?></h2>
-                <p><?php esc_html_e( 'Lightweight SEO optimization for WordPress. Everything you need, nothing you don\'t.', 'clarity-seo' ); ?></p>
-                <div class="clarity-quick-actions">
-                    <a href="<?php echo esc_url( admin_url( 'admin.php?page=clarity-seo-settings' ) ); ?>" class="clarity-btn clarity-btn-primary"><span class="dashicons dashicons-admin-settings"></span> <?php esc_html_e( 'Settings', 'clarity-seo' ); ?></a>
-                    <a href="<?php echo esc_url( admin_url( 'admin.php?page=clarity-seo-wizard' ) ); ?>" class="clarity-btn clarity-btn-secondary"><span class="dashicons dashicons-lightbulb"></span> <?php esc_html_e( 'Setup Wizard', 'clarity-seo' ); ?></a>
-                    <a href="<?php echo esc_url( admin_url( 'admin.php?page=clarity-seo-audit' ) ); ?>" class="clarity-btn clarity-btn-secondary"><span class="dashicons dashicons-analytics"></span> <?php esc_html_e( 'SEO Audit', 'clarity-seo' ); ?></a>
-                    <?php if ( ! clarity_seo_is_pro_active() ) : ?>
-                    <a href="<?php echo esc_url( admin_url( 'admin.php?page=clarity-seo-pro' ) ); ?>" class="clarity-btn clarity-btn-pro"><span class="dashicons dashicons-star-filled"></span> <?php esc_html_e( 'Upgrade to Pro', 'clarity-seo' ); ?></a>
-                    <?php endif; ?>
+            <?php
+            // v2.9.0 — Smart site SEO health status (replaces old welcome card).
+            if ( function_exists( 'clarity_seo_v290_render_smart_status' ) ) {
+                clarity_seo_v290_render_smart_status();
+            }
+            // v2.9.0 — Shortcuts row (GSC, Analytics, llms.txt, Audit).
+            if ( function_exists( 'clarity_seo_v290_render_shortcuts' ) ) {
+                clarity_seo_v290_render_shortcuts();
+            }
+
+            // v2.9.0 — Compact GSC summary card (linked to full table in Settings GSC tab).
+            if ( function_exists( 'clarity_seo_render_gsc_mini_card' ) ) {
+                clarity_seo_render_gsc_mini_card();
+            }
+
+            // Setup Wizard reminder if not yet done.
+            if ( ! get_option( 'clarity_seo_wizard_complete', false ) ) : ?>
+                <div class="clarity-card" style="background:linear-gradient(135deg,#FFFBEB,#FFFFFF);border-color:#FCD34D;">
+                    <h3 style="margin:0 0 6px;display:flex;align-items:center;gap:8px;"><span class="dashicons dashicons-lightbulb" style="color:#F59E0B;"></span> <?php esc_html_e( 'Finish your Setup Wizard', 'clarity-seo' ); ?></h3>
+                    <p style="margin:0 0 12px;color:#6B7280;"><?php esc_html_e( 'Get the best out of Clarity SEO — 3-minute setup walks you through the essentials.', 'clarity-seo' ); ?></p>
+                    <a href="<?php echo esc_url( admin_url( 'admin.php?page=clarity-seo-wizard' ) ); ?>" class="clarity-btn clarity-btn-primary"><span class="dashicons dashicons-arrow-right-alt"></span> <?php esc_html_e( 'Start Setup', 'clarity-seo' ); ?></a>
                 </div>
-            </div>
+            <?php else : ?>
+                <div class="clarity-wizard-done">
+                    <span class="dashicons dashicons-yes-alt"></span>
+                    <div>
+                        <strong style="color:#0F0820;"><?php esc_html_e( 'Setup complete', 'clarity-seo' ); ?></strong>
+                        <div style="font-size:12px;color:#6B7280;"><?php esc_html_e( 'Clarity is configured and running on your site.', 'clarity-seo' ); ?></div>
+                    </div>
+                </div>
+            <?php endif; ?>
 
             <div class="clarity-stats-grid">
-                <div class="clarity-stat-card"><div class="stat-icon stat-icon-posts"><span class="dashicons dashicons-edit"></span></div><div class="stat-content"><div class="stat-value"><?php echo esc_html( $total_posts ); ?></div><div class="stat-label"><?php esc_html_e( 'Posts', 'clarity-seo' ); ?></div></div></div>
-                <div class="clarity-stat-card"><div class="stat-icon stat-icon-pages"><span class="dashicons dashicons-admin-page"></span></div><div class="stat-content"><div class="stat-value"><?php echo esc_html( $total_pages ); ?></div><div class="stat-label"><?php esc_html_e( 'Pages', 'clarity-seo' ); ?></div></div></div>
-                <div class="clarity-stat-card"><div class="stat-icon stat-icon-404"><span class="dashicons dashicons-warning"></span></div><div class="stat-content"><div class="stat-value"><?php echo esc_html( $total_404s ); ?></div><div class="stat-label"><?php esc_html_e( '404 Errors', 'clarity-seo' ); ?></div></div></div>
-                <div class="clarity-stat-card"><div class="stat-icon stat-icon-recent"><span class="dashicons dashicons-clock"></span></div><div class="stat-content"><div class="stat-value"><?php echo esc_html( $recent_404s ); ?></div><div class="stat-label"><?php esc_html_e( 'Last 7 Days', 'clarity-seo' ); ?></div></div></div>
+                <a class="clarity-stat-card" href="<?php echo esc_url( admin_url( 'edit.php' ) ); ?>" title="<?php esc_attr_e( 'Open Posts list', 'clarity-seo' ); ?>"><div class="stat-icon stat-icon-posts"><span class="dashicons dashicons-edit"></span></div><div class="stat-content"><div class="stat-value"><?php echo esc_html( $total_posts ); ?></div><div class="stat-label"><?php esc_html_e( 'Posts', 'clarity-seo' ); ?></div></div></a>
+                <a class="clarity-stat-card" href="<?php echo esc_url( admin_url( 'edit.php?post_type=page' ) ); ?>" title="<?php esc_attr_e( 'Open Pages list', 'clarity-seo' ); ?>"><div class="stat-icon stat-icon-pages"><span class="dashicons dashicons-admin-page"></span></div><div class="stat-content"><div class="stat-value"><?php echo esc_html( $total_pages ); ?></div><div class="stat-label"><?php esc_html_e( 'Pages', 'clarity-seo' ); ?></div></div></a>
+                <a class="clarity-stat-card" href="<?php echo esc_url( admin_url( 'admin.php?page=clarity-seo-404' ) ); ?>" title="<?php esc_attr_e( 'Open 404 Monitor', 'clarity-seo' ); ?>"><div class="stat-icon stat-icon-404"><span class="dashicons dashicons-warning"></span></div><div class="stat-content"><div class="stat-value"><?php echo esc_html( $total_404s ); ?></div><div class="stat-label"><?php esc_html_e( '404 Errors', 'clarity-seo' ); ?></div></div></a>
+                <a class="clarity-stat-card" href="<?php echo esc_url( admin_url( 'admin.php?page=clarity-seo-404' ) ); ?>" title="<?php esc_attr_e( 'Open 404 Monitor — last 7 days', 'clarity-seo' ); ?>"><div class="stat-icon stat-icon-recent"><span class="dashicons dashicons-clock"></span></div><div class="stat-content"><div class="stat-value"><?php echo esc_html( $recent_404s ); ?></div><div class="stat-label"><?php esc_html_e( 'Last 7 Days', 'clarity-seo' ); ?></div></div></a>
             </div>
 
             <!-- Bulk Generate Tool -->
             <div class="clarity-card" style="margin-bottom:24px;">
-                <h3 style="margin:0 0 8px;display:flex;align-items:center;gap:8px;"><span class="dashicons dashicons-admin-tools" style="color:#7C3AED;"></span> <?php esc_html_e( 'Quick Optimize', 'clarity-seo' ); ?></h3>
+                <h3 style="margin:0 0 8px;display:flex;align-items:center;gap:8px;"><span class="dashicons dashicons-admin-tools" style="color:#6366F1;"></span> <?php esc_html_e( 'Quick Optimize', 'clarity-seo' ); ?></h3>
                 <p style="color:#6B7280;margin:0 0 16px;"><?php esc_html_e( 'Auto-generate missing meta titles and descriptions for all published posts and pages.', 'clarity-seo' ); ?></p>
-                <button type="button" id="clarity-bulk-generate" class="button button-primary" style="background:#7C3AED;border-color:#7C3AED;">
+                <button type="button" id="clarity-bulk-generate" class="button button-primary" style="background:#6366F1;border-color:#6366F1;">
                     <span class="dashicons dashicons-update" style="margin-top:4px;"></span> <?php esc_html_e( 'Generate Missing Meta Data', 'clarity-seo' ); ?>
                 </button>
                 <span id="clarity-bulk-result" style="margin-left:12px;color:#6B7280;"></span>
@@ -328,7 +432,7 @@ function clarity_seo_dashboard_page() {
                         <span class="pro-badge">PRO · AI INCLUDED</span>
                         <h3><?php esc_html_e( 'Premium AI included. Click and it works.', 'clarity-seo' ); ?></h3>
                         <p><?php esc_html_e( 'No OpenAI or Claude account needed. Pro includes monthly AI credits powered by Claude Sonnet 4.6 (top-tier quality). AI Meta Suggestions, AI Visibility Tracker, advanced schema, and priority support — for non-technical users too.', 'clarity-seo' ); ?></p>
-                        <p style="margin-top:8px;font-size:13px;color:#7C3AED;font-weight:600;"><?php esc_html_e( 'From €4.95/mo · 50 AI credits/mo included · top up any time', 'clarity-seo' ); ?></p>
+                        <p style="margin-top:8px;font-size:13px;color:#6366F1;font-weight:600;"><?php esc_html_e( 'From €4.95/mo · 50 AI credits/mo included · top up any time', 'clarity-seo' ); ?></p>
                     </div>
                     <div class="pro-teaser-action">
                         <a href="<?php echo esc_url( clarity_seo_pro_upgrade_url( 'dashboard_teaser' ) ); ?>" target="_blank" class="clarity-btn clarity-btn-upgrade"><span class="dashicons dashicons-star-filled"></span> <?php esc_html_e( 'Get Clarity SEO Pro', 'clarity-seo' ); ?></a>
@@ -398,9 +502,9 @@ function clarity_seo_pro_page() {
                 </div>
                 <div class="clarity-pro-hero-art">
                     <svg width="160" height="160" viewBox="0 0 160 160" fill="none" aria-hidden="true">
-                        <circle cx="80" cy="80" r="72" fill="#7C3AED" opacity="0.08"/>
-                        <circle cx="80" cy="80" r="52" fill="#7C3AED" opacity="0.18"/>
-                        <circle cx="80" cy="80" r="32" fill="#7C3AED"/>
+                        <circle cx="80" cy="80" r="72" fill="#6366F1" opacity="0.08"/>
+                        <circle cx="80" cy="80" r="52" fill="#6366F1" opacity="0.18"/>
+                        <circle cx="80" cy="80" r="32" fill="#6366F1"/>
                         <path d="M80 60 L86 76 L102 78 L90 90 L94 106 L80 98 L66 106 L70 90 L58 78 L74 76 Z" fill="#FBBF24"/>
                     </svg>
                 </div>

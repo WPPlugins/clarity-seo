@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Clarity SEO
  * Description: Lightweight SEO plugin built for the AI search era — meta tags, Schema.org, sitemap, redirects, and AI-readiness, all under 100KB.
-* Version:     2.8.7
+* Version:     2.9.0
  * Author: PluginJoy
  * Author URI: https://pluginjoy.com
  * Contributors: pluginjoy, aacers
@@ -27,7 +27,7 @@ function clarity_seo_load_textdomain() {
 
 
 // Plugin constants
-define( 'CLARITY_SEO_VERSION', '2.8.4' );
+define( 'CLARITY_SEO_VERSION', '2.9.0' );
 
 /**
  * Helper: is the Pro license active right now?
@@ -62,6 +62,14 @@ require_once CLARITY_SEO_PLUGIN_DIR . 'includes/tracking.php';
 require_once CLARITY_SEO_PLUGIN_DIR . 'includes/breadcrumbs.php';
 require_once CLARITY_SEO_PLUGIN_DIR . 'includes/setup-wizard.php';
 require_once CLARITY_SEO_PLUGIN_DIR . 'includes/import-export.php';
+require_once CLARITY_SEO_PLUGIN_DIR . 'includes/score-engine.php';
+require_once CLARITY_SEO_PLUGIN_DIR . 'includes/admin-header.php';
+require_once CLARITY_SEO_PLUGIN_DIR . 'includes/v290-redesign.php';
+require_once CLARITY_SEO_PLUGIN_DIR . 'includes/gsc-sitekit.php';
+require_once CLARITY_SEO_PLUGIN_DIR . 'includes/audit-filters.php';
+require_once CLARITY_SEO_PLUGIN_DIR . 'includes/audit-stats.php';
+require_once CLARITY_SEO_PLUGIN_DIR . 'includes/rank-tracker.php';
+require_once CLARITY_SEO_PLUGIN_DIR . 'includes/conflict-detector.php';
 
 /**
  * Plugin activation hook
@@ -583,7 +591,7 @@ function clarity_seo_review_notice() {
     $review_url = 'https://wordpress.org/support/plugin/clarity-seo/reviews/?rate=5#new-post';
     $nonce      = wp_create_nonce( 'clarity_seo_review_nonce' );
     ?>
-    <div class="notice notice-info is-dismissible clarity-seo-review-notice" style="padding:14px 18px;border-left-color:#7C3AED;border-left-width:4px;background:linear-gradient(135deg,#faf5ff 0%,#fff 100%);">
+    <div class="notice notice-info is-dismissible clarity-seo-review-notice" style="padding:14px 18px;border-left-color:#6366F1;border-left-width:4px;background:linear-gradient(135deg,#eef2ff 0%,#fff 100%);">
         <p style="font-size:15px;margin:0 0 6px;">
             <strong><?php esc_html_e( '🎉 You\'ve been using Clarity SEO for a week!', 'clarity-seo' ); ?></strong>
         </p>
@@ -591,7 +599,7 @@ function clarity_seo_review_notice() {
             <?php esc_html_e( 'If Clarity SEO is helping your site rank, a quick 5-star review on WordPress.org would mean the world to us — it\'s the single biggest thing that helps other people discover the plugin.', 'clarity-seo' ); ?>
         </p>
         <p style="margin:0;display:flex;gap:8px;flex-wrap:wrap;">
-            <a href="<?php echo esc_url( $review_url ); ?>" target="_blank" rel="noopener" class="button button-primary clarity-seo-review-cta" style="background:#7C3AED;border-color:#7C3AED;">
+            <a href="<?php echo esc_url( $review_url ); ?>" target="_blank" rel="noopener" class="button button-primary clarity-seo-review-cta" style="background:#6366F1;border-color:#6366F1;">
                 ⭐ <?php esc_html_e( 'Leave a 5-star review', 'clarity-seo' ); ?>
             </a>
             <button type="button" class="button button-secondary clarity-seo-already-reviewed">
@@ -655,10 +663,10 @@ function clarity_seo_v3_metabox_review_prompt() {
     if ( get_user_meta( get_current_user_id(), 'clarity_seo_review_dismissed', true ) ) { return; }
     $url = 'https://wordpress.org/support/plugin/clarity-seo/reviews/?rate=5#new-post';
     ?>
-    <div id="clarity-seo-metabox-review" style="margin-top:14px;padding:10px 12px;background:linear-gradient(135deg,#faf5ff,#fff);border:1px solid #e9d5ff;border-radius:8px;font-size:12px;color:#4B5563;line-height:1.5;">
+    <div id="clarity-seo-metabox-review" style="margin-top:14px;padding:10px 12px;background:linear-gradient(135deg,#eef2ff,#fff);border:1px solid #e9d5ff;border-radius:8px;font-size:12px;color:#4B5563;line-height:1.5;">
         <span style="display:inline-block;margin-right:6px;">⭐</span>
         <?php esc_html_e( 'Helpful? A 5-star review on WordPress.org would mean the world.', 'clarity-seo' ); ?>
-        <a href="<?php echo esc_url( $url ); ?>" target="_blank" rel="noopener" style="color:#7C3AED;font-weight:600;text-decoration:none;margin-left:4px;">
+        <a href="<?php echo esc_url( $url ); ?>" target="_blank" rel="noopener" style="color:#6366F1;font-weight:600;text-decoration:none;margin-left:4px;">
             <?php esc_html_e( 'Leave a review →', 'clarity-seo' ); ?>
         </a>
     </div>
