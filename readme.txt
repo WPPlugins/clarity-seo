@@ -3,7 +3,7 @@ Contributors: aacers
 Tags: ai seo, ai search optimization, chatgpt seo, llms txt, generative engine optimization, schema, sitemap, meta tags, geo, aeo, ai search, structured data, open graph
 Requires at least: 5.8
 Tested up to: 6.9.4
-Stable tag: 2.9.1
+Stable tag: 2.9.2
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -223,6 +223,9 @@ The 404 monitor logs IP addresses and user agents for diagnostic purposes. This 
 8. Settings — schema toggles, redirects, GSC connection, and import from Yoast / Rank Math, all on one screen.
 
 == Changelog ==
+
+= 2.9.2 — 20 May 2026 =
+* **Hotfix:** Fixed PHP Fatal Error in rank-tracker.php — `isset()` was incorrectly wrapping a `sanitize_text_field()` call (not allowed in PHP). Replaced with a clean `$raw_kws` variable check. This crash affected the rank-keyword save form on PHP 7.4+.
 
 = 2.9.1 — 20 May 2026 =
 * **Review prompt now actually fires.** Lowered the activation gate from 7 days + 3 engaged posts to 3 days + 1 engaged post OR 3+ admin page views. Existing users will see the prompt within 3 days of activation.

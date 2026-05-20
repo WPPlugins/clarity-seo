@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Clarity SEO
  * Description: Lightweight SEO plugin built for the AI search era — meta tags, Schema.org, sitemap, redirects, and AI-readiness, all under 100KB.
-* Version:     2.9.1
+* Version:     2.9.2
  * Author: PluginJoy
  * Author URI: https://pluginjoy.com
  * Contributors: pluginjoy, aacers
@@ -27,7 +27,7 @@ function clarity_seo_load_textdomain() {
 
 
 // Plugin constants
-define( 'CLARITY_SEO_VERSION', '2.9.1' );
+define( 'CLARITY_SEO_VERSION', '2.9.2' );
 
 /**
  * Helper: is the Pro license active right now?
