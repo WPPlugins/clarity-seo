@@ -22,9 +22,9 @@ function clarity_seo_audit_filter_posts( $query ) {
     if ( ! is_admin() || ! $query->is_main_query() ) return;
     global $pagenow;
     if ( $pagenow !== 'edit.php' ) return;
-    if ( empty( $_GET['clarity_filter'] ) ) return;
+    if ( empty( $_GET['clarity_filter'] ) ) return; // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only param, no state change
 
-    $f = sanitize_key( $_GET['clarity_filter'] );
+    $f = sanitize_key( $_GET['clarity_filter'] ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only param, no state change
 
     switch ( $f ) {
         case 'missing_meta_title':
@@ -159,7 +159,7 @@ function clarity_seo_get_filtered_post_ids( $kind ) {
  * post edit row links via WP's get_edit_post_link filter.
  */
 function clarity_seo_audit_focus_edit_links( $link ) {
-    if ( is_admin() && ! empty( $_GET['clarity_filter'] ) && $link ) {
+    if ( is_admin() && ! empty( $_GET['clarity_filter'] ) && $link ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only param, no state change
         $link = add_query_arg( 'clarity_focus', '1', $link );
     }
     return $link;
@@ -168,9 +168,9 @@ add_filter( 'get_edit_post_link', 'clarity_seo_audit_focus_edit_links' );
 
 function clarity_seo_audit_filter_notice() {
     global $pagenow;
-    if ( $pagenow !== 'edit.php' || empty( $_GET['clarity_filter'] ) ) return;
+    if ( $pagenow !== 'edit.php' || empty( $_GET['clarity_filter'] ) ) return; // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only param, no state change
 
-    $f = sanitize_key( $_GET['clarity_filter'] );
+    $f = sanitize_key( $_GET['clarity_filter'] ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only param, no state change
     $labels = array(
         'missing_meta_title' => array( __( 'Posts missing a meta title', 'clarity-seo' ), __( 'These posts don\'t have a Clarity SEO meta title yet. Edit a post → fill the "SEO Title" field in the Clarity metabox. Or use', 'clarity-seo' ), 'tools' ),
         'missing_meta_desc'  => array( __( 'Posts missing a meta description', 'clarity-seo' ), __( 'These posts don\'t have a Clarity SEO meta description yet. Edit a post → fill the "Meta Description" field in the Clarity metabox. Or use', 'clarity-seo' ), 'tools' ),

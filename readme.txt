@@ -1,9 +1,9 @@
 === Clarity SEO ===
 Contributors: aacers
-Tags: seo, schema, sitemap, meta tags, ai seo, chatgpt seo, llms txt, generative engine optimization, geo, aeo, ai search, structured data, open graph
+Tags: ai seo, ai search optimization, chatgpt seo, llms txt, generative engine optimization, schema, sitemap, meta tags, geo, aeo, ai search, structured data, open graph
 Requires at least: 5.8
-Tested up to: 6.9
-Stable tag: 2.9.0
+Tested up to: 6.9.4
+Stable tag: 2.9.1
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -213,14 +213,25 @@ The 404 monitor logs IP addresses and user agents for diagnostic purposes. This 
 
 == Screenshots ==
 
-1. SEO Metabox in Gutenberg editor with readability score, keyword density, and SEO score
-2. Dashboard with site statistics and quick actions
-3. Settings page with redirect manager, schema toggles, and import tools
-4. SEO Audit checklist with 30 automated tests
-5. 404 Monitor with pagination and CSV export
-6. Dynamic XML sitemap output
+1. Clarity SEO dashboard — at-a-glance SEO health, AI search score, and quick actions.
+2. AI Visibility Tracker — see how your site appears in ChatGPT, Claude, Gemini, and Perplexity for your target queries.
+3. Setup Wizard — quick onboarding for organization, social profiles, and global defaults.
+4. Full-Site SEO Audit — 30-point automated health check with actionable fix links.
+5. SERP Preview — see exactly how your page will appear in Google search results, updated live as you type.
+6. Google Search Console integration — top-performing pages and weekly trend chart directly inside WP admin.
+7. Free Rank Tracker — track keyword positions over time with email reports.
+8. Settings — schema toggles, redirects, GSC connection, and import from Yoast / Rank Math, all on one screen.
 
 == Changelog ==
+
+= 2.9.1 — 20 May 2026 =
+* **Review prompt now actually fires.** Lowered the activation gate from 7 days + 3 engaged posts to 3 days + 1 engaged post OR 3+ admin page views. Existing users will see the prompt within 3 days of activation.
+* **Real success-event triggers wired up.** The `clarity_seo_user_won` action now fires automatically after Setup Wizard completion, first SEO Audit run, GSC connection, first Clarity meta save on any post, and on the 7th distinct admin page view (heavy explorers).
+* **In-plugin email opt-in.** A one-time, dismissible admin notice on Clarity pages invites users to receive the free AI SEO checklist and product updates. Pre-fills with the WP admin email. Posts to PluginJoy.com with full opt-out, no third-party scripts.
+* **Polished review notice.** New PluginJoy purple gradient with ★ illustration, friendlier copy ("Is Clarity SEO helping?"), three clear actions (Leave 5-star review / I already reviewed / Maybe later).
+* **Daily-bucketed admin pageview counter.** Counts at most one view per user per calendar day to avoid hot-reload inflation.
+* Tested up to WordPress 6.9.4.
+
 
 = 2.9.0 =
 * **NEW — Live Google Search Console dashboard via Site Kit**: real keyword positions, impressions, clicks and CTR live inside Clarity. Detects Google's free Site Kit plugin and pulls data automatically — no API keys, no OAuth setup.

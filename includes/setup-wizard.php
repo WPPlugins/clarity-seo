@@ -29,7 +29,7 @@ function clarity_seo_wizard_callback() {
         );
         foreach ( $fields as $key => $sanitizer ) {
             if ( isset( $_POST[ $key ] ) ) {
-                update_option( 'clarity_seo_' . $key, call_user_func( $sanitizer, wp_unslash( $_POST[ $key ] ) ) );
+                update_option( 'clarity_seo_' . $key, call_user_func( $sanitizer, wp_unslash( sanitize_text_field( wp_unslash( $_POST[ $key ] ?? '' ) ) ) ) );
             }
         }
         // CRITICAL — use the same option key the rest of the plugin reads from.

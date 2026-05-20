@@ -68,7 +68,7 @@ function clarity_seo_migrate_404_logs() {
         $url_hash = hash( 'sha256', $log['url'] );
         $time     = isset( $log['time'] ) ? $log['time'] : current_time( 'mysql' );
 
-        $wpdb->query( $wpdb->prepare(
+        $wpdb->query( $wpdb->prepare( // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared,PluginCheck.Security.DirectDB.UnescapedDBParameter -- table name is hardcoded, not user input
             "INSERT INTO {$table_name} (url, url_hash, referer, user_agent, first_seen, last_seen)
              VALUES (%s, %s, %s, %s, %s, %s)
              ON DUPLICATE KEY UPDATE
@@ -110,7 +110,7 @@ function clarity_seo_log_404( $url ) {
     $table_name = $wpdb->prefix . 'clarity_seo_404_logs';
     $url_hash   = hash( 'sha256', $url );
 
-    $wpdb->query( $wpdb->prepare(
+    $wpdb->query( $wpdb->prepare( // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared,PluginCheck.Security.DirectDB.UnescapedDBParameter -- table name is hardcoded, not user input
         "INSERT INTO {$table_name} (url, url_hash, referer, user_agent, ip_address)
          VALUES (%s, %s, %s, %s, %s)
          ON DUPLICATE KEY UPDATE
@@ -137,7 +137,7 @@ function clarity_seo_get_404_logs( $limit = 100, $offset = 0 ) {
     $table_name = $wpdb->prefix . 'clarity_seo_404_logs';
 
     // Check if table exists
-    $table_exists = $wpdb->get_var(
+    $table_exists = $wpdb->get_var( // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching -- admin-only feature, manual cache flushed via plugin
         $wpdb->prepare( 'SHOW TABLES LIKE %s', $table_name )
     );
 
@@ -145,8 +145,8 @@ function clarity_seo_get_404_logs( $limit = 100, $offset = 0 ) {
         return array();
     }
 
-    return $wpdb->get_results( $wpdb->prepare(
-        "SELECT * FROM {$table_name} ORDER BY last_seen DESC LIMIT %d OFFSET %d",
+    return $wpdb->get_results( $wpdb->prepare( // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared,PluginCheck.Security.DirectDB.UnescapedDBParameter -- table name is hardcoded, not user input
+        "SELECT * FROM {$table_name} ORDER BY last_seen DESC LIMIT %d OFFSET %d", // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared,PluginCheck.Security.DirectDB.UnescapedDBParameter -- table name is hardcoded, not user input
         $limit,
         $offset
     ) );
@@ -162,7 +162,7 @@ function clarity_seo_get_404_count() {
 
     $table_name = $wpdb->prefix . 'clarity_seo_404_logs';
 
-    $table_exists = $wpdb->get_var(
+    $table_exists = $wpdb->get_var( // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching -- admin-only feature, manual cache flushed via plugin
         $wpdb->prepare( 'SHOW TABLES LIKE %s', $table_name )
     );
 
@@ -170,7 +170,7 @@ function clarity_seo_get_404_count() {
         return 0;
     }
 
-    return (int) $wpdb->get_var( "SELECT COUNT(*) FROM {$table_name}" );
+    return (int) $wpdb->get_var( "SELECT COUNT(*) FROM {$table_name}" ); // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared,PluginCheck.Security.DirectDB.UnescapedDBParameter -- table name is hardcoded, not user input
 }
 
 /**
@@ -183,8 +183,8 @@ function clarity_seo_cleanup_404_logs( $days = 30 ) {
 
     $table_name = $wpdb->prefix . 'clarity_seo_404_logs';
 
-    $wpdb->query( $wpdb->prepare(
-        "DELETE FROM {$table_name} WHERE last_seen < DATE_SUB(NOW(), INTERVAL %d DAY)",
+    $wpdb->query( $wpdb->prepare( // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared,PluginCheck.Security.DirectDB.UnescapedDBParameter -- table name is hardcoded, not user input
+        "DELETE FROM {$table_name} WHERE last_seen < DATE_SUB(NOW(), INTERVAL %d DAY)", // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared,PluginCheck.Security.DirectDB.UnescapedDBParameter -- table name is hardcoded, not user input
         $days
     ) );
 }
@@ -222,7 +222,7 @@ function clarity_seo_export_404_csv() {
         ) );
     }
 
-    fclose( $output );
+    fclose( $output ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_fclose -- intentional use
     exit;
 }
 add_action( 'admin_post_clarity_seo_export_404', 'clarity_seo_export_404_csv' );

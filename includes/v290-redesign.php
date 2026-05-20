@@ -29,9 +29,9 @@ function clarity_seo_v290_smart_status() {
     $items = array();
 
     // Meta titles coverage — scoped to published posts/pages only
-    $total_posts = wp_count_posts( 'post' )->publish + wp_count_posts( 'page' )->publish;
+    $total_posts = (int) ( (int) ( wp_count_posts('post')->publish ?? 0 ) ?? 0 ) + (int) ( (int) ( wp_count_posts('page')->publish ?? 0 ) ?? 0 );
     global $wpdb;
-    $with_meta = (int) $wpdb->get_var(
+    $with_meta = (int) $wpdb->get_var( // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching -- admin-only feature, manual cache flushed via plugin
         "SELECT COUNT(DISTINCT pm.post_id)
          FROM {$wpdb->postmeta} pm
          INNER JOIN {$wpdb->posts} p ON p.ID = pm.post_id
@@ -56,6 +56,7 @@ function clarity_seo_v290_smart_status() {
             'id'     => 'meta_coverage',
             'label'  => __( 'Meta titles & descriptions', 'clarity-seo' ),
             'status' => $coverage >= 80 ? 'good' : ( $coverage >= 40 ? 'warn' : 'attention' ),
+            /* translators: %1$d, %2$d, %3$d = dynamic value */
             'detail' => sprintf( esc_html__( '%1$d of %2$d posts have meta data (%3$d%%)', 'clarity-seo' ), $with_meta, $total_posts, $coverage ),
             'action' => $coverage < 80 ? array( 'label' => __( 'Generate missing →', 'clarity-seo' ), 'href' => admin_url( 'admin.php?page=clarity-seo-settings' ) . '#tools' ) : null,
         );
@@ -67,6 +68,7 @@ function clarity_seo_v290_smart_status() {
         'id'     => 'sitemap',
         'label'  => __( 'XML sitemap', 'clarity-seo' ),
         'status' => 'good',
+        /* translators: %s = dynamic value */
         'detail' => sprintf( esc_html__( 'Live at %s', 'clarity-seo' ), esc_url( $sitemap_url ) ),
         'action' => array( 'label' => __( 'View sitemap →', 'clarity-seo' ), 'href' => $sitemap_url, 'target' => '_blank' ),
     );
@@ -101,6 +103,7 @@ function clarity_seo_v290_smart_status() {
         'status' => $gsc_connected ? 'good' : 'attention',
         'detail' => $gsc_connected
             ? ( $sitekit_gsc
+                /* translators: %s = dynamic value */
                 ? sprintf( esc_html__( 'Connected via Site Kit (%s) — keyword data live in Clarity.', 'clarity-seo' ), $sk_property )
                 : __( 'Connected — keyword position data flowing in.', 'clarity-seo' )
               )

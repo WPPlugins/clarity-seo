@@ -82,6 +82,7 @@ function clarity_seo_render_conflict_notice() {
             <?php esc_html_e( 'Keep your existing SEO plugin and deactivate Clarity, OR deactivate the other and let Clarity handle SEO (lightweight + AI search + Site Kit GSC inside Clarity).', 'clarity-seo' ); ?>
         </p>
         <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;">
+            <?php /* translators: %s = dynamic value */ ?>
             <a href="<?php echo esc_url( $other_plugin_url ); ?>" class="clarity-button clarity-button--secondary" style="font-size:12px;padding:6px 12px;"><?php printf( esc_html__( 'Open %s →', 'clarity-seo' ), esc_html( $first['name'] ) ); ?></a>
             <a href="<?php echo esc_url( $clarity_settings_url ); ?>" class="clarity-button clarity-button--secondary" style="font-size:12px;padding:6px 12px;"><?php esc_html_e( 'Clarity settings →', 'clarity-seo' ); ?></a>
             <a href="<?php echo esc_url( $dismiss_url ); ?>" style="font-size:12px;color:#92400E;align-self:center;text-decoration:underline;"><?php esc_html_e( 'I know what I\'m doing — dismiss', 'clarity-seo' ); ?></a>

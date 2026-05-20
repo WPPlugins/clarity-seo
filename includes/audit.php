@@ -403,15 +403,20 @@ function clarity_seo_audit_page() {
             <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;">
                 <div>
                     <h2 style="margin:0 0 4px;font-size:18px;font-weight:700;color:#0F0820;">
-                        <?php printf( esc_html__( '%1$d passed · %2$d warnings · %3$d failed', 'clarity-seo' ), $pass_count, $warn_count, $fail_count ); ?>
+                        <?php /* translators: %1$d, %2$d, %3$d = dynamic value */ ?>
+                        <?php echo esc_html( sprintf( esc_html__( '%1$d passed · %2$d warnings · %3$d failed', 'clarity-seo' ), $pass_count, $warn_count, $fail_count ) ); ?>
                     </h2>
                     <p style="margin:0;color:#6B7280;font-size:13px;"><?php esc_html_e( 'Filter the results below to focus on what needs fixing.', 'clarity-seo' ); ?></p>
                 </div>
                 <div class="clarity-audit-filter">
+                    <?php /* translators: %d = dynamic value */ ?>
                     <button data-filter="all" class="is-active"><?php printf( esc_html__( 'All (%d)', 'clarity-seo' ), count( $audit_results ) ); ?></button>
-                    <button data-filter="fail" style="color:#EF4444;"><?php printf( esc_html__( 'Failed (%d)', 'clarity-seo' ), $fail_count ); ?></button>
-                    <button data-filter="warn" style="color:#F59E0B;"><?php printf( esc_html__( 'Warnings (%d)', 'clarity-seo' ), $warn_count ); ?></button>
-                    <button data-filter="pass" style="color:#10B981;"><?php printf( esc_html__( 'Passed (%d)', 'clarity-seo' ), $pass_count ); ?></button>
+                    <?php /* translators: %d = dynamic value */ ?>
+                    <button data-filter="fail" style="color:#EF4444;"><?php echo esc_html( sprintf( esc_html__( 'Failed (%d)', 'clarity-seo' ), $fail_count ) ); ?></button>
+                    <?php /* translators: %d = dynamic value */ ?>
+                    <button data-filter="warn" style="color:#F59E0B;"><?php echo esc_html( sprintf( esc_html__( 'Warnings (%d)', 'clarity-seo' ), $warn_count ) ); ?></button>
+                    <?php /* translators: %d = dynamic value */ ?>
+                    <button data-filter="pass" style="color:#10B981;"><?php echo esc_html( sprintf( esc_html__( 'Passed (%d)', 'clarity-seo' ), $pass_count ) ); ?></button>
                 </div>
             </div>
         </div>

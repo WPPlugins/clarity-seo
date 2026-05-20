@@ -160,7 +160,7 @@ function clarity_seo_metabox_callback( $post ) {
             's'           => $focus_keywords,
             'numberposts' => 5,
             'post_status' => 'publish',
-            'exclude'     => array( $post->ID ),
+            'exclude'     => array( $post->ID ), // phpcs:ignore WordPressVIPMinimum.Performance.WPQueryParams.PostNotIn_exclude -- intentional, scoped admin call
         ) );
 
         $count = 0;

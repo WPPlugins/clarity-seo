@@ -226,6 +226,7 @@ function clarity_seo_settings_page() {
                             <span class="dashicons dashicons-yes-alt" style="color:#10B981;font-size:28px;width:28px;height:28px;flex-shrink:0;"></span>
                             <div style="flex:1;">
                                 <strong style="color:#065F46;display:block;font-size:15px;"><?php esc_html_e( 'Search Console is connected to Google Site Kit', 'clarity-seo' ); ?></strong>
+                                <?php /* translators: %s = dynamic value */ ?>
                                 <span style="color:#065F46;opacity:.85;font-size:13px;"><?php printf( esc_html__( 'Property %s. View your keyword performance in the Site Kit dashboard.', 'clarity-seo' ), '<code style="background:rgba(255,255,255,0.6);padding:2px 6px;border-radius:4px;font-size:12px;">' . esc_html( $site_kit_property ) . '</code>' ); ?></span>
                             </div>
                             <a href="<?php echo esc_url( admin_url( 'admin.php?page=googlesitekit-search-console' ) ); ?>" class="clarity-button" style="flex-shrink:0;"><?php esc_html_e( 'Open Site Kit dashboard', 'clarity-seo' ); ?></a>
@@ -287,6 +288,7 @@ function clarity_seo_settings_page() {
                     <details style="margin-top:24px;border-top:1px solid #E5E7EB;padding-top:18px;">
                         <summary style="cursor:pointer;color:#6B7280;font-size:13px;font-weight:600;list-style:none;"><span class="dashicons dashicons-arrow-right" style="font-size:14px;width:14px;height:14px;vertical-align:-2px;"></span> <?php esc_html_e( 'Advanced: paste an access token manually (developers only)', 'clarity-seo' ); ?></summary>
                         <div style="margin-top:14px;padding:18px;background:#F8FAFC;border:1px solid #E5E7EB;border-radius:10px;">
+                            <?php /* translators: %s, %s = dynamic value */ ?>
                             <p style="margin:0 0 14px;color:#475569;font-size:12px;line-height:1.55;"><?php printf( esc_html__( 'For developers comfortable with OAuth: get a token via the %s using the scope %s, then paste below. Tokens expire after ~1 hour.', 'clarity-seo' ), '<a href="https://developers.google.com/oauthplayground/" target="_blank" rel="noopener">OAuth 2.0 Playground</a>', '<code>https://www.googleapis.com/auth/webmasters.readonly</code>' ); ?></p>
                             <div class="clarity-set-fld">
                                 <label class="clarity-set-lbl"><?php esc_html_e( 'Access Token', 'clarity-seo' ); ?></label>

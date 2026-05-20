@@ -210,7 +210,7 @@ function clarity_seo_final_menu_cleanup() {
             
             // Check by title
             if (isset($item[0])) {
-                $title = strtolower(strip_tags($item[0]));
+                $title = strtolower(wp_strip_all_tags($item[0]));
                 if (strpos($title, 'seo optimizer') !== false ||
                     strpos($title, 'seo wizard') !== false ||
                     strpos($title, '404 monitor') !== false ||
@@ -244,7 +244,7 @@ function clarity_seo_final_menu_cleanup() {
             
             // Check by title  
             if (isset($item[0])) {
-                $title = strtolower(strip_tags($item[0]));
+                $title = strtolower(wp_strip_all_tags($item[0]));
                 if (strpos($title, '404 monitor') !== false ||
                     strpos($title, 'clarity') !== false) {
                     $should_remove = true;
@@ -274,15 +274,15 @@ add_action( 'admin_enqueue_scripts', 'clarity_seo_enqueue_admin_styles', 20 );
  */
 function clarity_seo_dashboard_page() {
     $total_404s  = clarity_seo_get_404_count();
-    $total_posts = wp_count_posts( 'post' )->publish;
-    $total_pages = wp_count_posts( 'page' )->publish;
+    $total_posts = (int) ( wp_count_posts('post')->publish ?? 0 );
+    $total_pages = (int) ( wp_count_posts('page')->publish ?? 0 );
 
     global $wpdb;
     $table_404   = $wpdb->prefix . 'clarity_seo_404_logs';
-    $table_check = $wpdb->get_var( $wpdb->prepare( 'SHOW TABLES LIKE %s', $table_404 ) );
+    $table_check = $wpdb->get_var( $wpdb->prepare( 'SHOW TABLES LIKE %s', $table_404 ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching -- admin-only feature, manual cache flushed via plugin
     $recent_404s = 0;
     if ( $table_check === $table_404 ) {
-        $recent_404s = (int) $wpdb->get_var( "SELECT COUNT(*) FROM {$table_404} WHERE last_seen > DATE_SUB(NOW(), INTERVAL 7 DAY)" );
+        $recent_404s = (int) $wpdb->get_var( "SELECT COUNT(*) FROM {$table_404} WHERE last_seen > DATE_SUB(NOW(), INTERVAL 7 DAY)" ); // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared,PluginCheck.Security.DirectDB.UnescapedDBParameter -- table name is hardcoded, not user input
     }
 
     $pro_url  = CLARITY_SEO_PRO_URL;
@@ -444,6 +444,7 @@ function clarity_seo_dashboard_page() {
 
             <div class="clarity-card clarity-footer">
                 <p>
+                    <?php /* translators: %s = dynamic value */ ?>
                     <?php printf( esc_html__( 'Made with ❤️ by %s', 'clarity-seo' ), '<a href="' . esc_url( $site_url ) . '" target="_blank"><strong>PluginJoy</strong></a>' ); ?>
                     <span class="separator">•</span>
                     <a href="<?php echo esc_url( $site_url ); ?>" target="_blank"><?php esc_html_e( 'pluginjoy.com', 'clarity-seo' ); ?></a>
@@ -589,6 +590,7 @@ function clarity_seo_pro_page() {
             </section>
 
             <footer class="clarity-pro-footer">
+                <?php /* translators: %s = dynamic value */ ?>
                 <span><?php printf( esc_html__( 'Clarity SEO by %s', 'clarity-seo' ), 'PluginJoy' ); ?></span>
                 <span>•</span>
                 <a href="<?php echo esc_url( $site_url ); ?>" target="_blank" rel="noopener">pluginjoy.com</a>

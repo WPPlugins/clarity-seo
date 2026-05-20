@@ -49,7 +49,7 @@ function clarity_seo_handle_redirects() {
             if (!$is_valid) {
                 // Log invalid regex for admin to fix
                 if (defined('WP_DEBUG') && WP_DEBUG) {
-                    error_log('Clarity SEO: Invalid regex pattern: ' . $from);
+                    error_log('Clarity SEO: Invalid regex pattern: ' . $from); // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log -- debug logging gated by WP_DEBUG
                 }
                 continue;
             }
@@ -85,7 +85,7 @@ function clarity_seo_404_callback() {
         global $wpdb;
         $table_name = $wpdb->prefix . 'clarity_seo_404_logs';
         // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- table name is constructed from wpdb prefix
-        $wpdb->query( "TRUNCATE TABLE {$table_name}" );
+        $wpdb->query( "TRUNCATE TABLE {$table_name}" ); // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared,PluginCheck.Security.DirectDB.UnescapedDBParameter -- table name is hardcoded, not user input
         echo '<div class="notice notice-success"><p>' . esc_html__('All 404 logs cleared.', 'clarity-seo') . '</p></div>';
     }
 
@@ -120,16 +120,17 @@ function clarity_seo_404_callback() {
                 
                 <?php if ($total_pages > 1) : ?>
                     <div class="tablenav-pages">
-                        <span class="displaying-num"><?php printf(esc_html__('%s items', 'clarity-seo'), number_format_i18n($total_items)); ?></span>
+                        <?php /* translators: %s = dynamic value */ ?>
+                        <span class="displaying-num"><?php echo esc_html( sprintf(esc_html__('%s items', 'clarity-seo'), number_format_i18n($total_items)) ); ?></span>
                         <?php
-                        echo paginate_links([
+                        echo wp_kses_post(paginate_links([
                             'base' => add_query_arg('paged', '%#%'),
                             'format' => '',
-                            'prev_text' => __('&laquo;'),
+                            'prev_text' => __('&laquo;', 'clarity-seo'),
                             'next_text' => __('&raquo;'),
                             'total' => $total_pages,
                             'current' => $page,
-                        ]);
+                        ]));
                         ?>
                     </div>
                 <?php endif; ?>

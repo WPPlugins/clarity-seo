@@ -155,7 +155,7 @@ function clarity_seo_render_gsc_subdashboard() {
 
     // Date-range pills. Allowed: 7, 28, 90, 180, 365, 480 (~16 months, GSC max).
     $allowed = array( 7, 28, 90, 180, 365, 480 );
-    $range   = isset( $_GET['gsc_days'] ) ? (int) $_GET['gsc_days'] : 28;
+    $range   = isset( $_GET['gsc_days'] ) ? (int) $_GET['gsc_days'] : 28; // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only param, no state change
     if ( ! in_array( $range, $allowed, true ) ) { $range = 28; }
     $range_labels = array( 7 => '7d', 28 => '28d', 90 => '3m', 180 => '6m', 365 => '12m', 480 => '16m' );
 
@@ -226,6 +226,7 @@ function clarity_seo_render_gsc_subdashboard() {
             <?php clarity_seo_render_gsc_chart( $series ); ?>
 
             <p style="margin:14px 0 0;color:#6B7280;font-size:13px;line-height:1.55;">
+                <?php /* translators: %1$s, %2$s = dynamic value */ ?>
                 <?php printf( esc_html__( 'Live Search Console data for property %s — last %s.', 'clarity-seo' ), '<code style="background:#F3F4F6;padding:2px 6px;border-radius:4px;font-size:12px;">' . esc_html( $prop ) . '</code>', esc_html( $range_labels[ $range ] ) ); ?>
                 <a href="<?php echo esc_url( $gsc_external ); ?>" target="_blank" rel="noopener" style="color:#4F46E5;font-weight:600;text-decoration:none;margin-left:6px;"><?php esc_html_e( 'Open in GSC →', 'clarity-seo' ); ?></a>
             </p>
@@ -343,16 +344,17 @@ function clarity_seo_render_gsc_chart( $series ) {
                 <span style="display:inline-flex;align-items:center;gap:6px;"><span style="width:12px;height:3px;background:#6366F1;border-radius:2px;"></span><?php esc_html_e( 'Clicks', 'clarity-seo' ); ?></span>
                 <span style="display:inline-flex;align-items:center;gap:6px;"><span style="width:12px;height:3px;background:#10B981;border-radius:2px;"></span><?php esc_html_e( 'Impressions', 'clarity-seo' ); ?></span>
             </div>
-            <span style="font-size:11px;color:#9CA3AF;"><?php printf( esc_html__( '%d days', 'clarity-seo' ), $n ); ?></span>
+            <?php /* translators: %d = dynamic value */ ?>
+            <span style="font-size:11px;color:#9CA3AF;"><?php echo esc_html( sprintf( esc_html__( '%d days', 'clarity-seo' ), $n ) ); ?></span>
         </div>
-        <svg viewBox="0 0 <?php echo $w; ?> <?php echo $h; ?>" preserveAspectRatio="none" style="width:100%;height:220px;display:block;" xmlns="http://www.w3.org/2000/svg">
+        <svg viewBox="0 0 <?php echo esc_html($w); ?> <?php echo esc_html($h); ?>" preserveAspectRatio="none" style="width:100%;height:220px;display:block;" xmlns="http://www.w3.org/2000/svg">
             <!-- Y-axis grid -->
             <?php for ( $g = 0; $g <= 4; $g++ ) :
                 $yg = $pad_t + ( $g / 4 ) * $ih;
                 $val_c = number_format_i18n( $max_c * ( 1 - $g / 4 ) );
             ?>
-                <line x1="<?php echo $pad_l; ?>" y1="<?php echo $yg; ?>" x2="<?php echo $w - $pad_r; ?>" y2="<?php echo $yg; ?>" stroke="#F3F4F6" stroke-width="1"/>
-                <text x="<?php echo $pad_l - 6; ?>" y="<?php echo $yg + 4; ?>" text-anchor="end" font-size="10" fill="#9CA3AF" font-family="-apple-system,BlinkMacSystemFont,sans-serif"><?php echo esc_html( $val_c ); ?></text>
+                <line x1="<?php echo esc_attr($pad_l); ?>" y1="<?php echo esc_attr($yg); ?>" x2="<?php echo esc_attr($w - $pad_r); ?>" y2="<?php echo esc_attr($yg); ?>" stroke="#F3F4F6" stroke-width="1"/>
+                <text x="<?php echo esc_attr($pad_l - 6); ?>" y="<?php echo $yg + 4; ?>" text-anchor="end" font-size="10" fill="#9CA3AF" font-family="-apple-system,BlinkMacSystemFont,sans-serif"><?php echo esc_html( $val_c ); ?></text>
             <?php endfor; ?>
 
             <!-- Impressions area + line (green, behind) -->
@@ -365,7 +367,7 @@ function clarity_seo_render_gsc_chart( $series ) {
 
             <!-- X-axis labels -->
             <?php foreach ( $labels as $lab ) : ?>
-                <text x="<?php echo $lab['x']; ?>" y="<?php echo $h - 8; ?>" text-anchor="middle" font-size="10" fill="#9CA3AF" font-family="-apple-system,BlinkMacSystemFont,sans-serif"><?php echo esc_html( $lab['text'] ); ?></text>
+                <text x="<?php echo esc_attr($lab['x']); ?>" y="<?php echo esc_attr($h - 8); ?>" text-anchor="middle" font-size="10" fill="#9CA3AF" font-family="-apple-system,BlinkMacSystemFont,sans-serif"><?php echo esc_html( $lab['text'] ); ?></text>
             <?php endforeach; ?>
         </svg>
     </div>

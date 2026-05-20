@@ -240,8 +240,8 @@ function clarity_seo_render_dual_score( $post_id ) {
     ?>
     <div class="clarity-seo-score-block" style="background:linear-gradient(135deg,#EEF2FF,#FFFFFF);border:1px solid #C7D2FE;border-radius:10px;padding:14px 16px;margin:14px 0;">
         <div style="display:flex;gap:24px;align-items:center;flex-wrap:wrap;">
-            <?php echo $render_donut( $seo['score'], __( 'SEO Score', 'clarity-seo' ), $color_for( $seo['score'] ) ); ?>
-            <?php echo $render_donut( $ai['score'], __( 'AI Search Score', 'clarity-seo' ), $color_for( $ai['score'] ) ); ?>
+            <?php echo wp_kses_post($render_donut( $seo['score'], __( 'SEO Score', 'clarity-seo' ), $color_for( $seo['score'] ) )); ?>
+            <?php echo wp_kses_post($render_donut( $ai['score'], __( 'AI Search Score', 'clarity-seo' ), $color_for( $ai['score'] ) )); ?>
             <div style="flex:1;min-width:180px;">
                 <p style="margin:0 0 6px;font-weight:700;color:#0F2030;font-size:13px;"><?php esc_html_e( 'Click an unchecked item below to see what to fix.', 'clarity-seo' ); ?></p>
                 <p style="margin:0;font-size:11px;color:#6B7280;"><?php esc_html_e( 'SEO = Google blue links · AI Search = ChatGPT/Claude/Gemini citation readiness', 'clarity-seo' ); ?></p>

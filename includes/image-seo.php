@@ -74,6 +74,7 @@ add_action('admin_init', function() {
     add_settings_error(
         'clarity_seo',
         'bulk_success',
+        /* translators: %1$d, %2$d = dynamic value */
         sprintf(__('Bulk alt updated: %d of %d images processed.', 'clarity-seo'), $updated, count($attachments)),
         'success'
     );

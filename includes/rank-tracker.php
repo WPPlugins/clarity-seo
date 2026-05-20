@@ -96,7 +96,7 @@ if ( ! wp_next_scheduled( 'clarity_seo_rank_daily' ) ) {
 function clarity_seo_handle_rank_form() {
     if ( ! current_user_can( 'manage_options' ) ) return;
     if ( isset( $_POST['clarity_seo_rank_save'] ) && check_admin_referer( 'clarity_seo_rank' ) ) {
-        $kws = isset( $_POST['rank_keywords'] ) ? explode( "\n", wp_unslash( $_POST['rank_keywords'] ) ) : array();
+        $kws = isset( $_POST['rank_keywords'] ) ? explode( "\n", sanitize_textarea_field( wp_unslash( $_POST['rank_keywords'] ) ) ) : array();
         clarity_seo_save_tracked_keywords( $kws );
         // Trigger an immediate fetch so the user sees data right away.
         clarity_seo_rank_cron();
@@ -124,7 +124,8 @@ function clarity_seo_render_rank_tracker() {
         <h3 style="margin:0 0 6px;font-size:16px;font-weight:700;color:#0F0820;"><?php esc_html_e( 'Rank tracker', 'clarity-seo' ); ?>
             <span style="display:inline-block;font-size:10px;font-weight:700;letter-spacing:1px;color:#10B981;background:#ECFDF5;border:1px solid #A7F3D0;padding:2px 8px;border-radius:999px;margin-left:6px;vertical-align:2px;"><?php esc_html_e( 'FREE', 'clarity-seo' ); ?></span>
         </h3>
-        <p style="margin:0 0 10px;color:#475569;font-size:13px;line-height:1.55;"><?php printf( esc_html__( 'Track up to %d keywords. We fetch their position daily from your Search Console data — see if you\'re climbing or slipping.', 'clarity-seo' ), CLARITY_SEO_RANK_FREE_LIMIT ); ?></p>
+        <?php /* translators: %d = dynamic value */ ?>
+        <p style="margin:0 0 10px;color:#475569;font-size:13px;line-height:1.55;"><?php echo esc_html( sprintf( esc_html__( 'Track up to %d keywords. We fetch their position daily from your Search Console data — see if you\'re climbing or slipping.', 'clarity-seo' ), CLARITY_SEO_RANK_FREE_LIMIT ) ); ?></p>
     </div>
 
     <?php if ( ! $sitekit ) : ?>
@@ -137,7 +138,8 @@ function clarity_seo_render_rank_tracker() {
         <form method="post" style="background:#F9FAFB;border:1px solid #E5E7EB;border-radius:10px;padding:16px 18px;margin-bottom:18px;">
             <?php wp_nonce_field( 'clarity_seo_rank' ); ?>
             <label style="display:block;font-weight:600;margin-bottom:8px;font-size:13px;color:#0F0820;">
-                <?php printf( esc_html__( 'Your %d keywords (one per line)', 'clarity-seo' ), CLARITY_SEO_RANK_FREE_LIMIT ); ?>
+                <?php /* translators: %d = dynamic value */ ?>
+                <?php echo esc_html( sprintf( esc_html__( 'Your %d keywords (one per line)', 'clarity-seo' ), CLARITY_SEO_RANK_FREE_LIMIT ) ); ?>
             </label>
             <textarea name="rank_keywords" rows="<?php echo (int) CLARITY_SEO_RANK_FREE_LIMIT; ?>" placeholder="<?php esc_attr_e( 'wordpress seo plugin&#10;lightweight seo&#10;ai search visibility', 'clarity-seo' ); ?>" style="width:100%;font-family:inherit;font-size:13px;padding:10px 12px;border-radius:8px;border:1px solid #D1D5DB;"><?php echo esc_textarea( implode( "\n", $keywords ) ); ?></textarea>
             <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px;">
@@ -195,6 +197,7 @@ function clarity_seo_render_rank_tracker() {
                 <span><?php
                     $last_fetched = ! empty( $history ) ? max( array_map( function( $h ) { return $h ? max( array_keys( $h ) ) : ''; }, $history ) ) : '';
                     if ( $last_fetched ) {
+                        /* translators: %s = dynamic value */
                         printf( esc_html__( 'Last refresh: %s', 'clarity-seo' ), esc_html( $last_fetched ) );
                     } else {
                         esc_html_e( 'No history yet — first fetch runs daily.', 'clarity-seo' );
@@ -248,7 +251,7 @@ function clarity_seo_render_rank_sparkline( $positions ) {
     }
     $stroke = end( $visible ) <= reset( $visible ) ? '#10B981' : '#EF4444'; // improving = green
     ?>
-    <svg width="<?php echo $w; ?>" height="<?php echo $h; ?>" viewBox="0 0 <?php echo $w; ?> <?php echo $h; ?>" style="display:inline-block;vertical-align:middle;">
+    <svg width="<?php echo esc_attr($w); ?>" height="<?php echo esc_attr($h); ?>" viewBox="0 0 <?php echo esc_attr($w); ?> <?php echo esc_attr($h); ?>" style="display:inline-block;vertical-align:middle;">
         <polyline points="<?php echo esc_attr( implode( ' ', $pts ) ); ?>" fill="none" stroke="<?php echo esc_attr( $stroke ); ?>" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
     </svg>
     <?php
