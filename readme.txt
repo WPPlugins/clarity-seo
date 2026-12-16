@@ -1,14 +1,15 @@
 === Clarity SEO ===
 Contributors: aacers
-Tags: ai seo, ai search optimization, chatgpt seo, llms txt, generative engine optimization, schema, sitemap, meta tags, geo, aeo, ai search, structured data, open graph
+Donate link: https://pluginjoy.com/plugins/clarity-seo/
+Tags: seo, ai seo, schema, sitemap, redirects
 Requires at least: 5.8
-Tested up to: 6.9.4
-Stable tag: 2.9.2
+Tested up to: 6.9
+Stable tag: 2.9.6
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Lightweight SEO plugin — meta tags, Schema.org markup, XML sitemap, redirects, GSC integration, and AI search visibility. Under 100KB.
+Lightweight WordPress SEO plugin built for the AI search era — meta tags, Schema.org, XML sitemap, /llms.txt, redirects, and Search Console.
 
 == Description ==
 
@@ -107,7 +108,7 @@ Enable or disable individual schema types (Organization, FAQ, Video, Multiple) d
 
 = ⭐ Clarity SEO Pro — Premium AI Included =
 
-Want to take your SEO further? **[Clarity SEO Pro](https://pluginjoy.com/product/clarity-seo/)** unlocks the AI-first features that keep your site competitive in the AI search era. **No API keys needed — premium AI is included.**
+Want to take your SEO further? **[Clarity SEO Pro](https://pluginjoy.com/plugins/clarity-seo/)** unlocks the AI-first features that keep your site competitive in the AI search era. **No API keys needed — premium AI is included.**
 
 = ✨ Click and it works =
 
@@ -134,7 +135,7 @@ Want to take your SEO further? **[Clarity SEO Pro](https://pluginjoy.com/product
 
 Top-up packs: 100 credits €4.95 · 500 credits €19.95 · 2000 credits €69.95.
 
-30-day money-back guarantee. [See full pricing →](https://pluginjoy.com/product/clarity-seo/)
+30-day money-back guarantee. [See full pricing →](https://pluginjoy.com/plugins/clarity-seo/)
 
 = 🤝 Companion product: SiteBirds =
 
@@ -224,6 +225,16 @@ The 404 monitor logs IP addresses and user agents for diagnostic purposes. This 
 
 == Changelog ==
 
+= 2.9.6 =
+* **Fixed (Critical UI):** Restored SEO Score and AI Search Score SVG donut charts in the post editor metabox (replaced `wp_kses_post` with a dedicated `clarity_seo_svg_kses()` allowlist so `<svg>`, `<circle>`, and `<text>` elements render cleanly).
+* **Fixed (Cron Crash):** Guarded `is_plugin_active()` in Site Kit GSC integration, Settings, and Conflict Detector so background WP-Cron rank-tracker runs never hit an undefined function fatal error.
+* **Fixed:** Setup Wizard completion check in SEO Audit now reads `clarity_seo_wizard_complete` accurately, and Setup Wizard textarea sanitization preserves multi-line addresses and descriptions.
+* **Fixed:** Dashboard GSC shortcut card now recognizes Google Site Kit Search Console connections, and XML sitemap `<news:name>` is properly XML-escaped with exact `/sitemap.xml` path matching and safe batch limits.
+* **New:** Added `/llms.txt` & AI Search Readiness check (#31) to the SEO Audit dashboard plus automatic `/llms.txt` path fallback even before permalinks are flushed.
+* **Security:** Added `JSON_HEX_TAG | JSON_HEX_AMP` to JSON-LD output (`schema.php` & `local-seo.php`), CSV formula-injection neutralization to 404 CSV exports (`database.php`), missing `current_user_can( 'manage_options' )` guards on Setup Wizard save and AJAX dismissal handlers, and replaced hardcoded `sslverify => false` with WordPress's `https_local_ssl_verify` filter.
+* **Improved:** Automatically hides all Free upgrade links, cards, and rank-tracker promos when `CLARITY_SEO_PRO_VERSION` is active; removed external site-URL query parameter from upgrade links; scoped review notice strictly to Clarity SEO screens (WordPress.org Guideline #11); unscheduled `clarity_seo_rank_daily` on deactivation.
+* **Improved:** Updated all Pro URLs to `https://pluginjoy.com/plugins/clarity-seo/`, added `mbstring` fallbacks and PHP 8.4 null-safety, and verified WordPress 6.9 compatibility.
+
 = 2.9.2 — 20 May 2026 =
 * **Hotfix:** Fixed PHP Fatal Error in rank-tracker.php — `isset()` was incorrectly wrapping a `sanitize_text_field()` call (not allowed in PHP). Replaced with a clean `$raw_kws` variable check. This crash affected the rank-keyword save form on PHP 7.4+.
 
@@ -294,7 +305,7 @@ The 404 monitor logs IP addresses and user agents for diagnostic purposes. This 
 = 2.8.0 =
 * **New**: AI-first positioning — Clarity SEO is now built for the AI search era (ChatGPT, Claude, Gemini, Perplexity)
 * **New**: "Upgrade to Pro" page in wp-admin with clear Free vs Pro comparison
-* **New**: Tracked upgrade links to [Clarity SEO Pro on PluginJoy](https://pluginjoy.com/product/clarity-seo/) with referrer context
+* **New**: Tracked upgrade links to [Clarity SEO Pro on PluginJoy](https://pluginjoy.com/plugins/clarity-seo/) with referrer context
 * **Improved**: Plugin description rewritten for sharper positioning and improved discoverability
 * **Improved**: Dashboard upgrade card now points to Clarity SEO Pro instead of SiteBirds (SiteBirds remains as small companion product link)
 * **Improved**: Submenu renamed "Clarity + SiteBirds" → "Upgrade to Pro" with clearer call-to-action
@@ -408,6 +419,9 @@ The 404 monitor logs IP addresses and user agents for diagnostic purposes. This 
 * Initial release
 
 == Upgrade Notice ==
+
+= 2.9.6 =
+Recommended update: fixes metabox SVG score donuts, prevents WP-Cron fatal error when Site Kit is active, adds /llms.txt AI-readiness audit check, hardens JSON-LD & CSV export security, and verifies WordPress 6.9 / PHP 8.4 compatibility.
 
 = 2.6.0 =
 SERP preview in editor, SEO score column in post lists, one-click bulk meta generation, schema toggles, full Rank Math import, redirect manager UI. Sitemap excludes noindexed pages. Recommended for all users.

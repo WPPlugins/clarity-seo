@@ -209,6 +209,9 @@ function clarity_seo_settings_page() {
                     // Detect Google Site Kit (Google's own free plugin handles GSC OAuth out of the box).
                     // Note: Search Console is a CORE Site Kit module — not listed in active_modules.
                     // It's "connected" when its settings option has a non-empty propertyID.
+                    if ( ! function_exists( 'is_plugin_active' ) ) {
+                        require_once ABSPATH . 'wp-admin/includes/plugin.php';
+                    }
                     $site_kit_active     = is_plugin_active( 'google-site-kit/google-site-kit.php' );
                     $site_kit_installed  = file_exists( WP_PLUGIN_DIR . '/google-site-kit/google-site-kit.php' );
                     $site_kit_gsc_module = false;
@@ -281,7 +284,7 @@ function clarity_seo_settings_page() {
                                 <strong style="display:block;color:#0F0820;margin-bottom:3px;font-size:15px;"><?php esc_html_e( 'Even simpler with Clarity Pro', 'clarity-seo' ); ?></strong>
                                 <span style="color:#475569;font-size:13px;line-height:1.55;"><?php esc_html_e( 'One-click "Connect with Google" — no extra plugins. Keyword reports + AI search visibility inside Clarity.', 'clarity-seo' ); ?></span>
                             </div>
-                            <a href="https://pluginjoy.com/product/clarity-seo/" target="_blank" class="clarity-button" style="flex-shrink:0;"><?php esc_html_e( 'See Pro →', 'clarity-seo' ); ?></a>
+                            <a href="<?php echo esc_url( CLARITY_SEO_PRO_URL ); ?>" target="_blank" rel="noopener noreferrer" class="clarity-button" style="flex-shrink:0;"><?php esc_html_e( 'See Pro →', 'clarity-seo' ); ?></a>
                         </div>
                     <?php endif; ?>
 

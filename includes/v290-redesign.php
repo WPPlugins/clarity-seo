@@ -29,7 +29,7 @@ function clarity_seo_v290_smart_status() {
     $items = array();
 
     // Meta titles coverage — scoped to published posts/pages only
-    $total_posts = (int) ( (int) ( wp_count_posts('post')->publish ?? 0 ) ?? 0 ) + (int) ( (int) ( wp_count_posts('page')->publish ?? 0 ) ?? 0 );
+    $total_posts = (int) ( wp_count_posts( 'post' )->publish ?? 0 ) + (int) ( wp_count_posts( 'page' )->publish ?? 0 );
     global $wpdb;
     $with_meta = (int) $wpdb->get_var( // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching -- admin-only feature, manual cache flushed via plugin
         "SELECT COUNT(DISTINCT pm.post_id)
@@ -178,7 +178,8 @@ function clarity_seo_v290_render_smart_status() {
  * GSC + Analytics + AI search visibility shortcuts row.
  */
 function clarity_seo_v290_render_shortcuts() {
-    $gsc_connected = get_option( 'clarity_seo_gsc_access_token', '' ) !== '';
+    $sitekit_gsc   = function_exists( 'clarity_seo_sitekit_gsc_connected' ) && clarity_seo_sitekit_gsc_connected();
+    $gsc_connected = $sitekit_gsc || get_option( 'clarity_seo_gsc_access_token', '' ) !== '';
     ?>
     <div class="clarity-shortcuts">
         <a class="clarity-shortcut <?php echo $gsc_connected ? '' : 'is-attention'; ?>" href="<?php echo esc_url( $gsc_connected ? 'https://search.google.com/search-console' : admin_url( 'admin.php?page=clarity-seo-settings#gsc' ) ); ?>" <?php echo $gsc_connected ? 'target="_blank"' : ''; ?>>

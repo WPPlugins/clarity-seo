@@ -76,9 +76,9 @@ function clarity_seo_add_schema() {
         $primary_type = $types[0];
     }
 
-    // Safe JSON-LD output helper
+    // Safe JSON-LD output helper (JSON_HEX_TAG prevents </script> breakout)
     $output_schema = function ( array $data ) {
-        echo '<script type="application/ld+json">' . wp_json_encode( $data, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE ) . "</script>\n";
+        echo '<script type="application/ld+json">' . wp_json_encode( $data, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP ) . "</script>\n";
     };
 
     // 1. Organization Schema

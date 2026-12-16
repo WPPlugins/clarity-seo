@@ -27,6 +27,10 @@ function clarity_seo_audit_page() {
 
     $home_url  = home_url();
     $admin_url = admin_url();
+    $local_ssl = apply_filters( 'https_local_ssl_verify', false );
+
+    // Track last audit run timestamp.
+    update_option( 'clarity_seo_audit_last_run', time(), false );
 
     // 1. HTTPS Enabled
     $is_https        = is_ssl();
@@ -48,23 +52,23 @@ function clarity_seo_audit_page() {
 
     // 3. XML Sitemap Exists
     $sitemap_url     = $home_url . '/sitemap.xml';
-    $sitemap_resp    = wp_remote_get( $sitemap_url, array( 'timeout' => 5, 'sslverify' => false ) );
+    $sitemap_resp    = wp_remote_get( $sitemap_url, array( 'timeout' => 5, 'sslverify' => $local_ssl ) );
     $sitemap_ok      = ! is_wp_error( $sitemap_resp ) && wp_remote_retrieve_response_code( $sitemap_resp ) === 200;
     $audit_results[] = array(
         'name'        => __( 'XML Sitemap', 'clarity-seo' ),
         'description' => __( 'Verifies if sitemap.xml is accessible.', 'clarity-seo' ),
         'status'      => $sitemap_ok ? 'Pass' : 'Fail - Sitemap not accessible.',
-        'action'      => '<a href="' . esc_url( $sitemap_url ) . '" target="_blank" class="button">' . esc_html__( 'View Sitemap', 'clarity-seo' ) . '</a>',
+        'action'      => '<a href="' . esc_url( $sitemap_url ) . '" target="_blank" rel="noopener noreferrer" class="button">' . esc_html__( 'View Sitemap', 'clarity-seo' ) . '</a>',
     );
 
     // 4. Robots.txt Exists
-    $robots_resp     = wp_remote_get( $home_url . '/robots.txt', array( 'timeout' => 5, 'sslverify' => false ) );
+    $robots_resp     = wp_remote_get( $home_url . '/robots.txt', array( 'timeout' => 5, 'sslverify' => $local_ssl ) );
     $robots_ok       = ! is_wp_error( $robots_resp ) && wp_remote_retrieve_response_code( $robots_resp ) === 200;
     $audit_results[] = array(
         'name'        => __( 'Robots.txt Exists', 'clarity-seo' ),
         'description' => __( 'Checks for robots.txt file.', 'clarity-seo' ),
         'status'      => $robots_ok ? 'Pass' : 'Fail - Create robots.txt.',
-        'action'      => '<a href="' . esc_url( $home_url . '/robots.txt' ) . '" target="_blank" class="button">' . esc_html__( 'View', 'clarity-seo' ) . '</a>',
+        'action'      => '<a href="' . esc_url( $home_url . '/robots.txt' ) . '" target="_blank" rel="noopener noreferrer" class="button">' . esc_html__( 'View', 'clarity-seo' ) . '</a>',
     );
 
     // 5. Alt Tags on Images
@@ -382,12 +386,27 @@ function clarity_seo_audit_page() {
     );
 
     // 30. Setup Wizard
-    $wizard          = get_option( 'clarity_seo_wizard_completed', false );
+    $wizard          = (bool) get_option( 'clarity_seo_wizard_complete', false ) || (bool) get_option( 'clarity_seo_wizard_completed', false );
     $audit_results[] = array(
         'name'        => __( 'Setup Wizard', 'clarity-seo' ),
         'description' => __( 'Initial configuration completed.', 'clarity-seo' ),
         'status'      => $wizard ? 'Pass' : 'Fail - Complete setup wizard.',
         'action'      => ! $wizard ? '<a href="' . esc_url( $admin_url . 'admin.php?page=clarity-seo-wizard' ) . '" class="button">' . esc_html__( 'Run Wizard', 'clarity-seo' ) . '</a>' : '',
+    );
+
+    // 31. AI Search Readiness (/llms.txt & AI Crawlers)
+    $llms_url        = $home_url . '/llms.txt';
+    $llms_resp       = wp_remote_get( $llms_url, array( 'timeout' => 5, 'sslverify' => $local_ssl ) );
+    $llms_ok         = ! is_wp_error( $llms_resp ) && 200 === (int) wp_remote_retrieve_response_code( $llms_resp ) && false !== strpos( (string) wp_remote_retrieve_body( $llms_resp ), '# ' );
+    $ai_allowed      = (bool) apply_filters( 'clarity_seo_allow_ai_crawlers', true );
+    $ai_ready        = $llms_ok && $ai_allowed;
+    $audit_results[] = array(
+        'name'        => __( 'AI Search Readiness (/llms.txt)', 'clarity-seo' ),
+        'description' => __( 'Verifies /llms.txt is reachable and AI crawlers (GPTBot, ClaudeBot, PerplexityBot) are welcomed.', 'clarity-seo' ),
+        'status'      => $ai_ready
+            ? 'Pass — /llms.txt live and AI crawlers allowed.'
+            : ( ! $llms_ok ? 'Warning - /llms.txt not responding (flush Permalinks in Settings → Permalinks).' : 'Warning - AI crawlers are currently disallowed via filter.' ),
+        'action'      => '<a href="' . esc_url( $llms_url ) . '" target="_blank" rel="noopener noreferrer" class="button">' . esc_html__( 'View /llms.txt →', 'clarity-seo' ) . '</a>',
     );
 
     // Count results

@@ -9,12 +9,15 @@ function clarity_seo_generate_sitemap() {
         return;
     }
 
-    $request_uri = sanitize_text_field( wp_unslash( $_SERVER['REQUEST_URI'] ) );
+    $request_uri  = sanitize_text_field( wp_unslash( $_SERVER['REQUEST_URI'] ) );
+    $request_path = (string) wp_parse_url( $request_uri, PHP_URL_PATH );
+    $sitemap_path = (string) wp_parse_url( home_url( '/sitemap.xml' ), PHP_URL_PATH );
 
-    if ( strpos( $request_uri, '/sitemap.xml' ) === false ) {
+    if ( '' === $sitemap_path || $request_path !== $sitemap_path ) {
         return;
     }
 
+    status_header( 200 );
     header( 'Content-Type: application/xml; charset=UTF-8' );
     echo '<?xml version="1.0" encoding="UTF-8"?' . ">\n";
     ?>
@@ -31,7 +34,7 @@ function clarity_seo_generate_sitemap() {
     $pages = get_posts( [
         'post_type'      => array_values( $post_types ),
         'post_status'    => 'publish',
-        'numberposts'    => -1,
+        'numberposts'    => (int) apply_filters( 'clarity_seo_sitemap_limit', 2000 ),
         'orderby'        => 'modified',
         'order'          => 'DESC',
     ] );
@@ -73,7 +76,7 @@ function clarity_seo_generate_sitemap() {
         <?php if ( $page->post_type === 'post' ) : ?>
         <news:news>
             <news:publication>
-                <news:name><?php bloginfo( 'name' ); ?></news:name>
+                <news:name><?php echo esc_html( get_bloginfo( 'name' ) ); ?></news:name>
                 <news:language><?php echo esc_attr( substr( get_locale(), 0, 2 ) ); ?></news:language>
             </news:publication>
             <news:publication_date><?php echo esc_attr( $lastmod ); ?></news:publication_date>

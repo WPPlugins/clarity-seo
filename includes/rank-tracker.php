@@ -206,11 +206,13 @@ function clarity_seo_render_rank_tracker() {
                 <a href="<?php echo esc_url( wp_nonce_url( admin_url( 'admin.php?page=clarity-seo-settings&clarity_seo_rank_refresh=1#gsc' ), 'clarity_seo_rank_refresh' ) ); ?>" style="color:#6B7280;"><?php esc_html_e( 'Refresh now', 'clarity-seo' ); ?></a>
             </div>
 
+            <?php if ( ! clarity_seo_is_pro_active() ) : ?>
             <div style="margin-top:14px;padding:12px 16px;background:linear-gradient(135deg,#FFFBEB,#FFF7ED);border:1px solid #FDE68A;border-radius:10px;font-size:12px;color:#78350F;line-height:1.55;">
                 <strong><?php esc_html_e( 'Want more?', 'clarity-seo' ); ?></strong>
                 <?php esc_html_e( 'Clarity Pro tracks 100 keywords, keeps 12 months of history, refreshes hourly, and emails you on rank drops.', 'clarity-seo' ); ?>
-                <a href="https://pluginjoy.com/product/clarity-seo/" target="_blank" rel="noopener" style="color:#92400E;font-weight:700;text-decoration:underline;"><?php esc_html_e( 'See Pro →', 'clarity-seo' ); ?></a>
+                <a href="<?php echo esc_url( defined( 'CLARITY_SEO_PRO_URL' ) ? CLARITY_SEO_PRO_URL : 'https://pluginjoy.com/plugins/clarity-seo/' ); ?>" target="_blank" rel="noopener noreferrer" style="color:#92400E;font-weight:700;text-decoration:underline;"><?php esc_html_e( 'See Pro →', 'clarity-seo' ); ?></a>
             </div>
+            <?php endif; ?>
         <?php endif; ?>
 
     <?php endif; ?>

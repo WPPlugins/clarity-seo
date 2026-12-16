@@ -2,14 +2,15 @@
 /**
  * Plugin Name: Clarity SEO
  * Description: Lightweight SEO plugin built for the AI search era — meta tags, Schema.org, sitemap, redirects, and AI-readiness, all under 100KB.
-* Version:     2.9.2
+ * Version:     2.9.6
  * Author: PluginJoy
  * Author URI: https://pluginjoy.com
- * Contributors: pluginjoy, aacers
+ * Contributors: aacers
  * License: GPL v2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: clarity-seo
  * Requires at least: 5.8
+ * Tested up to: 6.9
  * Requires PHP: 7.4
  *
  * @package Clarity_SEO
@@ -27,15 +28,18 @@ function clarity_seo_load_textdomain() {
 
 
 // Plugin constants
-define( 'CLARITY_SEO_VERSION', '2.9.2' );
+define( 'CLARITY_SEO_VERSION', '2.9.6' );
 
 /**
- * Helper: is the Pro license active right now?
+ * Helper: is the Pro plugin or license active right now?
  *
  * @since 2.8.2
  * @return bool
  */
 function clarity_seo_is_pro_active() {
+    if ( defined( 'CLARITY_SEO_PRO_VERSION' ) ) {
+        return true;
+    }
     return function_exists( 'clarity_seo_pro_is_license_active' ) && clarity_seo_pro_is_license_active();
 }
 define( 'CLARITY_SEO_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
@@ -91,6 +95,7 @@ register_activation_hook( __FILE__, 'clarity_seo_activate' );
 function clarity_seo_deactivate() {
     wp_clear_scheduled_hook( 'clarity_seo_email_reports' );
     wp_clear_scheduled_hook( 'clarity_seo_cleanup_404' );
+    wp_clear_scheduled_hook( 'clarity_seo_rank_daily' );
     flush_rewrite_rules();
 }
 register_deactivation_hook( __FILE__, 'clarity_seo_deactivate' );
@@ -129,9 +134,18 @@ function clarity_seo_query_vars( $vars ) {
 add_filter( 'query_vars', 'clarity_seo_query_vars' );
 
 function clarity_seo_serve_llms_txt() {
-    if ( ! get_query_var( 'clarity_llms_txt' ) ) {
+    $is_llms = (bool) get_query_var( 'clarity_llms_txt' );
+    if ( ! $is_llms && isset( $_SERVER['REQUEST_URI'] ) ) {
+        $req_path  = (string) wp_parse_url( sanitize_text_field( wp_unslash( $_SERVER['REQUEST_URI'] ) ), PHP_URL_PATH );
+        $llms_path = (string) wp_parse_url( home_url( '/llms.txt' ), PHP_URL_PATH );
+        if ( '' !== $llms_path && $req_path === $llms_path ) {
+            $is_llms = true;
+        }
+    }
+    if ( ! $is_llms ) {
         return;
     }
+    status_header( 200 );
     nocache_headers();
     header( 'Content-Type: text/plain; charset=' . get_option( 'blog_charset' ) );
     header( 'X-Robots-Tag: index, follow', true );
@@ -375,6 +389,9 @@ if ( ! wp_next_scheduled( 'clarity_seo_email_reports' ) ) {
  */
 add_action( 'wp_ajax_clarity_seo_dismiss_review', function () {
     check_ajax_referer( 'clarity_seo_review_nonce' );
+    if ( ! current_user_can( 'manage_options' ) ) {
+        wp_send_json_error( __( 'Unauthorized', 'clarity-seo' ), 403 );
+    }
     update_user_meta( get_current_user_id(), 'clarity_seo_review_dismissed', 1 );
     wp_send_json_success();
 } );
@@ -481,9 +498,13 @@ function clarity_seo_get_setting( $key, $default = '' ) {
  * @return array Modified links.
  */
 function clarity_seo_plugin_action_links( $links ) {
-    $settings_link = '<a href="' . esc_url( admin_url( 'admin.php?page=clarity-seo-settings' ) ) . '">' . __( 'Settings', 'clarity-seo' ) . '</a>';
-    array_unshift( $links, $settings_link );
-    return $links;
+    $extra = array(
+        '<a href="' . esc_url( admin_url( 'admin.php?page=clarity-seo-settings' ) ) . '">' . esc_html__( 'Settings', 'clarity-seo' ) . '</a>',
+    );
+    if ( ! clarity_seo_is_pro_active() ) {
+        $extra[] = '<a href="' . esc_url( defined( 'CLARITY_SEO_PRO_URL' ) ? CLARITY_SEO_PRO_URL : 'https://pluginjoy.com/plugins/clarity-seo/' ) . '" target="_blank" rel="noopener noreferrer" style="color:#6366F1;font-weight:600;">' . esc_html__( 'Get Pro', 'clarity-seo' ) . '</a>';
+    }
+    return array_merge( $extra, $links );
 }
 add_filter( 'plugin_action_links_' . plugin_basename( __FILE__ ), 'clarity_seo_plugin_action_links' );
 
@@ -669,12 +690,11 @@ function clarity_seo_v3_should_show_review() {
 function clarity_seo_review_notice() {
     if ( ! clarity_seo_v3_should_show_review() ) { return; }
 
-    // Show on Clarity SEO admin pages OR on post edit screens (so Gutenberg users see it).
+    // Show strictly on Clarity SEO's own admin pages (WP.org Guideline #11).
     $screen = get_current_screen();
     if ( ! $screen ) { return; }
-    $on_clarity   = strpos( $screen->id, 'clarity-seo' ) !== false;
-    $on_post_edit = in_array( $screen->base, array( 'post', 'edit' ), true );
-    if ( ! $on_clarity && ! $on_post_edit ) { return; }
+    $on_clarity = strpos( (string) $screen->id, 'clarity-seo' ) !== false;
+    if ( ! $on_clarity ) { return; }
 
     $review_url = 'https://wordpress.org/support/plugin/clarity-seo/reviews/?rate=5#new-post';
     $nonce      = wp_create_nonce( 'clarity_seo_review_nonce' );
@@ -752,19 +772,36 @@ add_action( 'admin_notices', 'clarity_seo_review_notice' );
 function clarity_seo_v3_metabox_review_prompt() {
     if ( ! clarity_seo_v3_should_show_review() ) { return; }
     if ( get_user_meta( get_current_user_id(), 'clarity_seo_review_dismissed', true ) ) { return; }
-    $url = 'https://wordpress.org/support/plugin/clarity-seo/reviews/?rate=5#new-post';
+    $url   = 'https://wordpress.org/support/plugin/clarity-seo/reviews/?rate=5#new-post';
+    $nonce = wp_create_nonce( 'clarity_seo_review_nonce' );
     ?>
-    <div id="clarity-seo-metabox-review" style="margin-top:14px;padding:10px 12px;background:linear-gradient(135deg,#eef2ff,#fff);border:1px solid #e9d5ff;border-radius:8px;font-size:12px;color:#4B5563;line-height:1.5;">
-        <span style="display:inline-block;margin-right:6px;">⭐</span>
-        <?php esc_html_e( 'Helpful? A 5-star review on WordPress.org would mean the world.', 'clarity-seo' ); ?>
-        <a href="<?php echo esc_url( $url ); ?>" target="_blank" rel="noopener" style="color:#6366F1;font-weight:600;text-decoration:none;margin-left:4px;">
-            <?php esc_html_e( 'Leave a review →', 'clarity-seo' ); ?>
-        </a>
+    <div id="clarity-seo-metabox-review" style="margin-top:14px;padding:10px 12px;background:linear-gradient(135deg,#eef2ff,#fff);border:1px solid #e9d5ff;border-radius:8px;font-size:12px;color:#4B5563;line-height:1.5;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+        <span>
+            <span style="display:inline-block;margin-right:4px;" aria-hidden="true">&#11088;</span>
+            <?php esc_html_e( 'Helpful? A review on WordPress.org helps other site owners discover Clarity SEO.', 'clarity-seo' ); ?>
+            <a href="<?php echo esc_url( $url ); ?>" target="_blank" rel="noopener noreferrer" style="color:#6366F1;font-weight:600;text-decoration:none;margin-left:4px;">
+                <?php esc_html_e( 'Leave a review →', 'clarity-seo' ); ?>
+            </a>
+        </span>
+        <button type="button" class="button-link clarity-seo-metabox-dismiss" style="color:#6B7280;font-size:11px;"><?php esc_html_e( 'Dismiss', 'clarity-seo' ); ?></button>
     </div>
+    <script>
+    (function(){
+        var btn = document.querySelector('.clarity-seo-metabox-dismiss');
+        if (!btn) return;
+        btn.addEventListener('click', function(){
+            var box = document.getElementById('clarity-seo-metabox-review');
+            if (box) box.style.display = 'none';
+            var fd = new FormData();
+            fd.append('action', 'clarity_seo_dismiss_review');
+            fd.append('_ajax_nonce', '<?php echo esc_js( $nonce ); ?>');
+            fetch(ajaxurl, {method:'POST', credentials:'same-origin', body:fd});
+        });
+    })();
+    </script>
     <?php
 }
 add_action( 'clarity_seo_after_metabox', 'clarity_seo_v3_metabox_review_prompt' );
-add_action( 'edit_form_after_editor', 'clarity_seo_v3_metabox_review_prompt' );
 
 /**
  * Email opt-in: one-time admin notice asking the user to subscribe to AI SEO updates.
@@ -884,6 +921,9 @@ add_action( 'wp_ajax_clarity_seo_email_optin', function () {
  */
 add_action( 'wp_ajax_clarity_seo_email_optin_skip', function () {
     check_ajax_referer( 'clarity_seo_email_optin_nonce' );
+    if ( ! current_user_can( 'manage_options' ) ) {
+        wp_send_json_error( 'forbidden', 403 );
+    }
     update_user_meta( get_current_user_id(), 'clarity_seo_email_optin_done', 'skipped' );
     wp_send_json_success();
 } );

@@ -210,15 +210,23 @@ function clarity_seo_export_404_csv() {
 
     fputcsv( $output, array( 'URL', 'Count', 'First Seen', 'Last Seen', 'Referer', 'User Agent', 'IP' ) );
 
+    $csv_safe = static function ( $value ) {
+        $str = (string) $value;
+        if ( '' !== $str && in_array( $str[0], array( '=', '+', '-', '@', "\t", "\r" ), true ) ) {
+            return "'" . $str;
+        }
+        return $str;
+    };
+
     foreach ( $logs as $log ) {
         fputcsv( $output, array(
-            $log->url,
-            $log->count,
-            $log->first_seen,
-            $log->last_seen,
-            $log->referer,
-            $log->user_agent,
-            $log->ip_address,
+            $csv_safe( $log->url ),
+            (int) $log->count,
+            $csv_safe( $log->first_seen ),
+            $csv_safe( $log->last_seen ),
+            $csv_safe( $log->referer ),
+            $csv_safe( $log->user_agent ),
+            $csv_safe( $log->ip_address ),
         ) );
     }
 

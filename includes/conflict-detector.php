@@ -18,6 +18,9 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
  * @return array Detected conflicts: [ ['name' => 'Yoast SEO', 'file' => '...'], ... ]
  */
 function clarity_seo_detect_seo_conflicts() {
+    if ( ! function_exists( 'is_plugin_active' ) ) {
+        require_once ABSPATH . 'wp-admin/includes/plugin.php';
+    }
     $candidates = array(
         'Yoast SEO'             => 'wordpress-seo/wp-seo.php',
         'Yoast SEO Premium'     => 'wordpress-seo-premium/wp-seo-premium.php',

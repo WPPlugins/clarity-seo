@@ -17,6 +17,38 @@
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 /**
+ * Safe UTF-8 helpers that gracefully fall back when mbstring is absent.
+ */
+function clarity_seo_strlen( $str ) {
+    $str = (string) $str;
+    return function_exists( 'mb_strlen' ) ? mb_strlen( $str ) : strlen( $str );
+}
+function clarity_seo_stripos( $haystack, $needle ) {
+    $haystack = (string) $haystack;
+    $needle   = (string) $needle;
+    if ( '' === $needle ) {
+        return false;
+    }
+    return function_exists( 'mb_stripos' ) ? mb_stripos( $haystack, $needle ) : stripos( $haystack, $needle );
+}
+function clarity_seo_substr( $str, $start, $len ) {
+    $str = (string) $str;
+    return function_exists( 'mb_substr' ) ? mb_substr( $str, $start, $len ) : substr( $str, $start, $len );
+}
+
+/**
+ * KSES allowlist for inline SVG score donuts (wp_kses_post strips <svg>/<circle>/<text>).
+ */
+function clarity_seo_svg_kses() {
+    return array(
+        'div'    => array( 'style' => true, 'class' => true ),
+        'svg'    => array( 'width' => true, 'height' => true, 'viewbox' => true, 'style' => true, 'aria-hidden' => true ),
+        'circle' => array( 'cx' => true, 'cy' => true, 'r' => true, 'stroke' => true, 'stroke-width' => true, 'fill' => true, 'stroke-dasharray' => true, 'stroke-dashoffset' => true, 'stroke-linecap' => true, 'style' => true ),
+        'text'   => array( 'x' => true, 'y' => true, 'text-anchor' => true, 'font-size' => true, 'font-weight' => true, 'fill' => true, 'style' => true ),
+    );
+}
+
+/**
  * Calculate classic on-page SEO score for a post.
  * Returns array with 'score' (0-100) and 'checks' (array of {label, passed, weight}).
  */
@@ -42,14 +74,14 @@ function clarity_seo_calc_seo_score( $post_id ) {
 
     $checks[] = array(
         'label'  => __( 'Meta title set (30-60 chars)', 'clarity-seo' ),
-        'passed' => ( $title !== '' && mb_strlen( $title ) >= 30 && mb_strlen( $title ) <= 60 ),
+        'passed' => ( $title !== '' && clarity_seo_strlen( $title ) >= 30 && clarity_seo_strlen( $title ) <= 60 ),
         'weight' => 15,
         'fix'    => __( 'Write a meta title between 30 and 60 characters.', 'clarity-seo' ),
     );
 
     $checks[] = array(
         'label'  => __( 'Meta description set (120-160 chars)', 'clarity-seo' ),
-        'passed' => ( $desc !== '' && mb_strlen( $desc ) >= 120 && mb_strlen( $desc ) <= 160 ),
+        'passed' => ( $desc !== '' && clarity_seo_strlen( $desc ) >= 120 && clarity_seo_strlen( $desc ) <= 160 ),
         'weight' => 15,
         'fix'    => __( 'Write a meta description between 120 and 160 characters.', 'clarity-seo' ),
     );
@@ -63,14 +95,14 @@ function clarity_seo_calc_seo_score( $post_id ) {
 
     $checks[] = array(
         'label'  => __( 'Focus keyword in meta title', 'clarity-seo' ),
-        'passed' => $first_kw && mb_stripos( $title, $first_kw ) !== false,
+        'passed' => $first_kw && clarity_seo_stripos( $title, $first_kw ) !== false,
         'weight' => 10,
         'fix'    => __( 'Include your focus keyword in the meta title.', 'clarity-seo' ),
     );
 
     $checks[] = array(
         'label'  => __( 'Focus keyword in first 100 words', 'clarity-seo' ),
-        'passed' => $first_kw && mb_stripos( mb_substr( $plain, 0, 700 ), $first_kw ) !== false,
+        'passed' => $first_kw && clarity_seo_stripos( clarity_seo_substr( $plain, 0, 700 ), $first_kw ) !== false,
         'weight' => 10,
         'fix'    => __( 'Use your focus keyword early in the post body.', 'clarity-seo' ),
     );
@@ -127,7 +159,8 @@ function clarity_seo_calc_ai_score( $post_id ) {
     $h2_count      = preg_match_all( '#<h2[^>]*>#i', $content );
     $h3_count      = preg_match_all( '#<h3[^>]*>#i', $content );
     $question_h    = preg_match_all( '#<h[23][^>]*>[^<]*\?#i', $content );
-    $ext_link_cnt  = preg_match_all( '#<a\s[^>]*href=["\']https?://(?!' . preg_quote( wp_parse_url( home_url(), PHP_URL_HOST ), '#' ) . ')[^"\']+#i', $content );
+    $site_host     = (string) wp_parse_url( home_url(), PHP_URL_HOST );
+    $ext_link_cnt  = preg_match_all( '#<a\s[^>]*href=["\']https?://(?!' . preg_quote( $site_host, '#' ) . ')[^"\']+#i', $content );
     $list_count    = preg_match_all( '#<(ul|ol)[^>]*>#i', $content );
     $excerpt       = get_post_meta( $post_id, '_clarity_seo_meta_description', true );
 
@@ -142,7 +175,7 @@ function clarity_seo_calc_ai_score( $post_id ) {
 
     $checks[] = array(
         'label'  => __( 'Plain-English summary (meta description)', 'clarity-seo' ),
-        'passed' => $excerpt && mb_strlen( $excerpt ) >= 100,
+        'passed' => $excerpt && clarity_seo_strlen( $excerpt ) >= 100,
         'weight' => 15,
         'fix'    => __( 'Write a meta description ≥ 100 chars — this is what LLMs quote.', 'clarity-seo' ),
     );
@@ -240,8 +273,8 @@ function clarity_seo_render_dual_score( $post_id ) {
     ?>
     <div class="clarity-seo-score-block" style="background:linear-gradient(135deg,#EEF2FF,#FFFFFF);border:1px solid #C7D2FE;border-radius:10px;padding:14px 16px;margin:14px 0;">
         <div style="display:flex;gap:24px;align-items:center;flex-wrap:wrap;">
-            <?php echo wp_kses_post($render_donut( $seo['score'], __( 'SEO Score', 'clarity-seo' ), $color_for( $seo['score'] ) )); ?>
-            <?php echo wp_kses_post($render_donut( $ai['score'], __( 'AI Search Score', 'clarity-seo' ), $color_for( $ai['score'] ) )); ?>
+            <?php echo wp_kses( $render_donut( $seo['score'], __( 'SEO Score', 'clarity-seo' ), $color_for( $seo['score'] ) ), clarity_seo_svg_kses() ); ?>
+            <?php echo wp_kses( $render_donut( $ai['score'], __( 'AI Search Score', 'clarity-seo' ), $color_for( $ai['score'] ) ), clarity_seo_svg_kses() ); ?>
             <div style="flex:1;min-width:180px;">
                 <p style="margin:0 0 6px;font-weight:700;color:#0F2030;font-size:13px;"><?php esc_html_e( 'Click an unchecked item below to see what to fix.', 'clarity-seo' ); ?></p>
                 <p style="margin:0;font-size:11px;color:#6B7280;"><?php esc_html_e( 'SEO = Google blue links · AI Search = ChatGPT/Claude/Gemini citation readiness', 'clarity-seo' ); ?></p>

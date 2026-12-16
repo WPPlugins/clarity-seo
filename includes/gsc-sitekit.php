@@ -16,6 +16,9 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
  * Is Site Kit installed AND has Search Console property configured?
  */
 function clarity_seo_sitekit_gsc_connected() {
+    if ( ! function_exists( 'is_plugin_active' ) ) {
+        require_once ABSPATH . 'wp-admin/includes/plugin.php';
+    }
     if ( ! is_plugin_active( 'google-site-kit/google-site-kit.php' ) ) {
         return false;
     }

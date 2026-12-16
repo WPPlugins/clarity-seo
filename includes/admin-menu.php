@@ -13,7 +13,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 define( 'CLARITY_SEO_SITE_URL', 'https://pluginjoy.com' );
-define( 'CLARITY_SEO_PRO_URL', 'https://pluginjoy.com/product/clarity-seo/' );
+define( 'CLARITY_SEO_PRO_URL', 'https://pluginjoy.com/plugins/clarity-seo/' );
 define( 'CLARITY_SEO_SITEBIRDS_URL', 'https://sitebirds.com' );
 
 
@@ -363,7 +363,7 @@ function clarity_seo_dashboard_page() {
                         btn.disabled = false;
                         btn.querySelector('.dashicons').classList.remove('spin');
                         if (resp.success) {
-                            result.innerHTML = '✅ ' +
+                            result.textContent = '\u2713 ' +
                                 '<?php echo esc_js( __( 'Done!', 'clarity-seo' ) ); ?> ' +
                                 resp.data.titles + ' <?php echo esc_js( __( 'titles', 'clarity-seo' ) ); ?>, ' +
                                 resp.data.descs + ' <?php echo esc_js( __( 'descriptions generated', 'clarity-seo' ) ); ?> (' +
@@ -470,7 +470,6 @@ function clarity_seo_pro_upgrade_url( $source = 'plugin' ) {
         'ref'    => 'clarity_seo_plugin',
         'source' => sanitize_key( $source ),
         'v'      => CLARITY_SEO_VERSION,
-        'site'   => rawurlencode( home_url( '/' ) ),
     ), CLARITY_SEO_PRO_URL );
 }
 

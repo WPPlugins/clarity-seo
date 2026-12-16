@@ -13,6 +13,9 @@ function clarity_seo_wizard_callback() {
 
     // --- Save handler -------------------------------------------------------
     if ( isset( $_POST['clarity_seo_wizard_submit'] ) ) {
+        if ( ! current_user_can( 'manage_options' ) ) {
+            wp_die( esc_html__( 'Unauthorized access.', 'clarity-seo' ), 403 );
+        }
         check_admin_referer( 'clarity_seo_wizard_nonce' );
 
         $fields = array(
@@ -29,7 +32,9 @@ function clarity_seo_wizard_callback() {
         );
         foreach ( $fields as $key => $sanitizer ) {
             if ( isset( $_POST[ $key ] ) ) {
-                update_option( 'clarity_seo_' . $key, call_user_func( $sanitizer, wp_unslash( sanitize_text_field( wp_unslash( $_POST[ $key ] ?? '' ) ) ) ) );
+                // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Sanitized immediately via strict allowlisted callback.
+                $raw_val = (string) wp_unslash( $_POST[ $key ] );
+                update_option( 'clarity_seo_' . $key, call_user_func( $sanitizer, $raw_val ) );
             }
         }
         // CRITICAL — use the same option key the rest of the plugin reads from.
