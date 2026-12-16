@@ -1,96 +1,2066 @@
+# Copyright (C) 2026 PluginJoy by SiteBirds
+# This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Clarity SEO 2.9.0\n"
-"PO-Revision-Date: 2026-05-13 10:00+0000\n"
-"Last-Translator: PluginJoy\n"
-"Language-Team: Português do Brasil\n"
+"Project-Id-Version: clarity-seo 2.9.7\n"
+"Report-Msgid-Bugs-To: https://pluginjoy.com/support/\n"
+"POT-Creation-Date: 2026-12-16 10:01+0000\n"
+"PO-Revision-Date: 2026-12-16 10:01+0000\n"
+"Last-Translator: PluginJoy by SiteBirds <hello@sitebirds.com>\n"
+"Language-Team: Português do Brasil <hello@sitebirds.com>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: clarity-seo\n"
 
-msgid "SEO Score"
-msgstr "Pontuação SEO"
+#: clarity-seo.php:394 clarity-seo.php:407
+msgid "Unauthorized"
+msgstr "Não autorizado"
 
-msgid "AI Search Score"
-msgstr "Pontuação AI Search"
-
-msgid "Click an unchecked item below to see what to fix."
-msgstr "Clique em um item não marcado abaixo para ver o que corrigir."
-
-msgid "SEO = Google blue links · AI Search = ChatGPT/Claude/Gemini citation readiness"
-msgstr "SEO = links azuis do Google · AI Search = pronto para citações ChatGPT/Claude/Gemini"
-
-msgid "SEO Checks"
-msgstr "Verificações SEO"
-
-msgid "AI Search Checks"
-msgstr "Verificações AI Search"
-
-msgid "Meta title set (30-60 chars)"
-msgstr "Meta título definido (30-60 caracteres)"
-
-msgid "Meta description set (120-160 chars)"
-msgstr "Meta descrição definida (120-160 caracteres)"
-
-msgid "Focus keyword set"
-msgstr "Palavra-chave principal definida"
-
-msgid "Focus keyword in meta title"
-msgstr "Palavra-chave no meta título"
-
-msgid "Focus keyword in first 100 words"
-msgstr "Palavra-chave nas primeiras 100 palavras"
-
-msgid "At least 300 words of content"
-msgstr "Pelo menos 300 palavras de conteúdo"
-
-msgid "At least one internal link"
-msgstr "Pelo menos um link interno"
-
-msgid "At least one image with alt text"
-msgstr "Pelo menos uma imagem com texto alt"
-
-msgid "Open Graph image set"
-msgstr "Imagem Open Graph definida"
-
-msgid "Schema.org markup enabled for this post"
-msgstr "Marcação Schema.org ativada para este post"
-
-msgid "Plain-English summary (meta description)"
-msgstr "Resumo claro (meta descrição)"
-
-msgid "Question-style heading (FAQ-extractable by LLMs)"
-msgstr "Cabeçalho em forma de pergunta (extraível como FAQ por LLMs)"
-
-msgid "Structured content (3+ H2 sections)"
-msgstr "Conteúdo estruturado (3+ seções H2)"
-
-msgid "Lists or steps (LLM-friendly format)"
-msgstr "Listas ou passos (formato amigável para LLMs)"
-
-msgid "External source / citation (builds trust)"
-msgstr "Fonte externa / citação (gera confiança)"
-
-msgid "Author byline (E-E-A-T signal)"
-msgstr "Autor visível (sinal E-E-A-T)"
-
-msgid "Updated within last 12 months (recency signal)"
-msgstr "Atualizado nos últimos 12 meses (sinal de atualidade)"
-
-msgid "Dashboard"
-msgstr "Painel"
-
-msgid "Lightweight SEO + AI search visibility — built for the AI search era."
-msgstr "SEO leve + visibilidade em busca IA — feito para a era da busca IA."
-
+#: clarity-seo.php:503 includes/admin-menu.php:45 includes/settings.php:76
 msgid "Settings"
 msgstr "Configurações"
 
+#: clarity-seo.php:506
+msgid "Get Pro"
+msgstr "Obter o Pro"
+
+#: clarity-seo.php:708
+msgid "Is Clarity SEO helping?"
+msgstr "O Clarity SEO está ajudando?"
+
+#: clarity-seo.php:709
+msgid "A 5-star review on WordPress.org takes 60 seconds and is the single biggest thing that helps other people discover the plugin. Thanks for considering it."
+msgstr "Uma avaliação 5 estrelas no WordPress.org leva 60 segundos e é o que mais ajuda outras pessoas a descobrirem o plugin. Obrigado por considerar!"
+
+#: clarity-seo.php:713
+msgid "Leave a 5-star review"
+msgstr "Deixar avaliação 5 estrelas"
+
+#: clarity-seo.php:716
+msgid "I already reviewed"
+msgstr "Já avaliei"
+
+#: clarity-seo.php:719
+msgid "Maybe later"
+msgstr "Talvez mais tarde"
+
+#: clarity-seo.php:782
+msgid "Helpful? A review on WordPress.org helps other site owners discover Clarity SEO."
+msgstr "Útil? Uma avaliação no WordPress.org ajuda outros donos de sites a descobrirem o Clarity SEO."
+
+#: clarity-seo.php:784
+msgid "Leave a review →"
+msgstr "Deixar avaliação →"
+
+#: clarity-seo.php:787
+msgid "Dismiss"
+msgstr "Dispensar"
+
+#: clarity-seo.php:837
+msgid "Get the free AI SEO checklist + product updates"
+msgstr "Receba o checklist gratuito de SEO para IA + novidades do produto"
+
+#: clarity-seo.php:838
+msgid "Roughly one email per month. Unsubscribe anytime, no spam. We will also let you know when new features ship."
+msgstr "Cerca de um e-mail por mês. Cancele quando quiser, sem spam. Também avisaremos quando lançarmos novos recursos."
+
+#: clarity-seo.php:842
+msgid "Subscribe me"
+msgstr "Inscrever-me"
+
+#: clarity-seo.php:844
+msgid "No thanks"
+msgstr "Não, obrigado"
+
+#: clarity-seo.php:870
+msgid "Please enter a valid email."
+msgstr "Informe um endereço de e-mail válido."
+
+#: clarity-seo.php:876
+msgid "Thanks! Check your inbox for the AI SEO checklist."
+msgstr "Obrigado! Confira sua caixa de entrada para receber o checklist de SEO para IA."
+
+#: clarity-seo.php:877
+msgid "Could not subscribe right now. Try again later."
+msgstr "Não foi possível concluir a inscrição agora. Tente novamente mais tarde."
+
+#: clarity-seo.php:878
+msgid "Network error. Try again later."
+msgstr "Erro de rede. Tente novamente mais tarde."
+
+#: includes/admin-header.php:69 includes/admin-menu.php:127
+#: includes/admin-menu.php:130 includes/admin-menu.php:535
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/admin-header.php:70
+msgid "License, Pro settings, and AI visibility — all your Pro features in one place."
+msgstr "Licença, configurações Pro e visibilidade em IA — todos os seus recursos Pro em um só lugar."
+
+#: includes/admin-header.php:75
+msgid "License"
+msgstr "Licença"
+
+#: includes/admin-header.php:76
+msgid "Pro Settings"
+msgstr "Configurações Pro"
+
+#: includes/admin-header.php:77
+msgid "AI Visibility"
+msgstr "Visibilidade em IA"
+
+#: includes/admin-header.php:86 includes/admin-menu.php:56
+#: includes/admin-menu.php:57
+msgid "Upgrade to Pro"
+msgstr "Atualizar para o Pro"
+
+#: includes/admin-header.php:87
+msgid "Unlock AI Visibility, advanced schema, GSC keyword tracking and more."
+msgstr "Desbloqueie Visibilidade em IA, schema avançado, rastreamento de palavras-chave no GSC e muito mais."
+
+#: includes/admin-menu.php:25 includes/admin-menu.php:26
+msgid "Clarity SEO"
+msgstr "Clarity SEO"
+
+#: includes/admin-menu.php:43 includes/admin-menu.php:295
+msgid "Dashboard"
+msgstr "Painel"
+
+#: includes/admin-menu.php:44 includes/audit.php:419
 msgid "SEO Audit"
 msgstr "Auditoria SEO"
 
+#: includes/admin-menu.php:48 includes/admin-menu.php:397
+#: includes/redirections.php:103 includes/settings.php:87
 msgid "404 Monitor"
 msgstr "Monitor 404"
 
+#: includes/admin-menu.php:49 includes/audit.php:391
+#: includes/setup-wizard.php:51
+msgid "Setup Wizard"
+msgstr "Assistente de configuração"
+
+#: includes/admin-menu.php:296
+msgid "Lightweight SEO + AI search visibility — built for the AI search era."
+msgstr "SEO leve + visibilidade em buscas de IA — feito para a era da busca com IA."
+
+#: includes/admin-menu.php:318
+msgid "Finish your Setup Wizard"
+msgstr "Conclua seu Assistente de configuração"
+
+#: includes/admin-menu.php:319
+msgid "Get the best out of Clarity SEO — 3-minute setup walks you through the essentials."
+msgstr "Aproveite o melhor do Clarity SEO — a configuração de 3 minutos guia você pelo essencial."
+
+#: includes/admin-menu.php:320
+msgid "Start Setup"
+msgstr "Iniciar configuração"
+
+#: includes/admin-menu.php:326
+msgid "Setup complete"
+msgstr "Configuração concluída"
+
+#: includes/admin-menu.php:327
+msgid "Clarity is configured and running on your site."
+msgstr "O Clarity está configurado e em execução no seu site."
+
+#: includes/admin-menu.php:333
+msgid "Open Posts list"
+msgstr "Abrir lista de Posts"
+
+#: includes/admin-menu.php:333
+msgid "Posts"
+msgstr "Posts"
+
+#: includes/admin-menu.php:334
+msgid "Open Pages list"
+msgstr "Abrir lista de Páginas"
+
+#: includes/admin-menu.php:334 includes/gsc-sitekit.php:201
+msgid "Pages"
+msgstr "Páginas"
+
+#: includes/admin-menu.php:335
+msgid "Open 404 Monitor"
+msgstr "Abrir Monitor 404"
+
+#: includes/admin-menu.php:335 includes/audit.php:364
+msgid "404 Errors"
+msgstr "Erros 404"
+
+#: includes/admin-menu.php:336
+msgid "Open 404 Monitor — last 7 days"
+msgstr "Abrir Monitor 404 — últimos 7 dias"
+
+#: includes/admin-menu.php:336
+msgid "Last 7 Days"
+msgstr "Últimos 7 dias"
+
+#: includes/admin-menu.php:341
+msgid "Quick Optimize"
+msgstr "Otimização rápida"
+
+#: includes/admin-menu.php:342
+msgid "Auto-generate missing meta titles and descriptions for all published posts and pages."
+msgstr "Gere automaticamente meta títulos e meta descrições ausentes para todos os posts e páginas publicados."
+
+#: includes/admin-menu.php:344 includes/settings.php:333
+msgid "Generate Missing Meta Data"
+msgstr "Gerar metadados ausentes"
+
+#: includes/admin-menu.php:354
+msgid "Working..."
+msgstr "Processando..."
+
+#: includes/admin-menu.php:367 includes/settings.php:354
+msgid "Done!"
+msgstr "Concluído!"
+
+#: includes/admin-menu.php:368
+msgid "titles"
+msgstr "títulos"
+
+#: includes/admin-menu.php:369
+msgid "descriptions generated"
+msgstr "descrições geradas"
+
+#: includes/admin-menu.php:370 includes/settings.php:354
+msgid "posts checked"
+msgstr "posts verificados"
+
+#: includes/admin-menu.php:380
+msgid "Network error"
+msgstr "Erro de rede"
+
+#: includes/admin-menu.php:389
+msgid "Free Features"
+msgstr "Recursos gratuitos"
+
+#: includes/admin-menu.php:391
+msgid "Meta Tags & Open Graph"
+msgstr "Meta Tags e Open Graph"
+
+#: includes/admin-menu.php:392
+msgid "Schema.org Markup"
+msgstr "Marcação Schema.org"
+
+#: includes/admin-menu.php:393 includes/audit.php:58
+msgid "XML Sitemap"
+msgstr "Sitemap XML"
+
+#: includes/admin-menu.php:394
+msgid "Readability Analysis"
+msgstr "Análise de legibilidade"
+
+#: includes/admin-menu.php:395
+msgid "Focus Keywords"
+msgstr "Palavras-chave principais"
+
+#: includes/admin-menu.php:396
+msgid "301 Redirects"
+msgstr "Redirecionamentos 301"
+
+#: includes/admin-menu.php:398
+msgid "GSC Integration"
+msgstr "Integração com GSC"
+
+#: includes/admin-menu.php:402
+msgid "Quick Links"
+msgstr "Links rápidos"
+
+#: includes/admin-menu.php:404 includes/audit.php:61
+msgid "View Sitemap"
+msgstr "Ver Sitemap"
+
+#: includes/admin-menu.php:405
+msgid "View Robots.txt"
+msgstr "Ver Robots.txt"
+
+#: includes/admin-menu.php:406 includes/settings.php:202
+#: includes/v290-redesign.php:102
+msgid "Google Search Console"
+msgstr "Google Search Console"
+
+#: includes/admin-menu.php:407
+msgid "PluginJoy.com"
+msgstr "PluginJoy.com"
+
+#: includes/admin-menu.php:418
+msgid "Clarity SEO Pro is unlocked on this site"
+msgstr "O Clarity SEO Pro está desbloqueado neste site"
+
+#: includes/admin-menu.php:419
+msgid "AI Meta Suggestions, AI Visibility Tracker, Advanced Schema and priority support are now active. Open any post to see the AI metabox in the sidebar, or visit AI Visibility to set up tracking."
+msgstr "Sugestões de Meta com IA, Rastreador de Visibilidade em IA, Schema avançado e suporte prioritário já estão ativos. Abra qualquer post para ver a caixa de IA na barra lateral ou acesse Visibilidade em IA para configurar o monitoramento."
+
+#: includes/admin-menu.php:422
+msgid "Open AI Visibility"
+msgstr "Abrir Visibilidade em IA"
+
+#: includes/admin-menu.php:423
+msgid "License details →"
+msgstr "Detalhes da licença →"
+
+#: includes/admin-menu.php:433
+msgid "Premium AI included. Click and it works."
+msgstr "IA premium incluída. Clicou, funcionou."
+
+#: includes/admin-menu.php:434
+msgid "No OpenAI or Claude account needed. Pro includes monthly AI credits powered by Claude Sonnet 4.6 (top-tier quality). AI Meta Suggestions, AI Visibility Tracker, advanced schema, and priority support — for non-technical users too."
+msgstr "Nenhuma conta OpenAI ou Claude necessária. O Pro inclui créditos mensais de IA com tecnologia Claude Sonnet 4.6 (qualidade de ponta). Sugestões de Meta com IA, Rastreador de Visibilidade em IA, schema avançado e suporte prioritário — inclusive para quem não é técnico."
+
+#: includes/admin-menu.php:435
+msgid "From €4.95/mo · 50 AI credits/mo included · top up any time"
+msgstr "A partir de €4,95/mês · 50 créditos de IA/mês incluídos · recarregue quando quiser"
+
+#: includes/admin-menu.php:438 includes/admin-menu.php:494
+msgid "Get Clarity SEO Pro"
+msgstr "Obter Clarity SEO Pro"
+
+#: includes/admin-menu.php:439
+msgid "See Free vs Pro →"
+msgstr "Ver Grátis vs Pro →"
+
+#: includes/admin-menu.php:448
+#, php-format
+msgid "Made with ❤️ by %s"
+msgstr "Feito com ❤️ por %s"
+
+#: includes/admin-menu.php:450
+msgid "pluginjoy.com"
+msgstr "pluginjoy.com"
+
+#: includes/admin-menu.php:452 includes/admin-menu.php:597
+msgid "Support"
+msgstr "Suporte"
+
+#: includes/admin-menu.php:454
+msgid "Leave a Review"
+msgstr "Deixar uma avaliação"
+
+#: includes/admin-menu.php:490
+msgid "Clarity SEO Pro"
+msgstr "Clarity SEO Pro"
+
+#: includes/admin-menu.php:491
+msgid "The lightweight WordPress SEO plugin — built for the AI search era."
+msgstr "O plugin SEO WordPress leve — feito para a era da busca com IA."
+
+#: includes/admin-menu.php:492
+msgid "Get AI Meta Suggestions, AI Visibility tracking across ChatGPT, Claude, Gemini and Perplexity, advanced schema, multi-language SEO, and priority support. Same lightweight footprint, much sharper toolkit."
+msgstr "Tenha Sugestões de Meta com IA, rastreamento de Visibilidade em IA no ChatGPT, Claude, Gemini e Perplexity, schema avançado, SEO multilíngue e suporte prioritário. A mesma leveza, com um kit muito mais afiado."
+
+#: includes/admin-menu.php:495
+msgid "Run free SEO audit first"
+msgstr "Executar auditoria SEO gratuita primeiro"
+
+#: includes/admin-menu.php:498
+msgid "✓ All free features included"
+msgstr "✓ Todos os recursos gratuitos incluídos"
+
+#: includes/admin-menu.php:499
+msgid "✓ 30-day money-back guarantee"
+msgstr "✓ Garantia de reembolso de 30 dias"
+
+#: includes/admin-menu.php:500
+msgid "✓ Priority support"
+msgstr "✓ Suporte prioritário"
+
+#: includes/admin-menu.php:515
+msgid "What you already have. What Pro adds."
+msgstr "O que você já tem. O que o Pro adiciona."
+
+#: includes/admin-menu.php:519
+msgid "Free"
+msgstr "Grátis"
+
+#: includes/admin-menu.php:520
+msgid "The lightweight foundation"
+msgstr "A base leve e essencial"
+
+#: includes/admin-menu.php:523
+msgid "Meta tags, Open Graph & Twitter Cards"
+msgstr "Meta tags, Open Graph e Twitter Cards"
+
+#: includes/admin-menu.php:524
+msgid "Schema.org markup (16+ types)"
+msgstr "Marcação Schema.org (16+ tipos)"
+
+#: includes/admin-menu.php:525
+msgid "Dynamic XML sitemap"
+msgstr "Sitemap XML dinâmico"
+
+#: includes/admin-menu.php:526
+msgid "301 redirect manager + 404 monitor"
+msgstr "Gerenciador de redirecionamentos 301 + monitor 404"
+
+#: includes/admin-menu.php:527
+msgid "Readability & focus keywords"
+msgstr "Legibilidade e palavras-chave principais"
+
+#: includes/admin-menu.php:528
+msgid "Google Search Console integration"
+msgstr "Integração com Google Search Console"
+
+#: includes/admin-menu.php:529
+msgid "30-point SEO audit"
+msgstr "Auditoria SEO de 30 pontos"
+
+#: includes/admin-menu.php:530
+msgid "Yoast & Rank Math import"
+msgstr "Importação do Yoast SEO e Rank Math"
+
+#: includes/admin-menu.php:536
+msgid "AI-first SEO superpowers"
+msgstr "Superpoderes de SEO com IA"
+
+#: includes/admin-menu.php:539
+msgid "AI Meta Suggestions"
+msgstr "Sugestões de Meta com IA"
+
+#: includes/admin-menu.php:539
+msgid "titles & descriptions written for you"
+msgstr "títulos e descrições escritos para você"
+
+#: includes/admin-menu.php:540
+msgid "AI Visibility Tracker"
+msgstr "Rastreador de Visibilidade em IA"
+
+#: includes/admin-menu.php:540
+msgid "see how you appear in ChatGPT, Claude, Gemini, Perplexity"
+msgstr "veja como você aparece no ChatGPT, Claude, Gemini e Perplexity"
+
+#: includes/admin-menu.php:541
+msgid "Advanced Schema Pack"
+msgstr "Pacote de Schema Avançado"
+
+#: includes/admin-menu.php:541
+msgid "Recipe, HowTo, Event, Course, Job, Software"
+msgstr "Receita, HowTo, Evento, Curso, Vaga, Software"
+
+#: includes/admin-menu.php:542
+msgid "Multi-language SEO"
+msgstr "SEO multilíngue"
+
+#: includes/admin-menu.php:542
+msgid "hreflang automation + AI translation hints"
+msgstr "automação de hreflang + dicas de tradução com IA"
+
+#: includes/admin-menu.php:543
+msgid "WooCommerce SEO Pro"
+msgstr "WooCommerce SEO Pro"
+
+#: includes/admin-menu.php:543
+msgid "dynamic variables + variant-aware schema"
+msgstr "variáveis dinâmicas + schema compatível com variações"
+
+#: includes/admin-menu.php:544
+msgid "Bulk operations"
+msgstr "Operações em massa"
+
+#: includes/admin-menu.php:544
+msgid "AI-bulk meta edit, bulk schema apply"
+msgstr "edição de metadados em massa com IA e aplicação de schema em lote"
+
+#: includes/admin-menu.php:545 includes/admin-menu.php:567
+msgid "Priority support"
+msgstr "Suporte prioritário"
+
+#: includes/admin-menu.php:545
+msgid "24h response, direct dev access"
+msgstr "resposta em 24h, acesso direto ao desenvolvedor"
+
+#: includes/admin-menu.php:548
+msgid "See Pro pricing"
+msgstr "Ver preços do Pro"
+
+#: includes/admin-menu.php:556
+msgid "Why upgrade to Pro?"
+msgstr "Por que atualizar para o Pro?"
+
+#: includes/admin-menu.php:559
+msgid "AI is the new search"
+msgstr "IA é a nova busca"
+
+#: includes/admin-menu.php:560
+msgid "A growing share of search now happens inside ChatGPT, Claude, Gemini and Perplexity. Most SEO plugins are still optimising for Google only. Pro tracks and improves your visibility across all of them."
+msgstr "Uma parcela crescente das pesquisas já acontece no ChatGPT, Claude, Gemini e Perplexity. A maioria dos plugins de SEO ainda otimiza só para o Google. O Pro monitora e melhora sua visibilidade em todos eles."
+
+#: includes/admin-menu.php:563
+msgid "Same speed, more power"
+msgstr "Mesma velocidade, mais potência"
+
+#: includes/admin-menu.php:564
+msgid "Clarity SEO is under 100KB and adds zero JS/CSS to your frontend. Pro keeps that promise — all heavy lifting happens in admin or scheduled jobs, never on visitor requests."
+msgstr "O Clarity SEO tem menos de 100 KB e adiciona zero JS/CSS ao frontend. O Pro mantém essa promessa — todo o trabalho pesado acontece no painel ou em tarefas agendadas, nunca durante o acesso dos visitantes."
+
+#: includes/admin-menu.php:568
+msgid "Direct line to the developer with 24-hour response on business days. Setup help, custom schema questions, edge cases — we have you covered."
+msgstr "Canal direto com o desenvolvedor com resposta em 24 horas em dias úteis. Ajuda na configuração, dúvidas de schema personalizado, casos específicos — conte com a gente."
+
+#: includes/admin-menu.php:576
+msgid "Ready to rank in Google AND in ChatGPT?"
+msgstr "Pronto para ranquear no Google E no ChatGPT?"
+
+#: includes/admin-menu.php:577
+msgid "Get Clarity SEO Pro from PluginJoy. Annual subscription with all updates, or lifetime license. 30-day money-back guarantee."
+msgstr "Obtenha o Clarity SEO Pro na PluginJoy. Assinatura anual com todas as atualizações ou licença vitalícia. Garantia de reembolso de 30 dias."
+
+#: includes/admin-menu.php:578
+msgid "Get Clarity SEO Pro on PluginJoy"
+msgstr "Obter Clarity SEO Pro na PluginJoy"
+
+#: includes/admin-menu.php:585
+msgid "Looking for AI chatbot, lead capture and bookings on top of your site?"
+msgstr "Procurando chatbot de IA, captação de leads e agendamentos no seu site?"
+
+#: includes/admin-menu.php:586
+msgid "Try our companion product SiteBirds — a separate layer that complements Clarity SEO without replacing it."
+msgstr "Experimente nosso produto complementar SiteBirds — uma camada separada que complementa o Clarity SEO sem substituí-lo."
+
+#: includes/admin-menu.php:588
+msgid "Visit sitebirds.com"
+msgstr "Visitar sitebirds.com"
+
+#: includes/admin-menu.php:593
+#, php-format
+msgid "Clarity SEO by %s"
+msgstr "Clarity SEO por %s"
+
+#: includes/admin-menu.php:599
+msgid "Leave a review"
+msgstr "Deixar uma avaliação"
+
+#: includes/audit-filters.php:175
+msgid "Posts missing a meta title"
+msgstr "Posts sem meta título"
+
+#: includes/audit-filters.php:175
+msgid "These posts don't have a Clarity SEO meta title yet. Edit a post → fill the \"SEO Title\" field in the Clarity metabox. Or use"
+msgstr "Estes posts ainda não têm um meta título do Clarity SEO. Edite um post → preencha o campo \"Título SEO\" na caixa do Clarity. Ou use"
+
+#: includes/audit-filters.php:176
+msgid "Posts missing a meta description"
+msgstr "Posts sem meta descrição"
+
+#: includes/audit-filters.php:176
+msgid "These posts don't have a Clarity SEO meta description yet. Edit a post → fill the \"Meta Description\" field in the Clarity metabox. Or use"
+msgstr "Estes posts ainda não têm uma meta descrição do Clarity SEO. Edite um post → preencha o campo \"Meta descrição\" na caixa do Clarity. Ou use"
+
+#: includes/audit-filters.php:177
+msgid "Posts shorter than 300 words"
+msgstr "Posts com menos de 300 palavras"
+
+#: includes/audit-filters.php:177
+msgid "Search engines treat thin content poorly. Expand each post to at least 300 words covering the topic thoroughly."
+msgstr "Mecanismos de busca avaliam mal conteúdos curtos demais. Expanda cada post para pelo menos 300 palavras abordando o tema com profundidade."
+
+#: includes/audit-filters.php:178
+msgid "Posts with low keyword density"
+msgstr "Posts com baixa densidade de palavra-chave"
+
+#: includes/audit-filters.php:178
+msgid "Your focus keyword appears less than 0.5% of the time. Edit the post and naturally include the keyword more often (don't overdo it — 1-2% is healthy)."
+msgstr "Sua palavra-chave principal aparece em 0,5% ou menos do texto. Edite o post e inclua a palavra-chave naturalmente com mais frequência (sem exagerar — 1–2% é o ideal)."
+
+#: includes/audit-filters.php:179
+msgid "Posts without internal links"
+msgstr "Posts sem links internos"
+
+#: includes/audit-filters.php:179
+msgid "Add at least one link to another page on your site. Internal links help search engines understand site structure and keep readers exploring."
+msgstr "Adicione pelo menos um link para outra página do seu site. Links internos ajudam os buscadores a entender a estrutura do site e mantêm os leitores navegando."
+
+#: includes/audit-filters.php:180
+msgid "Posts with long paragraphs"
+msgstr "Posts com parágrafos longos"
+
+#: includes/audit-filters.php:180
+msgid "These posts have paragraphs over 150 words. Break them up — short paragraphs (40-80 words) read much easier on screen."
+msgstr "Estes posts têm parágrafos com mais de 150 palavras. Divida-os — parágrafos curtos (40 a 80 palavras) são muito mais fáceis de ler na tela."
+
+#: includes/audit-filters.php:181
+msgid "Posts with duplicate titles"
+msgstr "Posts com títulos duplicados"
+
+#: includes/audit-filters.php:181
+msgid "Two or more posts share the same title — Google may treat them as duplicates. Rewrite at least one title to be unique."
+msgstr "Dois ou mais posts compartilham o mesmo título — o Google pode tratá-los como duplicados. Reescreva pelo menos um título para torná-lo único."
+
+#: includes/audit-filters.php:197
+msgid "Auto-generate for all posts →"
+msgstr "Gerar automaticamente para todos os posts →"
+
+#: includes/audit-filters.php:201
+msgid "× Clear filter"
+msgstr "× Limpar filtro"
+
+#: includes/audit-filters.php:202
+msgid "Back to SEO Audit"
+msgstr "Voltar para Auditoria SEO"
+
+#: includes/audit.php:38
+msgid "HTTPS Enabled"
+msgstr "HTTPS ativado"
+
+#: includes/audit.php:39
+msgid "Checks if your site uses HTTPS."
+msgstr "Verifica se o seu site usa HTTPS."
+
+#: includes/audit.php:41
+msgid "Learn How"
+msgstr "Saiba como"
+
+#: includes/audit.php:47
+msgid "Permalink Structure"
+msgstr "Estrutura de links permanentes"
+
+#: includes/audit.php:48
+msgid "Ensures user-friendly URL structures."
+msgstr "Garante estruturas de URL amigáveis."
+
+#: includes/audit.php:50
+msgid "Check"
+msgstr "Verificar"
+
+#: includes/audit.php:59
+msgid "Verifies if sitemap.xml is accessible."
+msgstr "Verifica se o sitemap.xml está acessível."
+
+#: includes/audit.php:68
+msgid "Robots.txt Exists"
+msgstr "Robots.txt existente"
+
+#: includes/audit.php:69
+msgid "Checks for robots.txt file."
+msgstr "Verifica a existência do arquivo robots.txt."
+
+#: includes/audit.php:71 includes/audit.php:367
+msgid "View"
+msgstr "Visualizar"
+
+#: includes/audit.php:88
+msgid "Image Alt Tags"
+msgstr "Tags Alt de imagens"
+
+#: includes/audit.php:89
+msgid "Ensures images have alt attributes."
+msgstr "Garante que as imagens tenham atributos alt."
+
+#: includes/audit.php:91
+msgid "Add alt text →"
+msgstr "Adicionar texto alt →"
+
+#: includes/audit.php:99 includes/audit.php:113
+msgid "Meta Titles"
+msgstr "Meta títulos"
+
+#: includes/audit.php:100 includes/audit.php:106
+msgid "Add at least one post to start the audit."
+msgstr "Adicione pelo menos um post para iniciar a auditoria."
+
+#: includes/audit.php:102 includes/audit.php:108 includes/v290-redesign.php:50
+msgid "Add post →"
+msgstr "Adicionar post →"
+
+#: includes/audit.php:105 includes/audit.php:122
+msgid "Meta Descriptions"
+msgstr "Meta descrições"
+
+#: includes/audit.php:114
+msgid "Posts and pages with a Clarity SEO meta title."
+msgstr "Posts e páginas com meta título do Clarity SEO."
+
+#: includes/audit.php:116 includes/audit.php:125
+msgid "Auto-generate missing →"
+msgstr "Gerar ausentes automaticamente →"
+
+#: includes/audit.php:123
+msgid "Posts and pages with a Clarity SEO meta description."
+msgstr "Posts e páginas com meta descrição do Clarity SEO."
+
+#: includes/audit.php:131
+msgid "Canonical Tags"
+msgstr "Tags canônicas"
+
+#: includes/audit.php:132
+msgid "Ensures canonical URLs are set."
+msgstr "Garante que as URLs canônicas estejam definidas."
+
+#: includes/audit.php:139
+msgid "Mobile Friendly"
+msgstr "Compatível com dispositivos móveis"
+
+#: includes/audit.php:140
+msgid "Check with Google Mobile-Friendly Test."
+msgstr "Verifique com o Teste de compatibilidade com dispositivos móveis do Google."
+
+#: includes/audit.php:142 includes/audit.php:150
+msgid "Test Now"
+msgstr "Testar agora"
+
+#: includes/audit.php:147
+msgid "Page Speed"
+msgstr "Velocidade da página"
+
+#: includes/audit.php:148
+msgid "Test site speed with PageSpeed Insights."
+msgstr "Teste a velocidade do site com o PageSpeed Insights."
+
+#: includes/audit.php:155
+msgid "Broken Links"
+msgstr "Links quebrados"
+
+#: includes/audit.php:156
+msgid "Check 404 monitor for broken internal links."
+msgstr "Verifique o monitor 404 para encontrar links internos quebrados."
+
+#: includes/audit.php:158
+msgid "View 404s"
+msgstr "Ver 404s"
+
+#: includes/audit.php:165
+msgid "Duplicate Titles"
+msgstr "Títulos duplicados"
+
+#: includes/audit.php:166
+msgid "Checks for duplicate post titles."
+msgstr "Verifica títulos de posts duplicados."
+
+#: includes/audit.php:168
+msgid "Show duplicates →"
+msgstr "Mostrar duplicados →"
+
+#: includes/audit.php:179
+msgid "Content Length"
+msgstr "Tamanho do conteúdo"
+
+#: includes/audit.php:180
+msgid "Posts should have 300+ words for SEO."
+msgstr "Os posts devem ter 300+ palavras para SEO."
+
+#: includes/audit.php:182
+msgid "Show short posts →"
+msgstr "Mostrar posts curtos →"
+
+#: includes/audit.php:201
+msgid "Keyword Density"
+msgstr "Densidade de palavra-chave"
+
+#: includes/audit.php:202
+msgid "Checks focus keyword usage."
+msgstr "Verifica o uso da palavra-chave principal."
+
+#: includes/audit.php:204
+msgid "Show low-density posts →"
+msgstr "Mostrar posts de baixa densidade →"
+
+#: includes/audit.php:215
+msgid "Internal Links"
+msgstr "Links internos"
+
+#: includes/audit.php:216
+msgid "Ensures posts have internal links."
+msgstr "Garante que os posts contenham links internos."
+
+#: includes/audit.php:218 includes/audit.php:266
+msgid "Show posts →"
+msgstr "Mostrar posts →"
+
+#: includes/audit.php:241
+msgid "External Links"
+msgstr "Links externos"
+
+#: includes/audit.php:242
+msgid "External links add credibility."
+msgstr "Links externos aumentam a credibilidade."
+
+#: includes/audit.php:263
+msgid "Readability"
+msgstr "Legibilidade"
+
+#: includes/audit.php:264
+msgid "Flesch-Kincaid score above 60."
+msgstr "Pontuação Flesch-Kincaid acima de 60."
+
+#: includes/audit.php:277
+msgid "GSC Connected"
+msgstr "GSC conectado"
+
+#: includes/audit.php:278
+msgid "Google Search Console integration — pulls keyword data into Clarity."
+msgstr "Integração com o Google Search Console — importa dados de palavras-chave para o Clarity."
+
+#: includes/audit.php:281
+msgid "View data"
+msgstr "Ver dados"
+
+#: includes/audit.php:282
+msgid "Connect Search Console"
+msgstr "Conectar Search Console"
+
+#: includes/audit.php:288
+msgid "Social Links"
+msgstr "Links sociais"
+
+#: includes/audit.php:289
+msgid "Social profiles for schema."
+msgstr "Perfis sociais para schema."
+
+#: includes/audit.php:291
+msgid "Add social →"
+msgstr "Adicionar redes sociais →"
+
+#: includes/audit.php:297
+msgid "Organization Logo"
+msgstr "Logo da organização"
+
+#: includes/audit.php:298
+msgid "Logo for schema markup."
+msgstr "Logo para marcação schema."
+
+#: includes/audit.php:300 includes/v290-redesign.php:124
+msgid "Add logo →"
+msgstr "Adicionar logo →"
+
+#: includes/audit.php:306
+msgid "Contact Info"
+msgstr "Informações de contato"
+
+#: includes/audit.php:307
+msgid "Contact phone for schema."
+msgstr "Telefone de contato para schema."
+
+#: includes/audit.php:309
+msgid "Add contact →"
+msgstr "Adicionar contato →"
+
+#: includes/audit.php:320
+msgid "Schema Markup"
+msgstr "Marcação Schema"
+
+#: includes/audit.php:321
+msgid "Schema types set on posts."
+msgstr "Tipos de schema definidos nos posts."
+
+#: includes/audit.php:323 includes/v290-redesign.php:92
+msgid "Schema settings →"
+msgstr "Configurações de schema →"
+
+#: includes/audit.php:329
+msgid "Auto Image Alt"
+msgstr "Texto Alt automático"
+
+#: includes/audit.php:330
+msgid "Auto-generate alt text on upload."
+msgstr "Gera texto alt automaticamente ao enviar imagens."
+
+#: includes/audit.php:332
+msgid "Enable auto-alt →"
+msgstr "Ativar alt automático →"
+
+#: includes/audit.php:338
+msgid "Local SEO"
+msgstr "SEO local"
+
+#: includes/audit.php:339
+msgid "Business address for local schema."
+msgstr "Endereço comercial para schema local."
+
+#: includes/audit.php:341
+msgid "Add address →"
+msgstr "Adicionar endereço →"
+
+#: includes/audit.php:346
+msgid "Breadcrumbs"
+msgstr "Breadcrumbs"
+
+#: includes/audit.php:347
+msgid "Use [clarity_seo_breadcrumbs] shortcode."
+msgstr "Use o shortcode [clarity_seo_breadcrumbs]."
+
+#: includes/audit.php:355 includes/settings.php:85
+msgid "Redirects"
+msgstr "Redirecionamentos"
+
+#: includes/audit.php:356
+msgid "Redirect manager configured."
+msgstr "Gerenciador de redirecionamentos configurado."
+
+#: includes/audit.php:358
+msgid "Manage →"
+msgstr "Gerenciar →"
+
+#: includes/audit.php:365
+msgid "Monitor broken URLs."
+msgstr "Monitore URLs quebradas."
+
+#: includes/audit.php:373
+msgid "Keyword Tracking"
+msgstr "Rastreamento de palavras-chave"
+
+#: includes/audit.php:374
+msgid "Track keyword positions via GSC."
+msgstr "Acompanhe posições de palavras-chave via GSC."
+
+#: includes/audit.php:376
+msgid "Add keywords →"
+msgstr "Adicionar palavras-chave →"
+
+#: includes/audit.php:382
+msgid "Default OG Image"
+msgstr "Imagem OG padrão"
+
+#: includes/audit.php:383
+msgid "Fallback image for social sharing."
+msgstr "Imagem reserva para compartilhamento em redes sociais."
+
+#: includes/audit.php:385
+msgid "Set OG image →"
+msgstr "Definir imagem OG →"
+
+#: includes/audit.php:392
+msgid "Initial configuration completed."
+msgstr "Configuração inicial concluída."
+
+#: includes/audit.php:394
+msgid "Run Wizard"
+msgstr "Executar assistente"
+
+#: includes/audit.php:404
+msgid "AI Search Readiness (/llms.txt)"
+msgstr "Prontidão para Busca em IA (/llms.txt)"
+
+#: includes/audit.php:405
+msgid "Verifies /llms.txt is reachable and AI crawlers (GPTBot, ClaudeBot, PerplexityBot) are welcomed."
+msgstr "Verifica se /llms.txt está acessível e se os rastreadores de IA (GPTBot, ClaudeBot, PerplexityBot) são bem-vindos."
+
+#: includes/audit.php:409 includes/v290-redesign.php:82
+msgid "View /llms.txt →"
+msgstr "Ver /llms.txt →"
+
+#: includes/audit.php:419
+msgid "Run 30+ automated SEO checks across your site."
+msgstr "Execute mais de 30 verificações automáticas de SEO em todo o seu site."
+
+#: includes/audit.php:426
+#, php-format
+msgid "%1$d passed · %2$d warnings · %3$d failed"
+msgstr "%1$d aprovados · %2$d avisos · %3$d falhas"
+
+#: includes/audit.php:428
+msgid "Filter the results below to focus on what needs fixing."
+msgstr "Filtre os resultados abaixo para focar no que precisa ser corrigido."
+
+#: includes/audit.php:432
+#, php-format
+msgid "All (%d)"
+msgstr "Todos (%d)"
+
+#: includes/audit.php:434
+#, php-format
+msgid "Failed (%d)"
+msgstr "Falhas (%d)"
+
+#: includes/audit.php:436
+#, php-format
+msgid "Warnings (%d)"
+msgstr "Avisos (%d)"
+
+#: includes/audit.php:438
+#, php-format
+msgid "Passed (%d)"
+msgstr "Aprovados (%d)"
+
+#: includes/audit.php:446
+msgid "Pass"
+msgstr "Aprovado"
+
+#: includes/audit.php:448
+msgid "Fail"
+msgstr "Falha"
+
+#: includes/audit.php:450
+msgid "Warning"
+msgstr "Aviso"
+
+#: includes/audit.php:476
+msgid "⚡ Fix this →"
+msgstr "⚡ Corrigir isto →"
+
+#: includes/breadcrumbs.php:26
+msgid "Home"
+msgstr "Início"
+
+#: includes/breadcrumbs.php:80
+#, php-format
+msgid "Search: %s"
+msgstr "Busca: %s"
+
+#: includes/conflict-detector.php:72
+msgid "Heads up — another SEO plugin is active"
+msgstr "Atenção — outro plugin de SEO está ativo"
+
+#: includes/conflict-detector.php:78
+#, php-format
+msgid "Clarity SEO detected %s running alongside it. Two SEO plugins both writing meta tags can produce duplicates and confuse Google — usually you only want one active."
+msgstr "O Clarity SEO detectou o %s em execução ao mesmo tempo. Dois plugins de SEO gravando meta tags podem gerar duplicatas e confundir o Google — geralmente você só quer um ativo."
+
+#: includes/conflict-detector.php:84
+msgid "Pick one of the two:"
+msgstr "Escolha uma das opções:"
+
+#: includes/conflict-detector.php:85
+msgid "Keep your existing SEO plugin and deactivate Clarity, OR deactivate the other and let Clarity handle SEO (lightweight + AI search + Site Kit GSC inside Clarity)."
+msgstr "Mantenha seu plugin de SEO atual e desative o Clarity, OU desative o outro e deixe o Clarity cuidar do SEO (leve + busca em IA + GSC via Site Kit dentro do Clarity)."
+
+#: includes/conflict-detector.php:89
+#, php-format
+msgid "Open %s →"
+msgstr "Abrir %s →"
+
+#: includes/conflict-detector.php:90
+msgid "Clarity settings →"
+msgstr "Configurações do Clarity →"
+
+#: includes/conflict-detector.php:91
+msgid "I know what I'm doing — dismiss"
+msgstr "Sei o que estou fazendo — dispensar"
+
+#: includes/database.php:197
+msgid "Security check failed"
+msgstr "Falha na verificação de segurança"
+
+#: includes/database.php:201 includes/redirections.php:79
+msgid "Unauthorized access"
+msgstr "Acesso não autorizado"
+
+#: includes/gsc-sitekit.php:125
+msgid "Search performance (28d)"
+msgstr "Desempenho de busca (28d)"
+
+#: includes/gsc-sitekit.php:127
+msgid "View all →"
+msgstr "Ver tudo →"
+
+#: includes/gsc-sitekit.php:131 includes/gsc-sitekit.php:222
+#: includes/gsc-sitekit.php:347 includes/gsc-sitekit.php:443
+msgid "Clicks"
+msgstr "Cliques"
+
+#: includes/gsc-sitekit.php:135 includes/gsc-sitekit.php:223
+#: includes/gsc-sitekit.php:348 includes/gsc-sitekit.php:444
+msgid "Impressions"
+msgstr "Impressões"
+
+#: includes/gsc-sitekit.php:139
+msgid "Top keyword"
+msgstr "Principal palavra-chave"
+
+#: includes/gsc-sitekit.php:199
+msgid "Overview"
+msgstr "Visão geral"
+
+#: includes/gsc-sitekit.php:200
+msgid "Keywords"
+msgstr "Palavras-chave"
+
+#: includes/gsc-sitekit.php:202
+msgid "Countries"
+msgstr "Países"
+
+#: includes/gsc-sitekit.php:203 includes/rank-tracker.php:124
+msgid "Rank tracker"
+msgstr "Rastreador de posições"
+
+#: includes/gsc-sitekit.php:224 includes/gsc-sitekit.php:445
+msgid "CTR"
+msgstr "CTR"
+
+#: includes/gsc-sitekit.php:225
+msgid "Avg position"
+msgstr "Posição média"
+
+#: includes/gsc-sitekit.php:233
+#, php-format
+msgid "Live Search Console data for property %s — last %s."
+msgstr "Dados ao vivo do Search Console para a propriedade %s — últimos %s."
+
+#: includes/gsc-sitekit.php:234
+msgid "Open in GSC →"
+msgstr "Abrir no GSC →"
+
+#: includes/gsc-sitekit.php:240 includes/rank-tracker.php:157
+msgid "Keyword"
+msgstr "Palavra-chave"
+
+#: includes/gsc-sitekit.php:245
+msgid "Page"
+msgstr "Página"
+
+#: includes/gsc-sitekit.php:250
+msgid "Country"
+msgstr "País"
+
+#: includes/gsc-sitekit.php:260
+msgid "Data via Google Site Kit · cached 6h · GSC reports lag 2–3 days."
+msgstr "Dados via Google Site Kit · cache de 6h · relatórios do GSC têm atraso de 2–3 dias."
+
+#: includes/gsc-sitekit.php:261
+msgid "Site Kit dashboard"
+msgstr "Painel do Site Kit"
+
+#: includes/gsc-sitekit.php:301
+msgid "Not enough data to chart yet."
+msgstr "Ainda não há dados suficientes para gerar o gráfico."
+
+#: includes/gsc-sitekit.php:351
+#, php-format
+msgid "%d days"
+msgstr "%d dias"
+
+#: includes/gsc-sitekit.php:406
+msgid "no prior data"
+msgstr "sem dados anteriores"
+
+#: includes/gsc-sitekit.php:426
+msgid "vs prev"
+msgstr "vs anterior"
+
+#: includes/gsc-sitekit.php:435
+msgid "No data yet — Search Console has a 2–3 day reporting lag."
+msgstr "Ainda sem dados — o Search Console tem um atraso de 2–3 dias nos relatórios."
+
+#: includes/gsc-sitekit.php:446
+msgid "Position"
+msgstr "Posição"
+
+#: includes/image-seo.php:52
+msgid "Find text is required."
+msgstr "O texto de busca é obrigatório."
+
+#: includes/image-seo.php:78
+#, php-format
+msgid "Bulk alt updated: %d of %d images processed."
+msgstr "Texto alt atualizado em massa: %d de %d imagens processadas."
+
+#: includes/import-export.php:88
+#, php-format
+msgid "Import from %1$s complete: %2$d posts imported, %3$d skipped (already had data)."
+msgstr "Importação do %1$s concluída: %2$d posts importados, %3$d ignorados (já tinham dados)."
+
+#: includes/metabox.php:32
+msgid "Clarity SEO Settings"
+msgstr "Configurações do Clarity SEO"
+
+#: includes/metabox.php:121
+msgid "Improve: Shorten sentences, use common words."
+msgstr "Melhorar: encurte as frases e use palavras mais comuns."
+
+#: includes/metabox.php:122
+msgid "Good: Easy to read."
+msgstr "Bom: fácil de ler."
+
+#: includes/metabox.php:131
+msgid "High — consider reducing."
+msgstr "Alta — considere reduzir."
+
+#: includes/metabox.php:133
+msgid "Low — add more naturally."
+msgstr "Baixa — adicione mais naturalmente."
+
+#: includes/metabox.php:135
+msgid "Optimal."
+msgstr "Ideal."
+
+#: includes/metabox.php:178
+msgid "Meta Title"
+msgstr "Meta título"
+
+#: includes/metabox.php:181 includes/metabox.php:190 includes/metabox.php:404
+msgid "characters"
+msgstr "caracteres"
+
+#: includes/metabox.php:182
+msgid "sweet spot: 30–60"
+msgstr "faixa ideal: 30–60"
+
+#: includes/metabox.php:187
+msgid "Meta Description"
+msgstr "Meta descrição"
+
+#: includes/metabox.php:191
+msgid "sweet spot: 120–160"
+msgstr "faixa ideal: 120–160"
+
+#: includes/metabox.php:212
+msgid "Add a meta description to see a preview here."
+msgstr "Adicione uma meta descrição para ver a prévia aqui."
+
+#: includes/metabox.php:222
+msgid "Google preview"
+msgstr "Prévia no Google"
+
+#: includes/metabox.php:224
+msgid "Desktop"
+msgstr "Desktop"
+
+#: includes/metabox.php:225
+msgid "Mobile"
+msgstr "Celular"
+
+#: includes/metabox.php:307
+msgid "Meta Keywords:"
+msgstr "Meta palavras-chave:"
+
+#: includes/metabox.php:312
+msgid "Focus Keywords:"
+msgstr "Palavras-chave principais:"
+
+#: includes/metabox.php:313
+msgid "primary keyword"
+msgstr "palavra-chave principal"
+
+#: includes/metabox.php:317
+msgid "OG Image URL:"
+msgstr "URL da imagem OG:"
+
+#: includes/metabox.php:322
+msgid "Service Schema Description:"
+msgstr "Descrição do Schema de Serviço:"
+
+#: includes/metabox.php:327
+msgid "Schema Type:"
+msgstr "Tipo de Schema:"
+
+#: includes/metabox.php:334
+msgid "Disable Schema on this Post"
+msgstr "Desativar Schema neste post"
+
+#: includes/metabox.php:341
+msgid "Noindex / Nofollow this Post"
+msgstr "Noindex / Nofollow neste post"
+
+#: includes/metabox.php:347
+msgid "Readability Score:"
+msgstr "Pontuação de legibilidade:"
+
+#: includes/metabox.php:353
+msgid "Keyword Density:"
+msgstr "Densidade de palavra-chave:"
+
+#: includes/metabox.php:359
+msgid "SEO Score:"
+msgstr "Pontuação SEO:"
+
+#: includes/metabox.php:364
+msgid "Internal Linking Suggestions:"
+msgstr "Sugestões de links internos:"
+
+#: includes/metabox.php:372
+msgid "No suggestions — Add focus keywords to see related posts."
+msgstr "Sem sugestões — adicione palavras-chave principais para ver posts relacionados."
+
+#: includes/metabox.php:409
+msgid "characters (recommended: 120-160)"
+msgstr "caracteres (recomendado: 120-160)"
+
+#: includes/metabox.php:537
+msgid "SEO"
+msgstr "SEO"
+
+#: includes/rank-tracker.php:125
+msgid "FREE"
+msgstr "GRÁTIS"
+
+#: includes/rank-tracker.php:128
+#, php-format
+msgid "Track up to %d keywords. We fetch their position daily from your Search Console data — see if you're climbing or slipping."
+msgstr "Acompanhe até %d palavras-chave. Buscamos a posição diariamente nos dados do Search Console — veja se você está subindo ou caindo."
+
+#: includes/rank-tracker.php:133
+msgid "Connect Site Kit first."
+msgstr "Conecte o Site Kit primeiro."
+
+#: includes/rank-tracker.php:134
+msgid "The rank tracker reads position data from your Search Console connection."
+msgstr "O rastreador de posições lê os dados de ranqueamento da sua conexão com o Search Console."
+
+#: includes/rank-tracker.php:142
+#, php-format
+msgid "Your %d keywords (one per line)"
+msgstr "Suas %d palavras-chave (uma por linha)"
+
+#: includes/rank-tracker.php:144
+msgid "wordpress seo plugin&#10;lightweight seo&#10;ai search visibility"
+msgstr "plugin seo wordpress&#10;seo leve&#10;visibilidade em busca ia"
+
+#: includes/rank-tracker.php:146
+msgid "Updates daily. Tip: pick keywords you actually rank for or want to."
+msgstr "Atualizado diariamente. Dica: escolha palavras-chave para as quais você já ranqueia ou deseja ranquear."
+
+#: includes/rank-tracker.php:147
+msgid "Save & refresh"
+msgstr "Salvar e atualizar"
+
+#: includes/rank-tracker.php:152
+msgid "Add your first keyword above to start tracking."
+msgstr "Adicione sua primeira palavra-chave acima para começar a monitorar."
+
+#: includes/rank-tracker.php:158
+msgid "Current"
+msgstr "Atual"
+
+#: includes/rank-tracker.php:159
+msgid "Change"
+msgstr "Variação"
+
+#: includes/rank-tracker.php:160
+msgid "30-day trend"
+msgstr "Tendência (30 dias)"
+
+#: includes/rank-tracker.php:201
+#, php-format
+msgid "Last refresh: %s"
+msgstr "Última atualização: %s"
+
+#: includes/rank-tracker.php:203
+msgid "No history yet — first fetch runs daily."
+msgstr "Sem histórico ainda — a primeira coleta roda diariamente."
+
+#: includes/rank-tracker.php:206
+msgid "Refresh now"
+msgstr "Atualizar agora"
+
+#: includes/rank-tracker.php:211
+msgid "Want more?"
+msgstr "Quer mais?"
+
+#: includes/rank-tracker.php:212
+msgid "Clarity Pro tracks 100 keywords, keeps 12 months of history, refreshes hourly, and emails you on rank drops."
+msgstr "O Clarity Pro acompanha 100 palavras-chave, mantém 12 meses de histórico, atualiza a cada hora e envia alertas por e-mail em quedas de posição."
+
+#: includes/rank-tracker.php:213 includes/settings.php:287
+msgid "See Pro →"
+msgstr "Ver o Pro →"
+
+#: includes/redirections.php:89
+msgid "All 404 logs cleared."
+msgstr "Todos os logs 404 foram limpos."
+
+#: includes/redirections.php:103
+msgid "Track broken URLs and create 301 redirects with regex support."
+msgstr "Monitore URLs quebradas e crie redirecionamentos 301 com suporte a regex."
+
+#: includes/redirections.php:111
+msgid "Export CSV"
+msgstr "Exportar CSV"
+
+#: includes/redirections.php:117
+msgid "Clear All"
+msgstr "Limpar tudo"
+
+#: includes/redirections.php:117
+msgid "Are you sure?"
+msgstr "Tem certeza?"
+
+#: includes/redirections.php:124
+#, php-format
+msgid "%s items"
+msgstr "%s itens"
+
+#: includes/redirections.php:129
+msgid "&laquo;"
+msgstr "&laquo;"
+
+#: includes/redirections.php:130
+msgid "&raquo;"
+msgstr "&raquo;"
+
+#: includes/redirections.php:142
+msgid "URL"
+msgstr "URL"
+
+#: includes/redirections.php:143
+msgid "Count"
+msgstr "Contagem"
+
+#: includes/redirections.php:144
+msgid "First Seen"
+msgstr "Visto pela 1ª vez"
+
+#: includes/redirections.php:145
+msgid "Last Seen"
+msgstr "Visto por último"
+
+#: includes/redirections.php:146
+msgid "Referer"
+msgstr "Origem (Referer)"
+
+#: includes/redirections.php:166
+msgid "Direct"
+msgstr "Direto"
+
+#: includes/redirections.php:185
+msgid "No 404 errors logged yet."
+msgstr "Nenhum erro 404 registrado ainda."
+
+#: includes/score-engine.php:76
+msgid "Meta title set (30-60 chars)"
+msgstr "Meta título definido (30-60 caracteres)"
+
+#: includes/score-engine.php:79
+msgid "Write a meta title between 30 and 60 characters."
+msgstr "Escreva um meta título entre 30 e 60 caracteres."
+
+#: includes/score-engine.php:83
+msgid "Meta description set (120-160 chars)"
+msgstr "Meta descrição definida (120-160 caracteres)"
+
+#: includes/score-engine.php:86
+msgid "Write a meta description between 120 and 160 characters."
+msgstr "Escreva uma meta descrição entre 120 e 160 caracteres."
+
+#: includes/score-engine.php:90
+msgid "Focus keyword set"
+msgstr "Palavra-chave principal definida"
+
+#: includes/score-engine.php:93
+msgid "Add at least one focus keyword."
+msgstr "Adicione pelo menos uma palavra-chave principal."
+
+#: includes/score-engine.php:97
+msgid "Focus keyword in meta title"
+msgstr "Palavra-chave principal no meta título"
+
+#: includes/score-engine.php:100
+msgid "Include your focus keyword in the meta title."
+msgstr "Inclua sua palavra-chave principal no meta título."
+
+#: includes/score-engine.php:104
+msgid "Focus keyword in first 100 words"
+msgstr "Palavra-chave principal nas primeiras 100 palavras"
+
+#: includes/score-engine.php:107
+msgid "Use your focus keyword early in the post body."
+msgstr "Use sua palavra-chave principal logo no início do conteúdo do post."
+
+#: includes/score-engine.php:111
+msgid "At least 300 words of content"
+msgstr "Pelo menos 300 palavras de conteúdo"
+
+#: includes/score-engine.php:114
+msgid "Expand the post to at least 300 words."
+msgstr "Expanda o post para pelo menos 300 palavras."
+
+#: includes/score-engine.php:118
+msgid "At least one internal link"
+msgstr "Pelo menos um link interno"
+
+#: includes/score-engine.php:121
+msgid "Add at least one link to another page on your site."
+msgstr "Adicione pelo menos um link para outra página do seu site."
+
+#: includes/score-engine.php:125
+msgid "At least one image with alt text"
+msgstr "Pelo menos uma imagem com texto alt"
+
+#: includes/score-engine.php:128
+msgid "Add an image with descriptive alt text."
+msgstr "Adicione uma imagem com texto alternativo descritivo."
+
+#: includes/score-engine.php:132
+msgid "Open Graph image set"
+msgstr "Imagem Open Graph definida"
+
+#: includes/score-engine.php:135
+msgid "Set a featured image or OG image."
+msgstr "Defina uma imagem destacada ou imagem OG."
+
+#: includes/score-engine.php:170
+msgid "Schema.org markup enabled for this post"
+msgstr "Marcação Schema.org ativada para este post"
+
+#: includes/score-engine.php:173
+msgid "Enable Schema.org markup in the Clarity SEO metabox."
+msgstr "Ative a marcação Schema.org na caixa do Clarity SEO."
+
+#: includes/score-engine.php:177
+msgid "Plain-English summary (meta description)"
+msgstr "Resumo claro e direto (meta descrição)"
+
+#: includes/score-engine.php:180
+msgid "Write a meta description ≥ 100 chars — this is what LLMs quote."
+msgstr "Escreva uma meta descrição com ≥ 100 caracteres — é isso que os LLMs citam."
+
+#: includes/score-engine.php:184
+msgid "Question-style heading (FAQ-extractable by LLMs)"
+msgstr "Título em forma de pergunta (extraível como FAQ por LLMs)"
+
+#: includes/score-engine.php:187
+msgid "Add at least one H2 or H3 that asks a question. Example: \"How does X work?\""
+msgstr "Adicione pelo menos um H2 ou H3 em formato de pergunta. Exemplo: \"Como funciona X?\""
+
+#: includes/score-engine.php:191
+msgid "Structured content (3+ H2 sections)"
+msgstr "Conteúdo estruturado (3+ seções H2)"
+
+#: includes/score-engine.php:194
+msgid "Add at least 3 H2 headings — LLMs use structure to navigate content."
+msgstr "Adicione pelo menos 3 títulos H2 — LLMs usam a estrutura para navegar pelo conteúdo."
+
+#: includes/score-engine.php:198
+msgid "Lists or steps (LLM-friendly format)"
+msgstr "Listas ou passos (formato amigável para LLMs)"
+
+#: includes/score-engine.php:201
+msgid "Use at least one bulleted or numbered list — LLMs extract these as answers."
+msgstr "Use pelo menos uma lista com marcadores ou numerada — LLMs extraem listas como respostas."
+
+#: includes/score-engine.php:205
+msgid "External source / citation (builds trust)"
+msgstr "Fonte externa / citação (gera confiança)"
+
+#: includes/score-engine.php:208
+msgid "Link to at least one external authoritative source — LLMs weight citation graph."
+msgstr "Inclua link para pelo menos uma fonte externa confiável — LLMs valorizam o grafo de citações."
+
+#: includes/score-engine.php:212
+msgid "Length 800-2,500 words (LLM extraction sweet spot)"
+msgstr "Extensão de 800 a 2.500 palavras (ideal para extração por LLMs)"
+
+#: includes/score-engine.php:215
+msgid "LLMs prefer 800-2,500 word posts. Current: "
+msgstr "LLMs preferem posts de 800 a 2.500 palavras. Atual: "
+
+#: includes/score-engine.php:219
+msgid "Author byline (E-E-A-T signal)"
+msgstr "Assinatura de autor (sinal E-E-A-T)"
+
+#: includes/score-engine.php:222
+msgid "Assign an author with a filled bio."
+msgstr "Atribua um autor com biografia preenchida."
+
+#: includes/score-engine.php:226
+msgid "Updated within last 12 months (recency signal)"
+msgstr "Atualizado nos últimos 12 meses (sinal de atualidade)"
+
+#: includes/score-engine.php:229
+msgid "Refresh / re-publish the post. LLMs prefer recent sources."
+msgstr "Atualize ou republique o post. LLMs dão preferência a fontes recentes."
+
+#: includes/score-engine.php:276
+msgid "SEO Score"
+msgstr "Pontuação SEO"
+
+#: includes/score-engine.php:277
+msgid "AI Search Score"
+msgstr "Pontuação de Busca em IA"
+
+#: includes/score-engine.php:279
+msgid "Click an unchecked item below to see what to fix."
+msgstr "Clique em um item não marcado abaixo para ver o que corrigir."
+
+#: includes/score-engine.php:280
+msgid "SEO = Google blue links · AI Search = ChatGPT/Claude/Gemini citation readiness"
+msgstr "SEO = links azuis do Google · Busca em IA = prontidão para citações no ChatGPT/Claude/Gemini"
+
+#: includes/score-engine.php:290
+#, php-format
+msgid "Checklist (SEO: %1$d/%2$d · AI Search: %3$d/%4$d)"
+msgstr "Checklist (SEO: %1$d/%2$d · Busca em IA: %3$d/%4$d)"
+
+#: includes/score-engine.php:297
+msgid "SEO Checks"
+msgstr "Verificações SEO"
+
+#: includes/score-engine.php:308
+msgid "AI Search Checks"
+msgstr "Verificações de Busca em IA"
+
+#: includes/settings.php:76
+msgid "Configure default SEO, schema, Google Search Console and AI search behavior."
+msgstr "Configure SEO padrão, schema, Google Search Console e comportamento de busca em IA."
+
+#: includes/settings.php:82
+msgid "General"
+msgstr "Geral"
+
+#: includes/settings.php:83
+msgid "Schema & Local"
+msgstr "Schema e Local"
+
+#: includes/settings.php:84
+msgid "Search Console"
+msgstr "Search Console"
+
+#: includes/settings.php:88
+msgid "Tools"
+msgstr "Ferramentas"
+
+#: includes/settings.php:163
+msgid "Organization Schema"
+msgstr "Schema de Organização"
+
+#: includes/settings.php:165 includes/settings.php:172
+#: includes/settings.php:181 includes/settings.php:188
+msgid "Enabled"
+msgstr "Ativado"
+
+#: includes/settings.php:166 includes/settings.php:173
+#: includes/settings.php:182 includes/settings.php:189
+msgid "Disabled"
+msgstr "Desativado"
+
+#: includes/settings.php:170
+msgid "FAQ Schema"
+msgstr "Schema de FAQ"
+
+#: includes/settings.php:179
+msgid "Video Schema"
+msgstr "Schema de Vídeo"
+
+#: includes/settings.php:186
+msgid "Multiple Schema Types"
+msgstr "Múltiplos tipos de Schema"
+
+#: includes/settings.php:205
+msgid "See your real keyword positions, impressions and clicks inside Clarity — without writing a single line of code."
+msgstr "Veja suas posições reais de palavras-chave, impressões e cliques dentro do Clarity — sem escrever uma única linha de código."
+
+#: includes/settings.php:231
+msgid "Search Console is connected to Google Site Kit"
+msgstr "O Search Console está conectado ao Google Site Kit"
+
+#: includes/settings.php:233
+#, php-format
+msgid "Property %s. View your keyword performance in the Site Kit dashboard."
+msgstr "Propriedade %s. Veja o desempenho das suas palavras-chave no painel do Site Kit."
+
+#: includes/settings.php:235
+msgid "Open Site Kit dashboard"
+msgstr "Abrir painel do Site Kit"
+
+#: includes/settings.php:244 includes/settings.php:252
+msgid "1 step away from keyword tracking"
+msgstr "A 1 passo do rastreamento de palavras-chave"
+
+#: includes/settings.php:245
+msgid "You have Google Site Kit installed. Connect its Search Console module — Clarity reads from it automatically."
+msgstr "Você já tem o Google Site Kit instalado. Conecte o módulo Search Console — o Clarity lê os dados dele automaticamente."
+
+#: includes/settings.php:246
+msgid "Open Site Kit settings →"
+msgstr "Abrir configurações do Site Kit →"
+
+#: includes/settings.php:253
+msgid "Google Site Kit is installed but not activated. Activate it and Clarity pulls Search Console data for you automatically."
+msgstr "O Google Site Kit está instalado, mas não está ativo. Ative-o e o Clarity importará os dados do Search Console automaticamente."
+
+#: includes/settings.php:254
+msgid "Activate Site Kit →"
+msgstr "Ativar Site Kit →"
+
+#: includes/settings.php:265
+msgid "Use Google Site Kit (recommended)"
+msgstr "Usar Google Site Kit (recomendado)"
+
+#: includes/settings.php:266
+msgid "Google's own free plugin. Sign in with your Google account once — no copying keys, no expiring tokens."
+msgstr "O plugin gratuito oficial do Google. Entre com sua conta Google uma única vez — sem copiar chaves nem renovar tokens expirados."
+
+#: includes/settings.php:270
+msgid "How it works:"
+msgstr "Como funciona:"
+
+#: includes/settings.php:271
+msgid "Install Site Kit, click \"Sign in with Google\", give it Search Console access. Clarity reads the connection from Site Kit — no setup on this page."
+msgstr "Instale o Site Kit, clique em \"Entrar com o Google\" e conceda acesso ao Search Console. O Clarity lê a conexão do Site Kit — sem configurar nada nesta página."
+
+#: includes/settings.php:274
+msgid "Install Site Kit (free)"
+msgstr "Instalar Site Kit (grátis)"
+
+#: includes/settings.php:275
+msgid "Learn more →"
+msgstr "Saiba mais →"
+
+#: includes/settings.php:284
+msgid "Even simpler with Clarity Pro"
+msgstr "Ainda mais simples com o Clarity Pro"
+
+#: includes/settings.php:285
+msgid "One-click \"Connect with Google\" — no extra plugins. Keyword reports + AI search visibility inside Clarity."
+msgstr "\"Conectar com o Google\" em um clique — sem plugins extras. Relatórios de palavras-chave + visibilidade em buscas de IA dentro do Clarity."
+
+#: includes/settings.php:292
+msgid "Advanced: paste an access token manually (developers only)"
+msgstr "Avançado: colar um token de acesso manualmente (apenas desenvolvedores)"
+
+#: includes/settings.php:295
+#, php-format
+msgid "For developers comfortable with OAuth: get a token via the %s using the scope %s, then paste below. Tokens expire after ~1 hour."
+msgstr "Para desenvolvedores familiarizados com OAuth: obtenha um token via %s usando o escopo %s e cole abaixo. Os tokens expiram após ~1 hora."
+
+#: includes/settings.php:297
+msgid "Access Token"
+msgstr "Token de acesso"
+
+#: includes/settings.php:301
+msgid "Site URL"
+msgstr "URL do site"
+
+#: includes/settings.php:303
+msgid "Format: sc-domain:yourdomain.com (Domain property) or https://yourdomain.com/ (URL prefix property)"
+msgstr "Formato: sc-domain:yourdomain.com (propriedade de domínio) ou https://yourdomain.com/ (propriedade de prefixo de URL)"
+
+#: includes/settings.php:312
+msgid "Import meta titles, descriptions, and focus keywords from another SEO plugin. Existing Clarity SEO data will not be overwritten."
+msgstr "Importe meta títulos, descrições e palavras-chave principais de outro plugin de SEO. Os dados existentes do Clarity SEO não serão sobrescritos."
+
+#: includes/settings.php:315
+msgid "Import Source"
+msgstr "Origem da importação"
+
+#: includes/settings.php:322
+msgid "Import SEO data? Existing Clarity SEO fields will not be overwritten."
+msgstr "Importar dados de SEO? Os campos existentes do Clarity SEO não serão sobrescritos."
+
+#: includes/settings.php:322
+msgid "Import Now"
+msgstr "Importar agora"
+
+#: includes/settings.php:329
+msgid "Quick Tools"
+msgstr "Ferramentas rápidas"
+
+#: includes/settings.php:330
+msgid "Auto-generate meta titles and descriptions for all published posts and pages that don't have them yet."
+msgstr "Gere automaticamente meta títulos e meta descrições para todos os posts e páginas publicados que ainda não os possuem."
+
+#: includes/settings.php:343
+msgid "Generate meta titles and descriptions for all posts missing them?"
+msgstr "Gerar meta títulos e descrições para todos os posts sem esses campos?"
+
+#: includes/settings.php:345
+msgid "Processing..."
+msgstr "Processando..."
+
+#: includes/settings.php:354
+msgid "titles,"
+msgstr "títulos,"
+
+#: includes/settings.php:354
+msgid "descriptions generated."
+msgstr "descrições geradas."
+
+#: includes/settings.php:357
+msgid "Error occurred."
+msgstr "Ocorreu um erro."
+
+#: includes/settings.php:363
+msgid "Request failed."
+msgstr "Falha na solicitação."
+
+#: includes/settings.php:379
+msgid "From URL"
+msgstr "URL de origem"
+
+#: includes/settings.php:380 includes/settings.php:408
+msgid "To URL"
+msgstr "URL de destino"
+
+#: includes/settings.php:381
+msgid "Action"
+msgstr "Ação"
+
+#: includes/settings.php:391
+msgid "Delete"
+msgstr "Excluir"
+
+#: includes/settings.php:399
+msgid "No redirects configured yet."
+msgstr "Nenhum redirecionamento configurado ainda."
+
+#: includes/settings.php:404
+msgid "From URL (path or regex)"
+msgstr "URL de origem (caminho ou regex)"
+
+#: includes/settings.php:413
+msgid "Add Redirect"
+msgstr "Adicionar redirecionamento"
+
+#: includes/setup-wizard.php:17
+msgid "Unauthorized access."
+msgstr "Acesso não autorizado."
+
+#: includes/setup-wizard.php:53
+msgid "Your Clarity SEO is set up. Pick your next move below."
+msgstr "Seu Clarity SEO está configurado. Escolha seu próximo passo abaixo."
+
+#: includes/setup-wizard.php:54
+msgid "3 minutes to set the SEO basics for your whole site."
+msgstr "3 minutos para configurar o básico de SEO em todo o seu site."
+
+#: includes/setup-wizard.php:64
+msgid "Setup complete — nice work"
+msgstr "Configuração concluída — ótimo trabalho"
+
+#: includes/setup-wizard.php:65
+msgid "You can revisit any of these settings any time."
+msgstr "Você pode revisar qualquer uma dessas configurações quando quiser."
+
+#: includes/setup-wizard.php:67
+msgid "Open dashboard"
+msgstr "Abrir painel"
+
+#: includes/setup-wizard.php:68
+msgid "Run SEO audit"
+msgstr "Executar auditoria SEO"
+
+#: includes/setup-wizard.php:69
+msgid "All settings"
+msgstr "Todas as configurações"
+
+#: includes/setup-wizard.php:76
+msgid "One more thing — connect Search Console"
+msgstr "Mais uma coisa — conecte o Search Console"
+
+#: includes/setup-wizard.php:77
+msgid "Install Google Site Kit (free) and your real keyword positions, impressions and clicks appear inside Clarity automatically. It's the single biggest value-add in the free version."
+msgstr "Instale o Google Site Kit (grátis) e suas posições reais de palavras-chave, impressões e cliques aparecerão automaticamente no Clarity. É o maior diferencial da versão gratuita."
+
+#: includes/setup-wizard.php:78
+msgid "Install Site Kit"
+msgstr "Instalar Site Kit"
+
+#: includes/setup-wizard.php:79
+msgid "See setup guide →"
+msgstr "Ver guia de configuração →"
+
+#: includes/setup-wizard.php:89
+msgid "Brand & schema"
+msgstr "Marca e schema"
+
+#: includes/setup-wizard.php:92 includes/setup-wizard.php:132
+msgid "Contact & social"
+msgstr "Contato e redes sociais"
+
+#: includes/setup-wizard.php:95 includes/setup-wizard.php:155
+msgid "Optional polish"
+msgstr "Ajustes opcionais"
+
+#: includes/setup-wizard.php:97
+msgid "Save once at the end"
+msgstr "Salve tudo uma única vez no final"
+
+#: includes/setup-wizard.php:105
+msgid "Your brand & schema"
+msgstr "Sua marca e schema"
+
+#: includes/setup-wizard.php:106
+msgid "Powers your Organization schema and Open Graph defaults. Helps Google show your logo and name in search."
+msgstr "Alimenta seu schema Organization e os padrões de Open Graph. Ajuda o Google a exibir seu logo e nome nas buscas."
+
+#: includes/setup-wizard.php:109
+msgid "Organization / site description"
+msgstr "Descrição da organização / site"
+
+#: includes/setup-wizard.php:110
+msgid "A one-liner about what your site does."
+msgstr "Uma frase curta sobre o que o seu site faz."
+
+#: includes/setup-wizard.php:115
+msgid "Logo URL"
+msgstr "URL do logo"
+
+#: includes/setup-wizard.php:119
+msgid "Default share image (OG)"
+msgstr "Imagem padrão de compartilhamento (OG)"
+
+#: includes/setup-wizard.php:125
+msgid "Default keywords"
+msgstr "Palavras-chave padrão"
+
+#: includes/setup-wizard.php:126
+msgid "comma, separated, keywords"
+msgstr "palavras, chave, separadas, por, vírgula"
+
+#: includes/setup-wizard.php:133
+msgid "Lets Google show your phone number, social profiles and verified contact in rich results."
+msgstr "Permite que o Google exiba seu telefone, perfis sociais e contato verificado nos resultados enriquecidos."
+
+#: includes/setup-wizard.php:137
+msgid "Phone"
+msgstr "Telefone"
+
+#: includes/setup-wizard.php:141
+msgid "Type"
+msgstr "Tipo"
+
+#: includes/setup-wizard.php:147
+msgid "Social profiles"
+msgstr "Perfis sociais"
+
+#: includes/setup-wizard.php:149
+msgid "Comma-separated URLs"
+msgstr "URLs separadas por vírgula"
+
+#: includes/setup-wizard.php:155
+msgid "skip if not relevant"
+msgstr "pule se não for relevante"
+
+#: includes/setup-wizard.php:159
+msgid "Local SEO — business address"
+msgstr "SEO local — endereço comercial"
+
+#: includes/setup-wizard.php:160
+msgid "Street, city, country (only if you have a physical location)"
+msgstr "Rua, cidade, país (apenas se você tiver um endereço físico)"
+
+#: includes/setup-wizard.php:163
+msgid "Geo coordinates"
+msgstr "Coordenadas geográficas"
+
+#: includes/setup-wizard.php:171
+msgid "Auto-fill missing image alt text"
+msgstr "Preencher automaticamente texto alt ausente em imagens"
+
+#: includes/setup-wizard.php:171
+msgid "Uses post title as fallback alt when none is set."
+msgstr "Usa o título do post como texto alt alternativo quando nenhum estiver definido."
+
+#: includes/setup-wizard.php:178
+msgid "Finish setup →"
+msgstr "Concluir configuração →"
+
+#: includes/setup-wizard.php:179
+msgid "All fields are optional — Clarity SEO works fine with defaults."
+msgstr "Todos os campos são opcionais — o Clarity SEO funciona perfeitamente com os padrões."
+
+#: includes/tracking.php:75
+msgid "Weekly SEO Report"
+msgstr "Relatório semanal de SEO"
+
+#: includes/tracking.php:76
+msgid "Keyword Positions:"
+msgstr "Posições de palavras-chave:"
+
+#: includes/v290-redesign.php:47 includes/v290-redesign.php:57
+msgid "Meta titles & descriptions"
+msgstr "Meta títulos e descrições"
+
+#: includes/v290-redesign.php:49
+msgid "No published posts yet — add one to start optimising."
+msgstr "Nenhum post publicado ainda — adicione um para começar a otimizar."
+
+#: includes/v290-redesign.php:60
+#, php-format
+msgid "%1$d of %2$d posts have meta data (%3$d%%)"
+msgstr "%1$d de %2$d posts possuem metadados (%3$d%%)"
+
+#: includes/v290-redesign.php:61
+msgid "Generate missing →"
+msgstr "Gerar ausentes →"
+
+#: includes/v290-redesign.php:69
+msgid "XML sitemap"
+msgstr "Sitemap XML"
+
+#: includes/v290-redesign.php:72
+#, php-format
+msgid "Live at %s"
+msgstr "Ativo em %s"
+
+#: includes/v290-redesign.php:73
+msgid "View sitemap →"
+msgstr "Ver sitemap →"
+
+#: includes/v290-redesign.php:79
+msgid "AI search visibility (/llms.txt)"
+msgstr "Visibilidade em buscas de IA (/llms.txt)"
+
+#: includes/v290-redesign.php:81
+msgid "Site discoverable by ChatGPT / Claude / Gemini / Perplexity."
+msgstr "Site descobrível por ChatGPT / Claude / Gemini / Perplexity."
+
+#: includes/v290-redesign.php:89
+msgid "Schema.org markup"
+msgstr "Marcação Schema.org"
+
+#: includes/v290-redesign.php:91
+msgid "Active on posts, pages and products."
+msgstr "Ativa em posts, páginas e produtos."
+
+#: includes/v290-redesign.php:91
+msgid "Disabled in settings."
+msgstr "Desativada nas configurações."
+
+#: includes/v290-redesign.php:107
+#, php-format
+msgid "Connected via Site Kit (%s) — keyword data live in Clarity."
+msgstr "Conectado via Site Kit (%s) — dados de palavras-chave ao vivo no Clarity."
+
+#: includes/v290-redesign.php:108
+msgid "Connected — keyword position data flowing in."
+msgstr "Conectado — dados de posição de palavras-chave sendo sincronizados."
+
+#: includes/v290-redesign.php:110
+msgid "Not connected — connect for keyword tracking."
+msgstr "Não conectado — conecte para rastrear palavras-chave."
+
+#: includes/v290-redesign.php:112
+msgid "View keywords →"
+msgstr "Ver palavras-chave →"
+
+#: includes/v290-redesign.php:112
+msgid "Connect GSC →"
+msgstr "Conectar GSC →"
+
+#: includes/v290-redesign.php:121
+msgid "Organization info"
+msgstr "Dados da organização"
+
+#: includes/v290-redesign.php:123
+msgid "Logo and contact info configured."
+msgstr "Logo e informações de contato configurados."
+
+#: includes/v290-redesign.php:123
+msgid "Add a logo URL for richer Schema.org output."
+msgstr "Adicione uma URL de logo para enriquecer a marcação Schema.org."
+
+#: includes/v290-redesign.php:144
+#, php-format
+msgid "Site SEO health: %1$d of %2$d things set up"
+msgstr "Saúde de SEO do site: %1$d de %2$d itens configurados"
+
+#: includes/v290-redesign.php:147
+msgid "Click any item that needs attention to fix it."
+msgstr "Clique em qualquer item que precise de atenção para corrigi-lo."
+
+#: includes/v290-redesign.php:191
+msgid "Connected · view performance"
+msgstr "Conectado · ver desempenho"
+
+#: includes/v290-redesign.php:191
+msgid "Connect for keyword tracking →"
+msgstr "Conectar para rastrear palavras-chave →"
+
+#: includes/v290-redesign.php:200
+msgid "Traffic + behaviour"
+msgstr "Tráfego + comportamento"
+
+#: includes/v290-redesign.php:209
+msgid "/llms.txt for ChatGPT, Claude, Gemini"
+msgstr "/llms.txt para ChatGPT, Claude, Gemini"
+
+#: includes/v290-redesign.php:217
+msgid "Run full SEO audit"
+msgstr "Executar auditoria SEO completa"
+
+#: includes/v290-redesign.php:218
+msgid "30+ checks · one-click fixes"
+msgstr "30+ verificações · correções em um clique"

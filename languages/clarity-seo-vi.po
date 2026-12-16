@@ -1,0 +1,2066 @@
+# Copyright (C) 2026 PluginJoy by SiteBirds
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: clarity-seo 2.9.7\n"
+"Report-Msgid-Bugs-To: https://pluginjoy.com/support/\n"
+"POT-Creation-Date: 2026-12-16 10:01+0000\n"
+"PO-Revision-Date: 2026-12-16 10:01+0000\n"
+"Last-Translator: PluginJoy by SiteBirds <hello@sitebirds.com>\n"
+"Language-Team: Tiếng Việt <hello@sitebirds.com>\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: clarity-seo\n"
+
+#: clarity-seo.php:394 clarity-seo.php:407
+msgid "Unauthorized"
+msgstr "Không có quyền truy cập"
+
+#: clarity-seo.php:503 includes/admin-menu.php:45 includes/settings.php:76
+msgid "Settings"
+msgstr "Cài đặt"
+
+#: clarity-seo.php:506
+msgid "Get Pro"
+msgstr "Nâng cấp Pro"
+
+#: clarity-seo.php:708
+msgid "Is Clarity SEO helping?"
+msgstr "Clarity SEO có giúp ích cho bạn không?"
+
+#: clarity-seo.php:709
+msgid "A 5-star review on WordPress.org takes 60 seconds and is the single biggest thing that helps other people discover the plugin. Thanks for considering it."
+msgstr "Một đánh giá 5 sao trên WordPress.org chỉ mất 60 giây và là cách lớn nhất giúp những người khác khám phá ra plugin này. Cảm ơn bạn đã cân nhắc."
+
+#: clarity-seo.php:713
+msgid "Leave a 5-star review"
+msgstr "Để lại đánh giá 5 sao"
+
+#: clarity-seo.php:716
+msgid "I already reviewed"
+msgstr "Tôi đã đánh giá rồi"
+
+#: clarity-seo.php:719
+msgid "Maybe later"
+msgstr "Để sau"
+
+#: clarity-seo.php:782
+msgid "Helpful? A review on WordPress.org helps other site owners discover Clarity SEO."
+msgstr "Thấy hữu ích? Một đánh giá trên WordPress.org giúp các chủ trang web khác khám phá Clarity SEO."
+
+#: clarity-seo.php:784
+msgid "Leave a review →"
+msgstr "Để lại đánh giá →"
+
+#: clarity-seo.php:787
+msgid "Dismiss"
+msgstr "Bỏ qua"
+
+#: clarity-seo.php:837
+msgid "Get the free AI SEO checklist + product updates"
+msgstr "Nhận miễn phí danh sách kiểm tra AI SEO + tin cập nhật sản phẩm"
+
+#: clarity-seo.php:838
+msgid "Roughly one email per month. Unsubscribe anytime, no spam. We will also let you know when new features ship."
+msgstr "Khoảng một email mỗi tháng. Hủy đăng ký bất cứ lúc nào, không spam. Chúng tôi cũng sẽ thông báo khi có tính năng mới."
+
+#: clarity-seo.php:842
+msgid "Subscribe me"
+msgstr "Đăng ký nhận tin"
+
+#: clarity-seo.php:844
+msgid "No thanks"
+msgstr "Không, cảm ơn"
+
+#: clarity-seo.php:870
+msgid "Please enter a valid email."
+msgstr "Vui lòng nhập một địa chỉ email hợp lệ."
+
+#: clarity-seo.php:876
+msgid "Thanks! Check your inbox for the AI SEO checklist."
+msgstr "Cảm ơn bạn! Hãy kiểm tra hộp thư để nhận danh sách kiểm tra AI SEO."
+
+#: clarity-seo.php:877
+msgid "Could not subscribe right now. Try again later."
+msgstr "Hiện không thể đăng ký. Vui lòng thử lại sau."
+
+#: clarity-seo.php:878
+msgid "Network error. Try again later."
+msgstr "Lỗi mạng. Vui lòng thử lại sau."
+
+#: includes/admin-header.php:69 includes/admin-menu.php:127
+#: includes/admin-menu.php:130 includes/admin-menu.php:535
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/admin-header.php:70
+msgid "License, Pro settings, and AI visibility — all your Pro features in one place."
+msgstr "Giấy phép, cài đặt Pro và khả năng hiển thị AI — tất cả tính năng Pro của bạn ở cùng một nơi."
+
+#: includes/admin-header.php:75
+msgid "License"
+msgstr "Giấy phép"
+
+#: includes/admin-header.php:76
+msgid "Pro Settings"
+msgstr "Cài đặt Pro"
+
+#: includes/admin-header.php:77
+msgid "AI Visibility"
+msgstr "Hiển thị trên AI"
+
+#: includes/admin-header.php:86 includes/admin-menu.php:56
+#: includes/admin-menu.php:57
+msgid "Upgrade to Pro"
+msgstr "Nâng cấp lên Pro"
+
+#: includes/admin-header.php:87
+msgid "Unlock AI Visibility, advanced schema, GSC keyword tracking and more."
+msgstr "Mở khóa Hiển thị trên AI, schema nâng cao, theo dõi từ khóa GSC và nhiều hơn nữa."
+
+#: includes/admin-menu.php:25 includes/admin-menu.php:26
+msgid "Clarity SEO"
+msgstr "Clarity SEO"
+
+#: includes/admin-menu.php:43 includes/admin-menu.php:295
+msgid "Dashboard"
+msgstr "Bảng điều khiển"
+
+#: includes/admin-menu.php:44 includes/audit.php:419
+msgid "SEO Audit"
+msgstr "Kiểm tra SEO"
+
+#: includes/admin-menu.php:48 includes/admin-menu.php:397
+#: includes/redirections.php:103 includes/settings.php:87
+msgid "404 Monitor"
+msgstr "Giám sát 404"
+
+#: includes/admin-menu.php:49 includes/audit.php:391
+#: includes/setup-wizard.php:51
+msgid "Setup Wizard"
+msgstr "Trình hướng dẫn cài đặt"
+
+#: includes/admin-menu.php:296
+msgid "Lightweight SEO + AI search visibility — built for the AI search era."
+msgstr "SEO nhẹ gọn + khả năng hiển thị trên tìm kiếm AI — được xây dựng cho kỷ nguyên tìm kiếm AI."
+
+#: includes/admin-menu.php:318
+msgid "Finish your Setup Wizard"
+msgstr "Hoàn tất Trình hướng dẫn cài đặt"
+
+#: includes/admin-menu.php:319
+msgid "Get the best out of Clarity SEO — 3-minute setup walks you through the essentials."
+msgstr "Khai thác tối đa Clarity SEO — thiết lập nhanh 3 phút sẽ hướng dẫn bạn các bước thiết yếu."
+
+#: includes/admin-menu.php:320
+msgid "Start Setup"
+msgstr "Bắt đầu thiết lập"
+
+#: includes/admin-menu.php:326
+msgid "Setup complete"
+msgstr "Thiết lập hoàn tất"
+
+#: includes/admin-menu.php:327
+msgid "Clarity is configured and running on your site."
+msgstr "Clarity đã được cấu hình và đang chạy trên trang web của bạn."
+
+#: includes/admin-menu.php:333
+msgid "Open Posts list"
+msgstr "Mở danh sách Bài viết"
+
+#: includes/admin-menu.php:333
+msgid "Posts"
+msgstr "Bài viết"
+
+#: includes/admin-menu.php:334
+msgid "Open Pages list"
+msgstr "Mở danh sách Trang"
+
+#: includes/admin-menu.php:334 includes/gsc-sitekit.php:201
+msgid "Pages"
+msgstr "Trang"
+
+#: includes/admin-menu.php:335
+msgid "Open 404 Monitor"
+msgstr "Mở Giám sát 404"
+
+#: includes/admin-menu.php:335 includes/audit.php:364
+msgid "404 Errors"
+msgstr "Lỗi 404"
+
+#: includes/admin-menu.php:336
+msgid "Open 404 Monitor — last 7 days"
+msgstr "Mở Giám sát 404 — 7 ngày qua"
+
+#: includes/admin-menu.php:336
+msgid "Last 7 Days"
+msgstr "7 ngày qua"
+
+#: includes/admin-menu.php:341
+msgid "Quick Optimize"
+msgstr "Tối ưu nhanh"
+
+#: includes/admin-menu.php:342
+msgid "Auto-generate missing meta titles and descriptions for all published posts and pages."
+msgstr "Tự động tạo tiêu đề meta và mô tả meta còn thiếu cho tất cả bài viết và trang đã xuất bản."
+
+#: includes/admin-menu.php:344 includes/settings.php:333
+msgid "Generate Missing Meta Data"
+msgstr "Tạo dữ liệu meta còn thiếu"
+
+#: includes/admin-menu.php:354
+msgid "Working..."
+msgstr "Đang xử lý..."
+
+#: includes/admin-menu.php:367 includes/settings.php:354
+msgid "Done!"
+msgstr "Hoàn tất!"
+
+#: includes/admin-menu.php:368
+msgid "titles"
+msgstr "tiêu đề"
+
+#: includes/admin-menu.php:369
+msgid "descriptions generated"
+msgstr "mô tả đã được tạo"
+
+#: includes/admin-menu.php:370 includes/settings.php:354
+msgid "posts checked"
+msgstr "bài viết đã kiểm tra"
+
+#: includes/admin-menu.php:380
+msgid "Network error"
+msgstr "Lỗi mạng"
+
+#: includes/admin-menu.php:389
+msgid "Free Features"
+msgstr "Tính năng miễn phí"
+
+#: includes/admin-menu.php:391
+msgid "Meta Tags & Open Graph"
+msgstr "Thẻ Meta & Open Graph"
+
+#: includes/admin-menu.php:392
+msgid "Schema.org Markup"
+msgstr "Dữ liệu có cấu trúc Schema.org"
+
+#: includes/admin-menu.php:393 includes/audit.php:58
+msgid "XML Sitemap"
+msgstr "Sơ đồ trang XML (Sitemap)"
+
+#: includes/admin-menu.php:394
+msgid "Readability Analysis"
+msgstr "Phân tích mức độ dễ đọc"
+
+#: includes/admin-menu.php:395
+msgid "Focus Keywords"
+msgstr "Từ khóa chính"
+
+#: includes/admin-menu.php:396
+msgid "301 Redirects"
+msgstr "Chuyển hướng 301"
+
+#: includes/admin-menu.php:398
+msgid "GSC Integration"
+msgstr "Tích hợp GSC"
+
+#: includes/admin-menu.php:402
+msgid "Quick Links"
+msgstr "Liên kết nhanh"
+
+#: includes/admin-menu.php:404 includes/audit.php:61
+msgid "View Sitemap"
+msgstr "Xem Sitemap"
+
+#: includes/admin-menu.php:405
+msgid "View Robots.txt"
+msgstr "Xem Robots.txt"
+
+#: includes/admin-menu.php:406 includes/settings.php:202
+#: includes/v290-redesign.php:102
+msgid "Google Search Console"
+msgstr "Google Search Console"
+
+#: includes/admin-menu.php:407
+msgid "PluginJoy.com"
+msgstr "PluginJoy.com"
+
+#: includes/admin-menu.php:418
+msgid "Clarity SEO Pro is unlocked on this site"
+msgstr "Clarity SEO Pro đã được mở khóa trên trang web này"
+
+#: includes/admin-menu.php:419
+msgid "AI Meta Suggestions, AI Visibility Tracker, Advanced Schema and priority support are now active. Open any post to see the AI metabox in the sidebar, or visit AI Visibility to set up tracking."
+msgstr "Gợi ý Meta bằng AI, Trình theo dõi hiển thị AI, Schema nâng cao và hỗ trợ ưu tiên hiện đã hoạt động. Hãy mở bất kỳ bài viết nào để thấy hộp công cụ AI ở thanh bên, hoặc vào mục Hiển thị trên AI để thiết lập theo dõi."
+
+#: includes/admin-menu.php:422
+msgid "Open AI Visibility"
+msgstr "Mở Hiển thị trên AI"
+
+#: includes/admin-menu.php:423
+msgid "License details →"
+msgstr "Chi tiết giấy phép →"
+
+#: includes/admin-menu.php:433
+msgid "Premium AI included. Click and it works."
+msgstr "Tích hợp sẵn AI cao cấp. Nhấp là chạy."
+
+#: includes/admin-menu.php:434
+msgid "No OpenAI or Claude account needed. Pro includes monthly AI credits powered by Claude Sonnet 4.6 (top-tier quality). AI Meta Suggestions, AI Visibility Tracker, advanced schema, and priority support — for non-technical users too."
+msgstr "Không cần tài khoản OpenAI hay Claude. Bản Pro bao gồm tín dụng AI hàng tháng do Claude Sonnet 4.6 vận hành (chất lượng hàng đầu). Gợi ý Meta bằng AI, Trình theo dõi hiển thị AI, schema nâng cao và hỗ trợ ưu tiên — dễ dùng ngay cả với người không rành kỹ thuật."
+
+#: includes/admin-menu.php:435
+msgid "From €4.95/mo · 50 AI credits/mo included · top up any time"
+msgstr "Từ €4.95/tháng · Kèm 50 tín dụng AI/tháng · Nạp thêm bất cứ lúc nào"
+
+#: includes/admin-menu.php:438 includes/admin-menu.php:494
+msgid "Get Clarity SEO Pro"
+msgstr "Mua Clarity SEO Pro"
+
+#: includes/admin-menu.php:439
+msgid "See Free vs Pro →"
+msgstr "Xem so sánh Miễn phí và Pro →"
+
+#: includes/admin-menu.php:448
+#, php-format
+msgid "Made with ❤️ by %s"
+msgstr "Được tạo với ❤️ bởi %s"
+
+#: includes/admin-menu.php:450
+msgid "pluginjoy.com"
+msgstr "pluginjoy.com"
+
+#: includes/admin-menu.php:452 includes/admin-menu.php:597
+msgid "Support"
+msgstr "Hỗ trợ"
+
+#: includes/admin-menu.php:454
+msgid "Leave a Review"
+msgstr "Để lại đánh giá"
+
+#: includes/admin-menu.php:490
+msgid "Clarity SEO Pro"
+msgstr "Clarity SEO Pro"
+
+#: includes/admin-menu.php:491
+msgid "The lightweight WordPress SEO plugin — built for the AI search era."
+msgstr "Plugin SEO WordPress siêu nhẹ — được xây dựng cho kỷ nguyên tìm kiếm AI."
+
+#: includes/admin-menu.php:492
+msgid "Get AI Meta Suggestions, AI Visibility tracking across ChatGPT, Claude, Gemini and Perplexity, advanced schema, multi-language SEO, and priority support. Same lightweight footprint, much sharper toolkit."
+msgstr "Sở hữu Gợi ý Meta bằng AI, theo dõi Hiển thị trên AI khắp ChatGPT, Claude, Gemini và Perplexity, schema nâng cao, SEO đa ngôn ngữ và hỗ trợ ưu tiên. Vẫn giữ dung lượng siêu nhẹ nhưng bộ công cụ sắc bén hơn hẳn."
+
+#: includes/admin-menu.php:495
+msgid "Run free SEO audit first"
+msgstr "Chạy kiểm tra SEO miễn phí trước"
+
+#: includes/admin-menu.php:498
+msgid "✓ All free features included"
+msgstr "✓ Bao gồm mọi tính năng miễn phí"
+
+#: includes/admin-menu.php:499
+msgid "✓ 30-day money-back guarantee"
+msgstr "✓ Cam kết hoàn tiền trong 30 ngày"
+
+#: includes/admin-menu.php:500
+msgid "✓ Priority support"
+msgstr "✓ Hỗ trợ ưu tiên"
+
+#: includes/admin-menu.php:515
+msgid "What you already have. What Pro adds."
+msgstr "Những gì bạn đang có. Những gì Pro bổ sung."
+
+#: includes/admin-menu.php:519
+msgid "Free"
+msgstr "Miễn phí"
+
+#: includes/admin-menu.php:520
+msgid "The lightweight foundation"
+msgstr "Nền tảng siêu nhẹ"
+
+#: includes/admin-menu.php:523
+msgid "Meta tags, Open Graph & Twitter Cards"
+msgstr "Thẻ meta, Open Graph & Twitter Cards"
+
+#: includes/admin-menu.php:524
+msgid "Schema.org markup (16+ types)"
+msgstr "Dữ liệu có cấu trúc Schema.org (16+ loại)"
+
+#: includes/admin-menu.php:525
+msgid "Dynamic XML sitemap"
+msgstr "Sơ đồ trang XML động"
+
+#: includes/admin-menu.php:526
+msgid "301 redirect manager + 404 monitor"
+msgstr "Trình quản lý chuyển hướng 301 + giám sát 404"
+
+#: includes/admin-menu.php:527
+msgid "Readability & focus keywords"
+msgstr "Độ dễ đọc & từ khóa chính"
+
+#: includes/admin-menu.php:528
+msgid "Google Search Console integration"
+msgstr "Tích hợp Google Search Console"
+
+#: includes/admin-menu.php:529
+msgid "30-point SEO audit"
+msgstr "Kiểm tra SEO 30 điểm"
+
+#: includes/admin-menu.php:530
+msgid "Yoast & Rank Math import"
+msgstr "Nhập dữ liệu từ Yoast & Rank Math"
+
+#: includes/admin-menu.php:536
+msgid "AI-first SEO superpowers"
+msgstr "Siêu năng lực SEO ưu tiên AI"
+
+#: includes/admin-menu.php:539
+msgid "AI Meta Suggestions"
+msgstr "Gợi ý Meta bằng AI"
+
+#: includes/admin-menu.php:539
+msgid "titles & descriptions written for you"
+msgstr "tiêu đề & mô tả được viết sẵn cho bạn"
+
+#: includes/admin-menu.php:540
+msgid "AI Visibility Tracker"
+msgstr "Trình theo dõi hiển thị AI"
+
+#: includes/admin-menu.php:540
+msgid "see how you appear in ChatGPT, Claude, Gemini, Perplexity"
+msgstr "xem cách bạn xuất hiện trên ChatGPT, Claude, Gemini, Perplexity"
+
+#: includes/admin-menu.php:541
+msgid "Advanced Schema Pack"
+msgstr "Gói Schema nâng cao"
+
+#: includes/admin-menu.php:541
+msgid "Recipe, HowTo, Event, Course, Job, Software"
+msgstr "Recipe, HowTo, Event, Course, Job, Software"
+
+#: includes/admin-menu.php:542
+msgid "Multi-language SEO"
+msgstr "SEO đa ngôn ngữ"
+
+#: includes/admin-menu.php:542
+msgid "hreflang automation + AI translation hints"
+msgstr "tự động hóa hreflang + gợi ý dịch bằng AI"
+
+#: includes/admin-menu.php:543
+msgid "WooCommerce SEO Pro"
+msgstr "WooCommerce SEO Pro"
+
+#: includes/admin-menu.php:543
+msgid "dynamic variables + variant-aware schema"
+msgstr "biến động + schema hỗ trợ biến thể sản phẩm"
+
+#: includes/admin-menu.php:544
+msgid "Bulk operations"
+msgstr "Thao tác hàng loạt"
+
+#: includes/admin-menu.php:544
+msgid "AI-bulk meta edit, bulk schema apply"
+msgstr "chỉnh sửa meta hàng loạt bằng AI, áp dụng schema hàng loạt"
+
+#: includes/admin-menu.php:545 includes/admin-menu.php:567
+msgid "Priority support"
+msgstr "Hỗ trợ ưu tiên"
+
+#: includes/admin-menu.php:545
+msgid "24h response, direct dev access"
+msgstr "phản hồi trong 24 giờ, kết nối trực tiếp với nhà phát triển"
+
+#: includes/admin-menu.php:548
+msgid "See Pro pricing"
+msgstr "Xem bảng giá Pro"
+
+#: includes/admin-menu.php:556
+msgid "Why upgrade to Pro?"
+msgstr "Tại sao nên nâng cấp lên Pro?"
+
+#: includes/admin-menu.php:559
+msgid "AI is the new search"
+msgstr "AI là phương thức tìm kiếm mới"
+
+#: includes/admin-menu.php:560
+msgid "A growing share of search now happens inside ChatGPT, Claude, Gemini and Perplexity. Most SEO plugins are still optimising for Google only. Pro tracks and improves your visibility across all of them."
+msgstr "Ngày càng nhiều lượt tìm kiếm diễn ra bên trong ChatGPT, Claude, Gemini và Perplexity. Hầu hết plugin SEO vẫn chỉ tối ưu cho mỗi Google. Bản Pro theo dõi và nâng cao khả năng hiển thị của bạn trên tất cả các nền tảng đó."
+
+#: includes/admin-menu.php:563
+msgid "Same speed, more power"
+msgstr "Vẫn giữ nguyên tốc độ, mạnh mẽ hơn gấp bội"
+
+#: includes/admin-menu.php:564
+msgid "Clarity SEO is under 100KB and adds zero JS/CSS to your frontend. Pro keeps that promise — all heavy lifting happens in admin or scheduled jobs, never on visitor requests."
+msgstr "Clarity SEO nhẹ dưới 100KB và không chèn bất kỳ JS/CSS nào ra giao diện người dùng. Bản Pro vẫn giữ trọn lời hứa đó — mọi tác vụ nặng chỉ chạy trong trang quản trị hoặc tác vụ định kỳ, không bao giờ làm chậm lượt truy cập của khách."
+
+#: includes/admin-menu.php:568
+msgid "Direct line to the developer with 24-hour response on business days. Setup help, custom schema questions, edge cases — we have you covered."
+msgstr "Kênh hỗ trợ trực tiếp tới nhà phát triển với thời gian phản hồi trong 24 giờ ngày làm việc. Hỗ trợ thiết lập, thắc mắc về schema tùy chỉnh hay các tình huống phức tạp — chúng tôi luôn đồng hành cùng bạn."
+
+#: includes/admin-menu.php:576
+msgid "Ready to rank in Google AND in ChatGPT?"
+msgstr "Sẵn sàng lên top trên cả Google LẪN ChatGPT?"
+
+#: includes/admin-menu.php:577
+msgid "Get Clarity SEO Pro from PluginJoy. Annual subscription with all updates, or lifetime license. 30-day money-back guarantee."
+msgstr "Nhận Clarity SEO Pro từ PluginJoy. Gói thuê bao hàng năm kèm mọi bản cập nhật, hoặc giấy phép trọn đời. Cam kết hoàn tiền trong 30 ngày."
+
+#: includes/admin-menu.php:578
+msgid "Get Clarity SEO Pro on PluginJoy"
+msgstr "Mua Clarity SEO Pro trên PluginJoy"
+
+#: includes/admin-menu.php:585
+msgid "Looking for AI chatbot, lead capture and bookings on top of your site?"
+msgstr "Bạn đang tìm chatbot AI, thu thập khách hàng tiềm năng và đặt lịch cho trang web?"
+
+#: includes/admin-menu.php:586
+msgid "Try our companion product SiteBirds — a separate layer that complements Clarity SEO without replacing it."
+msgstr "Hãy thử sản phẩm đồng hành SiteBirds — một lớp tính năng độc lập bổ trợ cho Clarity SEO mà không thay thế nó."
+
+#: includes/admin-menu.php:588
+msgid "Visit sitebirds.com"
+msgstr "Truy cập sitebirds.com"
+
+#: includes/admin-menu.php:593
+#, php-format
+msgid "Clarity SEO by %s"
+msgstr "Clarity SEO phát triển bởi %s"
+
+#: includes/admin-menu.php:599
+msgid "Leave a review"
+msgstr "Để lại đánh giá"
+
+#: includes/audit-filters.php:175
+msgid "Posts missing a meta title"
+msgstr "Bài viết thiếu tiêu đề meta"
+
+#: includes/audit-filters.php:175
+msgid "These posts don't have a Clarity SEO meta title yet. Edit a post → fill the \"SEO Title\" field in the Clarity metabox. Or use"
+msgstr "Các bài viết này chưa có tiêu đề meta của Clarity SEO. Chỉnh sửa bài viết → điền vào ô \"Tiêu đề SEO\" trong hộp công cụ Clarity. Hoặc dùng"
+
+#: includes/audit-filters.php:176
+msgid "Posts missing a meta description"
+msgstr "Bài viết thiếu mô tả meta"
+
+#: includes/audit-filters.php:176
+msgid "These posts don't have a Clarity SEO meta description yet. Edit a post → fill the \"Meta Description\" field in the Clarity metabox. Or use"
+msgstr "Các bài viết này chưa có mô tả meta của Clarity SEO. Chỉnh sửa bài viết → điền vào ô \"Mô tả Meta\" trong hộp công cụ Clarity. Hoặc dùng"
+
+#: includes/audit-filters.php:177
+msgid "Posts shorter than 300 words"
+msgstr "Bài viết ngắn hơn 300 từ"
+
+#: includes/audit-filters.php:177
+msgid "Search engines treat thin content poorly. Expand each post to at least 300 words covering the topic thoroughly."
+msgstr "Công cụ tìm kiếm đánh giá thấp nội dung quá mỏng. Hãy mở rộng mỗi bài viết lên ít nhất 300 từ để bao quát chủ đề đầy đủ hơn."
+
+#: includes/audit-filters.php:178
+msgid "Posts with low keyword density"
+msgstr "Bài viết có mật độ từ khóa thấp"
+
+#: includes/audit-filters.php:178
+msgid "Your focus keyword appears less than 0.5% of the time. Edit the post and naturally include the keyword more often (don't overdo it — 1-2% is healthy)."
+msgstr "Từ khóa chính của bạn xuất hiện dưới 0,5% nội dung. Hãy chỉnh sửa bài viết và lồng ghép từ khóa tự nhiên hơn (đừng lạm dụng — 1-2% là mức lý tưởng)."
+
+#: includes/audit-filters.php:179
+msgid "Posts without internal links"
+msgstr "Bài viết chưa có liên kết nội bộ"
+
+#: includes/audit-filters.php:179
+msgid "Add at least one link to another page on your site. Internal links help search engines understand site structure and keep readers exploring."
+msgstr "Hãy thêm ít nhất một liên kết tới trang khác trên trang web của bạn. Liên kết nội bộ giúp công cụ tìm kiếm hiểu cấu trúc trang và giữ chân người đọc khám phá tiếp."
+
+#: includes/audit-filters.php:180
+msgid "Posts with long paragraphs"
+msgstr "Bài viết có đoạn văn quá dài"
+
+#: includes/audit-filters.php:180
+msgid "These posts have paragraphs over 150 words. Break them up — short paragraphs (40-80 words) read much easier on screen."
+msgstr "Những bài viết này có đoạn văn dài trên 150 từ. Hãy tách nhỏ ra — các đoạn văn ngắn (40-80 từ) dễ đọc hơn nhiều trên màn hình."
+
+#: includes/audit-filters.php:181
+msgid "Posts with duplicate titles"
+msgstr "Bài viết bị trùng tiêu đề"
+
+#: includes/audit-filters.php:181
+msgid "Two or more posts share the same title — Google may treat them as duplicates. Rewrite at least one title to be unique."
+msgstr "Có từ hai bài viết trở lên dùng chung một tiêu đề — Google có thể coi đây là nội dung trùng lặp. Hãy viết lại ít nhất một tiêu đề để đảm bảo tính duy nhất."
+
+#: includes/audit-filters.php:197
+msgid "Auto-generate for all posts →"
+msgstr "Tự động tạo cho tất cả bài viết →"
+
+#: includes/audit-filters.php:201
+msgid "× Clear filter"
+msgstr "× Xóa bộ lọc"
+
+#: includes/audit-filters.php:202
+msgid "Back to SEO Audit"
+msgstr "Quay lại Kiểm tra SEO"
+
+#: includes/audit.php:38
+msgid "HTTPS Enabled"
+msgstr "Đã bật HTTPS"
+
+#: includes/audit.php:39
+msgid "Checks if your site uses HTTPS."
+msgstr "Kiểm tra xem trang web của bạn có sử dụng HTTPS hay không."
+
+#: includes/audit.php:41
+msgid "Learn How"
+msgstr "Tìm hiểu cách làm"
+
+#: includes/audit.php:47
+msgid "Permalink Structure"
+msgstr "Cấu trúc đường dẫn tĩnh"
+
+#: includes/audit.php:48
+msgid "Ensures user-friendly URL structures."
+msgstr "Đảm bảo cấu trúc URL thân thiện với người dùng."
+
+#: includes/audit.php:50
+msgid "Check"
+msgstr "Kiểm tra"
+
+#: includes/audit.php:59
+msgid "Verifies if sitemap.xml is accessible."
+msgstr "Xác minh xem sitemap.xml có thể truy cập được hay không."
+
+#: includes/audit.php:68
+msgid "Robots.txt Exists"
+msgstr "Có tệp Robots.txt"
+
+#: includes/audit.php:69
+msgid "Checks for robots.txt file."
+msgstr "Kiểm tra sự tồn tại của tệp robots.txt."
+
+#: includes/audit.php:71 includes/audit.php:367
+msgid "View"
+msgstr "Xem"
+
+#: includes/audit.php:88
+msgid "Image Alt Tags"
+msgstr "Thẻ Alt cho ảnh"
+
+#: includes/audit.php:89
+msgid "Ensures images have alt attributes."
+msgstr "Đảm bảo hình ảnh có thuộc tính alt."
+
+#: includes/audit.php:91
+msgid "Add alt text →"
+msgstr "Thêm văn bản alt →"
+
+#: includes/audit.php:99 includes/audit.php:113
+msgid "Meta Titles"
+msgstr "Tiêu đề Meta"
+
+#: includes/audit.php:100 includes/audit.php:106
+msgid "Add at least one post to start the audit."
+msgstr "Hãy thêm ít nhất một bài viết để bắt đầu kiểm tra."
+
+#: includes/audit.php:102 includes/audit.php:108 includes/v290-redesign.php:50
+msgid "Add post →"
+msgstr "Thêm bài viết →"
+
+#: includes/audit.php:105 includes/audit.php:122
+msgid "Meta Descriptions"
+msgstr "Mô tả Meta"
+
+#: includes/audit.php:114
+msgid "Posts and pages with a Clarity SEO meta title."
+msgstr "Các bài viết và trang đã có tiêu đề meta Clarity SEO."
+
+#: includes/audit.php:116 includes/audit.php:125
+msgid "Auto-generate missing →"
+msgstr "Tự động tạo phần còn thiếu →"
+
+#: includes/audit.php:123
+msgid "Posts and pages with a Clarity SEO meta description."
+msgstr "Các bài viết và trang đã có mô tả meta Clarity SEO."
+
+#: includes/audit.php:131
+msgid "Canonical Tags"
+msgstr "Thẻ Canonical"
+
+#: includes/audit.php:132
+msgid "Ensures canonical URLs are set."
+msgstr "Đảm bảo các URL chuẩn (canonical) đã được thiết lập."
+
+#: includes/audit.php:139
+msgid "Mobile Friendly"
+msgstr "Thân thiện với di động"
+
+#: includes/audit.php:140
+msgid "Check with Google Mobile-Friendly Test."
+msgstr "Kiểm tra bằng công cụ Google Mobile-Friendly Test."
+
+#: includes/audit.php:142 includes/audit.php:150
+msgid "Test Now"
+msgstr "Kiểm tra ngay"
+
+#: includes/audit.php:147
+msgid "Page Speed"
+msgstr "Tốc độ trang"
+
+#: includes/audit.php:148
+msgid "Test site speed with PageSpeed Insights."
+msgstr "Kiểm tra tốc độ trang web với PageSpeed Insights."
+
+#: includes/audit.php:155
+msgid "Broken Links"
+msgstr "Liên kết hỏng"
+
+#: includes/audit.php:156
+msgid "Check 404 monitor for broken internal links."
+msgstr "Kiểm tra Giám sát 404 để phát hiện liên kết nội bộ bị hỏng."
+
+#: includes/audit.php:158
+msgid "View 404s"
+msgstr "Xem lỗi 404"
+
+#: includes/audit.php:165
+msgid "Duplicate Titles"
+msgstr "Tiêu đề trùng lặp"
+
+#: includes/audit.php:166
+msgid "Checks for duplicate post titles."
+msgstr "Kiểm tra các tiêu đề bài viết bị trùng lặp."
+
+#: includes/audit.php:168
+msgid "Show duplicates →"
+msgstr "Xem bài trùng lặp →"
+
+#: includes/audit.php:179
+msgid "Content Length"
+msgstr "Độ dài nội dung"
+
+#: includes/audit.php:180
+msgid "Posts should have 300+ words for SEO."
+msgstr "Bài viết nên có từ 300 từ trở lên để tốt cho SEO."
+
+#: includes/audit.php:182
+msgid "Show short posts →"
+msgstr "Xem bài viết ngắn →"
+
+#: includes/audit.php:201
+msgid "Keyword Density"
+msgstr "Mật độ từ khóa"
+
+#: includes/audit.php:202
+msgid "Checks focus keyword usage."
+msgstr "Kiểm tra mức độ sử dụng từ khóa chính."
+
+#: includes/audit.php:204
+msgid "Show low-density posts →"
+msgstr "Xem bài mật độ thấp →"
+
+#: includes/audit.php:215
+msgid "Internal Links"
+msgstr "Liên kết nội bộ"
+
+#: includes/audit.php:216
+msgid "Ensures posts have internal links."
+msgstr "Đảm bảo bài viết có chứa liên kết nội bộ."
+
+#: includes/audit.php:218 includes/audit.php:266
+msgid "Show posts →"
+msgstr "Xem bài viết →"
+
+#: includes/audit.php:241
+msgid "External Links"
+msgstr "Liên kết ngoài"
+
+#: includes/audit.php:242
+msgid "External links add credibility."
+msgstr "Liên kết ngoài giúp tăng độ tin cậy cho nội dung."
+
+#: includes/audit.php:263
+msgid "Readability"
+msgstr "Độ dễ đọc"
+
+#: includes/audit.php:264
+msgid "Flesch-Kincaid score above 60."
+msgstr "Điểm Flesch-Kincaid trên 60."
+
+#: includes/audit.php:277
+msgid "GSC Connected"
+msgstr "Đã kết nối GSC"
+
+#: includes/audit.php:278
+msgid "Google Search Console integration — pulls keyword data into Clarity."
+msgstr "Tích hợp Google Search Console — đưa dữ liệu từ khóa trực tiếp vào Clarity."
+
+#: includes/audit.php:281
+msgid "View data"
+msgstr "Xem dữ liệu"
+
+#: includes/audit.php:282
+msgid "Connect Search Console"
+msgstr "Kết nối Search Console"
+
+#: includes/audit.php:288
+msgid "Social Links"
+msgstr "Liên kết mạng xã hội"
+
+#: includes/audit.php:289
+msgid "Social profiles for schema."
+msgstr "Hồ sơ mạng xã hội cho schema."
+
+#: includes/audit.php:291
+msgid "Add social →"
+msgstr "Thêm mạng xã hội →"
+
+#: includes/audit.php:297
+msgid "Organization Logo"
+msgstr "Logo tổ chức"
+
+#: includes/audit.php:298
+msgid "Logo for schema markup."
+msgstr "Logo dùng cho dữ liệu có cấu trúc schema."
+
+#: includes/audit.php:300 includes/v290-redesign.php:124
+msgid "Add logo →"
+msgstr "Thêm logo →"
+
+#: includes/audit.php:306
+msgid "Contact Info"
+msgstr "Thông tin liên hệ"
+
+#: includes/audit.php:307
+msgid "Contact phone for schema."
+msgstr "Số điện thoại liên hệ cho schema."
+
+#: includes/audit.php:309
+msgid "Add contact →"
+msgstr "Thêm liên hệ →"
+
+#: includes/audit.php:320
+msgid "Schema Markup"
+msgstr "Dữ liệu có cấu trúc Schema"
+
+#: includes/audit.php:321
+msgid "Schema types set on posts."
+msgstr "Các loại schema được thiết lập trên bài viết."
+
+#: includes/audit.php:323 includes/v290-redesign.php:92
+msgid "Schema settings →"
+msgstr "Cài đặt Schema →"
+
+#: includes/audit.php:329
+msgid "Auto Image Alt"
+msgstr "Tự động tạo Alt ảnh"
+
+#: includes/audit.php:330
+msgid "Auto-generate alt text on upload."
+msgstr "Tự động tạo văn bản alt khi tải ảnh lên."
+
+#: includes/audit.php:332
+msgid "Enable auto-alt →"
+msgstr "Bật tự động alt →"
+
+#: includes/audit.php:338
+msgid "Local SEO"
+msgstr "SEO Địa phương"
+
+#: includes/audit.php:339
+msgid "Business address for local schema."
+msgstr "Địa chỉ doanh nghiệp cho schema địa phương."
+
+#: includes/audit.php:341
+msgid "Add address →"
+msgstr "Thêm địa chỉ →"
+
+#: includes/audit.php:346
+msgid "Breadcrumbs"
+msgstr "Breadcrumbs"
+
+#: includes/audit.php:347
+msgid "Use [clarity_seo_breadcrumbs] shortcode."
+msgstr "Sử dụng shortcode [clarity_seo_breadcrumbs]."
+
+#: includes/audit.php:355 includes/settings.php:85
+msgid "Redirects"
+msgstr "Chuyển hướng"
+
+#: includes/audit.php:356
+msgid "Redirect manager configured."
+msgstr "Trình quản lý chuyển hướng đã được cấu hình."
+
+#: includes/audit.php:358
+msgid "Manage →"
+msgstr "Quản lý →"
+
+#: includes/audit.php:365
+msgid "Monitor broken URLs."
+msgstr "Giám sát các URL bị hỏng."
+
+#: includes/audit.php:373
+msgid "Keyword Tracking"
+msgstr "Theo dõi từ khóa"
+
+#: includes/audit.php:374
+msgid "Track keyword positions via GSC."
+msgstr "Theo dõi thứ hạng từ khóa thông qua GSC."
+
+#: includes/audit.php:376
+msgid "Add keywords →"
+msgstr "Thêm từ khóa →"
+
+#: includes/audit.php:382
+msgid "Default OG Image"
+msgstr "Ảnh OG mặc định"
+
+#: includes/audit.php:383
+msgid "Fallback image for social sharing."
+msgstr "Ảnh dự phòng khi chia sẻ lên mạng xã hội."
+
+#: includes/audit.php:385
+msgid "Set OG image →"
+msgstr "Chọn ảnh OG →"
+
+#: includes/audit.php:392
+msgid "Initial configuration completed."
+msgstr "Đã hoàn tất cấu hình ban đầu."
+
+#: includes/audit.php:394
+msgid "Run Wizard"
+msgstr "Chạy Trình hướng dẫn"
+
+#: includes/audit.php:404
+msgid "AI Search Readiness (/llms.txt)"
+msgstr "Sẵn sàng cho tìm kiếm AI (/llms.txt)"
+
+#: includes/audit.php:405
+msgid "Verifies /llms.txt is reachable and AI crawlers (GPTBot, ClaudeBot, PerplexityBot) are welcomed."
+msgstr "Xác minh tệp /llms.txt truy cập được và các trình thu thập dữ liệu AI (GPTBot, ClaudeBot, PerplexityBot) được cho phép."
+
+#: includes/audit.php:409 includes/v290-redesign.php:82
+msgid "View /llms.txt →"
+msgstr "Xem /llms.txt →"
+
+#: includes/audit.php:419
+msgid "Run 30+ automated SEO checks across your site."
+msgstr "Chạy hơn 30 mục kiểm tra SEO tự động trên toàn bộ trang web của bạn."
+
+#: includes/audit.php:426
+#, php-format
+msgid "%1$d passed · %2$d warnings · %3$d failed"
+msgstr "%1$d đạt · %2$d cảnh báo · %3$d không đạt"
+
+#: includes/audit.php:428
+msgid "Filter the results below to focus on what needs fixing."
+msgstr "Lọc kết quả bên dưới để tập trung vào những mục cần khắc phục."
+
+#: includes/audit.php:432
+#, php-format
+msgid "All (%d)"
+msgstr "Tất cả (%d)"
+
+#: includes/audit.php:434
+#, php-format
+msgid "Failed (%d)"
+msgstr "Không đạt (%d)"
+
+#: includes/audit.php:436
+#, php-format
+msgid "Warnings (%d)"
+msgstr "Cảnh báo (%d)"
+
+#: includes/audit.php:438
+#, php-format
+msgid "Passed (%d)"
+msgstr "Đạt (%d)"
+
+#: includes/audit.php:446
+msgid "Pass"
+msgstr "Đạt"
+
+#: includes/audit.php:448
+msgid "Fail"
+msgstr "Không đạt"
+
+#: includes/audit.php:450
+msgid "Warning"
+msgstr "Cảnh báo"
+
+#: includes/audit.php:476
+msgid "⚡ Fix this →"
+msgstr "⚡ Khắc phục ngay →"
+
+#: includes/breadcrumbs.php:26
+msgid "Home"
+msgstr "Trang chủ"
+
+#: includes/breadcrumbs.php:80
+#, php-format
+msgid "Search: %s"
+msgstr "Tìm kiếm: %s"
+
+#: includes/conflict-detector.php:72
+msgid "Heads up — another SEO plugin is active"
+msgstr "Lưu ý — một plugin SEO khác đang hoạt động"
+
+#: includes/conflict-detector.php:78
+#, php-format
+msgid "Clarity SEO detected %s running alongside it. Two SEO plugins both writing meta tags can produce duplicates and confuse Google — usually you only want one active."
+msgstr "Clarity SEO phát hiện %s đang chạy song song. Việc hai plugin SEO cùng xuất thẻ meta có thể gây trùng lặp và khiến Google nhầm lẫn — thông thường bạn chỉ nên bật một plugin duy nhất."
+
+#: includes/conflict-detector.php:84
+msgid "Pick one of the two:"
+msgstr "Hãy chọn một trong hai:"
+
+#: includes/conflict-detector.php:85
+msgid "Keep your existing SEO plugin and deactivate Clarity, OR deactivate the other and let Clarity handle SEO (lightweight + AI search + Site Kit GSC inside Clarity)."
+msgstr "Giữ lại plugin SEO hiện có và tắt Clarity, HOẶC tắt plugin kia để Clarity đảm nhận SEO (nhẹ gọn + tìm kiếm AI + GSC qua Site Kit ngay trong Clarity)."
+
+#: includes/conflict-detector.php:89
+#, php-format
+msgid "Open %s →"
+msgstr "Mở %s →"
+
+#: includes/conflict-detector.php:90
+msgid "Clarity settings →"
+msgstr "Cài đặt Clarity →"
+
+#: includes/conflict-detector.php:91
+msgid "I know what I'm doing — dismiss"
+msgstr "Tôi biết mình đang làm gì — ẩn thông báo"
+
+#: includes/database.php:197
+msgid "Security check failed"
+msgstr "Kiểm tra bảo mật thất bại"
+
+#: includes/database.php:201 includes/redirections.php:79
+msgid "Unauthorized access"
+msgstr "Truy cập trái phép"
+
+#: includes/gsc-sitekit.php:125
+msgid "Search performance (28d)"
+msgstr "Hiệu suất tìm kiếm (28 ngày)"
+
+#: includes/gsc-sitekit.php:127
+msgid "View all →"
+msgstr "Xem tất cả →"
+
+#: includes/gsc-sitekit.php:131 includes/gsc-sitekit.php:222
+#: includes/gsc-sitekit.php:347 includes/gsc-sitekit.php:443
+msgid "Clicks"
+msgstr "Lượt nhấp"
+
+#: includes/gsc-sitekit.php:135 includes/gsc-sitekit.php:223
+#: includes/gsc-sitekit.php:348 includes/gsc-sitekit.php:444
+msgid "Impressions"
+msgstr "Lượt hiển thị"
+
+#: includes/gsc-sitekit.php:139
+msgid "Top keyword"
+msgstr "Từ khóa hàng đầu"
+
+#: includes/gsc-sitekit.php:199
+msgid "Overview"
+msgstr "Tổng quan"
+
+#: includes/gsc-sitekit.php:200
+msgid "Keywords"
+msgstr "Từ khóa"
+
+#: includes/gsc-sitekit.php:202
+msgid "Countries"
+msgstr "Quốc gia"
+
+#: includes/gsc-sitekit.php:203 includes/rank-tracker.php:124
+msgid "Rank tracker"
+msgstr "Theo dõi thứ hạng"
+
+#: includes/gsc-sitekit.php:224 includes/gsc-sitekit.php:445
+msgid "CTR"
+msgstr "CTR"
+
+#: includes/gsc-sitekit.php:225
+msgid "Avg position"
+msgstr "Vị trí trung bình"
+
+#: includes/gsc-sitekit.php:233
+#, php-format
+msgid "Live Search Console data for property %s — last %s."
+msgstr "Dữ liệu Search Console trực tiếp cho tài sản %s — %s gần nhất."
+
+#: includes/gsc-sitekit.php:234
+msgid "Open in GSC →"
+msgstr "Mở trong GSC →"
+
+#: includes/gsc-sitekit.php:240 includes/rank-tracker.php:157
+msgid "Keyword"
+msgstr "Từ khóa"
+
+#: includes/gsc-sitekit.php:245
+msgid "Page"
+msgstr "Trang"
+
+#: includes/gsc-sitekit.php:250
+msgid "Country"
+msgstr "Quốc gia"
+
+#: includes/gsc-sitekit.php:260
+msgid "Data via Google Site Kit · cached 6h · GSC reports lag 2–3 days."
+msgstr "Dữ liệu qua Google Site Kit · lưu đệm 6 giờ · Báo cáo GSC có độ trễ 2–3 ngày."
+
+#: includes/gsc-sitekit.php:261
+msgid "Site Kit dashboard"
+msgstr "Bảng điều khiển Site Kit"
+
+#: includes/gsc-sitekit.php:301
+msgid "Not enough data to chart yet."
+msgstr "Chưa đủ dữ liệu để vẽ biểu đồ."
+
+#: includes/gsc-sitekit.php:351
+#, php-format
+msgid "%d days"
+msgstr "%d ngày"
+
+#: includes/gsc-sitekit.php:406
+msgid "no prior data"
+msgstr "chưa có dữ liệu kỳ trước"
+
+#: includes/gsc-sitekit.php:426
+msgid "vs prev"
+msgstr "so với kỳ trước"
+
+#: includes/gsc-sitekit.php:435
+msgid "No data yet — Search Console has a 2–3 day reporting lag."
+msgstr "Chưa có dữ liệu — Search Console có độ trễ báo cáo 2–3 ngày."
+
+#: includes/gsc-sitekit.php:446
+msgid "Position"
+msgstr "Vị trí"
+
+#: includes/image-seo.php:52
+msgid "Find text is required."
+msgstr "Vui lòng nhập văn bản cần tìm."
+
+#: includes/image-seo.php:78
+#, php-format
+msgid "Bulk alt updated: %d of %d images processed."
+msgstr "Đã cập nhật alt hàng loạt: đã xử lý %d trên %d ảnh."
+
+#: includes/import-export.php:88
+#, php-format
+msgid "Import from %1$s complete: %2$d posts imported, %3$d skipped (already had data)."
+msgstr "Nhập dữ liệu từ %1$s hoàn tất: đã nhập %2$d bài viết, bỏ qua %3$d bài (đã có sẵn dữ liệu)."
+
+#: includes/metabox.php:32
+msgid "Clarity SEO Settings"
+msgstr "Cài đặt Clarity SEO"
+
+#: includes/metabox.php:121
+msgid "Improve: Shorten sentences, use common words."
+msgstr "Cần cải thiện: Rút ngắn câu, dùng từ ngữ thông dụng hơn."
+
+#: includes/metabox.php:122
+msgid "Good: Easy to read."
+msgstr "Tốt: Dễ đọc."
+
+#: includes/metabox.php:131
+msgid "High — consider reducing."
+msgstr "Cao — cân nhắc giảm bớt."
+
+#: includes/metabox.php:133
+msgid "Low — add more naturally."
+msgstr "Thấp — hãy lồng ghép tự nhiên thêm."
+
+#: includes/metabox.php:135
+msgid "Optimal."
+msgstr "Tối ưu."
+
+#: includes/metabox.php:178
+msgid "Meta Title"
+msgstr "Tiêu đề Meta"
+
+#: includes/metabox.php:181 includes/metabox.php:190 includes/metabox.php:404
+msgid "characters"
+msgstr "ký tự"
+
+#: includes/metabox.php:182
+msgid "sweet spot: 30–60"
+msgstr "mức lý tưởng: 30–60"
+
+#: includes/metabox.php:187
+msgid "Meta Description"
+msgstr "Mô tả Meta"
+
+#: includes/metabox.php:191
+msgid "sweet spot: 120–160"
+msgstr "mức lý tưởng: 120–160"
+
+#: includes/metabox.php:212
+msgid "Add a meta description to see a preview here."
+msgstr "Thêm mô tả meta để xem bản xem trước tại đây."
+
+#: includes/metabox.php:222
+msgid "Google preview"
+msgstr "Xem trước trên Google"
+
+#: includes/metabox.php:224
+msgid "Desktop"
+msgstr "Máy tính"
+
+#: includes/metabox.php:225
+msgid "Mobile"
+msgstr "Di động"
+
+#: includes/metabox.php:307
+msgid "Meta Keywords:"
+msgstr "Từ khóa Meta:"
+
+#: includes/metabox.php:312
+msgid "Focus Keywords:"
+msgstr "Từ khóa chính:"
+
+#: includes/metabox.php:313
+msgid "primary keyword"
+msgstr "từ khóa chính"
+
+#: includes/metabox.php:317
+msgid "OG Image URL:"
+msgstr "URL ảnh OG:"
+
+#: includes/metabox.php:322
+msgid "Service Schema Description:"
+msgstr "Mô tả Schema dịch vụ:"
+
+#: includes/metabox.php:327
+msgid "Schema Type:"
+msgstr "Loại Schema:"
+
+#: includes/metabox.php:334
+msgid "Disable Schema on this Post"
+msgstr "Tắt Schema trên bài viết này"
+
+#: includes/metabox.php:341
+msgid "Noindex / Nofollow this Post"
+msgstr "Noindex / Nofollow bài viết này"
+
+#: includes/metabox.php:347
+msgid "Readability Score:"
+msgstr "Điểm độ dễ đọc:"
+
+#: includes/metabox.php:353
+msgid "Keyword Density:"
+msgstr "Mật độ từ khóa:"
+
+#: includes/metabox.php:359
+msgid "SEO Score:"
+msgstr "Điểm SEO:"
+
+#: includes/metabox.php:364
+msgid "Internal Linking Suggestions:"
+msgstr "Gợi ý liên kết nội bộ:"
+
+#: includes/metabox.php:372
+msgid "No suggestions — Add focus keywords to see related posts."
+msgstr "Chưa có gợi ý — Thêm từ khóa chính để xem các bài viết liên quan."
+
+#: includes/metabox.php:409
+msgid "characters (recommended: 120-160)"
+msgstr "ký tự (khuyến nghị: 120-160)"
+
+#: includes/metabox.php:537
+msgid "SEO"
+msgstr "SEO"
+
+#: includes/rank-tracker.php:125
+msgid "FREE"
+msgstr "MIỄN PHÍ"
+
+#: includes/rank-tracker.php:128
+#, php-format
+msgid "Track up to %d keywords. We fetch their position daily from your Search Console data — see if you're climbing or slipping."
+msgstr "Theo dõi tối đa %d từ khóa. Chúng tôi lấy thứ hạng hàng ngày từ dữ liệu Search Console của bạn — giúp bạn biết từ khóa đang tăng hay giảm hạng."
+
+#: includes/rank-tracker.php:133
+msgid "Connect Site Kit first."
+msgstr "Hãy kết nối Site Kit trước."
+
+#: includes/rank-tracker.php:134
+msgid "The rank tracker reads position data from your Search Console connection."
+msgstr "Trình theo dõi thứ hạng đọc dữ liệu vị trí từ kết nối Search Console của bạn."
+
+#: includes/rank-tracker.php:142
+#, php-format
+msgid "Your %d keywords (one per line)"
+msgstr "%d từ khóa của bạn (mỗi dòng một từ khóa)"
+
+#: includes/rank-tracker.php:144
+msgid "wordpress seo plugin&#10;lightweight seo&#10;ai search visibility"
+msgstr "plugin seo wordpress&#10;seo nhe gon&#10;hien thi tim kiem ai"
+
+#: includes/rank-tracker.php:146
+msgid "Updates daily. Tip: pick keywords you actually rank for or want to."
+msgstr "Cập nhật hàng ngày. Mẹo: hãy chọn những từ khóa bạn đang xếp hạng hoặc muốn lên top."
+
+#: includes/rank-tracker.php:147
+msgid "Save & refresh"
+msgstr "Lưu & làm mới"
+
+#: includes/rank-tracker.php:152
+msgid "Add your first keyword above to start tracking."
+msgstr "Thêm từ khóa đầu tiên ở trên để bắt đầu theo dõi."
+
+#: includes/rank-tracker.php:158
+msgid "Current"
+msgstr "Hiện tại"
+
+#: includes/rank-tracker.php:159
+msgid "Change"
+msgstr "Thay đổi"
+
+#: includes/rank-tracker.php:160
+msgid "30-day trend"
+msgstr "Xu hướng 30 ngày"
+
+#: includes/rank-tracker.php:201
+#, php-format
+msgid "Last refresh: %s"
+msgstr "Lần làm mới cuối: %s"
+
+#: includes/rank-tracker.php:203
+msgid "No history yet — first fetch runs daily."
+msgstr "Chưa có lịch sử — lần lấy dữ liệu đầu tiên chạy hàng ngày."
+
+#: includes/rank-tracker.php:206
+msgid "Refresh now"
+msgstr "Làm mới ngay"
+
+#: includes/rank-tracker.php:211
+msgid "Want more?"
+msgstr "Muốn nhiều hơn nữa?"
+
+#: includes/rank-tracker.php:212
+msgid "Clarity Pro tracks 100 keywords, keeps 12 months of history, refreshes hourly, and emails you on rank drops."
+msgstr "Clarity Pro theo dõi 100 từ khóa, lưu lịch sử 12 tháng, làm mới hàng giờ và gửi email cảnh báo khi rớt hạng."
+
+#: includes/rank-tracker.php:213 includes/settings.php:287
+msgid "See Pro →"
+msgstr "Xem bản Pro →"
+
+#: includes/redirections.php:89
+msgid "All 404 logs cleared."
+msgstr "Đã xóa toàn bộ nhật ký 404."
+
+#: includes/redirections.php:103
+msgid "Track broken URLs and create 301 redirects with regex support."
+msgstr "Theo dõi các URL bị hỏng và tạo chuyển hướng 301 có hỗ trợ regex."
+
+#: includes/redirections.php:111
+msgid "Export CSV"
+msgstr "Xuất CSV"
+
+#: includes/redirections.php:117
+msgid "Clear All"
+msgstr "Xóa tất cả"
+
+#: includes/redirections.php:117
+msgid "Are you sure?"
+msgstr "Bạn có chắc chắn không?"
+
+#: includes/redirections.php:124
+#, php-format
+msgid "%s items"
+msgstr "%s mục"
+
+#: includes/redirections.php:129
+msgid "&laquo;"
+msgstr "&laquo;"
+
+#: includes/redirections.php:130
+msgid "&raquo;"
+msgstr "&raquo;"
+
+#: includes/redirections.php:142
+msgid "URL"
+msgstr "URL"
+
+#: includes/redirections.php:143
+msgid "Count"
+msgstr "Số lần"
+
+#: includes/redirections.php:144
+msgid "First Seen"
+msgstr "Lần đầu thấy"
+
+#: includes/redirections.php:145
+msgid "Last Seen"
+msgstr "Lần cuối thấy"
+
+#: includes/redirections.php:146
+msgid "Referer"
+msgstr "Nguồn giới thiệu"
+
+#: includes/redirections.php:166
+msgid "Direct"
+msgstr "Trực tiếp"
+
+#: includes/redirections.php:185
+msgid "No 404 errors logged yet."
+msgstr "Chưa có lỗi 404 nào được ghi nhận."
+
+#: includes/score-engine.php:76
+msgid "Meta title set (30-60 chars)"
+msgstr "Đã đặt tiêu đề meta (30-60 ký tự)"
+
+#: includes/score-engine.php:79
+msgid "Write a meta title between 30 and 60 characters."
+msgstr "Viết tiêu đề meta dài từ 30 đến 60 ký tự."
+
+#: includes/score-engine.php:83
+msgid "Meta description set (120-160 chars)"
+msgstr "Đã đặt mô tả meta (120-160 ký tự)"
+
+#: includes/score-engine.php:86
+msgid "Write a meta description between 120 and 160 characters."
+msgstr "Viết mô tả meta dài từ 120 đến 160 ký tự."
+
+#: includes/score-engine.php:90
+msgid "Focus keyword set"
+msgstr "Đã đặt từ khóa chính"
+
+#: includes/score-engine.php:93
+msgid "Add at least one focus keyword."
+msgstr "Thêm ít nhất một từ khóa chính."
+
+#: includes/score-engine.php:97
+msgid "Focus keyword in meta title"
+msgstr "Từ khóa chính có trong tiêu đề meta"
+
+#: includes/score-engine.php:100
+msgid "Include your focus keyword in the meta title."
+msgstr "Đưa từ khóa chính vào trong tiêu đề meta."
+
+#: includes/score-engine.php:104
+msgid "Focus keyword in first 100 words"
+msgstr "Từ khóa chính nằm trong 100 từ đầu tiên"
+
+#: includes/score-engine.php:107
+msgid "Use your focus keyword early in the post body."
+msgstr "Sử dụng từ khóa chính ở phần đầu nội dung bài viết."
+
+#: includes/score-engine.php:111
+msgid "At least 300 words of content"
+msgstr "Nội dung có ít nhất 300 từ"
+
+#: includes/score-engine.php:114
+msgid "Expand the post to at least 300 words."
+msgstr "Mở rộng bài viết lên tối thiểu 300 từ."
+
+#: includes/score-engine.php:118
+msgid "At least one internal link"
+msgstr "Có ít nhất một liên kết nội bộ"
+
+#: includes/score-engine.php:121
+msgid "Add at least one link to another page on your site."
+msgstr "Thêm ít nhất một liên kết đến trang khác trên trang web của bạn."
+
+#: includes/score-engine.php:125
+msgid "At least one image with alt text"
+msgstr "Có ít nhất một hình ảnh kèm văn bản alt"
+
+#: includes/score-engine.php:128
+msgid "Add an image with descriptive alt text."
+msgstr "Thêm một hình ảnh có văn bản alt mang tính mô tả."
+
+#: includes/score-engine.php:132
+msgid "Open Graph image set"
+msgstr "Đã đặt ảnh Open Graph"
+
+#: includes/score-engine.php:135
+msgid "Set a featured image or OG image."
+msgstr "Đặt ảnh đại diện hoặc ảnh OG."
+
+#: includes/score-engine.php:170
+msgid "Schema.org markup enabled for this post"
+msgstr "Đã bật dữ liệu có cấu trúc Schema.org cho bài viết này"
+
+#: includes/score-engine.php:173
+msgid "Enable Schema.org markup in the Clarity SEO metabox."
+msgstr "Bật dữ liệu có cấu trúc Schema.org trong hộp công cụ Clarity SEO."
+
+#: includes/score-engine.php:177
+msgid "Plain-English summary (meta description)"
+msgstr "Tóm tắt rõ ràng, dễ hiểu (mô tả meta)"
+
+#: includes/score-engine.php:180
+msgid "Write a meta description ≥ 100 chars — this is what LLMs quote."
+msgstr "Viết mô tả meta ≥ 100 ký tự — đây là đoạn mà các LLM thường trích dẫn."
+
+#: includes/score-engine.php:184
+msgid "Question-style heading (FAQ-extractable by LLMs)"
+msgstr "Tiêu đề phụ dạng câu hỏi (dễ để LLM trích xuất FAQ)"
+
+#: includes/score-engine.php:187
+msgid "Add at least one H2 or H3 that asks a question. Example: \"How does X work?\""
+msgstr "Thêm ít nhất một thẻ H2 hoặc H3 dưới dạng câu hỏi. Ví dụ: \"X hoạt động như thế nào?\""
+
+#: includes/score-engine.php:191
+msgid "Structured content (3+ H2 sections)"
+msgstr "Nội dung có cấu trúc rõ ràng (3+ mục H2)"
+
+#: includes/score-engine.php:194
+msgid "Add at least 3 H2 headings — LLMs use structure to navigate content."
+msgstr "Thêm ít nhất 3 tiêu đề H2 — các LLM dựa vào cấu trúc để điều hướng nội dung."
+
+#: includes/score-engine.php:198
+msgid "Lists or steps (LLM-friendly format)"
+msgstr "Danh sách hoặc các bước (định dạng thân thiện với LLM)"
+
+#: includes/score-engine.php:201
+msgid "Use at least one bulleted or numbered list — LLMs extract these as answers."
+msgstr "Sử dụng ít nhất một danh sách gạch đầu dòng hoặc đánh số — các LLM trích xuất chúng làm câu trả lời."
+
+#: includes/score-engine.php:205
+msgid "External source / citation (builds trust)"
+msgstr "Nguồn tham khảo / trích dẫn ngoài (tăng độ tin cậy)"
+
+#: includes/score-engine.php:208
+msgid "Link to at least one external authoritative source — LLMs weight citation graph."
+msgstr "Liên kết tới ít nhất một nguồn uy tín bên ngoài — các LLM đánh giá cao biểu đồ trích dẫn."
+
+#: includes/score-engine.php:212
+msgid "Length 800-2,500 words (LLM extraction sweet spot)"
+msgstr "Độ dài 800-2.500 từ (mức lý tưởng cho LLM trích xuất)"
+
+#: includes/score-engine.php:215
+msgid "LLMs prefer 800-2,500 word posts. Current: "
+msgstr "Các LLM ưu tiên bài viết dài 800-2.500 từ. Hiện tại: "
+
+#: includes/score-engine.php:219
+msgid "Author byline (E-E-A-T signal)"
+msgstr "Thông tin tác giả (tín hiệu E-E-A-T)"
+
+#: includes/score-engine.php:222
+msgid "Assign an author with a filled bio."
+msgstr "Chỉ định một tác giả có đầy đủ tiểu sử."
+
+#: includes/score-engine.php:226
+msgid "Updated within last 12 months (recency signal)"
+msgstr "Được cập nhật trong 12 tháng gần nhất (tín hiệu độ mới)"
+
+#: includes/score-engine.php:229
+msgid "Refresh / re-publish the post. LLMs prefer recent sources."
+msgstr "Làm mới / cập nhật lại bài viết. Các LLM ưu tiên những nguồn thông tin mới."
+
+#: includes/score-engine.php:276
+msgid "SEO Score"
+msgstr "Điểm SEO"
+
+#: includes/score-engine.php:277
+msgid "AI Search Score"
+msgstr "Điểm tìm kiếm AI"
+
+#: includes/score-engine.php:279
+msgid "Click an unchecked item below to see what to fix."
+msgstr "Nhấp vào một mục chưa đánh dấu bên dưới để xem cách khắc phục."
+
+#: includes/score-engine.php:280
+msgid "SEO = Google blue links · AI Search = ChatGPT/Claude/Gemini citation readiness"
+msgstr "SEO = liên kết xanh Google · Tìm kiếm AI = mức độ sẵn sàng được trích dẫn bởi ChatGPT/Claude/Gemini"
+
+#: includes/score-engine.php:290
+#, php-format
+msgid "Checklist (SEO: %1$d/%2$d · AI Search: %3$d/%4$d)"
+msgstr "Danh sách kiểm tra (SEO: %1$d/%2$d · Tìm kiếm AI: %3$d/%4$d)"
+
+#: includes/score-engine.php:297
+msgid "SEO Checks"
+msgstr "Kiểm tra SEO"
+
+#: includes/score-engine.php:308
+msgid "AI Search Checks"
+msgstr "Kiểm tra Tìm kiếm AI"
+
+#: includes/settings.php:76
+msgid "Configure default SEO, schema, Google Search Console and AI search behavior."
+msgstr "Cấu hình SEO mặc định, schema, Google Search Console và hành vi tìm kiếm AI."
+
+#: includes/settings.php:82
+msgid "General"
+msgstr "Tổng quan"
+
+#: includes/settings.php:83
+msgid "Schema & Local"
+msgstr "Schema & Địa phương"
+
+#: includes/settings.php:84
+msgid "Search Console"
+msgstr "Search Console"
+
+#: includes/settings.php:88
+msgid "Tools"
+msgstr "Công cụ"
+
+#: includes/settings.php:163
+msgid "Organization Schema"
+msgstr "Schema Tổ chức"
+
+#: includes/settings.php:165 includes/settings.php:172
+#: includes/settings.php:181 includes/settings.php:188
+msgid "Enabled"
+msgstr "Đã bật"
+
+#: includes/settings.php:166 includes/settings.php:173
+#: includes/settings.php:182 includes/settings.php:189
+msgid "Disabled"
+msgstr "Đã tắt"
+
+#: includes/settings.php:170
+msgid "FAQ Schema"
+msgstr "Schema Câu hỏi thường gặp (FAQ)"
+
+#: includes/settings.php:179
+msgid "Video Schema"
+msgstr "Schema Video"
+
+#: includes/settings.php:186
+msgid "Multiple Schema Types"
+msgstr "Nhiều loại Schema"
+
+#: includes/settings.php:205
+msgid "See your real keyword positions, impressions and clicks inside Clarity — without writing a single line of code."
+msgstr "Xem vị trí từ khóa thực tế, lượt hiển thị và lượt nhấp ngay trong Clarity — không cần viết một dòng mã nào."
+
+#: includes/settings.php:231
+msgid "Search Console is connected to Google Site Kit"
+msgstr "Search Console đã được kết nối với Google Site Kit"
+
+#: includes/settings.php:233
+#, php-format
+msgid "Property %s. View your keyword performance in the Site Kit dashboard."
+msgstr "Tài sản %s. Xem hiệu suất từ khóa của bạn trong bảng điều khiển Site Kit."
+
+#: includes/settings.php:235
+msgid "Open Site Kit dashboard"
+msgstr "Mở bảng điều khiển Site Kit"
+
+#: includes/settings.php:244 includes/settings.php:252
+msgid "1 step away from keyword tracking"
+msgstr "Chỉ còn 1 bước nữa để theo dõi từ khóa"
+
+#: includes/settings.php:245
+msgid "You have Google Site Kit installed. Connect its Search Console module — Clarity reads from it automatically."
+msgstr "Bạn đã cài Google Site Kit. Hãy kết nối mô-đun Search Console của nó — Clarity sẽ tự động đọc dữ liệu từ đó."
+
+#: includes/settings.php:246
+msgid "Open Site Kit settings →"
+msgstr "Mở cài đặt Site Kit →"
+
+#: includes/settings.php:253
+msgid "Google Site Kit is installed but not activated. Activate it and Clarity pulls Search Console data for you automatically."
+msgstr "Google Site Kit đã được cài đặt nhưng chưa kích hoạt. Hãy kích hoạt để Clarity tự động lấy dữ liệu Search Console cho bạn."
+
+#: includes/settings.php:254
+msgid "Activate Site Kit →"
+msgstr "Kích hoạt Site Kit →"
+
+#: includes/settings.php:265
+msgid "Use Google Site Kit (recommended)"
+msgstr "Sử dụng Google Site Kit (khuyến nghị)"
+
+#: includes/settings.php:266
+msgid "Google's own free plugin. Sign in with your Google account once — no copying keys, no expiring tokens."
+msgstr "Plugin miễn phí chính chủ của Google. Chỉ cần đăng nhập tài khoản Google một lần — không cần sao chép khóa, không lo mã thông báo hết hạn."
+
+#: includes/settings.php:270
+msgid "How it works:"
+msgstr "Cách hoạt động:"
+
+#: includes/settings.php:271
+msgid "Install Site Kit, click \"Sign in with Google\", give it Search Console access. Clarity reads the connection from Site Kit — no setup on this page."
+msgstr "Cài đặt Site Kit, nhấp \"Đăng nhập bằng Google\", cấp quyền truy cập Search Console. Clarity sẽ đọc kết nối từ Site Kit — không cần thiết lập gì thêm trên trang này."
+
+#: includes/settings.php:274
+msgid "Install Site Kit (free)"
+msgstr "Cài đặt Site Kit (miễn phí)"
+
+#: includes/settings.php:275
+msgid "Learn more →"
+msgstr "Tìm hiểu thêm →"
+
+#: includes/settings.php:284
+msgid "Even simpler with Clarity Pro"
+msgstr "Còn đơn giản hơn nữa với Clarity Pro"
+
+#: includes/settings.php:285
+msgid "One-click \"Connect with Google\" — no extra plugins. Keyword reports + AI search visibility inside Clarity."
+msgstr "Kết nối chỉ với một cú nhấp \"Kết nối với Google\" — không cần cài thêm plugin. Báo cáo từ khóa + khả năng hiển thị trên tìm kiếm AI ngay trong Clarity."
+
+#: includes/settings.php:292
+msgid "Advanced: paste an access token manually (developers only)"
+msgstr "Nâng cao: dán thủ công mã thông báo truy cập (chỉ dành cho nhà phát triển)"
+
+#: includes/settings.php:295
+#, php-format
+msgid "For developers comfortable with OAuth: get a token via the %s using the scope %s, then paste below. Tokens expire after ~1 hour."
+msgstr "Dành cho nhà phát triển quen dùng OAuth: lấy mã thông báo qua %s với phạm vi %s, sau đó dán vào bên dưới. Mã thông báo sẽ hết hạn sau khoảng 1 giờ."
+
+#: includes/settings.php:297
+msgid "Access Token"
+msgstr "Mã thông báo truy cập"
+
+#: includes/settings.php:301
+msgid "Site URL"
+msgstr "URL trang web"
+
+#: includes/settings.php:303
+msgid "Format: sc-domain:yourdomain.com (Domain property) or https://yourdomain.com/ (URL prefix property)"
+msgstr "Định dạng: sc-domain:yourdomain.com (Tài sản miền) hoặc https://yourdomain.com/ (Tài sản tiền tố URL)"
+
+#: includes/settings.php:312
+msgid "Import meta titles, descriptions, and focus keywords from another SEO plugin. Existing Clarity SEO data will not be overwritten."
+msgstr "Nhập tiêu đề meta, mô tả meta và từ khóa chính từ một plugin SEO khác. Dữ liệu Clarity SEO hiện có sẽ không bị ghi đè."
+
+#: includes/settings.php:315
+msgid "Import Source"
+msgstr "Nguồn nhập"
+
+#: includes/settings.php:322
+msgid "Import SEO data? Existing Clarity SEO fields will not be overwritten."
+msgstr "Nhập dữ liệu SEO? Các trường Clarity SEO hiện có sẽ không bị ghi đè."
+
+#: includes/settings.php:322
+msgid "Import Now"
+msgstr "Nhập ngay"
+
+#: includes/settings.php:329
+msgid "Quick Tools"
+msgstr "Công cụ nhanh"
+
+#: includes/settings.php:330
+msgid "Auto-generate meta titles and descriptions for all published posts and pages that don't have them yet."
+msgstr "Tự động tạo tiêu đề meta và mô tả meta cho tất cả bài viết và trang đã xuất bản chưa có dữ liệu này."
+
+#: includes/settings.php:343
+msgid "Generate meta titles and descriptions for all posts missing them?"
+msgstr "Tạo tiêu đề meta và mô tả meta cho tất cả bài viết còn thiếu?"
+
+#: includes/settings.php:345
+msgid "Processing..."
+msgstr "Đang xử lý..."
+
+#: includes/settings.php:354
+msgid "titles,"
+msgstr "tiêu đề,"
+
+#: includes/settings.php:354
+msgid "descriptions generated."
+msgstr "mô tả đã được tạo."
+
+#: includes/settings.php:357
+msgid "Error occurred."
+msgstr "Đã xảy ra lỗi."
+
+#: includes/settings.php:363
+msgid "Request failed."
+msgstr "Yêu cầu thất bại."
+
+#: includes/settings.php:379
+msgid "From URL"
+msgstr "URL nguồn"
+
+#: includes/settings.php:380 includes/settings.php:408
+msgid "To URL"
+msgstr "URL đích"
+
+#: includes/settings.php:381
+msgid "Action"
+msgstr "Hành động"
+
+#: includes/settings.php:391
+msgid "Delete"
+msgstr "Xóa"
+
+#: includes/settings.php:399
+msgid "No redirects configured yet."
+msgstr "Chưa có quy tắc chuyển hướng nào được cấu hình."
+
+#: includes/settings.php:404
+msgid "From URL (path or regex)"
+msgstr "URL nguồn (đường dẫn hoặc regex)"
+
+#: includes/settings.php:413
+msgid "Add Redirect"
+msgstr "Thêm chuyển hướng"
+
+#: includes/setup-wizard.php:17
+msgid "Unauthorized access."
+msgstr "Truy cập trái phép."
+
+#: includes/setup-wizard.php:53
+msgid "Your Clarity SEO is set up. Pick your next move below."
+msgstr "Clarity SEO của bạn đã sẵn sàng. Chọn bước tiếp theo bên dưới."
+
+#: includes/setup-wizard.php:54
+msgid "3 minutes to set the SEO basics for your whole site."
+msgstr "3 phút để thiết lập các thông số SEO cơ bản cho toàn bộ trang web của bạn."
+
+#: includes/setup-wizard.php:64
+msgid "Setup complete — nice work"
+msgstr "Thiết lập hoàn tất — làm tốt lắm"
+
+#: includes/setup-wizard.php:65
+msgid "You can revisit any of these settings any time."
+msgstr "Bạn có thể xem lại bất kỳ cài đặt nào trong số này bất cứ lúc nào."
+
+#: includes/setup-wizard.php:67
+msgid "Open dashboard"
+msgstr "Mở bảng điều khiển"
+
+#: includes/setup-wizard.php:68
+msgid "Run SEO audit"
+msgstr "Chạy kiểm tra SEO"
+
+#: includes/setup-wizard.php:69
+msgid "All settings"
+msgstr "Tất cả cài đặt"
+
+#: includes/setup-wizard.php:76
+msgid "One more thing — connect Search Console"
+msgstr "Thêm một bước nữa — kết nối Search Console"
+
+#: includes/setup-wizard.php:77
+msgid "Install Google Site Kit (free) and your real keyword positions, impressions and clicks appear inside Clarity automatically. It's the single biggest value-add in the free version."
+msgstr "Cài đặt Google Site Kit (miễn phí) để thứ hạng từ khóa thực tế, lượt hiển thị và lượt nhấp tự động xuất hiện bên trong Clarity. Đây là giá trị gia tăng lớn nhất ở phiên bản miễn phí."
+
+#: includes/setup-wizard.php:78
+msgid "Install Site Kit"
+msgstr "Cài đặt Site Kit"
+
+#: includes/setup-wizard.php:79
+msgid "See setup guide →"
+msgstr "Xem hướng dẫn thiết lập →"
+
+#: includes/setup-wizard.php:89
+msgid "Brand & schema"
+msgstr "Thương hiệu & schema"
+
+#: includes/setup-wizard.php:92 includes/setup-wizard.php:132
+msgid "Contact & social"
+msgstr "Liên hệ & mạng xã hội"
+
+#: includes/setup-wizard.php:95 includes/setup-wizard.php:155
+msgid "Optional polish"
+msgstr "Tinh chỉnh tùy chọn"
+
+#: includes/setup-wizard.php:97
+msgid "Save once at the end"
+msgstr "Lưu một lần ở bước cuối"
+
+#: includes/setup-wizard.php:105
+msgid "Your brand & schema"
+msgstr "Thương hiệu & schema của bạn"
+
+#: includes/setup-wizard.php:106
+msgid "Powers your Organization schema and Open Graph defaults. Helps Google show your logo and name in search."
+msgstr "Cung cấp dữ liệu cho schema Tổ chức và giá trị mặc định Open Graph của bạn. Giúp Google hiển thị logo và tên thương hiệu trong kết quả tìm kiếm."
+
+#: includes/setup-wizard.php:109
+msgid "Organization / site description"
+msgstr "Mô tả tổ chức / trang web"
+
+#: includes/setup-wizard.php:110
+msgid "A one-liner about what your site does."
+msgstr "Một câu ngắn gọn mô tả hoạt động của trang web."
+
+#: includes/setup-wizard.php:115
+msgid "Logo URL"
+msgstr "URL Logo"
+
+#: includes/setup-wizard.php:119
+msgid "Default share image (OG)"
+msgstr "Ảnh chia sẻ mặc định (OG)"
+
+#: includes/setup-wizard.php:125
+msgid "Default keywords"
+msgstr "Từ khóa mặc định"
+
+#: includes/setup-wizard.php:126
+msgid "comma, separated, keywords"
+msgstr "từ khóa, ngăn cách, bằng dấu phẩy"
+
+#: includes/setup-wizard.php:133
+msgid "Lets Google show your phone number, social profiles and verified contact in rich results."
+msgstr "Giúp Google hiển thị số điện thoại, hồ sơ mạng xã hội và thông tin liên hệ đã xác minh trong kết quả nhiều định dạng."
+
+#: includes/setup-wizard.php:137
+msgid "Phone"
+msgstr "Điện thoại"
+
+#: includes/setup-wizard.php:141
+msgid "Type"
+msgstr "Loại"
+
+#: includes/setup-wizard.php:147
+msgid "Social profiles"
+msgstr "Hồ sơ mạng xã hội"
+
+#: includes/setup-wizard.php:149
+msgid "Comma-separated URLs"
+msgstr "Các URL ngăn cách bằng dấu phẩy"
+
+#: includes/setup-wizard.php:155
+msgid "skip if not relevant"
+msgstr "bỏ qua nếu không liên quan"
+
+#: includes/setup-wizard.php:159
+msgid "Local SEO — business address"
+msgstr "SEO Địa phương — địa chỉ doanh nghiệp"
+
+#: includes/setup-wizard.php:160
+msgid "Street, city, country (only if you have a physical location)"
+msgstr "Đường, thành phố, quốc gia (chỉ điền nếu bạn có địa điểm thực tế)"
+
+#: includes/setup-wizard.php:163
+msgid "Geo coordinates"
+msgstr "Tọa độ địa lý"
+
+#: includes/setup-wizard.php:171
+msgid "Auto-fill missing image alt text"
+msgstr "Tự động điền văn bản alt ảnh còn thiếu"
+
+#: includes/setup-wizard.php:171
+msgid "Uses post title as fallback alt when none is set."
+msgstr "Sử dụng tiêu đề bài viết làm văn bản alt dự phòng khi chưa được đặt."
+
+#: includes/setup-wizard.php:178
+msgid "Finish setup →"
+msgstr "Hoàn tất thiết lập →"
+
+#: includes/setup-wizard.php:179
+msgid "All fields are optional — Clarity SEO works fine with defaults."
+msgstr "Tất cả các trường đều là tùy chọn — Clarity SEO vẫn hoạt động tốt với thiết lập mặc định."
+
+#: includes/tracking.php:75
+msgid "Weekly SEO Report"
+msgstr "Báo cáo SEO hàng tuần"
+
+#: includes/tracking.php:76
+msgid "Keyword Positions:"
+msgstr "Thứ hạng từ khóa:"
+
+#: includes/v290-redesign.php:47 includes/v290-redesign.php:57
+msgid "Meta titles & descriptions"
+msgstr "Tiêu đề meta & mô tả meta"
+
+#: includes/v290-redesign.php:49
+msgid "No published posts yet — add one to start optimising."
+msgstr "Chưa có bài viết nào được xuất bản — hãy thêm một bài để bắt đầu tối ưu."
+
+#: includes/v290-redesign.php:60
+#, php-format
+msgid "%1$d of %2$d posts have meta data (%3$d%%)"
+msgstr "%1$d trên %2$d bài viết đã có dữ liệu meta (%3$d%%)"
+
+#: includes/v290-redesign.php:61
+msgid "Generate missing →"
+msgstr "Tạo phần còn thiếu →"
+
+#: includes/v290-redesign.php:69
+msgid "XML sitemap"
+msgstr "Sơ đồ trang XML"
+
+#: includes/v290-redesign.php:72
+#, php-format
+msgid "Live at %s"
+msgstr "Đang hoạt động tại %s"
+
+#: includes/v290-redesign.php:73
+msgid "View sitemap →"
+msgstr "Xem sitemap →"
+
+#: includes/v290-redesign.php:79
+msgid "AI search visibility (/llms.txt)"
+msgstr "Hiển thị trên tìm kiếm AI (/llms.txt)"
+
+#: includes/v290-redesign.php:81
+msgid "Site discoverable by ChatGPT / Claude / Gemini / Perplexity."
+msgstr "Trang web có thể được khám phá bởi ChatGPT / Claude / Gemini / Perplexity."
+
+#: includes/v290-redesign.php:89
+msgid "Schema.org markup"
+msgstr "Dữ liệu có cấu trúc Schema.org"
+
+#: includes/v290-redesign.php:91
+msgid "Active on posts, pages and products."
+msgstr "Đang hoạt động trên bài viết, trang và sản phẩm."
+
+#: includes/v290-redesign.php:91
+msgid "Disabled in settings."
+msgstr "Đã tắt trong cài đặt."
+
+#: includes/v290-redesign.php:107
+#, php-format
+msgid "Connected via Site Kit (%s) — keyword data live in Clarity."
+msgstr "Đã kết nối qua Site Kit (%s) — dữ liệu từ khóa đang hiển thị trực tiếp trong Clarity."
+
+#: includes/v290-redesign.php:108
+msgid "Connected — keyword position data flowing in."
+msgstr "Đã kết nối — dữ liệu thứ hạng từ khóa đang được đồng bộ."
+
+#: includes/v290-redesign.php:110
+msgid "Not connected — connect for keyword tracking."
+msgstr "Chưa kết nối — kết nối để theo dõi từ khóa."
+
+#: includes/v290-redesign.php:112
+msgid "View keywords →"
+msgstr "Xem từ khóa →"
+
+#: includes/v290-redesign.php:112
+msgid "Connect GSC →"
+msgstr "Kết nối GSC →"
+
+#: includes/v290-redesign.php:121
+msgid "Organization info"
+msgstr "Thông tin tổ chức"
+
+#: includes/v290-redesign.php:123
+msgid "Logo and contact info configured."
+msgstr "Logo và thông tin liên hệ đã được cấu hình."
+
+#: includes/v290-redesign.php:123
+msgid "Add a logo URL for richer Schema.org output."
+msgstr "Thêm URL logo để xuất dữ liệu Schema.org phong phú hơn."
+
+#: includes/v290-redesign.php:144
+#, php-format
+msgid "Site SEO health: %1$d of %2$d things set up"
+msgstr "Sức khỏe SEO trang web: đã thiết lập %1$d trên %2$d mục"
+
+#: includes/v290-redesign.php:147
+msgid "Click any item that needs attention to fix it."
+msgstr "Nhấp vào bất kỳ mục nào cần chú ý để khắc phục."
+
+#: includes/v290-redesign.php:191
+msgid "Connected · view performance"
+msgstr "Đã kết nối · xem hiệu suất"
+
+#: includes/v290-redesign.php:191
+msgid "Connect for keyword tracking →"
+msgstr "Kết nối để theo dõi từ khóa →"
+
+#: includes/v290-redesign.php:200
+msgid "Traffic + behaviour"
+msgstr "Lưu lượng & hành vi"
+
+#: includes/v290-redesign.php:209
+msgid "/llms.txt for ChatGPT, Claude, Gemini"
+msgstr "/llms.txt cho ChatGPT, Claude, Gemini"
+
+#: includes/v290-redesign.php:217
+msgid "Run full SEO audit"
+msgstr "Chạy kiểm tra SEO toàn diện"
+
+#: includes/v290-redesign.php:218
+msgid "30+ checks · one-click fixes"
+msgstr "30+ hạng mục · sửa với một cú nhấp"

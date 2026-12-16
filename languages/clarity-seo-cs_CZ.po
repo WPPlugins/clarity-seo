@@ -1,0 +1,2066 @@
+# Copyright (C) 2026 PluginJoy by SiteBirds
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: clarity-seo 2.9.7\n"
+"Report-Msgid-Bugs-To: https://pluginjoy.com/support/\n"
+"POT-Creation-Date: 2026-12-16 10:01+0000\n"
+"PO-Revision-Date: 2026-12-16 10:01+0000\n"
+"Last-Translator: PluginJoy by SiteBirds <hello@sitebirds.com>\n"
+"Language-Team: Čeština <hello@sitebirds.com>\n"
+"Language: cs_CZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : ((n >= 2 && n <= 4) ? 1 : 2);\n"
+"X-Domain: clarity-seo\n"
+
+#: clarity-seo.php:394 clarity-seo.php:407
+msgid "Unauthorized"
+msgstr "Neoprávněný přístup"
+
+#: clarity-seo.php:503 includes/admin-menu.php:45 includes/settings.php:76
+msgid "Settings"
+msgstr "Nastavení"
+
+#: clarity-seo.php:506
+msgid "Get Pro"
+msgstr "Získat Pro"
+
+#: clarity-seo.php:708
+msgid "Is Clarity SEO helping?"
+msgstr "Pomáhá vám Clarity SEO?"
+
+#: clarity-seo.php:709
+msgid "A 5-star review on WordPress.org takes 60 seconds and is the single biggest thing that helps other people discover the plugin. Thanks for considering it."
+msgstr "Pětihvězdičková recenze na WordPress.org zabere 60 sekund a je to nejvíce, čím můžete ostatním pomoci tento plugin objevit. Děkujeme, že ji zvážíte."
+
+#: clarity-seo.php:713
+msgid "Leave a 5-star review"
+msgstr "Napsat 5hvězdičkovou recenzi"
+
+#: clarity-seo.php:716
+msgid "I already reviewed"
+msgstr "Recenzi jsem již napsal(a)"
+
+#: clarity-seo.php:719
+msgid "Maybe later"
+msgstr "Možná později"
+
+#: clarity-seo.php:782
+msgid "Helpful? A review on WordPress.org helps other site owners discover Clarity SEO."
+msgstr "Užitečné? Recenze na WordPress.org pomáhá ostatním správcům webů objevit Clarity SEO."
+
+#: clarity-seo.php:784
+msgid "Leave a review →"
+msgstr "Napsat recenzi →"
+
+#: clarity-seo.php:787
+msgid "Dismiss"
+msgstr "Zavřít"
+
+#: clarity-seo.php:837
+msgid "Get the free AI SEO checklist + product updates"
+msgstr "Získejte zdarma AI SEO checklist + novinky o produktu"
+
+#: clarity-seo.php:838
+msgid "Roughly one email per month. Unsubscribe anytime, no spam. We will also let you know when new features ship."
+msgstr "Zhruba jeden e-mail měsíčně. Odhlásit se můžete kdykoli, žádný spam. Dáme vám také vědět, až vydáme nové funkce."
+
+#: clarity-seo.php:842
+msgid "Subscribe me"
+msgstr "Přihlásit k odběru"
+
+#: clarity-seo.php:844
+msgid "No thanks"
+msgstr "Ne, děkuji"
+
+#: clarity-seo.php:870
+msgid "Please enter a valid email."
+msgstr "Zadejte prosím platnou e-mailovou adresu."
+
+#: clarity-seo.php:876
+msgid "Thanks! Check your inbox for the AI SEO checklist."
+msgstr "Děkujeme! Podívejte se do schránky, AI SEO checklist už na vás čeká."
+
+#: clarity-seo.php:877
+msgid "Could not subscribe right now. Try again later."
+msgstr "Přihlášení se nyní nezdařilo. Zkuste to prosím později."
+
+#: clarity-seo.php:878
+msgid "Network error. Try again later."
+msgstr "Chyba sítě. Zkuste to prosím později."
+
+#: includes/admin-header.php:69 includes/admin-menu.php:127
+#: includes/admin-menu.php:130 includes/admin-menu.php:535
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/admin-header.php:70
+msgid "License, Pro settings, and AI visibility — all your Pro features in one place."
+msgstr "Licence, Pro nastavení a AI viditelnost – všechny vaše Pro funkce na jednom místě."
+
+#: includes/admin-header.php:75
+msgid "License"
+msgstr "Licence"
+
+#: includes/admin-header.php:76
+msgid "Pro Settings"
+msgstr "Nastavení Pro"
+
+#: includes/admin-header.php:77
+msgid "AI Visibility"
+msgstr "AI viditelnost"
+
+#: includes/admin-header.php:86 includes/admin-menu.php:56
+#: includes/admin-menu.php:57
+msgid "Upgrade to Pro"
+msgstr "Přejít na Pro"
+
+#: includes/admin-header.php:87
+msgid "Unlock AI Visibility, advanced schema, GSC keyword tracking and more."
+msgstr "Odemkněte AI viditelnost, pokročilé schema, sledování klíčových slov v GSC a další."
+
+#: includes/admin-menu.php:25 includes/admin-menu.php:26
+msgid "Clarity SEO"
+msgstr "Clarity SEO"
+
+#: includes/admin-menu.php:43 includes/admin-menu.php:295
+msgid "Dashboard"
+msgstr "Nástěnka"
+
+#: includes/admin-menu.php:44 includes/audit.php:419
+msgid "SEO Audit"
+msgstr "SEO audit"
+
+#: includes/admin-menu.php:48 includes/admin-menu.php:397
+#: includes/redirections.php:103 includes/settings.php:87
+msgid "404 Monitor"
+msgstr "Monitor 404"
+
+#: includes/admin-menu.php:49 includes/audit.php:391
+#: includes/setup-wizard.php:51
+msgid "Setup Wizard"
+msgstr "Průvodce nastavením"
+
+#: includes/admin-menu.php:296
+msgid "Lightweight SEO + AI search visibility — built for the AI search era."
+msgstr "Lehký SEO plugin + viditelnost v AI vyhledávání – stvořený pro éru AI vyhledávačů."
+
+#: includes/admin-menu.php:318
+msgid "Finish your Setup Wizard"
+msgstr "Dokončete průvodce nastavením"
+
+#: includes/admin-menu.php:319
+msgid "Get the best out of Clarity SEO — 3-minute setup walks you through the essentials."
+msgstr "Využijte Clarity SEO naplno – tříminutové nastavení vás provede vším podstatným."
+
+#: includes/admin-menu.php:320
+msgid "Start Setup"
+msgstr "Spustit nastavení"
+
+#: includes/admin-menu.php:326
+msgid "Setup complete"
+msgstr "Nastavení dokončeno"
+
+#: includes/admin-menu.php:327
+msgid "Clarity is configured and running on your site."
+msgstr "Clarity SEO je nakonfigurován a běží na vašem webu."
+
+#: includes/admin-menu.php:333
+msgid "Open Posts list"
+msgstr "Otevřít seznam příspěvků"
+
+#: includes/admin-menu.php:333
+msgid "Posts"
+msgstr "Příspěvky"
+
+#: includes/admin-menu.php:334
+msgid "Open Pages list"
+msgstr "Otevřít seznam stránek"
+
+#: includes/admin-menu.php:334 includes/gsc-sitekit.php:201
+msgid "Pages"
+msgstr "Stránky"
+
+#: includes/admin-menu.php:335
+msgid "Open 404 Monitor"
+msgstr "Otevřít Monitor 404"
+
+#: includes/admin-menu.php:335 includes/audit.php:364
+msgid "404 Errors"
+msgstr "Chyby 404"
+
+#: includes/admin-menu.php:336
+msgid "Open 404 Monitor — last 7 days"
+msgstr "Otevřít Monitor 404 – posledních 7 dní"
+
+#: includes/admin-menu.php:336
+msgid "Last 7 Days"
+msgstr "Posledních 7 dní"
+
+#: includes/admin-menu.php:341
+msgid "Quick Optimize"
+msgstr "Rychlá optimalizace"
+
+#: includes/admin-menu.php:342
+msgid "Auto-generate missing meta titles and descriptions for all published posts and pages."
+msgstr "Automaticky vygeneruje chybějící meta titulky a meta popisy pro všechny publikované příspěvky a stránky."
+
+#: includes/admin-menu.php:344 includes/settings.php:333
+msgid "Generate Missing Meta Data"
+msgstr "Vygenerovat chybějící metadata"
+
+#: includes/admin-menu.php:354
+msgid "Working..."
+msgstr "Pracuji…"
+
+#: includes/admin-menu.php:367 includes/settings.php:354
+msgid "Done!"
+msgstr "Hotovo!"
+
+#: includes/admin-menu.php:368
+msgid "titles"
+msgstr "titulků"
+
+#: includes/admin-menu.php:369
+msgid "descriptions generated"
+msgstr "popisů vygenerováno"
+
+#: includes/admin-menu.php:370 includes/settings.php:354
+msgid "posts checked"
+msgstr "příspěvků zkontrolováno"
+
+#: includes/admin-menu.php:380
+msgid "Network error"
+msgstr "Chyba sítě"
+
+#: includes/admin-menu.php:389
+msgid "Free Features"
+msgstr "Funkce zdarma"
+
+#: includes/admin-menu.php:391
+msgid "Meta Tags & Open Graph"
+msgstr "Meta tagy a Open Graph"
+
+#: includes/admin-menu.php:392
+msgid "Schema.org Markup"
+msgstr "Schema.org strukturovaná data"
+
+#: includes/admin-menu.php:393 includes/audit.php:58
+msgid "XML Sitemap"
+msgstr "XML sitemap"
+
+#: includes/admin-menu.php:394
+msgid "Readability Analysis"
+msgstr "Analýza čitelnosti"
+
+#: includes/admin-menu.php:395
+msgid "Focus Keywords"
+msgstr "Klíčová slova"
+
+#: includes/admin-menu.php:396
+msgid "301 Redirects"
+msgstr "Přesměrování 301"
+
+#: includes/admin-menu.php:398
+msgid "GSC Integration"
+msgstr "Integrace GSC"
+
+#: includes/admin-menu.php:402
+msgid "Quick Links"
+msgstr "Rychlé odkazy"
+
+#: includes/admin-menu.php:404 includes/audit.php:61
+msgid "View Sitemap"
+msgstr "Zobrazit sitemapu"
+
+#: includes/admin-menu.php:405
+msgid "View Robots.txt"
+msgstr "Zobrazit robots.txt"
+
+#: includes/admin-menu.php:406 includes/settings.php:202
+#: includes/v290-redesign.php:102
+msgid "Google Search Console"
+msgstr "Google Search Console"
+
+#: includes/admin-menu.php:407
+msgid "PluginJoy.com"
+msgstr "PluginJoy.com"
+
+#: includes/admin-menu.php:418
+msgid "Clarity SEO Pro is unlocked on this site"
+msgstr "Clarity SEO Pro je na tomto webu odemčen"
+
+#: includes/admin-menu.php:419
+msgid "AI Meta Suggestions, AI Visibility Tracker, Advanced Schema and priority support are now active. Open any post to see the AI metabox in the sidebar, or visit AI Visibility to set up tracking."
+msgstr "AI návrhy metadat, Sledování AI viditelnosti, pokročilé schema a prioritní podpora jsou nyní aktivní. Otevřete libovolný příspěvek pro zobrazení AI metaboxu v postranním panelu, nebo přejděte do sekce AI viditelnost a nastavte sledování."
+
+#: includes/admin-menu.php:422
+msgid "Open AI Visibility"
+msgstr "Otevřít AI viditelnost"
+
+#: includes/admin-menu.php:423
+msgid "License details →"
+msgstr "Podrobnosti licence →"
+
+#: includes/admin-menu.php:433
+msgid "Premium AI included. Click and it works."
+msgstr "Prémiová AI v ceně. Klikněte a funguje to."
+
+#: includes/admin-menu.php:434
+msgid "No OpenAI or Claude account needed. Pro includes monthly AI credits powered by Claude Sonnet 4.6 (top-tier quality). AI Meta Suggestions, AI Visibility Tracker, advanced schema, and priority support — for non-technical users too."
+msgstr "Nepotřebujete účet u OpenAI ani Claude. Verze Pro obsahuje měsíční AI kredity poháněné modelem Claude Sonnet 4.6 (špičková kvalita). AI návrhy metadat, Sledování AI viditelnosti, pokročilé schema a prioritní podpora – i pro netechnické uživatele."
+
+#: includes/admin-menu.php:435
+msgid "From €4.95/mo · 50 AI credits/mo included · top up any time"
+msgstr "Od 4,95 €/měs. · 50 AI kreditů/měs. v ceně · kdykoli lze dokoupit"
+
+#: includes/admin-menu.php:438 includes/admin-menu.php:494
+msgid "Get Clarity SEO Pro"
+msgstr "Získat Clarity SEO Pro"
+
+#: includes/admin-menu.php:439
+msgid "See Free vs Pro →"
+msgstr "Porovnat Free vs Pro →"
+
+#: includes/admin-menu.php:448
+#, php-format
+msgid "Made with ❤️ by %s"
+msgstr "Vytvořeno s ❤️ od %s"
+
+#: includes/admin-menu.php:450
+msgid "pluginjoy.com"
+msgstr "pluginjoy.com"
+
+#: includes/admin-menu.php:452 includes/admin-menu.php:597
+msgid "Support"
+msgstr "Podpora"
+
+#: includes/admin-menu.php:454
+msgid "Leave a Review"
+msgstr "Napsat recenzi"
+
+#: includes/admin-menu.php:490
+msgid "Clarity SEO Pro"
+msgstr "Clarity SEO Pro"
+
+#: includes/admin-menu.php:491
+msgid "The lightweight WordPress SEO plugin — built for the AI search era."
+msgstr "Lehký WordPress SEO plugin – navržený pro éru AI vyhledávání."
+
+#: includes/admin-menu.php:492
+msgid "Get AI Meta Suggestions, AI Visibility tracking across ChatGPT, Claude, Gemini and Perplexity, advanced schema, multi-language SEO, and priority support. Same lightweight footprint, much sharper toolkit."
+msgstr "Získejte AI návrhy metadat, sledování AI viditelnosti v ChatGPT, Claude, Gemini a Perplexity, pokročilé schema, vícejazyčné SEO a prioritní podporu. Stejně lehký základ, mnohem výkonnější nástroje."
+
+#: includes/admin-menu.php:495
+msgid "Run free SEO audit first"
+msgstr "Nejprve spustit bezplatný SEO audit"
+
+#: includes/admin-menu.php:498
+msgid "✓ All free features included"
+msgstr "✓ Všechny bezplatné funkce v ceně"
+
+#: includes/admin-menu.php:499
+msgid "✓ 30-day money-back guarantee"
+msgstr "✓ 30denní záruka vrácení peněz"
+
+#: includes/admin-menu.php:500
+msgid "✓ Priority support"
+msgstr "✓ Prioritní podpora"
+
+#: includes/admin-menu.php:515
+msgid "What you already have. What Pro adds."
+msgstr "Co už máte. Co přidává Pro."
+
+#: includes/admin-menu.php:519
+msgid "Free"
+msgstr "Zdarma"
+
+#: includes/admin-menu.php:520
+msgid "The lightweight foundation"
+msgstr "Lehký základ"
+
+#: includes/admin-menu.php:523
+msgid "Meta tags, Open Graph & Twitter Cards"
+msgstr "Meta tagy, Open Graph a Twitter Cards"
+
+#: includes/admin-menu.php:524
+msgid "Schema.org markup (16+ types)"
+msgstr "Schema.org strukturovaná data (16+ typů)"
+
+#: includes/admin-menu.php:525
+msgid "Dynamic XML sitemap"
+msgstr "Dynamická XML sitemap"
+
+#: includes/admin-menu.php:526
+msgid "301 redirect manager + 404 monitor"
+msgstr "Správce přesměrování 301 + Monitor 404"
+
+#: includes/admin-menu.php:527
+msgid "Readability & focus keywords"
+msgstr "Čitelnost a hlavní klíčová slova"
+
+#: includes/admin-menu.php:528
+msgid "Google Search Console integration"
+msgstr "Integrace Google Search Console"
+
+#: includes/admin-menu.php:529
+msgid "30-point SEO audit"
+msgstr "30bodový SEO audit"
+
+#: includes/admin-menu.php:530
+msgid "Yoast & Rank Math import"
+msgstr "Import z Yoast SEO a Rank Math"
+
+#: includes/admin-menu.php:536
+msgid "AI-first SEO superpowers"
+msgstr "AI-first SEO superschopnosti"
+
+#: includes/admin-menu.php:539
+msgid "AI Meta Suggestions"
+msgstr "AI návrhy metadat"
+
+#: includes/admin-menu.php:539
+msgid "titles & descriptions written for you"
+msgstr "titulky a popisy napsané za vás"
+
+#: includes/admin-menu.php:540
+msgid "AI Visibility Tracker"
+msgstr "Sledování AI viditelnosti"
+
+#: includes/admin-menu.php:540
+msgid "see how you appear in ChatGPT, Claude, Gemini, Perplexity"
+msgstr "zjistěte, jak se zobrazujete v ChatGPT, Claude, Gemini a Perplexity"
+
+#: includes/admin-menu.php:541
+msgid "Advanced Schema Pack"
+msgstr "Balíček pokročilých schémat"
+
+#: includes/admin-menu.php:541
+msgid "Recipe, HowTo, Event, Course, Job, Software"
+msgstr "Recipe, HowTo, Event, Course, Job, Software"
+
+#: includes/admin-menu.php:542
+msgid "Multi-language SEO"
+msgstr "Vícejazyčné SEO"
+
+#: includes/admin-menu.php:542
+msgid "hreflang automation + AI translation hints"
+msgstr "automatizace hreflang + AI tipy pro překlady"
+
+#: includes/admin-menu.php:543
+msgid "WooCommerce SEO Pro"
+msgstr "WooCommerce SEO Pro"
+
+#: includes/admin-menu.php:543
+msgid "dynamic variables + variant-aware schema"
+msgstr "dynamické proměnné + schema pro varianty produktů"
+
+#: includes/admin-menu.php:544
+msgid "Bulk operations"
+msgstr "Hromadné operace"
+
+#: includes/admin-menu.php:544
+msgid "AI-bulk meta edit, bulk schema apply"
+msgstr "hromadná AI úprava metadat, hromadné přiřazení schématu"
+
+#: includes/admin-menu.php:545 includes/admin-menu.php:567
+msgid "Priority support"
+msgstr "Prioritní podpora"
+
+#: includes/admin-menu.php:545
+msgid "24h response, direct dev access"
+msgstr "odpověď do 24 hodin, přímý přístup k vývojáři"
+
+#: includes/admin-menu.php:548
+msgid "See Pro pricing"
+msgstr "Zobrazit ceny Pro"
+
+#: includes/admin-menu.php:556
+msgid "Why upgrade to Pro?"
+msgstr "Proč přejít na Pro?"
+
+#: includes/admin-menu.php:559
+msgid "AI is the new search"
+msgstr "AI je nové vyhledávání"
+
+#: includes/admin-menu.php:560
+msgid "A growing share of search now happens inside ChatGPT, Claude, Gemini and Perplexity. Most SEO plugins are still optimising for Google only. Pro tracks and improves your visibility across all of them."
+msgstr "Stále větší část vyhledávání dnes probíhá v ChatGPT, Claude, Gemini a Perplexity. Většina SEO pluginů stále optimalizuje jen pro Google. Verze Pro sleduje a zlepšuje vaši viditelnost ve všech těchto nástrojích."
+
+#: includes/admin-menu.php:563
+msgid "Same speed, more power"
+msgstr "Stejná rychlost, větší výkon"
+
+#: includes/admin-menu.php:564
+msgid "Clarity SEO is under 100KB and adds zero JS/CSS to your frontend. Pro keeps that promise — all heavy lifting happens in admin or scheduled jobs, never on visitor requests."
+msgstr "Clarity SEO má pod 100 KB a nepřidává na frontend žádný JS ani CSS. Verze Pro tento slib dodržuje – veškerá náročná práce probíhá v administraci nebo na pozadí, nikdy při načítání stránky návštěvníkem."
+
+#: includes/admin-menu.php:568
+msgid "Direct line to the developer with 24-hour response on business days. Setup help, custom schema questions, edge cases — we have you covered."
+msgstr "Přímé spojení s vývojářem s odpovědí do 24 hodin v pracovních dnech. Pomoc s nastavením, dotazy k vlastnímu schématu, okrajové případy – postaráme se o vás."
+
+#: includes/admin-menu.php:576
+msgid "Ready to rank in Google AND in ChatGPT?"
+msgstr "Připraveni uspět na Googlu I v ChatGPT?"
+
+#: includes/admin-menu.php:577
+msgid "Get Clarity SEO Pro from PluginJoy. Annual subscription with all updates, or lifetime license. 30-day money-back guarantee."
+msgstr "Pořiďte si Clarity SEO Pro od PluginJoy. Roční předplatné se všemi aktualizacemi, nebo doživotní licence. 30denní záruka vrácení peněz."
+
+#: includes/admin-menu.php:578
+msgid "Get Clarity SEO Pro on PluginJoy"
+msgstr "Získat Clarity SEO Pro na PluginJoy"
+
+#: includes/admin-menu.php:585
+msgid "Looking for AI chatbot, lead capture and bookings on top of your site?"
+msgstr "Hledáte navíc AI chatbota, sběr leadů a rezervace pro svůj web?"
+
+#: includes/admin-menu.php:586
+msgid "Try our companion product SiteBirds — a separate layer that complements Clarity SEO without replacing it."
+msgstr "Vyzkoušejte náš sesterský produkt SiteBirds – samostatnou vrstvu, která doplňuje Clarity SEO, aniž by jej nahrazovala."
+
+#: includes/admin-menu.php:588
+msgid "Visit sitebirds.com"
+msgstr "Navštívit sitebirds.com"
+
+#: includes/admin-menu.php:593
+#, php-format
+msgid "Clarity SEO by %s"
+msgstr "Clarity SEO od %s"
+
+#: includes/admin-menu.php:599
+msgid "Leave a review"
+msgstr "Napsat recenzi"
+
+#: includes/audit-filters.php:175
+msgid "Posts missing a meta title"
+msgstr "Příspěvky bez meta titulku"
+
+#: includes/audit-filters.php:175
+msgid "These posts don't have a Clarity SEO meta title yet. Edit a post → fill the \"SEO Title\" field in the Clarity metabox. Or use"
+msgstr "Tyto příspěvky zatím nemají meta titulek v Clarity SEO. Upravte příspěvek → vyplňte pole „Meta titulek“ v metaboxu Clarity. Nebo použijte funkci"
+
+#: includes/audit-filters.php:176
+msgid "Posts missing a meta description"
+msgstr "Příspěvky bez meta popisu"
+
+#: includes/audit-filters.php:176
+msgid "These posts don't have a Clarity SEO meta description yet. Edit a post → fill the \"Meta Description\" field in the Clarity metabox. Or use"
+msgstr "Tyto příspěvky zatím nemají meta popis v Clarity SEO. Upravte příspěvek → vyplňte pole „Meta popis“ v metaboxu Clarity. Nebo použijte funkci"
+
+#: includes/audit-filters.php:177
+msgid "Posts shorter than 300 words"
+msgstr "Příspěvky kratší než 300 slov"
+
+#: includes/audit-filters.php:177
+msgid "Search engines treat thin content poorly. Expand each post to at least 300 words covering the topic thoroughly."
+msgstr "Vyhledávače hodnotí řídký obsah (thin content) hůře. Rozšiřte každý příspěvek alespoň na 300 slov a téma důkladně rozpracujte."
+
+#: includes/audit-filters.php:178
+msgid "Posts with low keyword density"
+msgstr "Příspěvky s nízkou hustotou klíčových slov"
+
+#: includes/audit-filters.php:178
+msgid "Your focus keyword appears less than 0.5% of the time. Edit the post and naturally include the keyword more often (don't overdo it — 1-2% is healthy)."
+msgstr "Vaše hlavní klíčové slovo se v textu objevuje v méně než 0,5 % slov. Upravte příspěvek a přirozeně klíčové slovo zapojte častěji (nepřehánějte to – ideální je 1–2 %)."
+
+#: includes/audit-filters.php:179
+msgid "Posts without internal links"
+msgstr "Příspěvky bez interních odkazů"
+
+#: includes/audit-filters.php:179
+msgid "Add at least one link to another page on your site. Internal links help search engines understand site structure and keep readers exploring."
+msgstr "Přidejte alespoň jeden odkaz na jinou stránku vašeho webu. Interní odkazy pomáhají vyhledávačům pochopit strukturu webu a udrží čtenáře déle na webu."
+
+#: includes/audit-filters.php:180
+msgid "Posts with long paragraphs"
+msgstr "Příspěvky s dlouhými odstavci"
+
+#: includes/audit-filters.php:180
+msgid "These posts have paragraphs over 150 words. Break them up — short paragraphs (40-80 words) read much easier on screen."
+msgstr "Tyto příspěvky obsahují odstavce delší než 150 slov. Rozdělte je – kratší odstavce (40–80 slov) se na obrazovce čtou mnohem lépe."
+
+#: includes/audit-filters.php:181
+msgid "Posts with duplicate titles"
+msgstr "Příspěvky s duplicitními titulky"
+
+#: includes/audit-filters.php:181
+msgid "Two or more posts share the same title — Google may treat them as duplicates. Rewrite at least one title to be unique."
+msgstr "Dva nebo více příspěvků sdílí stejný titulek – Google je může považovat za duplicity. Přepište alespoň jeden titulek tak, aby byl jedinečný."
+
+#: includes/audit-filters.php:197
+msgid "Auto-generate for all posts →"
+msgstr "Automaticky vygenerovat pro všechny příspěvky →"
+
+#: includes/audit-filters.php:201
+msgid "× Clear filter"
+msgstr "× Zrušit filtr"
+
+#: includes/audit-filters.php:202
+msgid "Back to SEO Audit"
+msgstr "Zpět na SEO audit"
+
+#: includes/audit.php:38
+msgid "HTTPS Enabled"
+msgstr "HTTPS aktivováno"
+
+#: includes/audit.php:39
+msgid "Checks if your site uses HTTPS."
+msgstr "Kontroluje, zda váš web používá HTTPS."
+
+#: includes/audit.php:41
+msgid "Learn How"
+msgstr "Jak na to"
+
+#: includes/audit.php:47
+msgid "Permalink Structure"
+msgstr "Struktura trvalých odkazů"
+
+#: includes/audit.php:48
+msgid "Ensures user-friendly URL structures."
+msgstr "Zajišťuje přehlednou a pro uživatele přívětivou strukturu URL."
+
+#: includes/audit.php:50
+msgid "Check"
+msgstr "Zkontrolovat"
+
+#: includes/audit.php:59
+msgid "Verifies if sitemap.xml is accessible."
+msgstr "Ověřuje dostupnost souboru sitemap.xml."
+
+#: includes/audit.php:68
+msgid "Robots.txt Exists"
+msgstr "Soubor robots.txt existuje"
+
+#: includes/audit.php:69
+msgid "Checks for robots.txt file."
+msgstr "Kontroluje přítomnost souboru robots.txt."
+
+#: includes/audit.php:71 includes/audit.php:367
+msgid "View"
+msgstr "Zobrazit"
+
+#: includes/audit.php:88
+msgid "Image Alt Tags"
+msgstr "Alt atributy obrázků"
+
+#: includes/audit.php:89
+msgid "Ensures images have alt attributes."
+msgstr "Zajišťuje, že obrázky mají vyplněné alt atributy."
+
+#: includes/audit.php:91
+msgid "Add alt text →"
+msgstr "Přidat alt text →"
+
+#: includes/audit.php:99 includes/audit.php:113
+msgid "Meta Titles"
+msgstr "Meta titulky"
+
+#: includes/audit.php:100 includes/audit.php:106
+msgid "Add at least one post to start the audit."
+msgstr "Pro spuštění auditu přidejte alespoň jeden příspěvek."
+
+#: includes/audit.php:102 includes/audit.php:108 includes/v290-redesign.php:50
+msgid "Add post →"
+msgstr "Přidat příspěvek →"
+
+#: includes/audit.php:105 includes/audit.php:122
+msgid "Meta Descriptions"
+msgstr "Meta popisy"
+
+#: includes/audit.php:114
+msgid "Posts and pages with a Clarity SEO meta title."
+msgstr "Příspěvky a stránky s meta titulkem z Clarity SEO."
+
+#: includes/audit.php:116 includes/audit.php:125
+msgid "Auto-generate missing →"
+msgstr "Automaticky vygenerovat chybějící →"
+
+#: includes/audit.php:123
+msgid "Posts and pages with a Clarity SEO meta description."
+msgstr "Příspěvky a stránky s meta popisem z Clarity SEO."
+
+#: includes/audit.php:131
+msgid "Canonical Tags"
+msgstr "Kanonické tagy"
+
+#: includes/audit.php:132
+msgid "Ensures canonical URLs are set."
+msgstr "Zajišťuje správné nastavení kanonických URL adres."
+
+#: includes/audit.php:139
+msgid "Mobile Friendly"
+msgstr "Přizpůsobení pro mobily"
+
+#: includes/audit.php:140
+msgid "Check with Google Mobile-Friendly Test."
+msgstr "Ověřte pomocí testu použitelnosti v mobilech od Googlu."
+
+#: includes/audit.php:142 includes/audit.php:150
+msgid "Test Now"
+msgstr "Otestovat"
+
+#: includes/audit.php:147
+msgid "Page Speed"
+msgstr "Rychlost stránky"
+
+#: includes/audit.php:148
+msgid "Test site speed with PageSpeed Insights."
+msgstr "Otestujte rychlost webu pomocí PageSpeed Insights."
+
+#: includes/audit.php:155
+msgid "Broken Links"
+msgstr "Nefunkční odkazy"
+
+#: includes/audit.php:156
+msgid "Check 404 monitor for broken internal links."
+msgstr "Zkontrolujte Monitor 404 kvůli nefunkčním interním odkazům."
+
+#: includes/audit.php:158
+msgid "View 404s"
+msgstr "Zobrazit chyby 404"
+
+#: includes/audit.php:165
+msgid "Duplicate Titles"
+msgstr "Duplicitní titulky"
+
+#: includes/audit.php:166
+msgid "Checks for duplicate post titles."
+msgstr "Kontroluje duplicitní titulky příspěvků."
+
+#: includes/audit.php:168
+msgid "Show duplicates →"
+msgstr "Zobrazit duplicity →"
+
+#: includes/audit.php:179
+msgid "Content Length"
+msgstr "Délka obsahu"
+
+#: includes/audit.php:180
+msgid "Posts should have 300+ words for SEO."
+msgstr "Pro dobré SEO by příspěvky měly mít alespoň 300 slov."
+
+#: includes/audit.php:182
+msgid "Show short posts →"
+msgstr "Zobrazit krátké příspěvky →"
+
+#: includes/audit.php:201
+msgid "Keyword Density"
+msgstr "Hustota klíčových slov"
+
+#: includes/audit.php:202
+msgid "Checks focus keyword usage."
+msgstr "Kontroluje využití hlavního klíčového slova."
+
+#: includes/audit.php:204
+msgid "Show low-density posts →"
+msgstr "Zobrazit příspěvky s nízkou hustotou →"
+
+#: includes/audit.php:215
+msgid "Internal Links"
+msgstr "Interní odkazy"
+
+#: includes/audit.php:216
+msgid "Ensures posts have internal links."
+msgstr "Zajišťuje, aby příspěvky obsahovaly interní odkazy."
+
+#: includes/audit.php:218 includes/audit.php:266
+msgid "Show posts →"
+msgstr "Zobrazit příspěvky →"
+
+#: includes/audit.php:241
+msgid "External Links"
+msgstr "Externí odkazy"
+
+#: includes/audit.php:242
+msgid "External links add credibility."
+msgstr "Externí odkazy zvyšují důvěryhodnost obsahu."
+
+#: includes/audit.php:263
+msgid "Readability"
+msgstr "Čitelnost"
+
+#: includes/audit.php:264
+msgid "Flesch-Kincaid score above 60."
+msgstr "Flesch-Kincaid skóre nad 60."
+
+#: includes/audit.php:277
+msgid "GSC Connected"
+msgstr "GSC připojeno"
+
+#: includes/audit.php:278
+msgid "Google Search Console integration — pulls keyword data into Clarity."
+msgstr "Integrace Google Search Console – stahuje data klíčových slov přímo do Clarity."
+
+#: includes/audit.php:281
+msgid "View data"
+msgstr "Zobrazit data"
+
+#: includes/audit.php:282
+msgid "Connect Search Console"
+msgstr "Připojit Search Console"
+
+#: includes/audit.php:288
+msgid "Social Links"
+msgstr "Odkazy na sociální sítě"
+
+#: includes/audit.php:289
+msgid "Social profiles for schema."
+msgstr "Profily na sociálních sítích pro strukturovaná data."
+
+#: includes/audit.php:291
+msgid "Add social →"
+msgstr "Přidat sociální sítě →"
+
+#: includes/audit.php:297
+msgid "Organization Logo"
+msgstr "Logo organizace"
+
+#: includes/audit.php:298
+msgid "Logo for schema markup."
+msgstr "Logo pro Schema.org strukturovaná data."
+
+#: includes/audit.php:300 includes/v290-redesign.php:124
+msgid "Add logo →"
+msgstr "Přidat logo →"
+
+#: includes/audit.php:306
+msgid "Contact Info"
+msgstr "Kontaktní údaje"
+
+#: includes/audit.php:307
+msgid "Contact phone for schema."
+msgstr "Kontaktní telefon pro strukturovaná data."
+
+#: includes/audit.php:309
+msgid "Add contact →"
+msgstr "Přidat kontakt →"
+
+#: includes/audit.php:320
+msgid "Schema Markup"
+msgstr "Schema.org data"
+
+#: includes/audit.php:321
+msgid "Schema types set on posts."
+msgstr "Typy schémat nastavené u příspěvků."
+
+#: includes/audit.php:323 includes/v290-redesign.php:92
+msgid "Schema settings →"
+msgstr "Nastavení schémat →"
+
+#: includes/audit.php:329
+msgid "Auto Image Alt"
+msgstr "Automatický alt text obrázků"
+
+#: includes/audit.php:330
+msgid "Auto-generate alt text on upload."
+msgstr "Automatické generování alt textu při nahrání obrázku."
+
+#: includes/audit.php:332
+msgid "Enable auto-alt →"
+msgstr "Zapnout auto-alt →"
+
+#: includes/audit.php:338
+msgid "Local SEO"
+msgstr "Lokální SEO"
+
+#: includes/audit.php:339
+msgid "Business address for local schema."
+msgstr "Adresa firmy pro lokální schema."
+
+#: includes/audit.php:341
+msgid "Add address →"
+msgstr "Přidat adresu →"
+
+#: includes/audit.php:346
+msgid "Breadcrumbs"
+msgstr "Drobečková navigace"
+
+#: includes/audit.php:347
+msgid "Use [clarity_seo_breadcrumbs] shortcode."
+msgstr "Použijte shortcode [clarity_seo_breadcrumbs]."
+
+#: includes/audit.php:355 includes/settings.php:85
+msgid "Redirects"
+msgstr "Přesměrování"
+
+#: includes/audit.php:356
+msgid "Redirect manager configured."
+msgstr "Správce přesměrování je nakonfigurován."
+
+#: includes/audit.php:358
+msgid "Manage →"
+msgstr "Spravovat →"
+
+#: includes/audit.php:365
+msgid "Monitor broken URLs."
+msgstr "Sledujte nefunkční URL adresy."
+
+#: includes/audit.php:373
+msgid "Keyword Tracking"
+msgstr "Sledování klíčových slov"
+
+#: includes/audit.php:374
+msgid "Track keyword positions via GSC."
+msgstr "Sledujte pozice klíčových slov přes GSC."
+
+#: includes/audit.php:376
+msgid "Add keywords →"
+msgstr "Přidat klíčová slova →"
+
+#: includes/audit.php:382
+msgid "Default OG Image"
+msgstr "Výchozí OG obrázek"
+
+#: includes/audit.php:383
+msgid "Fallback image for social sharing."
+msgstr "Záložní obrázek pro sdílení na sociálních sítích."
+
+#: includes/audit.php:385
+msgid "Set OG image →"
+msgstr "Nastavit OG obrázek →"
+
+#: includes/audit.php:392
+msgid "Initial configuration completed."
+msgstr "Úvodní konfigurace dokončena."
+
+#: includes/audit.php:394
+msgid "Run Wizard"
+msgstr "Spustit průvodce"
+
+#: includes/audit.php:404
+msgid "AI Search Readiness (/llms.txt)"
+msgstr "Připravenost na AI vyhledávání (/llms.txt)"
+
+#: includes/audit.php:405
+msgid "Verifies /llms.txt is reachable and AI crawlers (GPTBot, ClaudeBot, PerplexityBot) are welcomed."
+msgstr "Ověřuje dostupnost /llms.txt a povolení pro AI roboty (GPTBot, ClaudeBot, PerplexityBot)."
+
+#: includes/audit.php:409 includes/v290-redesign.php:82
+msgid "View /llms.txt →"
+msgstr "Zobrazit /llms.txt →"
+
+#: includes/audit.php:419
+msgid "Run 30+ automated SEO checks across your site."
+msgstr "Spusťte více než 30 automatických SEO kontrol na celém webu."
+
+#: includes/audit.php:426
+#, php-format
+msgid "%1$d passed · %2$d warnings · %3$d failed"
+msgstr "%1$d v pořádku · %2$d varování · %3$d chyb"
+
+#: includes/audit.php:428
+msgid "Filter the results below to focus on what needs fixing."
+msgstr "Vyfiltrujte si níže výsledky a zaměřte se na to, co potřebuje opravu."
+
+#: includes/audit.php:432
+#, php-format
+msgid "All (%d)"
+msgstr "Vše (%d)"
+
+#: includes/audit.php:434
+#, php-format
+msgid "Failed (%d)"
+msgstr "Chyby (%d)"
+
+#: includes/audit.php:436
+#, php-format
+msgid "Warnings (%d)"
+msgstr "Varování (%d)"
+
+#: includes/audit.php:438
+#, php-format
+msgid "Passed (%d)"
+msgstr "V pořádku (%d)"
+
+#: includes/audit.php:446
+msgid "Pass"
+msgstr "V pořádku"
+
+#: includes/audit.php:448
+msgid "Fail"
+msgstr "Chyba"
+
+#: includes/audit.php:450
+msgid "Warning"
+msgstr "Varování"
+
+#: includes/audit.php:476
+msgid "⚡ Fix this →"
+msgstr "⚡ Opravit →"
+
+#: includes/breadcrumbs.php:26
+msgid "Home"
+msgstr "Domů"
+
+#: includes/breadcrumbs.php:80
+#, php-format
+msgid "Search: %s"
+msgstr "Hledání: %s"
+
+#: includes/conflict-detector.php:72
+msgid "Heads up — another SEO plugin is active"
+msgstr "Pozor – je aktivní jiný SEO plugin"
+
+#: includes/conflict-detector.php:78
+#, php-format
+msgid "Clarity SEO detected %s running alongside it. Two SEO plugins both writing meta tags can produce duplicates and confuse Google — usually you only want one active."
+msgstr "Clarity SEO zjistil, že souběžně běží plugin %s. Dva SEO pluginy zapisující meta tagy najednou mohou vytvářet duplicity a mást Google – obvykle by měl být aktivní pouze jeden."
+
+#: includes/conflict-detector.php:84
+msgid "Pick one of the two:"
+msgstr "Vyberte si jeden z nich:"
+
+#: includes/conflict-detector.php:85
+msgid "Keep your existing SEO plugin and deactivate Clarity, OR deactivate the other and let Clarity handle SEO (lightweight + AI search + Site Kit GSC inside Clarity)."
+msgstr "Ponechte stávající SEO plugin a deaktivujte Clarity, NEBO deaktivujte druhý plugin a nechte SEO na Clarity (lehký plugin + AI vyhledávání + Site Kit GSC přímo v Clarity)."
+
+#: includes/conflict-detector.php:89
+#, php-format
+msgid "Open %s →"
+msgstr "Otevřít %s →"
+
+#: includes/conflict-detector.php:90
+msgid "Clarity settings →"
+msgstr "Nastavení Clarity →"
+
+#: includes/conflict-detector.php:91
+msgid "I know what I'm doing — dismiss"
+msgstr "Vím, co dělám – zavřít"
+
+#: includes/database.php:197
+msgid "Security check failed"
+msgstr "Bezpečnostní kontrola selhala"
+
+#: includes/database.php:201 includes/redirections.php:79
+msgid "Unauthorized access"
+msgstr "Neoprávněný přístup"
+
+#: includes/gsc-sitekit.php:125
+msgid "Search performance (28d)"
+msgstr "Výkon ve vyhledávání (28 dní)"
+
+#: includes/gsc-sitekit.php:127
+msgid "View all →"
+msgstr "Zobrazit vše →"
+
+#: includes/gsc-sitekit.php:131 includes/gsc-sitekit.php:222
+#: includes/gsc-sitekit.php:347 includes/gsc-sitekit.php:443
+msgid "Clicks"
+msgstr "Prokliky"
+
+#: includes/gsc-sitekit.php:135 includes/gsc-sitekit.php:223
+#: includes/gsc-sitekit.php:348 includes/gsc-sitekit.php:444
+msgid "Impressions"
+msgstr "Zobrazení"
+
+#: includes/gsc-sitekit.php:139
+msgid "Top keyword"
+msgstr "Nejlepší klíčové slovo"
+
+#: includes/gsc-sitekit.php:199
+msgid "Overview"
+msgstr "Přehled"
+
+#: includes/gsc-sitekit.php:200
+msgid "Keywords"
+msgstr "Klíčová slova"
+
+#: includes/gsc-sitekit.php:202
+msgid "Countries"
+msgstr "Země"
+
+#: includes/gsc-sitekit.php:203 includes/rank-tracker.php:124
+msgid "Rank tracker"
+msgstr "Sledování pozic"
+
+#: includes/gsc-sitekit.php:224 includes/gsc-sitekit.php:445
+msgid "CTR"
+msgstr "CTR"
+
+#: includes/gsc-sitekit.php:225
+msgid "Avg position"
+msgstr "Prům. pozice"
+
+#: includes/gsc-sitekit.php:233
+#, php-format
+msgid "Live Search Console data for property %s — last %s."
+msgstr "Živá data ze Search Console pro službu %s – posledních %s."
+
+#: includes/gsc-sitekit.php:234
+msgid "Open in GSC →"
+msgstr "Otevřít v GSC →"
+
+#: includes/gsc-sitekit.php:240 includes/rank-tracker.php:157
+msgid "Keyword"
+msgstr "Klíčové slovo"
+
+#: includes/gsc-sitekit.php:245
+msgid "Page"
+msgstr "Stránka"
+
+#: includes/gsc-sitekit.php:250
+msgid "Country"
+msgstr "Země"
+
+#: includes/gsc-sitekit.php:260
+msgid "Data via Google Site Kit · cached 6h · GSC reports lag 2–3 days."
+msgstr "Data přes Google Site Kit · mezipaměť 6 h · data z GSC mají zpoždění 2–3 dny."
+
+#: includes/gsc-sitekit.php:261
+msgid "Site Kit dashboard"
+msgstr "Nástěnka Site Kit"
+
+#: includes/gsc-sitekit.php:301
+msgid "Not enough data to chart yet."
+msgstr "Zatím není dostatek dat pro vykreslení grafu."
+
+#: includes/gsc-sitekit.php:351
+#, php-format
+msgid "%d days"
+msgstr "%d dní"
+
+#: includes/gsc-sitekit.php:406
+msgid "no prior data"
+msgstr "bez předchozích dat"
+
+#: includes/gsc-sitekit.php:426
+msgid "vs prev"
+msgstr "vs předch."
+
+#: includes/gsc-sitekit.php:435
+msgid "No data yet — Search Console has a 2–3 day reporting lag."
+msgstr "Zatím žádná data – Search Console má zpoždění reportů 2–3 dny."
+
+#: includes/gsc-sitekit.php:446
+msgid "Position"
+msgstr "Pozice"
+
+#: includes/image-seo.php:52
+msgid "Find text is required."
+msgstr "Hledaný text je povinný."
+
+#: includes/image-seo.php:78
+#, php-format
+msgid "Bulk alt updated: %d of %d images processed."
+msgstr "Hromadná aktualizace alt textů dokončena: zpracováno %d z %d obrázků."
+
+#: includes/import-export.php:88
+#, php-format
+msgid "Import from %1$s complete: %2$d posts imported, %3$d skipped (already had data)."
+msgstr "Import z %1$s dokončen: %2$d příspěvků importováno, %3$d přeskočeno (již obsahovaly data)."
+
+#: includes/metabox.php:32
+msgid "Clarity SEO Settings"
+msgstr "Nastavení Clarity SEO"
+
+#: includes/metabox.php:121
+msgid "Improve: Shorten sentences, use common words."
+msgstr "Zlepšit: Zkraťte věty a používejte běžná slova."
+
+#: includes/metabox.php:122
+msgid "Good: Easy to read."
+msgstr "Dobré: Snadno čitelné."
+
+#: includes/metabox.php:131
+msgid "High — consider reducing."
+msgstr "Vysoká – zvažte snížení."
+
+#: includes/metabox.php:133
+msgid "Low — add more naturally."
+msgstr "Nízká – přidejte přirozeně více výskytů."
+
+#: includes/metabox.php:135
+msgid "Optimal."
+msgstr "Optimální."
+
+#: includes/metabox.php:178
+msgid "Meta Title"
+msgstr "Meta titulek"
+
+#: includes/metabox.php:181 includes/metabox.php:190 includes/metabox.php:404
+msgid "characters"
+msgstr "znaků"
+
+#: includes/metabox.php:182
+msgid "sweet spot: 30–60"
+msgstr "ideálně: 30–60"
+
+#: includes/metabox.php:187
+msgid "Meta Description"
+msgstr "Meta popis"
+
+#: includes/metabox.php:191
+msgid "sweet spot: 120–160"
+msgstr "ideálně: 120–160"
+
+#: includes/metabox.php:212
+msgid "Add a meta description to see a preview here."
+msgstr "Přidejte meta popis pro zobrazení náhledu zde."
+
+#: includes/metabox.php:222
+msgid "Google preview"
+msgstr "Náhled na Googlu"
+
+#: includes/metabox.php:224
+msgid "Desktop"
+msgstr "Počítač"
+
+#: includes/metabox.php:225
+msgid "Mobile"
+msgstr "Mobil"
+
+#: includes/metabox.php:307
+msgid "Meta Keywords:"
+msgstr "Meta klíčová slova:"
+
+#: includes/metabox.php:312
+msgid "Focus Keywords:"
+msgstr "Hlavní klíčová slova:"
+
+#: includes/metabox.php:313
+msgid "primary keyword"
+msgstr "hlavní klíčové slovo"
+
+#: includes/metabox.php:317
+msgid "OG Image URL:"
+msgstr "URL OG obrázku:"
+
+#: includes/metabox.php:322
+msgid "Service Schema Description:"
+msgstr "Popis schématu služby (Service):"
+
+#: includes/metabox.php:327
+msgid "Schema Type:"
+msgstr "Typ schématu:"
+
+#: includes/metabox.php:334
+msgid "Disable Schema on this Post"
+msgstr "Vypnout schema u tohoto příspěvku"
+
+#: includes/metabox.php:341
+msgid "Noindex / Nofollow this Post"
+msgstr "Nastavit Noindex / Nofollow u tohoto příspěvku"
+
+#: includes/metabox.php:347
+msgid "Readability Score:"
+msgstr "Skóre čitelnosti:"
+
+#: includes/metabox.php:353
+msgid "Keyword Density:"
+msgstr "Hustota klíčových slov:"
+
+#: includes/metabox.php:359
+msgid "SEO Score:"
+msgstr "SEO skóre:"
+
+#: includes/metabox.php:364
+msgid "Internal Linking Suggestions:"
+msgstr "Návrhy interního prolinkování:"
+
+#: includes/metabox.php:372
+msgid "No suggestions — Add focus keywords to see related posts."
+msgstr "Žádné návrhy – přidejte hlavní klíčová slova pro zobrazení souvisejících příspěvků."
+
+#: includes/metabox.php:409
+msgid "characters (recommended: 120-160)"
+msgstr "znaků (doporučeno: 120–160)"
+
+#: includes/metabox.php:537
+msgid "SEO"
+msgstr "SEO"
+
+#: includes/rank-tracker.php:125
+msgid "FREE"
+msgstr "ZDARMA"
+
+#: includes/rank-tracker.php:128
+#, php-format
+msgid "Track up to %d keywords. We fetch their position daily from your Search Console data — see if you're climbing or slipping."
+msgstr "Sledujte až %d klíčových slov. Každý den stahujeme jejich pozice ze Search Console – hned uvidíte, zda stoupáte, nebo klesáte."
+
+#: includes/rank-tracker.php:133
+msgid "Connect Site Kit first."
+msgstr "Nejprve připojte Site Kit."
+
+#: includes/rank-tracker.php:134
+msgid "The rank tracker reads position data from your Search Console connection."
+msgstr "Sledování pozic načítá data o pozicích z vašeho propojení se Search Console."
+
+#: includes/rank-tracker.php:142
+#, php-format
+msgid "Your %d keywords (one per line)"
+msgstr "Vašich %d klíčových slov (jedno na řádek)"
+
+#: includes/rank-tracker.php:144
+msgid "wordpress seo plugin&#10;lightweight seo&#10;ai search visibility"
+msgstr "wordpress seo plugin&#10;lehký seo plugin&#10;viditelnost v ai vyhledávání"
+
+#: includes/rank-tracker.php:146
+msgid "Updates daily. Tip: pick keywords you actually rank for or want to."
+msgstr "Aktualizuje se denně. Tip: vyberte klíčová slova, na která se umisťujete nebo chcete umisťovat."
+
+#: includes/rank-tracker.php:147
+msgid "Save & refresh"
+msgstr "Uložit a obnovit"
+
+#: includes/rank-tracker.php:152
+msgid "Add your first keyword above to start tracking."
+msgstr "Pro spuštění sledování přidejte výše první klíčové slovo."
+
+#: includes/rank-tracker.php:158
+msgid "Current"
+msgstr "Aktuální"
+
+#: includes/rank-tracker.php:159
+msgid "Change"
+msgstr "Změna"
+
+#: includes/rank-tracker.php:160
+msgid "30-day trend"
+msgstr "30denní trend"
+
+#: includes/rank-tracker.php:201
+#, php-format
+msgid "Last refresh: %s"
+msgstr "Poslední aktualizace: %s"
+
+#: includes/rank-tracker.php:203
+msgid "No history yet — first fetch runs daily."
+msgstr "Zatím bez historie – první stažení probíhá denně."
+
+#: includes/rank-tracker.php:206
+msgid "Refresh now"
+msgstr "Aktualizovat nyní"
+
+#: includes/rank-tracker.php:211
+msgid "Want more?"
+msgstr "Chcete víc?"
+
+#: includes/rank-tracker.php:212
+msgid "Clarity Pro tracks 100 keywords, keeps 12 months of history, refreshes hourly, and emails you on rank drops."
+msgstr "Clarity Pro sleduje 100 klíčových slov, uchovává 12 měsíců historie, aktualizuje každou hodinu a posílá e-mail při poklesu pozic."
+
+#: includes/rank-tracker.php:213 includes/settings.php:287
+msgid "See Pro →"
+msgstr "Zobrazit Pro →"
+
+#: includes/redirections.php:89
+msgid "All 404 logs cleared."
+msgstr "Všechny záznamy 404 byly smazány."
+
+#: includes/redirections.php:103
+msgid "Track broken URLs and create 301 redirects with regex support."
+msgstr "Sledujte nefunkční URL adresy a vytvářejte přesměrování 301 s podporou regulárních výrazů (regex)."
+
+#: includes/redirections.php:111
+msgid "Export CSV"
+msgstr "Exportovat CSV"
+
+#: includes/redirections.php:117
+msgid "Clear All"
+msgstr "Smazat vše"
+
+#: includes/redirections.php:117
+msgid "Are you sure?"
+msgstr "Jste si jisti?"
+
+#: includes/redirections.php:124
+#, php-format
+msgid "%s items"
+msgstr "%s položek"
+
+#: includes/redirections.php:129
+msgid "&laquo;"
+msgstr "&laquo;"
+
+#: includes/redirections.php:130
+msgid "&raquo;"
+msgstr "&raquo;"
+
+#: includes/redirections.php:142
+msgid "URL"
+msgstr "URL"
+
+#: includes/redirections.php:143
+msgid "Count"
+msgstr "Počet"
+
+#: includes/redirections.php:144
+msgid "First Seen"
+msgstr "Poprvé zaznamenáno"
+
+#: includes/redirections.php:145
+msgid "Last Seen"
+msgstr "Naposledy zaznamenáno"
+
+#: includes/redirections.php:146
+msgid "Referer"
+msgstr "Odkazující stránka"
+
+#: includes/redirections.php:166
+msgid "Direct"
+msgstr "Přímý vstup"
+
+#: includes/redirections.php:185
+msgid "No 404 errors logged yet."
+msgstr "Zatím nebyly zaznamenány žádné chyby 404."
+
+#: includes/score-engine.php:76
+msgid "Meta title set (30-60 chars)"
+msgstr "Meta titulek vyplněn (30–60 znaků)"
+
+#: includes/score-engine.php:79
+msgid "Write a meta title between 30 and 60 characters."
+msgstr "Napište meta titulek v délce 30 až 60 znaků."
+
+#: includes/score-engine.php:83
+msgid "Meta description set (120-160 chars)"
+msgstr "Meta popis vyplněn (120–160 znaků)"
+
+#: includes/score-engine.php:86
+msgid "Write a meta description between 120 and 160 characters."
+msgstr "Napište meta popis v délce 120 až 160 znaků."
+
+#: includes/score-engine.php:90
+msgid "Focus keyword set"
+msgstr "Hlavní klíčové slovo nastaveno"
+
+#: includes/score-engine.php:93
+msgid "Add at least one focus keyword."
+msgstr "Přidejte alespoň jedno hlavní klíčové slovo."
+
+#: includes/score-engine.php:97
+msgid "Focus keyword in meta title"
+msgstr "Hlavní klíčové slovo v meta titulku"
+
+#: includes/score-engine.php:100
+msgid "Include your focus keyword in the meta title."
+msgstr "Zahrňte hlavní klíčové slovo do meta titulku."
+
+#: includes/score-engine.php:104
+msgid "Focus keyword in first 100 words"
+msgstr "Hlavní klíčové slovo v prvních 100 slovech"
+
+#: includes/score-engine.php:107
+msgid "Use your focus keyword early in the post body."
+msgstr "Použijte hlavní klíčové slovo hned v úvodu textu příspěvku."
+
+#: includes/score-engine.php:111
+msgid "At least 300 words of content"
+msgstr "Alespoň 300 slov obsahu"
+
+#: includes/score-engine.php:114
+msgid "Expand the post to at least 300 words."
+msgstr "Rozšiřte příspěvek alespoň na 300 slov."
+
+#: includes/score-engine.php:118
+msgid "At least one internal link"
+msgstr "Alespoň jeden interní odkaz"
+
+#: includes/score-engine.php:121
+msgid "Add at least one link to another page on your site."
+msgstr "Přidejte alespoň jeden odkaz na jinou stránku vašeho webu."
+
+#: includes/score-engine.php:125
+msgid "At least one image with alt text"
+msgstr "Alespoň jeden obrázek s alt textem"
+
+#: includes/score-engine.php:128
+msgid "Add an image with descriptive alt text."
+msgstr "Přidejte obrázek s popisným alternativním textem (alt)."
+
+#: includes/score-engine.php:132
+msgid "Open Graph image set"
+msgstr "Nastaven Open Graph obrázek"
+
+#: includes/score-engine.php:135
+msgid "Set a featured image or OG image."
+msgstr "Nastavte náhledový obrázek nebo OG obrázek."
+
+#: includes/score-engine.php:170
+msgid "Schema.org markup enabled for this post"
+msgstr "Schema.org strukturovaná data povolena pro tento příspěvek"
+
+#: includes/score-engine.php:173
+msgid "Enable Schema.org markup in the Clarity SEO metabox."
+msgstr "Zapněte Schema.org strukturovaná data v metaboxu Clarity SEO."
+
+#: includes/score-engine.php:177
+msgid "Plain-English summary (meta description)"
+msgstr "Srozumitelné shrnutí (meta popis)"
+
+#: includes/score-engine.php:180
+msgid "Write a meta description ≥ 100 chars — this is what LLMs quote."
+msgstr "Napište meta popis o délce ≥ 100 znaků – právě ten jazykové modely (LLM) citují."
+
+#: includes/score-engine.php:184
+msgid "Question-style heading (FAQ-extractable by LLMs)"
+msgstr "Nadpis ve formě otázky (vhodné pro FAQ extrakci v LLM)"
+
+#: includes/score-engine.php:187
+msgid "Add at least one H2 or H3 that asks a question. Example: \"How does X work?\""
+msgstr "Přidejte alespoň jeden nadpis H2 nebo H3 jako otázku. Příklad: „Jak funguje X?“"
+
+#: includes/score-engine.php:191
+msgid "Structured content (3+ H2 sections)"
+msgstr "Strukturovaný obsah (3+ sekcí H2)"
+
+#: includes/score-engine.php:194
+msgid "Add at least 3 H2 headings — LLMs use structure to navigate content."
+msgstr "Přidejte alespoň 3 nadpisy H2 – LLM používají strukturu pro orientaci v obsahu."
+
+#: includes/score-engine.php:198
+msgid "Lists or steps (LLM-friendly format)"
+msgstr "Seznamy nebo kroky (formát přívětivý pro LLM)"
+
+#: includes/score-engine.php:201
+msgid "Use at least one bulleted or numbered list — LLMs extract these as answers."
+msgstr "Použijte alespoň jeden odrážkový nebo číslovaný seznam – LLM je přebírají jako odpovědi."
+
+#: includes/score-engine.php:205
+msgid "External source / citation (builds trust)"
+msgstr "Externí zdroj / citace (buduje důvěryhodnost)"
+
+#: includes/score-engine.php:208
+msgid "Link to at least one external authoritative source — LLMs weight citation graph."
+msgstr "Odkazujte alespoň na jeden důvěryhodný externí zdroj – LLM zohledňují citační vazby."
+
+#: includes/score-engine.php:212
+msgid "Length 800-2,500 words (LLM extraction sweet spot)"
+msgstr "Délka 800–2 500 slov (ideální rozsah pro LLM)"
+
+#: includes/score-engine.php:215
+msgid "LLMs prefer 800-2,500 word posts. Current: "
+msgstr "LLM preferují příspěvky o délce 800–2 500 slov. Aktuálně: "
+
+#: includes/score-engine.php:219
+msgid "Author byline (E-E-A-T signal)"
+msgstr "Uvedení autora (signál E-E-A-T)"
+
+#: includes/score-engine.php:222
+msgid "Assign an author with a filled bio."
+msgstr "Přiřaďte autora s vyplněným medailonkem."
+
+#: includes/score-engine.php:226
+msgid "Updated within last 12 months (recency signal)"
+msgstr "Aktualizováno za posledních 12 měsíců (signál aktuálnosti)"
+
+#: includes/score-engine.php:229
+msgid "Refresh / re-publish the post. LLMs prefer recent sources."
+msgstr "Aktualizujte nebo znovu publikujte příspěvek. LLM upřednostňují čerstvé zdroje."
+
+#: includes/score-engine.php:276
+msgid "SEO Score"
+msgstr "SEO skóre"
+
+#: includes/score-engine.php:277
+msgid "AI Search Score"
+msgstr "Skóre AI vyhledávání"
+
+#: includes/score-engine.php:279
+msgid "Click an unchecked item below to see what to fix."
+msgstr "Kliknutím na nezaškrtnutou položku níže zobrazíte, co opravit."
+
+#: includes/score-engine.php:280
+msgid "SEO = Google blue links · AI Search = ChatGPT/Claude/Gemini citation readiness"
+msgstr "SEO = modré odkazy na Googlu · AI vyhledávání = připravenost pro citace v ChatGPT/Claude/Gemini"
+
+#: includes/score-engine.php:290
+#, php-format
+msgid "Checklist (SEO: %1$d/%2$d · AI Search: %3$d/%4$d)"
+msgstr "Kontrolní seznam (SEO: %1$d/%2$d · AI vyhledávání: %3$d/%4$d)"
+
+#: includes/score-engine.php:297
+msgid "SEO Checks"
+msgstr "SEO kontroly"
+
+#: includes/score-engine.php:308
+msgid "AI Search Checks"
+msgstr "Kontroly AI vyhledávání"
+
+#: includes/settings.php:76
+msgid "Configure default SEO, schema, Google Search Console and AI search behavior."
+msgstr "Nastavte výchozí chování pro SEO, schema, Google Search Console a AI vyhledávání."
+
+#: includes/settings.php:82
+msgid "General"
+msgstr "Obecné"
+
+#: includes/settings.php:83
+msgid "Schema & Local"
+msgstr "Schema a lokální SEO"
+
+#: includes/settings.php:84
+msgid "Search Console"
+msgstr "Search Console"
+
+#: includes/settings.php:88
+msgid "Tools"
+msgstr "Nástroje"
+
+#: includes/settings.php:163
+msgid "Organization Schema"
+msgstr "Schema organizace (Organization)"
+
+#: includes/settings.php:165 includes/settings.php:172
+#: includes/settings.php:181 includes/settings.php:188
+msgid "Enabled"
+msgstr "Zapnuto"
+
+#: includes/settings.php:166 includes/settings.php:173
+#: includes/settings.php:182 includes/settings.php:189
+msgid "Disabled"
+msgstr "Vypnuto"
+
+#: includes/settings.php:170
+msgid "FAQ Schema"
+msgstr "FAQ schema"
+
+#: includes/settings.php:179
+msgid "Video Schema"
+msgstr "Video schema"
+
+#: includes/settings.php:186
+msgid "Multiple Schema Types"
+msgstr "Více typů schémat"
+
+#: includes/settings.php:205
+msgid "See your real keyword positions, impressions and clicks inside Clarity — without writing a single line of code."
+msgstr "Sledujte své reálné pozice klíčových slov, zobrazení a prokliky přímo v Clarity – bez jediného řádku kódu."
+
+#: includes/settings.php:231
+msgid "Search Console is connected to Google Site Kit"
+msgstr "Search Console je připojena přes Google Site Kit"
+
+#: includes/settings.php:233
+#, php-format
+msgid "Property %s. View your keyword performance in the Site Kit dashboard."
+msgstr "Služba %s. Výkon klíčových slov si můžete zobrazit na nástěnce Site Kit."
+
+#: includes/settings.php:235
+msgid "Open Site Kit dashboard"
+msgstr "Otevřít nástěnku Site Kit"
+
+#: includes/settings.php:244 includes/settings.php:252
+msgid "1 step away from keyword tracking"
+msgstr "1 krok od sledování klíčových slov"
+
+#: includes/settings.php:245
+msgid "You have Google Site Kit installed. Connect its Search Console module — Clarity reads from it automatically."
+msgstr "Máte nainstalovaný Google Site Kit. Připojte jeho modul Search Console – Clarity z něj bude načítat data automaticky."
+
+#: includes/settings.php:246
+msgid "Open Site Kit settings →"
+msgstr "Otevřít nastavení Site Kit →"
+
+#: includes/settings.php:253
+msgid "Google Site Kit is installed but not activated. Activate it and Clarity pulls Search Console data for you automatically."
+msgstr "Google Site Kit je nainstalován, ale není aktivován. Aktivujte jej a Clarity začne automaticky stahovat data ze Search Console."
+
+#: includes/settings.php:254
+msgid "Activate Site Kit →"
+msgstr "Aktivovat Site Kit →"
+
+#: includes/settings.php:265
+msgid "Use Google Site Kit (recommended)"
+msgstr "Použít Google Site Kit (doporučeno)"
+
+#: includes/settings.php:266
+msgid "Google's own free plugin. Sign in with your Google account once — no copying keys, no expiring tokens."
+msgstr "Bezplatný oficiální plugin od Googlu. Stačí se jednou přihlásit účtem Google – žádné kopírování klíčů ani expirující tokeny."
+
+#: includes/settings.php:270
+msgid "How it works:"
+msgstr "Jak to funguje:"
+
+#: includes/settings.php:271
+msgid "Install Site Kit, click \"Sign in with Google\", give it Search Console access. Clarity reads the connection from Site Kit — no setup on this page."
+msgstr "Nainstalujte Site Kit, klikněte na „Přihlásit se přes Google“ a udělte přístup k Search Console. Clarity připojení ze Site Kit převezme – na této stránce nic nenastavujete."
+
+#: includes/settings.php:274
+msgid "Install Site Kit (free)"
+msgstr "Nainstalovat Site Kit (zdarma)"
+
+#: includes/settings.php:275
+msgid "Learn more →"
+msgstr "Zjistit více →"
+
+#: includes/settings.php:284
+msgid "Even simpler with Clarity Pro"
+msgstr "S Clarity Pro ještě jednodušeji"
+
+#: includes/settings.php:285
+msgid "One-click \"Connect with Google\" — no extra plugins. Keyword reports + AI search visibility inside Clarity."
+msgstr "Připojení „Přihlásit přes Google“ jedním kliknutím – bez dalších pluginů. Reporty klíčových slov + viditelnost v AI vyhledávání přímo v Clarity."
+
+#: includes/settings.php:292
+msgid "Advanced: paste an access token manually (developers only)"
+msgstr "Pokročilé: vložit přístupový token ručně (jen pro vývojáře)"
+
+#: includes/settings.php:295
+#, php-format
+msgid "For developers comfortable with OAuth: get a token via the %s using the scope %s, then paste below. Tokens expire after ~1 hour."
+msgstr "Pro vývojáře, kteří znají OAuth: získejte token přes %s s rozsahem %s a vložte jej níže. Platnost tokenu vyprší přibližně po 1 hodině."
+
+#: includes/settings.php:297
+msgid "Access Token"
+msgstr "Přístupový token"
+
+#: includes/settings.php:301
+msgid "Site URL"
+msgstr "URL webu"
+
+#: includes/settings.php:303
+msgid "Format: sc-domain:yourdomain.com (Domain property) or https://yourdomain.com/ (URL prefix property)"
+msgstr "Formát: sc-domain:yourdomain.com (doménová služba) nebo https://yourdomain.com/ (služba s předponou URL)"
+
+#: includes/settings.php:312
+msgid "Import meta titles, descriptions, and focus keywords from another SEO plugin. Existing Clarity SEO data will not be overwritten."
+msgstr "Importujte meta titulky, meta popisy a hlavní klíčová slova z jiného SEO pluginu. Stávající data v Clarity SEO nebudou přepsána."
+
+#: includes/settings.php:315
+msgid "Import Source"
+msgstr "Zdroj importu"
+
+#: includes/settings.php:322
+msgid "Import SEO data? Existing Clarity SEO fields will not be overwritten."
+msgstr "Importovat SEO data? Stávající pole v Clarity SEO nebudou přepsána."
+
+#: includes/settings.php:322
+msgid "Import Now"
+msgstr "Importovat nyní"
+
+#: includes/settings.php:329
+msgid "Quick Tools"
+msgstr "Rychlé nástroje"
+
+#: includes/settings.php:330
+msgid "Auto-generate meta titles and descriptions for all published posts and pages that don't have them yet."
+msgstr "Automaticky vygenerujte meta titulky a meta popisy pro všechny publikované příspěvky a stránky, které je ještě nemají."
+
+#: includes/settings.php:343
+msgid "Generate meta titles and descriptions for all posts missing them?"
+msgstr "Vygenerovat meta titulky a popisy pro všechny příspěvky, kterým chybí?"
+
+#: includes/settings.php:345
+msgid "Processing..."
+msgstr "Zpracovávám…"
+
+#: includes/settings.php:354
+msgid "titles,"
+msgstr "titulků,"
+
+#: includes/settings.php:354
+msgid "descriptions generated."
+msgstr "popisů vygenerováno."
+
+#: includes/settings.php:357
+msgid "Error occurred."
+msgstr "Došlo k chybě."
+
+#: includes/settings.php:363
+msgid "Request failed."
+msgstr "Požadavek selhal."
+
+#: includes/settings.php:379
+msgid "From URL"
+msgstr "Zdrojová URL"
+
+#: includes/settings.php:380 includes/settings.php:408
+msgid "To URL"
+msgstr "Cílová URL"
+
+#: includes/settings.php:381
+msgid "Action"
+msgstr "Akce"
+
+#: includes/settings.php:391
+msgid "Delete"
+msgstr "Smazat"
+
+#: includes/settings.php:399
+msgid "No redirects configured yet."
+msgstr "Zatím nejsou nastavena žádná přesměrování."
+
+#: includes/settings.php:404
+msgid "From URL (path or regex)"
+msgstr "Zdrojová URL (cesta nebo regex)"
+
+#: includes/settings.php:413
+msgid "Add Redirect"
+msgstr "Přidat přesměrování"
+
+#: includes/setup-wizard.php:17
+msgid "Unauthorized access."
+msgstr "Neoprávněný přístup."
+
+#: includes/setup-wizard.php:53
+msgid "Your Clarity SEO is set up. Pick your next move below."
+msgstr "Clarity SEO je nastaven. Níže vyberte svůj další krok."
+
+#: includes/setup-wizard.php:54
+msgid "3 minutes to set the SEO basics for your whole site."
+msgstr "3 minuty k nastavení základů SEO pro celý váš web."
+
+#: includes/setup-wizard.php:64
+msgid "Setup complete — nice work"
+msgstr "Nastavení dokončeno – skvělá práce"
+
+#: includes/setup-wizard.php:65
+msgid "You can revisit any of these settings any time."
+msgstr "K libovolnému z těchto nastavení se můžete kdykoli vrátit."
+
+#: includes/setup-wizard.php:67
+msgid "Open dashboard"
+msgstr "Otevřít nástěnku"
+
+#: includes/setup-wizard.php:68
+msgid "Run SEO audit"
+msgstr "Spustit SEO audit"
+
+#: includes/setup-wizard.php:69
+msgid "All settings"
+msgstr "Všechna nastavení"
+
+#: includes/setup-wizard.php:76
+msgid "One more thing — connect Search Console"
+msgstr "Ještě jedna věc – připojte Search Console"
+
+#: includes/setup-wizard.php:77
+msgid "Install Google Site Kit (free) and your real keyword positions, impressions and clicks appear inside Clarity automatically. It's the single biggest value-add in the free version."
+msgstr "Nainstalujte Google Site Kit (zdarma) a vaše skutečné pozice klíčových slov, zobrazení i prokliky se zobrazí přímo v Clarity. Je to největší přidaná hodnota bezplatné verze."
+
+#: includes/setup-wizard.php:78
+msgid "Install Site Kit"
+msgstr "Nainstalovat Site Kit"
+
+#: includes/setup-wizard.php:79
+msgid "See setup guide →"
+msgstr "Zobrazit návod →"
+
+#: includes/setup-wizard.php:89
+msgid "Brand & schema"
+msgstr "Značka a schema"
+
+#: includes/setup-wizard.php:92 includes/setup-wizard.php:132
+msgid "Contact & social"
+msgstr "Kontakt a sociální sítě"
+
+#: includes/setup-wizard.php:95 includes/setup-wizard.php:155
+msgid "Optional polish"
+msgstr "Volitelné doladění"
+
+#: includes/setup-wizard.php:97
+msgid "Save once at the end"
+msgstr "Uložit vše na konci"
+
+#: includes/setup-wizard.php:105
+msgid "Your brand & schema"
+msgstr "Vaše značka a schema"
+
+#: includes/setup-wizard.php:106
+msgid "Powers your Organization schema and Open Graph defaults. Helps Google show your logo and name in search."
+msgstr "Napájí vaše schema Organization a výchozí Open Graph hodnoty. Pomáhá Googlu zobrazovat vaše logo a název ve vyhledávání."
+
+#: includes/setup-wizard.php:109
+msgid "Organization / site description"
+msgstr "Popis organizace / webu"
+
+#: includes/setup-wizard.php:110
+msgid "A one-liner about what your site does."
+msgstr "Jednovětný popis toho, čím se váš web zabývá."
+
+#: includes/setup-wizard.php:115
+msgid "Logo URL"
+msgstr "URL loga"
+
+#: includes/setup-wizard.php:119
+msgid "Default share image (OG)"
+msgstr "Výchozí obrázek pro sdílení (OG)"
+
+#: includes/setup-wizard.php:125
+msgid "Default keywords"
+msgstr "Výchozí klíčová slova"
+
+#: includes/setup-wizard.php:126
+msgid "comma, separated, keywords"
+msgstr "klíčová, slova, oddělená, čárkou"
+
+#: includes/setup-wizard.php:133
+msgid "Lets Google show your phone number, social profiles and verified contact in rich results."
+msgstr "Umožňuje Googlu zobrazovat vaše telefonní číslo, profily na sociálních sítích a ověřený kontakt v rozšířených výsledcích."
+
+#: includes/setup-wizard.php:137
+msgid "Phone"
+msgstr "Telefon"
+
+#: includes/setup-wizard.php:141
+msgid "Type"
+msgstr "Typ"
+
+#: includes/setup-wizard.php:147
+msgid "Social profiles"
+msgstr "Profily na sociálních sítích"
+
+#: includes/setup-wizard.php:149
+msgid "Comma-separated URLs"
+msgstr "URL adresy oddělené čárkou"
+
+#: includes/setup-wizard.php:155
+msgid "skip if not relevant"
+msgstr "přeskočte, pokud není relevantní"
+
+#: includes/setup-wizard.php:159
+msgid "Local SEO — business address"
+msgstr "Lokální SEO – adresa firmy"
+
+#: includes/setup-wizard.php:160
+msgid "Street, city, country (only if you have a physical location)"
+msgstr "Ulice, město, země (pouze pokud máte kamennou provozovnu)"
+
+#: includes/setup-wizard.php:163
+msgid "Geo coordinates"
+msgstr "Zeměpisné souřadnice"
+
+#: includes/setup-wizard.php:171
+msgid "Auto-fill missing image alt text"
+msgstr "Automaticky doplňovat chybějící alt text obrázků"
+
+#: includes/setup-wizard.php:171
+msgid "Uses post title as fallback alt when none is set."
+msgstr "Použije název příspěvku jako záložní alt text, pokud žádný není nastaven."
+
+#: includes/setup-wizard.php:178
+msgid "Finish setup →"
+msgstr "Dokončit nastavení →"
+
+#: includes/setup-wizard.php:179
+msgid "All fields are optional — Clarity SEO works fine with defaults."
+msgstr "Všechna pole jsou volitelná – Clarity SEO skvěle funguje i s výchozím nastavením."
+
+#: includes/tracking.php:75
+msgid "Weekly SEO Report"
+msgstr "Týdenní SEO report"
+
+#: includes/tracking.php:76
+msgid "Keyword Positions:"
+msgstr "Pozice klíčových slov:"
+
+#: includes/v290-redesign.php:47 includes/v290-redesign.php:57
+msgid "Meta titles & descriptions"
+msgstr "Meta titulky a popisy"
+
+#: includes/v290-redesign.php:49
+msgid "No published posts yet — add one to start optimising."
+msgstr "Zatím žádné publikované příspěvky – přidejte první a začněte s optimalizací."
+
+#: includes/v290-redesign.php:60
+#, php-format
+msgid "%1$d of %2$d posts have meta data (%3$d%%)"
+msgstr "%1$d z %2$d příspěvků má metadata (%3$d %%)"
+
+#: includes/v290-redesign.php:61
+msgid "Generate missing →"
+msgstr "Vygenerovat chybějící →"
+
+#: includes/v290-redesign.php:69
+msgid "XML sitemap"
+msgstr "XML sitemap"
+
+#: includes/v290-redesign.php:72
+#, php-format
+msgid "Live at %s"
+msgstr "Aktivní na %s"
+
+#: includes/v290-redesign.php:73
+msgid "View sitemap →"
+msgstr "Zobrazit sitemapu →"
+
+#: includes/v290-redesign.php:79
+msgid "AI search visibility (/llms.txt)"
+msgstr "Viditelnost v AI vyhledávání (/llms.txt)"
+
+#: includes/v290-redesign.php:81
+msgid "Site discoverable by ChatGPT / Claude / Gemini / Perplexity."
+msgstr "Web je snadno objevitelný pro ChatGPT / Claude / Gemini / Perplexity."
+
+#: includes/v290-redesign.php:89
+msgid "Schema.org markup"
+msgstr "Schema.org strukturovaná data"
+
+#: includes/v290-redesign.php:91
+msgid "Active on posts, pages and products."
+msgstr "Aktivní u příspěvků, stránek a produktů."
+
+#: includes/v290-redesign.php:91
+msgid "Disabled in settings."
+msgstr "Vypnuto v nastavení."
+
+#: includes/v290-redesign.php:107
+#, php-format
+msgid "Connected via Site Kit (%s) — keyword data live in Clarity."
+msgstr "Připojeno přes Site Kit (%s) – data klíčových slov jsou živě v Clarity."
+
+#: includes/v290-redesign.php:108
+msgid "Connected — keyword position data flowing in."
+msgstr "Připojeno – data o pozicích klíčových slov se načítají."
+
+#: includes/v290-redesign.php:110
+msgid "Not connected — connect for keyword tracking."
+msgstr "Nepřipojeno – připojte pro sledování klíčových slov."
+
+#: includes/v290-redesign.php:112
+msgid "View keywords →"
+msgstr "Zobrazit klíčová slova →"
+
+#: includes/v290-redesign.php:112
+msgid "Connect GSC →"
+msgstr "Připojit GSC →"
+
+#: includes/v290-redesign.php:121
+msgid "Organization info"
+msgstr "Údaje o organizaci"
+
+#: includes/v290-redesign.php:123
+msgid "Logo and contact info configured."
+msgstr "Logo a kontaktní údaje jsou nastaveny."
+
+#: includes/v290-redesign.php:123
+msgid "Add a logo URL for richer Schema.org output."
+msgstr "Přidejte URL loga pro bohatší výstup Schema.org."
+
+#: includes/v290-redesign.php:144
+#, php-format
+msgid "Site SEO health: %1$d of %2$d things set up"
+msgstr "SEO stav webu: nastaveno %1$d z %2$d položek"
+
+#: includes/v290-redesign.php:147
+msgid "Click any item that needs attention to fix it."
+msgstr "Klikněte na libovolnou položku vyžadující pozornost a opravte ji."
+
+#: includes/v290-redesign.php:191
+msgid "Connected · view performance"
+msgstr "Připojeno · zobrazit výkon"
+
+#: includes/v290-redesign.php:191
+msgid "Connect for keyword tracking →"
+msgstr "Připojit pro sledování klíčových slov →"
+
+#: includes/v290-redesign.php:200
+msgid "Traffic + behaviour"
+msgstr "Návštěvnost + chování"
+
+#: includes/v290-redesign.php:209
+msgid "/llms.txt for ChatGPT, Claude, Gemini"
+msgstr "/llms.txt pro ChatGPT, Claude, Gemini"
+
+#: includes/v290-redesign.php:217
+msgid "Run full SEO audit"
+msgstr "Spustit kompletní SEO audit"
+
+#: includes/v290-redesign.php:218
+msgid "30+ checks · one-click fixes"
+msgstr "30+ kontrol · opravy jedním kliknutím"

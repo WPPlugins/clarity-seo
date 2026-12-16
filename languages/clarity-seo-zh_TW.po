@@ -1,0 +1,2066 @@
+# Copyright (C) 2026 PluginJoy by SiteBirds
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: clarity-seo 2.9.7\n"
+"Report-Msgid-Bugs-To: https://pluginjoy.com/support/\n"
+"POT-Creation-Date: 2026-12-16 10:01+0000\n"
+"PO-Revision-Date: 2026-12-16 10:01+0000\n"
+"Last-Translator: PluginJoy by SiteBirds <hello@sitebirds.com>\n"
+"Language-Team: 繁體中文 <hello@sitebirds.com>\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: clarity-seo\n"
+
+#: clarity-seo.php:394 clarity-seo.php:407
+msgid "Unauthorized"
+msgstr "未經授權"
+
+#: clarity-seo.php:503 includes/admin-menu.php:45 includes/settings.php:76
+msgid "Settings"
+msgstr "設定"
+
+#: clarity-seo.php:506
+msgid "Get Pro"
+msgstr "取得 Pro 版"
+
+#: clarity-seo.php:708
+msgid "Is Clarity SEO helping?"
+msgstr "Clarity SEO 對您有幫助嗎？"
+
+#: clarity-seo.php:709
+msgid "A 5-star review on WordPress.org takes 60 seconds and is the single biggest thing that helps other people discover the plugin. Thanks for considering it."
+msgstr "在 WordPress.org 留下 5 星好評只需要 60 秒，卻是幫助其他站長發現這款外掛的最大助力。感謝您的支持！"
+
+#: clarity-seo.php:713
+msgid "Leave a 5-star review"
+msgstr "留下 5 星好評"
+
+#: clarity-seo.php:716
+msgid "I already reviewed"
+msgstr "我已經評價過了"
+
+#: clarity-seo.php:719
+msgid "Maybe later"
+msgstr "稍後再說"
+
+#: clarity-seo.php:782
+msgid "Helpful? A review on WordPress.org helps other site owners discover Clarity SEO."
+msgstr "覺得好用嗎？在 WordPress.org 留下評價能幫助更多網站經營者發現 Clarity SEO。"
+
+#: clarity-seo.php:784
+msgid "Leave a review →"
+msgstr "前往評價 →"
+
+#: clarity-seo.php:787
+msgid "Dismiss"
+msgstr "關閉"
+
+#: clarity-seo.php:837
+msgid "Get the free AI SEO checklist + product updates"
+msgstr "免費領取 AI SEO 檢查清單與產品更新通知"
+
+#: clarity-seo.php:838
+msgid "Roughly one email per month. Unsubscribe anytime, no spam. We will also let you know when new features ship."
+msgstr "每月大約一封電子報，隨時可取消訂閱，絕不寄送垃圾信。推出新功能時我們也會第一時間通知您。"
+
+#: clarity-seo.php:842
+msgid "Subscribe me"
+msgstr "立即訂閱"
+
+#: clarity-seo.php:844
+msgid "No thanks"
+msgstr "不用了，謝謝"
+
+#: clarity-seo.php:870
+msgid "Please enter a valid email."
+msgstr "請輸入有效的電子郵件地址。"
+
+#: clarity-seo.php:876
+msgid "Thanks! Check your inbox for the AI SEO checklist."
+msgstr "感謝訂閱！請檢查您的收件匣以領取 AI SEO 檢查清單。"
+
+#: clarity-seo.php:877
+msgid "Could not subscribe right now. Try again later."
+msgstr "目前無法完成訂閱，請稍後再試。"
+
+#: clarity-seo.php:878
+msgid "Network error. Try again later."
+msgstr "網路錯誤，請稍後再試。"
+
+#: includes/admin-header.php:69 includes/admin-menu.php:127
+#: includes/admin-menu.php:130 includes/admin-menu.php:535
+msgid "Pro"
+msgstr "Pro 版"
+
+#: includes/admin-header.php:70
+msgid "License, Pro settings, and AI visibility — all your Pro features in one place."
+msgstr "授權管理、Pro 設定與 AI 能見度追蹤 — 所有 Pro 功能集中於一處。"
+
+#: includes/admin-header.php:75
+msgid "License"
+msgstr "授權"
+
+#: includes/admin-header.php:76
+msgid "Pro Settings"
+msgstr "Pro 設定"
+
+#: includes/admin-header.php:77
+msgid "AI Visibility"
+msgstr "AI 能見度"
+
+#: includes/admin-header.php:86 includes/admin-menu.php:56
+#: includes/admin-menu.php:57
+msgid "Upgrade to Pro"
+msgstr "升級至 Pro 版"
+
+#: includes/admin-header.php:87
+msgid "Unlock AI Visibility, advanced schema, GSC keyword tracking and more."
+msgstr "解鎖 AI 能見度追蹤、進階 Schema 結構化資料、GSC 關鍵字追蹤等更多功能。"
+
+#: includes/admin-menu.php:25 includes/admin-menu.php:26
+msgid "Clarity SEO"
+msgstr "Clarity SEO"
+
+#: includes/admin-menu.php:43 includes/admin-menu.php:295
+msgid "Dashboard"
+msgstr "控制台"
+
+#: includes/admin-menu.php:44 includes/audit.php:419
+msgid "SEO Audit"
+msgstr "SEO 稽核"
+
+#: includes/admin-menu.php:48 includes/admin-menu.php:397
+#: includes/redirections.php:103 includes/settings.php:87
+msgid "404 Monitor"
+msgstr "404 監控"
+
+#: includes/admin-menu.php:49 includes/audit.php:391
+#: includes/setup-wizard.php:51
+msgid "Setup Wizard"
+msgstr "設定精靈"
+
+#: includes/admin-menu.php:296
+msgid "Lightweight SEO + AI search visibility — built for the AI search era."
+msgstr "輕量級 SEO + AI 搜尋能見度 — 專為 AI 搜尋時代打造。"
+
+#: includes/admin-menu.php:318
+msgid "Finish your Setup Wizard"
+msgstr "完成您的設定精靈"
+
+#: includes/admin-menu.php:319
+msgid "Get the best out of Clarity SEO — 3-minute setup walks you through the essentials."
+msgstr "發揮 Clarity SEO 的最大效益 — 只要 3 分鐘即可完成核心設定。"
+
+#: includes/admin-menu.php:320
+msgid "Start Setup"
+msgstr "開始設定"
+
+#: includes/admin-menu.php:326
+msgid "Setup complete"
+msgstr "設定完成"
+
+#: includes/admin-menu.php:327
+msgid "Clarity is configured and running on your site."
+msgstr "Clarity 已完成設定並在您的網站上穩定運作。"
+
+#: includes/admin-menu.php:333
+msgid "Open Posts list"
+msgstr "開啟文章列表"
+
+#: includes/admin-menu.php:333
+msgid "Posts"
+msgstr "文章"
+
+#: includes/admin-menu.php:334
+msgid "Open Pages list"
+msgstr "開啟頁面列表"
+
+#: includes/admin-menu.php:334 includes/gsc-sitekit.php:201
+msgid "Pages"
+msgstr "頁面"
+
+#: includes/admin-menu.php:335
+msgid "Open 404 Monitor"
+msgstr "開啟 404 監控"
+
+#: includes/admin-menu.php:335 includes/audit.php:364
+msgid "404 Errors"
+msgstr "404 錯誤"
+
+#: includes/admin-menu.php:336
+msgid "Open 404 Monitor — last 7 days"
+msgstr "開啟 404 監控 — 最近 7 天"
+
+#: includes/admin-menu.php:336
+msgid "Last 7 Days"
+msgstr "最近 7 天"
+
+#: includes/admin-menu.php:341
+msgid "Quick Optimize"
+msgstr "快速最佳化"
+
+#: includes/admin-menu.php:342
+msgid "Auto-generate missing meta titles and descriptions for all published posts and pages."
+msgstr "自動為所有已發佈但缺少 Meta 標題與 Meta 描述的文章和頁面產生內容。"
+
+#: includes/admin-menu.php:344 includes/settings.php:333
+msgid "Generate Missing Meta Data"
+msgstr "自動產生缺少的 Meta 資料"
+
+#: includes/admin-menu.php:354
+msgid "Working..."
+msgstr "處理中..."
+
+#: includes/admin-menu.php:367 includes/settings.php:354
+msgid "Done!"
+msgstr "完成！"
+
+#: includes/admin-menu.php:368
+msgid "titles"
+msgstr "個標題"
+
+#: includes/admin-menu.php:369
+msgid "descriptions generated"
+msgstr "個描述已產生"
+
+#: includes/admin-menu.php:370 includes/settings.php:354
+msgid "posts checked"
+msgstr "篇文章已檢查"
+
+#: includes/admin-menu.php:380
+msgid "Network error"
+msgstr "網路錯誤"
+
+#: includes/admin-menu.php:389
+msgid "Free Features"
+msgstr "免費版功能"
+
+#: includes/admin-menu.php:391
+msgid "Meta Tags & Open Graph"
+msgstr "Meta 標籤與 Open Graph"
+
+#: includes/admin-menu.php:392
+msgid "Schema.org Markup"
+msgstr "Schema.org 結構化資料標記"
+
+#: includes/admin-menu.php:393 includes/audit.php:58
+msgid "XML Sitemap"
+msgstr "XML 網站地圖"
+
+#: includes/admin-menu.php:394
+msgid "Readability Analysis"
+msgstr "可讀性分析"
+
+#: includes/admin-menu.php:395
+msgid "Focus Keywords"
+msgstr "焦點關鍵字"
+
+#: includes/admin-menu.php:396
+msgid "301 Redirects"
+msgstr "301 重新導向"
+
+#: includes/admin-menu.php:398
+msgid "GSC Integration"
+msgstr "GSC 整合"
+
+#: includes/admin-menu.php:402
+msgid "Quick Links"
+msgstr "快速連結"
+
+#: includes/admin-menu.php:404 includes/audit.php:61
+msgid "View Sitemap"
+msgstr "檢視網站地圖"
+
+#: includes/admin-menu.php:405
+msgid "View Robots.txt"
+msgstr "檢視 Robots.txt"
+
+#: includes/admin-menu.php:406 includes/settings.php:202
+#: includes/v290-redesign.php:102
+msgid "Google Search Console"
+msgstr "Google Search Console"
+
+#: includes/admin-menu.php:407
+msgid "PluginJoy.com"
+msgstr "PluginJoy.com"
+
+#: includes/admin-menu.php:418
+msgid "Clarity SEO Pro is unlocked on this site"
+msgstr "此網站已解鎖 Clarity SEO Pro"
+
+#: includes/admin-menu.php:419
+msgid "AI Meta Suggestions, AI Visibility Tracker, Advanced Schema and priority support are now active. Open any post to see the AI metabox in the sidebar, or visit AI Visibility to set up tracking."
+msgstr "AI Meta 建議、AI 能見度追蹤器、進階 Schema 與優先技術支援均已啟用。開啟任意文章即可在側邊欄看到 AI 設定區塊，或前往「AI 能見度」設定追蹤項目。"
+
+#: includes/admin-menu.php:422
+msgid "Open AI Visibility"
+msgstr "開啟 AI 能見度"
+
+#: includes/admin-menu.php:423
+msgid "License details →"
+msgstr "授權詳情 →"
+
+#: includes/admin-menu.php:433
+msgid "Premium AI included. Click and it works."
+msgstr "內建頂級 AI，一鍵即用。"
+
+#: includes/admin-menu.php:434
+msgid "No OpenAI or Claude account needed. Pro includes monthly AI credits powered by Claude Sonnet 4.6 (top-tier quality). AI Meta Suggestions, AI Visibility Tracker, advanced schema, and priority support — for non-technical users too."
+msgstr "無須申請 OpenAI 或 Claude 帳號。Pro 版每月隨附由 Claude Sonnet 4.6 驅動的頂級 AI 點數，包含 AI Meta 建議、AI 能見度追蹤器、進階 Schema 與優先技術支援 — 非技術使用者也能輕鬆上手。"
+
+#: includes/admin-menu.php:435
+msgid "From €4.95/mo · 50 AI credits/mo included · top up any time"
+msgstr "每月 €4.95 起 · 內含每月 50 AI 點數 · 隨時可加購"
+
+#: includes/admin-menu.php:438 includes/admin-menu.php:494
+msgid "Get Clarity SEO Pro"
+msgstr "取得 Clarity SEO Pro"
+
+#: includes/admin-menu.php:439
+msgid "See Free vs Pro →"
+msgstr "比較免費版與 Pro 版 →"
+
+#: includes/admin-menu.php:448
+#, php-format
+msgid "Made with ❤️ by %s"
+msgstr "由 %s 用心打造 ❤️"
+
+#: includes/admin-menu.php:450
+msgid "pluginjoy.com"
+msgstr "pluginjoy.com"
+
+#: includes/admin-menu.php:452 includes/admin-menu.php:597
+msgid "Support"
+msgstr "技術支援"
+
+#: includes/admin-menu.php:454
+msgid "Leave a Review"
+msgstr "留下評價"
+
+#: includes/admin-menu.php:490
+msgid "Clarity SEO Pro"
+msgstr "Clarity SEO Pro"
+
+#: includes/admin-menu.php:491
+msgid "The lightweight WordPress SEO plugin — built for the AI search era."
+msgstr "輕量級 WordPress SEO 外掛 — 專為 AI 搜尋時代打造。"
+
+#: includes/admin-menu.php:492
+msgid "Get AI Meta Suggestions, AI Visibility tracking across ChatGPT, Claude, Gemini and Perplexity, advanced schema, multi-language SEO, and priority support. Same lightweight footprint, much sharper toolkit."
+msgstr "獲得 AI Meta 建議、橫跨 ChatGPT、Claude、Gemini 與 Perplexity 的 AI 能見度追蹤、進階 Schema、多語系 SEO 與優先技術支援。同樣輕巧的體積，更銳利的 SEO 工具組。"
+
+#: includes/admin-menu.php:495
+msgid "Run free SEO audit first"
+msgstr "先執行免費 SEO 稽核"
+
+#: includes/admin-menu.php:498
+msgid "✓ All free features included"
+msgstr "✓ 包含所有免費版功能"
+
+#: includes/admin-menu.php:499
+msgid "✓ 30-day money-back guarantee"
+msgstr "✓ 30 天退款保證"
+
+#: includes/admin-menu.php:500
+msgid "✓ Priority support"
+msgstr "✓ 優先技術支援"
+
+#: includes/admin-menu.php:515
+msgid "What you already have. What Pro adds."
+msgstr "您已擁有的功能，以及 Pro 版新增的強大能力。"
+
+#: includes/admin-menu.php:519
+msgid "Free"
+msgstr "免費版"
+
+#: includes/admin-menu.php:520
+msgid "The lightweight foundation"
+msgstr "輕量高效的基礎工具"
+
+#: includes/admin-menu.php:523
+msgid "Meta tags, Open Graph & Twitter Cards"
+msgstr "Meta 標籤、Open Graph 與 Twitter Cards"
+
+#: includes/admin-menu.php:524
+msgid "Schema.org markup (16+ types)"
+msgstr "Schema.org 結構化資料標記（超過 16 種類型）"
+
+#: includes/admin-menu.php:525
+msgid "Dynamic XML sitemap"
+msgstr "動態 XML 網站地圖"
+
+#: includes/admin-menu.php:526
+msgid "301 redirect manager + 404 monitor"
+msgstr "301 重新導向管理員 + 404 監控"
+
+#: includes/admin-menu.php:527
+msgid "Readability & focus keywords"
+msgstr "可讀性與焦點關鍵字分析"
+
+#: includes/admin-menu.php:528
+msgid "Google Search Console integration"
+msgstr "Google Search Console 整合"
+
+#: includes/admin-menu.php:529
+msgid "30-point SEO audit"
+msgstr "30 項 SEO 稽核檢測"
+
+#: includes/admin-menu.php:530
+msgid "Yoast & Rank Math import"
+msgstr "支援從 Yoast 與 Rank Math 匯入"
+
+#: includes/admin-menu.php:536
+msgid "AI-first SEO superpowers"
+msgstr "AI 優先的 SEO 進階能力"
+
+#: includes/admin-menu.php:539
+msgid "AI Meta Suggestions"
+msgstr "AI Meta 建議"
+
+#: includes/admin-menu.php:539
+msgid "titles & descriptions written for you"
+msgstr "自動為您撰寫 Meta 標題與描述"
+
+#: includes/admin-menu.php:540
+msgid "AI Visibility Tracker"
+msgstr "AI 能見度追蹤器"
+
+#: includes/admin-menu.php:540
+msgid "see how you appear in ChatGPT, Claude, Gemini, Perplexity"
+msgstr "掌握網站在 ChatGPT、Claude、Gemini、Perplexity 的曝光表現"
+
+#: includes/admin-menu.php:541
+msgid "Advanced Schema Pack"
+msgstr "進階 Schema 套件"
+
+#: includes/admin-menu.php:541
+msgid "Recipe, HowTo, Event, Course, Job, Software"
+msgstr "Recipe、HowTo、Event、Course、Job、Software"
+
+#: includes/admin-menu.php:542
+msgid "Multi-language SEO"
+msgstr "多語系 SEO"
+
+#: includes/admin-menu.php:542
+msgid "hreflang automation + AI translation hints"
+msgstr "自動 hreflang 標記 + AI 翻譯建議"
+
+#: includes/admin-menu.php:543
+msgid "WooCommerce SEO Pro"
+msgstr "WooCommerce SEO Pro"
+
+#: includes/admin-menu.php:543
+msgid "dynamic variables + variant-aware schema"
+msgstr "動態變數 + 支援商品規格的 Schema"
+
+#: includes/admin-menu.php:544
+msgid "Bulk operations"
+msgstr "批次作業"
+
+#: includes/admin-menu.php:544
+msgid "AI-bulk meta edit, bulk schema apply"
+msgstr "AI 批次編輯 Meta 資料、批次套用 Schema"
+
+#: includes/admin-menu.php:545 includes/admin-menu.php:567
+msgid "Priority support"
+msgstr "優先技術支援"
+
+#: includes/admin-menu.php:545
+msgid "24h response, direct dev access"
+msgstr "24 小時內回覆，直通開發團隊"
+
+#: includes/admin-menu.php:548
+msgid "See Pro pricing"
+msgstr "查看 Pro 方案價格"
+
+#: includes/admin-menu.php:556
+msgid "Why upgrade to Pro?"
+msgstr "為什麼要升級至 Pro 版？"
+
+#: includes/admin-menu.php:559
+msgid "AI is the new search"
+msgstr "AI 就是新一代搜尋引擎"
+
+#: includes/admin-menu.php:560
+msgid "A growing share of search now happens inside ChatGPT, Claude, Gemini and Perplexity. Most SEO plugins are still optimising for Google only. Pro tracks and improves your visibility across all of them."
+msgstr "越來越多搜尋行為發生在 ChatGPT、Claude、Gemini 與 Perplexity 之中。多數 SEO 外掛仍只針對 Google 最佳化，而 Pro 版能追蹤並全面提升您在各大 AI 平台的能見度。"
+
+#: includes/admin-menu.php:563
+msgid "Same speed, more power"
+msgstr "速度依舊，威力倍增"
+
+#: includes/admin-menu.php:564
+msgid "Clarity SEO is under 100KB and adds zero JS/CSS to your frontend. Pro keeps that promise — all heavy lifting happens in admin or scheduled jobs, never on visitor requests."
+msgstr "Clarity SEO 體積小於 100KB，且不在網站前台載入任何 JS/CSS。Pro 版延續這項承諾 — 所有繁重運算只在後台或排程作業執行，絕不拖慢訪客瀏覽速度。"
+
+#: includes/admin-menu.php:568
+msgid "Direct line to the developer with 24-hour response on business days. Setup help, custom schema questions, edge cases — we have you covered."
+msgstr "工作日 24 小時內由開發者親自回覆。無論是設定協助、自訂 Schema 疑問或特殊情境，我們都是您的後盾。"
+
+#: includes/admin-menu.php:576
+msgid "Ready to rank in Google AND in ChatGPT?"
+msgstr "準備好在 Google 與 ChatGPT 同時搶佔排名了嗎？"
+
+#: includes/admin-menu.php:577
+msgid "Get Clarity SEO Pro from PluginJoy. Annual subscription with all updates, or lifetime license. 30-day money-back guarantee."
+msgstr "前往 PluginJoy 取得 Clarity SEO Pro。提供包含完整更新的年繳訂閱或終身授權，皆享 30 天退款保證。"
+
+#: includes/admin-menu.php:578
+msgid "Get Clarity SEO Pro on PluginJoy"
+msgstr "前往 PluginJoy 取得 Clarity SEO Pro"
+
+#: includes/admin-menu.php:585
+msgid "Looking for AI chatbot, lead capture and bookings on top of your site?"
+msgstr "想為網站加上 AI 聊天機器人、潛在客戶開發與線上預約功能嗎？"
+
+#: includes/admin-menu.php:586
+msgid "Try our companion product SiteBirds — a separate layer that complements Clarity SEO without replacing it."
+msgstr "歡迎試用我們的搭配產品 SiteBirds — 獨立運作的成長層，與 Clarity SEO 相輔相成而不互相取代。"
+
+#: includes/admin-menu.php:588
+msgid "Visit sitebirds.com"
+msgstr "造訪 sitebirds.com"
+
+#: includes/admin-menu.php:593
+#, php-format
+msgid "Clarity SEO by %s"
+msgstr "Clarity SEO（由 %s 開發）"
+
+#: includes/admin-menu.php:599
+msgid "Leave a review"
+msgstr "留下評價"
+
+#: includes/audit-filters.php:175
+msgid "Posts missing a meta title"
+msgstr "缺少 Meta 標題的文章"
+
+#: includes/audit-filters.php:175
+msgid "These posts don't have a Clarity SEO meta title yet. Edit a post → fill the \"SEO Title\" field in the Clarity metabox. Or use"
+msgstr "這些文章尚未設定 Clarity SEO Meta 標題。請編輯文章 → 在 Clarity 中繼方塊填寫「SEO 標題」欄位，或使用"
+
+#: includes/audit-filters.php:176
+msgid "Posts missing a meta description"
+msgstr "缺少 Meta 描述的文章"
+
+#: includes/audit-filters.php:176
+msgid "These posts don't have a Clarity SEO meta description yet. Edit a post → fill the \"Meta Description\" field in the Clarity metabox. Or use"
+msgstr "這些文章尚未設定 Clarity SEO Meta 描述。請編輯文章 → 在 Clarity 中繼方塊填寫「Meta 描述」欄位，或使用"
+
+#: includes/audit-filters.php:177
+msgid "Posts shorter than 300 words"
+msgstr "字數少於 300 字的文章"
+
+#: includes/audit-filters.php:177
+msgid "Search engines treat thin content poorly. Expand each post to at least 300 words covering the topic thoroughly."
+msgstr "搜尋引擎對內容過短的頁面評價較低。建議將每篇文章擴充至至少 300 字，完整深入探討主題。"
+
+#: includes/audit-filters.php:178
+msgid "Posts with low keyword density"
+msgstr "關鍵字密度過低的文章"
+
+#: includes/audit-filters.php:178
+msgid "Your focus keyword appears less than 0.5% of the time. Edit the post and naturally include the keyword more often (don't overdo it — 1-2% is healthy)."
+msgstr "您的焦點關鍵字出現頻率低於 0.5%。請編輯文章並自然增加關鍵字出現次數（切勿過度堆砌，1–2% 為健康範圍）。"
+
+#: includes/audit-filters.php:179
+msgid "Posts without internal links"
+msgstr "缺少內部連結的文章"
+
+#: includes/audit-filters.php:179
+msgid "Add at least one link to another page on your site. Internal links help search engines understand site structure and keep readers exploring."
+msgstr "請至少加入一個連向站內其他頁面的連結。內部連結有助於搜尋引擎理解網站架構，並引導讀者延伸瀏覽。"
+
+#: includes/audit-filters.php:180
+msgid "Posts with long paragraphs"
+msgstr "段落過長的文章"
+
+#: includes/audit-filters.php:180
+msgid "These posts have paragraphs over 150 words. Break them up — short paragraphs (40-80 words) read much easier on screen."
+msgstr "這些文章包含超過 150 字的段落。請適度分段 — 40–80 字的短段落在螢幕上閱讀更輕鬆。"
+
+#: includes/audit-filters.php:181
+msgid "Posts with duplicate titles"
+msgstr "標題重複的文章"
+
+#: includes/audit-filters.php:181
+msgid "Two or more posts share the same title — Google may treat them as duplicates. Rewrite at least one title to be unique."
+msgstr "有兩篇以上文章共用相同標題，Google 可能會判定為重複內容。請改寫其中至少一篇標題以確保唯一性。"
+
+#: includes/audit-filters.php:197
+msgid "Auto-generate for all posts →"
+msgstr "為所有文章自動產生 →"
+
+#: includes/audit-filters.php:201
+msgid "× Clear filter"
+msgstr "× 清除篩選"
+
+#: includes/audit-filters.php:202
+msgid "Back to SEO Audit"
+msgstr "返回 SEO 稽核"
+
+#: includes/audit.php:38
+msgid "HTTPS Enabled"
+msgstr "已啟用 HTTPS"
+
+#: includes/audit.php:39
+msgid "Checks if your site uses HTTPS."
+msgstr "檢查您的網站是否使用 HTTPS 安全連線。"
+
+#: includes/audit.php:41
+msgid "Learn How"
+msgstr "了解如何設定"
+
+#: includes/audit.php:47
+msgid "Permalink Structure"
+msgstr "永久連結結構"
+
+#: includes/audit.php:48
+msgid "Ensures user-friendly URL structures."
+msgstr "確保網址結構對使用者與搜尋引擎皆友善。"
+
+#: includes/audit.php:50
+msgid "Check"
+msgstr "立即檢查"
+
+#: includes/audit.php:59
+msgid "Verifies if sitemap.xml is accessible."
+msgstr "驗證 sitemap.xml 是否可正常存取。"
+
+#: includes/audit.php:68
+msgid "Robots.txt Exists"
+msgstr "已建立 Robots.txt"
+
+#: includes/audit.php:69
+msgid "Checks for robots.txt file."
+msgstr "檢查網站是否具備 robots.txt 檔案。"
+
+#: includes/audit.php:71 includes/audit.php:367
+msgid "View"
+msgstr "檢視"
+
+#: includes/audit.php:88
+msgid "Image Alt Tags"
+msgstr "圖片替代文字（Alt 標籤）"
+
+#: includes/audit.php:89
+msgid "Ensures images have alt attributes."
+msgstr "確保圖片均設有替代文字屬性。"
+
+#: includes/audit.php:91
+msgid "Add alt text →"
+msgstr "新增替代文字 →"
+
+#: includes/audit.php:99 includes/audit.php:113
+msgid "Meta Titles"
+msgstr "Meta 標題"
+
+#: includes/audit.php:100 includes/audit.php:106
+msgid "Add at least one post to start the audit."
+msgstr "請至少新增一篇文章以開始進行稽核。"
+
+#: includes/audit.php:102 includes/audit.php:108 includes/v290-redesign.php:50
+msgid "Add post →"
+msgstr "新增文章 →"
+
+#: includes/audit.php:105 includes/audit.php:122
+msgid "Meta Descriptions"
+msgstr "Meta 描述"
+
+#: includes/audit.php:114
+msgid "Posts and pages with a Clarity SEO meta title."
+msgstr "已設定 Clarity SEO Meta 標題的文章與頁面。"
+
+#: includes/audit.php:116 includes/audit.php:125
+msgid "Auto-generate missing →"
+msgstr "自動產生缺少項目 →"
+
+#: includes/audit.php:123
+msgid "Posts and pages with a Clarity SEO meta description."
+msgstr "已設定 Clarity SEO Meta 描述的文章與頁面。"
+
+#: includes/audit.php:131
+msgid "Canonical Tags"
+msgstr "標準網址標籤（Canonical）"
+
+#: includes/audit.php:132
+msgid "Ensures canonical URLs are set."
+msgstr "確保頁面已正確設定標準網址（Canonical URL）。"
+
+#: includes/audit.php:139
+msgid "Mobile Friendly"
+msgstr "行動裝置相容性"
+
+#: includes/audit.php:140
+msgid "Check with Google Mobile-Friendly Test."
+msgstr "使用 Google 行動裝置相容性測試進行檢查。"
+
+#: includes/audit.php:142 includes/audit.php:150
+msgid "Test Now"
+msgstr "立即測試"
+
+#: includes/audit.php:147
+msgid "Page Speed"
+msgstr "頁面載入速度"
+
+#: includes/audit.php:148
+msgid "Test site speed with PageSpeed Insights."
+msgstr "使用 PageSpeed Insights 測試網站速度。"
+
+#: includes/audit.php:155
+msgid "Broken Links"
+msgstr "失效連結"
+
+#: includes/audit.php:156
+msgid "Check 404 monitor for broken internal links."
+msgstr "檢查 404 監控以找出失效的內部連結。"
+
+#: includes/audit.php:158
+msgid "View 404s"
+msgstr "檢視 404 記錄"
+
+#: includes/audit.php:165
+msgid "Duplicate Titles"
+msgstr "重複標題"
+
+#: includes/audit.php:166
+msgid "Checks for duplicate post titles."
+msgstr "檢查是否有重複的文章標題。"
+
+#: includes/audit.php:168
+msgid "Show duplicates →"
+msgstr "顯示重複項目 →"
+
+#: includes/audit.php:179
+msgid "Content Length"
+msgstr "內容長度"
+
+#: includes/audit.php:180
+msgid "Posts should have 300+ words for SEO."
+msgstr "為達良好 SEO 效果，文章建議包含 300 字以上。"
+
+#: includes/audit.php:182
+msgid "Show short posts →"
+msgstr "顯示過短文章 →"
+
+#: includes/audit.php:201
+msgid "Keyword Density"
+msgstr "關鍵字密度"
+
+#: includes/audit.php:202
+msgid "Checks focus keyword usage."
+msgstr "檢查焦點關鍵字的使用頻率。"
+
+#: includes/audit.php:204
+msgid "Show low-density posts →"
+msgstr "顯示低密度文章 →"
+
+#: includes/audit.php:215
+msgid "Internal Links"
+msgstr "內部連結"
+
+#: includes/audit.php:216
+msgid "Ensures posts have internal links."
+msgstr "確保文章內包含站內連結。"
+
+#: includes/audit.php:218 includes/audit.php:266
+msgid "Show posts →"
+msgstr "顯示文章 →"
+
+#: includes/audit.php:241
+msgid "External Links"
+msgstr "外部連結"
+
+#: includes/audit.php:242
+msgid "External links add credibility."
+msgstr "適度引用外部權威連結可提升內容可信度。"
+
+#: includes/audit.php:263
+msgid "Readability"
+msgstr "可讀性"
+
+#: includes/audit.php:264
+msgid "Flesch-Kincaid score above 60."
+msgstr "Flesch-Kincaid 可讀性分數達 60 以上。"
+
+#: includes/audit.php:277
+msgid "GSC Connected"
+msgstr "已連結 GSC"
+
+#: includes/audit.php:278
+msgid "Google Search Console integration — pulls keyword data into Clarity."
+msgstr "Google Search Console 整合 — 將關鍵字資料直接匯入 Clarity。"
+
+#: includes/audit.php:281
+msgid "View data"
+msgstr "檢視資料"
+
+#: includes/audit.php:282
+msgid "Connect Search Console"
+msgstr "連結 Search Console"
+
+#: includes/audit.php:288
+msgid "Social Links"
+msgstr "社群媒體連結"
+
+#: includes/audit.php:289
+msgid "Social profiles for schema."
+msgstr "供 Schema 標記使用的社群個人檔案連結。"
+
+#: includes/audit.php:291
+msgid "Add social →"
+msgstr "新增社群連結 →"
+
+#: includes/audit.php:297
+msgid "Organization Logo"
+msgstr "組織標誌（Logo）"
+
+#: includes/audit.php:298
+msgid "Logo for schema markup."
+msgstr "供 Schema 結構化資料標記使用的品牌標誌。"
+
+#: includes/audit.php:300 includes/v290-redesign.php:124
+msgid "Add logo →"
+msgstr "新增標誌 →"
+
+#: includes/audit.php:306
+msgid "Contact Info"
+msgstr "聯絡資訊"
+
+#: includes/audit.php:307
+msgid "Contact phone for schema."
+msgstr "供 Schema 標記使用的聯絡電話。"
+
+#: includes/audit.php:309
+msgid "Add contact →"
+msgstr "新增聯絡資訊 →"
+
+#: includes/audit.php:320
+msgid "Schema Markup"
+msgstr "Schema 結構化資料標記"
+
+#: includes/audit.php:321
+msgid "Schema types set on posts."
+msgstr "已於文章設定 Schema 類型。"
+
+#: includes/audit.php:323 includes/v290-redesign.php:92
+msgid "Schema settings →"
+msgstr "Schema 設定 →"
+
+#: includes/audit.php:329
+msgid "Auto Image Alt"
+msgstr "自動產生圖片替代文字"
+
+#: includes/audit.php:330
+msgid "Auto-generate alt text on upload."
+msgstr "上傳圖片時自動產生替代文字。"
+
+#: includes/audit.php:332
+msgid "Enable auto-alt →"
+msgstr "啟用自動替代文字 →"
+
+#: includes/audit.php:338
+msgid "Local SEO"
+msgstr "在地商家 SEO"
+
+#: includes/audit.php:339
+msgid "Business address for local schema."
+msgstr "供在地商家 Schema 使用的營業地址。"
+
+#: includes/audit.php:341
+msgid "Add address →"
+msgstr "新增地址 →"
+
+#: includes/audit.php:346
+msgid "Breadcrumbs"
+msgstr "麵包屑導覽"
+
+#: includes/audit.php:347
+msgid "Use [clarity_seo_breadcrumbs] shortcode."
+msgstr "使用 [clarity_seo_breadcrumbs] 短代碼。"
+
+#: includes/audit.php:355 includes/settings.php:85
+msgid "Redirects"
+msgstr "重新導向"
+
+#: includes/audit.php:356
+msgid "Redirect manager configured."
+msgstr "已設定重新導向管理員。"
+
+#: includes/audit.php:358
+msgid "Manage →"
+msgstr "管理 →"
+
+#: includes/audit.php:365
+msgid "Monitor broken URLs."
+msgstr "監控失效網址。"
+
+#: includes/audit.php:373
+msgid "Keyword Tracking"
+msgstr "關鍵字追蹤"
+
+#: includes/audit.php:374
+msgid "Track keyword positions via GSC."
+msgstr "透過 GSC 追蹤關鍵字排名變化。"
+
+#: includes/audit.php:376
+msgid "Add keywords →"
+msgstr "新增關鍵字 →"
+
+#: includes/audit.php:382
+msgid "Default OG Image"
+msgstr "預設 OG 分享圖片"
+
+#: includes/audit.php:383
+msgid "Fallback image for social sharing."
+msgstr "社群媒體分享時的預設替代圖片。"
+
+#: includes/audit.php:385
+msgid "Set OG image →"
+msgstr "設定 OG 圖片 →"
+
+#: includes/audit.php:392
+msgid "Initial configuration completed."
+msgstr "已完成初始設定。"
+
+#: includes/audit.php:394
+msgid "Run Wizard"
+msgstr "執行設定精靈"
+
+#: includes/audit.php:404
+msgid "AI Search Readiness (/llms.txt)"
+msgstr "AI 搜尋就緒度 (/llms.txt)"
+
+#: includes/audit.php:405
+msgid "Verifies /llms.txt is reachable and AI crawlers (GPTBot, ClaudeBot, PerplexityBot) are welcomed."
+msgstr "驗證 /llms.txt 是否可正常存取，並允許 AI 爬蟲程式（GPTBot、ClaudeBot、PerplexityBot）造訪。"
+
+#: includes/audit.php:409 includes/v290-redesign.php:82
+msgid "View /llms.txt →"
+msgstr "檢視 /llms.txt →"
+
+#: includes/audit.php:419
+msgid "Run 30+ automated SEO checks across your site."
+msgstr "對整個網站執行 30 項以上的自動化 SEO 檢測。"
+
+#: includes/audit.php:426
+#, php-format
+msgid "%1$d passed · %2$d warnings · %3$d failed"
+msgstr "%1$d 項通過 · %2$d 項警告 · %3$d 項未通過"
+
+#: includes/audit.php:428
+msgid "Filter the results below to focus on what needs fixing."
+msgstr "篩選下方檢測結果，優先處理需要修正的項目。"
+
+#: includes/audit.php:432
+#, php-format
+msgid "All (%d)"
+msgstr "全部 (%d)"
+
+#: includes/audit.php:434
+#, php-format
+msgid "Failed (%d)"
+msgstr "未通過 (%d)"
+
+#: includes/audit.php:436
+#, php-format
+msgid "Warnings (%d)"
+msgstr "警告 (%d)"
+
+#: includes/audit.php:438
+#, php-format
+msgid "Passed (%d)"
+msgstr "已通過 (%d)"
+
+#: includes/audit.php:446
+msgid "Pass"
+msgstr "通過"
+
+#: includes/audit.php:448
+msgid "Fail"
+msgstr "未通過"
+
+#: includes/audit.php:450
+msgid "Warning"
+msgstr "警告"
+
+#: includes/audit.php:476
+msgid "⚡ Fix this →"
+msgstr "⚡ 立即修正 →"
+
+#: includes/breadcrumbs.php:26
+msgid "Home"
+msgstr "首頁"
+
+#: includes/breadcrumbs.php:80
+#, php-format
+msgid "Search: %s"
+msgstr "搜尋：%s"
+
+#: includes/conflict-detector.php:72
+msgid "Heads up — another SEO plugin is active"
+msgstr "注意 — 偵測到另一個已啟用的 SEO 外掛"
+
+#: includes/conflict-detector.php:78
+#, php-format
+msgid "Clarity SEO detected %s running alongside it. Two SEO plugins both writing meta tags can produce duplicates and confuse Google — usually you only want one active."
+msgstr "Clarity SEO 偵測到 %s 同時處於啟用狀態。若兩個 SEO 外掛同時輸出 Meta 標籤，可能會產生重複標記並讓 Google 感到混淆 — 通常只需保留其中一個即可。"
+
+#: includes/conflict-detector.php:84
+msgid "Pick one of the two:"
+msgstr "請二擇一："
+
+#: includes/conflict-detector.php:85
+msgid "Keep your existing SEO plugin and deactivate Clarity, OR deactivate the other and let Clarity handle SEO (lightweight + AI search + Site Kit GSC inside Clarity)."
+msgstr "保留您原本的 SEO 外掛並停用 Clarity，或停用另一個外掛並改由 Clarity 處理 SEO（輕量設計 + AI 搜尋最佳化 + 內建 Site Kit GSC 整合）。"
+
+#: includes/conflict-detector.php:89
+#, php-format
+msgid "Open %s →"
+msgstr "開啟 %s →"
+
+#: includes/conflict-detector.php:90
+msgid "Clarity settings →"
+msgstr "Clarity 設定 →"
+
+#: includes/conflict-detector.php:91
+msgid "I know what I'm doing — dismiss"
+msgstr "我知道我正在做什麼 — 關閉提示"
+
+#: includes/database.php:197
+msgid "Security check failed"
+msgstr "安全性檢查失敗"
+
+#: includes/database.php:201 includes/redirections.php:79
+msgid "Unauthorized access"
+msgstr "未經授權的存取"
+
+#: includes/gsc-sitekit.php:125
+msgid "Search performance (28d)"
+msgstr "搜尋成效（近 28 天）"
+
+#: includes/gsc-sitekit.php:127
+msgid "View all →"
+msgstr "檢視全部 →"
+
+#: includes/gsc-sitekit.php:131 includes/gsc-sitekit.php:222
+#: includes/gsc-sitekit.php:347 includes/gsc-sitekit.php:443
+msgid "Clicks"
+msgstr "點擊次數"
+
+#: includes/gsc-sitekit.php:135 includes/gsc-sitekit.php:223
+#: includes/gsc-sitekit.php:348 includes/gsc-sitekit.php:444
+msgid "Impressions"
+msgstr "曝光次數"
+
+#: includes/gsc-sitekit.php:139
+msgid "Top keyword"
+msgstr "熱門關鍵字"
+
+#: includes/gsc-sitekit.php:199
+msgid "Overview"
+msgstr "總覽"
+
+#: includes/gsc-sitekit.php:200
+msgid "Keywords"
+msgstr "關鍵字"
+
+#: includes/gsc-sitekit.php:202
+msgid "Countries"
+msgstr "國家/地區"
+
+#: includes/gsc-sitekit.php:203 includes/rank-tracker.php:124
+msgid "Rank tracker"
+msgstr "排名追蹤器"
+
+#: includes/gsc-sitekit.php:224 includes/gsc-sitekit.php:445
+msgid "CTR"
+msgstr "點擊率 (CTR)"
+
+#: includes/gsc-sitekit.php:225
+msgid "Avg position"
+msgstr "平均排名"
+
+#: includes/gsc-sitekit.php:233
+#, php-format
+msgid "Live Search Console data for property %s — last %s."
+msgstr "資源 %s 的即時 Search Console 資料 — 最近 %s。"
+
+#: includes/gsc-sitekit.php:234
+msgid "Open in GSC →"
+msgstr "在 GSC 中開啟 →"
+
+#: includes/gsc-sitekit.php:240 includes/rank-tracker.php:157
+msgid "Keyword"
+msgstr "關鍵字"
+
+#: includes/gsc-sitekit.php:245
+msgid "Page"
+msgstr "頁面"
+
+#: includes/gsc-sitekit.php:250
+msgid "Country"
+msgstr "國家/地區"
+
+#: includes/gsc-sitekit.php:260
+msgid "Data via Google Site Kit · cached 6h · GSC reports lag 2–3 days."
+msgstr "資料來源：Google Site Kit · 快取 6 小時 · GSC 報表約有 2–3 天延遲。"
+
+#: includes/gsc-sitekit.php:261
+msgid "Site Kit dashboard"
+msgstr "Site Kit 控制台"
+
+#: includes/gsc-sitekit.php:301
+msgid "Not enough data to chart yet."
+msgstr "目前資料不足，尚無法繪製圖表。"
+
+#: includes/gsc-sitekit.php:351
+#, php-format
+msgid "%d days"
+msgstr "%d 天"
+
+#: includes/gsc-sitekit.php:406
+msgid "no prior data"
+msgstr "無前期資料"
+
+#: includes/gsc-sitekit.php:426
+msgid "vs prev"
+msgstr "與前期相比"
+
+#: includes/gsc-sitekit.php:435
+msgid "No data yet — Search Console has a 2–3 day reporting lag."
+msgstr "尚無資料 — Search Console 報表通常有 2–3 天延遲。"
+
+#: includes/gsc-sitekit.php:446
+msgid "Position"
+msgstr "排名"
+
+#: includes/image-seo.php:52
+msgid "Find text is required."
+msgstr "必須輸入尋找文字。"
+
+#: includes/image-seo.php:78
+#, php-format
+msgid "Bulk alt updated: %d of %d images processed."
+msgstr "已完成批次替代文字更新：已處理 %d / %d 張圖片。"
+
+#: includes/import-export.php:88
+#, php-format
+msgid "Import from %1$s complete: %2$d posts imported, %3$d skipped (already had data)."
+msgstr "已從 %1$s 完成匯入：匯入 %2$d 篇文章，略過 %3$d 篇（已有資料）。"
+
+#: includes/metabox.php:32
+msgid "Clarity SEO Settings"
+msgstr "Clarity SEO 設定"
+
+#: includes/metabox.php:121
+msgid "Improve: Shorten sentences, use common words."
+msgstr "建議改善：縮短句子並改用較通俗的詞彙。"
+
+#: includes/metabox.php:122
+msgid "Good: Easy to read."
+msgstr "良好：容易閱讀。"
+
+#: includes/metabox.php:131
+msgid "High — consider reducing."
+msgstr "過高 — 建議適度降低。"
+
+#: includes/metabox.php:133
+msgid "Low — add more naturally."
+msgstr "過低 — 建議自然增加出現次數。"
+
+#: includes/metabox.php:135
+msgid "Optimal."
+msgstr "理想。"
+
+#: includes/metabox.php:178
+msgid "Meta Title"
+msgstr "Meta 標題"
+
+#: includes/metabox.php:181 includes/metabox.php:190 includes/metabox.php:404
+msgid "characters"
+msgstr "字元"
+
+#: includes/metabox.php:182
+msgid "sweet spot: 30–60"
+msgstr "理想長度：30–60"
+
+#: includes/metabox.php:187
+msgid "Meta Description"
+msgstr "Meta 描述"
+
+#: includes/metabox.php:191
+msgid "sweet spot: 120–160"
+msgstr "理想長度：120–160"
+
+#: includes/metabox.php:212
+msgid "Add a meta description to see a preview here."
+msgstr "填寫 Meta 描述後即可在此查看預覽效果。"
+
+#: includes/metabox.php:222
+msgid "Google preview"
+msgstr "Google 搜尋結果預覽"
+
+#: includes/metabox.php:224
+msgid "Desktop"
+msgstr "電腦版"
+
+#: includes/metabox.php:225
+msgid "Mobile"
+msgstr "行動版"
+
+#: includes/metabox.php:307
+msgid "Meta Keywords:"
+msgstr "Meta 關鍵字："
+
+#: includes/metabox.php:312
+msgid "Focus Keywords:"
+msgstr "焦點關鍵字："
+
+#: includes/metabox.php:313
+msgid "primary keyword"
+msgstr "主要關鍵字"
+
+#: includes/metabox.php:317
+msgid "OG Image URL:"
+msgstr "OG 圖片網址："
+
+#: includes/metabox.php:322
+msgid "Service Schema Description:"
+msgstr "Service Schema 描述："
+
+#: includes/metabox.php:327
+msgid "Schema Type:"
+msgstr "Schema 類型："
+
+#: includes/metabox.php:334
+msgid "Disable Schema on this Post"
+msgstr "在此文章停用 Schema"
+
+#: includes/metabox.php:341
+msgid "Noindex / Nofollow this Post"
+msgstr "對此文章設為 Noindex / Nofollow"
+
+#: includes/metabox.php:347
+msgid "Readability Score:"
+msgstr "可讀性分數："
+
+#: includes/metabox.php:353
+msgid "Keyword Density:"
+msgstr "關鍵字密度："
+
+#: includes/metabox.php:359
+msgid "SEO Score:"
+msgstr "SEO 分數："
+
+#: includes/metabox.php:364
+msgid "Internal Linking Suggestions:"
+msgstr "內部連結建議："
+
+#: includes/metabox.php:372
+msgid "No suggestions — Add focus keywords to see related posts."
+msgstr "尚無建議 — 請新增焦點關鍵字以檢視相關文章。"
+
+#: includes/metabox.php:409
+msgid "characters (recommended: 120-160)"
+msgstr "字元（建議：120–160）"
+
+#: includes/metabox.php:537
+msgid "SEO"
+msgstr "SEO"
+
+#: includes/rank-tracker.php:125
+msgid "FREE"
+msgstr "免費版"
+
+#: includes/rank-tracker.php:128
+#, php-format
+msgid "Track up to %d keywords. We fetch their position daily from your Search Console data — see if you're climbing or slipping."
+msgstr "最多可追蹤 %d 個關鍵字。我們會每日自動從您的 Search Console 資料擷取排名，讓您掌握上升或下滑趨勢。"
+
+#: includes/rank-tracker.php:133
+msgid "Connect Site Kit first."
+msgstr "請先連結 Site Kit。"
+
+#: includes/rank-tracker.php:134
+msgid "The rank tracker reads position data from your Search Console connection."
+msgstr "排名追蹤器會直接讀取您連結的 Search Console 排名資料。"
+
+#: includes/rank-tracker.php:142
+#, php-format
+msgid "Your %d keywords (one per line)"
+msgstr "您的 %d 個關鍵字（每行一個）"
+
+#: includes/rank-tracker.php:144
+msgid "wordpress seo plugin&#10;lightweight seo&#10;ai search visibility"
+msgstr "wordpress seo 外掛&#10;輕量 seo&#10;ai 搜尋能見度"
+
+#: includes/rank-tracker.php:146
+msgid "Updates daily. Tip: pick keywords you actually rank for or want to."
+msgstr "每日自動更新。小技巧：請選擇您已有排名或想爭取排名的關鍵字。"
+
+#: includes/rank-tracker.php:147
+msgid "Save & refresh"
+msgstr "儲存並重新整理"
+
+#: includes/rank-tracker.php:152
+msgid "Add your first keyword above to start tracking."
+msgstr "請在上方新增您的第一個關鍵字以開始追蹤。"
+
+#: includes/rank-tracker.php:158
+msgid "Current"
+msgstr "目前排名"
+
+#: includes/rank-tracker.php:159
+msgid "Change"
+msgstr "變化"
+
+#: includes/rank-tracker.php:160
+msgid "30-day trend"
+msgstr "30 天趨勢"
+
+#: includes/rank-tracker.php:201
+#, php-format
+msgid "Last refresh: %s"
+msgstr "上次重新整理：%s"
+
+#: includes/rank-tracker.php:203
+msgid "No history yet — first fetch runs daily."
+msgstr "尚無歷史紀錄 — 首次資料擷取將於每日排程執行。"
+
+#: includes/rank-tracker.php:206
+msgid "Refresh now"
+msgstr "立即重新整理"
+
+#: includes/rank-tracker.php:211
+msgid "Want more?"
+msgstr "需要追蹤更多關鍵字嗎？"
+
+#: includes/rank-tracker.php:212
+msgid "Clarity Pro tracks 100 keywords, keeps 12 months of history, refreshes hourly, and emails you on rank drops."
+msgstr "Clarity Pro 可追蹤 100 個關鍵字、保留 12 個月歷史紀錄、每小時自動更新，並在排名下滑時發送電子郵件通知。"
+
+#: includes/rank-tracker.php:213 includes/settings.php:287
+msgid "See Pro →"
+msgstr "查看 Pro 版 →"
+
+#: includes/redirections.php:89
+msgid "All 404 logs cleared."
+msgstr "已清除所有 404 記錄。"
+
+#: includes/redirections.php:103
+msgid "Track broken URLs and create 301 redirects with regex support."
+msgstr "追蹤失效網址，並支援正規表示式建立 301 重新導向。"
+
+#: includes/redirections.php:111
+msgid "Export CSV"
+msgstr "匯出 CSV"
+
+#: includes/redirections.php:117
+msgid "Clear All"
+msgstr "全部清除"
+
+#: includes/redirections.php:117
+msgid "Are you sure?"
+msgstr "您確定要執行此操作嗎？"
+
+#: includes/redirections.php:124
+#, php-format
+msgid "%s items"
+msgstr "%s 個項目"
+
+#: includes/redirections.php:129
+msgid "&laquo;"
+msgstr "&laquo;"
+
+#: includes/redirections.php:130
+msgid "&raquo;"
+msgstr "&raquo;"
+
+#: includes/redirections.php:142
+msgid "URL"
+msgstr "網址"
+
+#: includes/redirections.php:143
+msgid "Count"
+msgstr "次數"
+
+#: includes/redirections.php:144
+msgid "First Seen"
+msgstr "首次出現"
+
+#: includes/redirections.php:145
+msgid "Last Seen"
+msgstr "最後出現"
+
+#: includes/redirections.php:146
+msgid "Referer"
+msgstr "來源網址"
+
+#: includes/redirections.php:166
+msgid "Direct"
+msgstr "直接造訪"
+
+#: includes/redirections.php:185
+msgid "No 404 errors logged yet."
+msgstr "目前尚未記錄任何 404 錯誤。"
+
+#: includes/score-engine.php:76
+msgid "Meta title set (30-60 chars)"
+msgstr "已設定 Meta 標題（30–60 字元）"
+
+#: includes/score-engine.php:79
+msgid "Write a meta title between 30 and 60 characters."
+msgstr "請撰寫 30 至 60 字元的 Meta 標題。"
+
+#: includes/score-engine.php:83
+msgid "Meta description set (120-160 chars)"
+msgstr "已設定 Meta 描述（120–160 字元）"
+
+#: includes/score-engine.php:86
+msgid "Write a meta description between 120 and 160 characters."
+msgstr "請撰寫 120 至 160 字元的 Meta 描述。"
+
+#: includes/score-engine.php:90
+msgid "Focus keyword set"
+msgstr "已設定焦點關鍵字"
+
+#: includes/score-engine.php:93
+msgid "Add at least one focus keyword."
+msgstr "請至少新增一個焦點關鍵字。"
+
+#: includes/score-engine.php:97
+msgid "Focus keyword in meta title"
+msgstr "Meta 標題包含焦點關鍵字"
+
+#: includes/score-engine.php:100
+msgid "Include your focus keyword in the meta title."
+msgstr "請在 Meta 標題中加入您的焦點關鍵字。"
+
+#: includes/score-engine.php:104
+msgid "Focus keyword in first 100 words"
+msgstr "前 100 字內包含焦點關鍵字"
+
+#: includes/score-engine.php:107
+msgid "Use your focus keyword early in the post body."
+msgstr "請在文章開頭段落及早自然帶入焦點關鍵字。"
+
+#: includes/score-engine.php:111
+msgid "At least 300 words of content"
+msgstr "內文至少 300 字"
+
+#: includes/score-engine.php:114
+msgid "Expand the post to at least 300 words."
+msgstr "請將文章內容擴充至至少 300 字。"
+
+#: includes/score-engine.php:118
+msgid "At least one internal link"
+msgstr "至少一個內部連結"
+
+#: includes/score-engine.php:121
+msgid "Add at least one link to another page on your site."
+msgstr "請至少加入一個連向站內其他頁面的連結。"
+
+#: includes/score-engine.php:125
+msgid "At least one image with alt text"
+msgstr "至少一張包含替代文字的圖片"
+
+#: includes/score-engine.php:128
+msgid "Add an image with descriptive alt text."
+msgstr "請加入一張具備清楚描述性替代文字的圖片。"
+
+#: includes/score-engine.php:132
+msgid "Open Graph image set"
+msgstr "已設定 Open Graph 分享圖片"
+
+#: includes/score-engine.php:135
+msgid "Set a featured image or OG image."
+msgstr "請設定精選圖片或 OG 分享圖片。"
+
+#: includes/score-engine.php:170
+msgid "Schema.org markup enabled for this post"
+msgstr "此文章已啟用 Schema.org 結構化資料標記"
+
+#: includes/score-engine.php:173
+msgid "Enable Schema.org markup in the Clarity SEO metabox."
+msgstr "請在 Clarity SEO 中繼方塊中啟用 Schema.org 標記。"
+
+#: includes/score-engine.php:177
+msgid "Plain-English summary (meta description)"
+msgstr "清楚易懂的摘要（Meta 描述）"
+
+#: includes/score-engine.php:180
+msgid "Write a meta description ≥ 100 chars — this is what LLMs quote."
+msgstr "請撰寫 100 字元以上的 Meta 描述 — 這是大型語言模型最常引用的段落。"
+
+#: includes/score-engine.php:184
+msgid "Question-style heading (FAQ-extractable by LLMs)"
+msgstr "問句式標題（便於大型語言模型擷取為 FAQ）"
+
+#: includes/score-engine.php:187
+msgid "Add at least one H2 or H3 that asks a question. Example: \"How does X work?\""
+msgstr "請至少新增一個提問式的 H2 或 H3 標題，例如：「X 是如何運作的？」"
+
+#: includes/score-engine.php:191
+msgid "Structured content (3+ H2 sections)"
+msgstr "結構化內容（3 個以上 H2 區塊）"
+
+#: includes/score-engine.php:194
+msgid "Add at least 3 H2 headings — LLMs use structure to navigate content."
+msgstr "請至少使用 3 個 H2 標題 — 大型語言模型會依據標題架構來解析內容。"
+
+#: includes/score-engine.php:198
+msgid "Lists or steps (LLM-friendly format)"
+msgstr "項目清單或步驟（利於大型語言模型擷取）"
+
+#: includes/score-engine.php:201
+msgid "Use at least one bulleted or numbered list — LLMs extract these as answers."
+msgstr "請至少使用一組項目符號或編號清單 — AI 更容易將其擷取為精準回答。"
+
+#: includes/score-engine.php:205
+msgid "External source / citation (builds trust)"
+msgstr "外部來源／引用連結（建立權威可信度）"
+
+#: includes/score-engine.php:208
+msgid "Link to at least one external authoritative source — LLMs weight citation graph."
+msgstr "請至少連結至一個具公信力的外部來源 — 大型語言模型非常重視引用關聯。"
+
+#: includes/score-engine.php:212
+msgid "Length 800-2,500 words (LLM extraction sweet spot)"
+msgstr "字數介於 800–2,500 字（AI 擷取最佳區間）"
+
+#: includes/score-engine.php:215
+msgid "LLMs prefer 800-2,500 word posts. Current: "
+msgstr "大型語言模型偏好 800–2,500 字的文章。目前： "
+
+#: includes/score-engine.php:219
+msgid "Author byline (E-E-A-T signal)"
+msgstr "作者署名（E-E-A-T 信任訊號）"
+
+#: includes/score-engine.php:222
+msgid "Assign an author with a filled bio."
+msgstr "請指派已完整填寫個人簡介的作者。"
+
+#: includes/score-engine.php:226
+msgid "Updated within last 12 months (recency signal)"
+msgstr "最近 12 個月內有更新（內容新鮮度訊號）"
+
+#: includes/score-engine.php:229
+msgid "Refresh / re-publish the post. LLMs prefer recent sources."
+msgstr "請更新並重新發佈文章，大型語言模型偏好近期更新的資訊來源。"
+
+#: includes/score-engine.php:276
+msgid "SEO Score"
+msgstr "SEO 分數"
+
+#: includes/score-engine.php:277
+msgid "AI Search Score"
+msgstr "AI 搜尋分數"
+
+#: includes/score-engine.php:279
+msgid "Click an unchecked item below to see what to fix."
+msgstr "點擊下方未勾選項目，查看具體修正方式。"
+
+#: includes/score-engine.php:280
+msgid "SEO = Google blue links · AI Search = ChatGPT/Claude/Gemini citation readiness"
+msgstr "SEO = Google 傳統搜尋結果 · AI 搜尋 = ChatGPT／Claude／Gemini 引用就緒度"
+
+#: includes/score-engine.php:290
+#, php-format
+msgid "Checklist (SEO: %1$d/%2$d · AI Search: %3$d/%4$d)"
+msgstr "檢查清單（SEO：%1$d/%2$d · AI 搜尋：%3$d/%4$d）"
+
+#: includes/score-engine.php:297
+msgid "SEO Checks"
+msgstr "SEO 檢查項目"
+
+#: includes/score-engine.php:308
+msgid "AI Search Checks"
+msgstr "AI 搜尋檢查項目"
+
+#: includes/settings.php:76
+msgid "Configure default SEO, schema, Google Search Console and AI search behavior."
+msgstr "設定預設 SEO、Schema、Google Search Console 與 AI 搜尋相關行為。"
+
+#: includes/settings.php:82
+msgid "General"
+msgstr "一般設定"
+
+#: includes/settings.php:83
+msgid "Schema & Local"
+msgstr "Schema 與在地商家"
+
+#: includes/settings.php:84
+msgid "Search Console"
+msgstr "Search Console"
+
+#: includes/settings.php:88
+msgid "Tools"
+msgstr "工具"
+
+#: includes/settings.php:163
+msgid "Organization Schema"
+msgstr "Organization Schema"
+
+#: includes/settings.php:165 includes/settings.php:172
+#: includes/settings.php:181 includes/settings.php:188
+msgid "Enabled"
+msgstr "已啟用"
+
+#: includes/settings.php:166 includes/settings.php:173
+#: includes/settings.php:182 includes/settings.php:189
+msgid "Disabled"
+msgstr "已停用"
+
+#: includes/settings.php:170
+msgid "FAQ Schema"
+msgstr "FAQ Schema"
+
+#: includes/settings.php:179
+msgid "Video Schema"
+msgstr "Video Schema"
+
+#: includes/settings.php:186
+msgid "Multiple Schema Types"
+msgstr "多重 Schema 類型"
+
+#: includes/settings.php:205
+msgid "See your real keyword positions, impressions and clicks inside Clarity — without writing a single line of code."
+msgstr "無須撰寫任何程式碼，即可在 Clarity 內直接檢視真實的關鍵字排名、曝光次數與點擊次數。"
+
+#: includes/settings.php:231
+msgid "Search Console is connected to Google Site Kit"
+msgstr "Search Console 已透過 Google Site Kit 連結"
+
+#: includes/settings.php:233
+#, php-format
+msgid "Property %s. View your keyword performance in the Site Kit dashboard."
+msgstr "資源 %s。請在 Site Kit 控制台檢視您的關鍵字成效。"
+
+#: includes/settings.php:235
+msgid "Open Site Kit dashboard"
+msgstr "開啟 Site Kit 控制台"
+
+#: includes/settings.php:244 includes/settings.php:252
+msgid "1 step away from keyword tracking"
+msgstr "距離關鍵字追蹤只差 1 步"
+
+#: includes/settings.php:245
+msgid "You have Google Site Kit installed. Connect its Search Console module — Clarity reads from it automatically."
+msgstr "您已安裝 Google Site Kit。只需連結其 Search Console 模組，Clarity 就會自動讀取資料。"
+
+#: includes/settings.php:246
+msgid "Open Site Kit settings →"
+msgstr "開啟 Site Kit 設定 →"
+
+#: includes/settings.php:253
+msgid "Google Site Kit is installed but not activated. Activate it and Clarity pulls Search Console data for you automatically."
+msgstr "Google Site Kit 已安裝但尚未啟用。啟用後 Clarity 將會自動為您同步 Search Console 資料。"
+
+#: includes/settings.php:254
+msgid "Activate Site Kit →"
+msgstr "啟用 Site Kit →"
+
+#: includes/settings.php:265
+msgid "Use Google Site Kit (recommended)"
+msgstr "使用 Google Site Kit（推薦）"
+
+#: includes/settings.php:266
+msgid "Google's own free plugin. Sign in with your Google account once — no copying keys, no expiring tokens."
+msgstr "Google 官方推出的免費外掛。只需登入一次 Google 帳號，免複製金鑰，也無須擔心權杖過期。"
+
+#: includes/settings.php:270
+msgid "How it works:"
+msgstr "運作方式："
+
+#: includes/settings.php:271
+msgid "Install Site Kit, click \"Sign in with Google\", give it Search Console access. Clarity reads the connection from Site Kit — no setup on this page."
+msgstr "安裝 Site Kit，點擊「使用 Google 帳戶登入」並授權 Search Console 存取權限。Clarity 會自動從 Site Kit 讀取連線，本頁面無須額外設定。"
+
+#: includes/settings.php:274
+msgid "Install Site Kit (free)"
+msgstr "安裝 Site Kit（免費）"
+
+#: includes/settings.php:275
+msgid "Learn more →"
+msgstr "了解更多 →"
+
+#: includes/settings.php:284
+msgid "Even simpler with Clarity Pro"
+msgstr "升級 Clarity Pro 更輕鬆"
+
+#: includes/settings.php:285
+msgid "One-click \"Connect with Google\" — no extra plugins. Keyword reports + AI search visibility inside Clarity."
+msgstr "一鍵「連結 Google 帳號」— 免裝額外外掛，直接在 Clarity 內檢視關鍵字報表與 AI 搜尋能見度。"
+
+#: includes/settings.php:292
+msgid "Advanced: paste an access token manually (developers only)"
+msgstr "進階選項：手動貼上存取權杖（僅限開發人員）"
+
+#: includes/settings.php:295
+#, php-format
+msgid "For developers comfortable with OAuth: get a token via the %s using the scope %s, then paste below. Tokens expire after ~1 hour."
+msgstr "適合熟悉 OAuth 的開發人員：請透過 %s 並使用 %s 權限範圍取得權杖，然後貼於下方。權杖約於 1 小時後過期。"
+
+#: includes/settings.php:297
+msgid "Access Token"
+msgstr "存取權杖（Access Token）"
+
+#: includes/settings.php:301
+msgid "Site URL"
+msgstr "網站網址"
+
+#: includes/settings.php:303
+msgid "Format: sc-domain:yourdomain.com (Domain property) or https://yourdomain.com/ (URL prefix property)"
+msgstr "格式：sc-domain:yourdomain.com (網域資源) 或 https://yourdomain.com/ (網址前置字元資源)"
+
+#: includes/settings.php:312
+msgid "Import meta titles, descriptions, and focus keywords from another SEO plugin. Existing Clarity SEO data will not be overwritten."
+msgstr "從其他 SEO 外掛匯入 Meta 標題、Meta 描述與焦點關鍵字。既有的 Clarity SEO 資料絕不會被覆寫。"
+
+#: includes/settings.php:315
+msgid "Import Source"
+msgstr "匯入來源"
+
+#: includes/settings.php:322
+msgid "Import SEO data? Existing Clarity SEO fields will not be overwritten."
+msgstr "確定要匯入 SEO 資料嗎？既有的 Clarity SEO 欄位不會被覆寫。"
+
+#: includes/settings.php:322
+msgid "Import Now"
+msgstr "立即匯入"
+
+#: includes/settings.php:329
+msgid "Quick Tools"
+msgstr "快速工具"
+
+#: includes/settings.php:330
+msgid "Auto-generate meta titles and descriptions for all published posts and pages that don't have them yet."
+msgstr "自動為所有尚未設定的已發佈文章與頁面產生 Meta 標題和 Meta 描述。"
+
+#: includes/settings.php:343
+msgid "Generate meta titles and descriptions for all posts missing them?"
+msgstr "確定要為所有缺少資料的文章產生 Meta 標題與描述嗎？"
+
+#: includes/settings.php:345
+msgid "Processing..."
+msgstr "處理中..."
+
+#: includes/settings.php:354
+msgid "titles,"
+msgstr "個標題、"
+
+#: includes/settings.php:354
+msgid "descriptions generated."
+msgstr "個描述已產生。"
+
+#: includes/settings.php:357
+msgid "Error occurred."
+msgstr "發生錯誤。"
+
+#: includes/settings.php:363
+msgid "Request failed."
+msgstr "請求失敗。"
+
+#: includes/settings.php:379
+msgid "From URL"
+msgstr "來源網址"
+
+#: includes/settings.php:380 includes/settings.php:408
+msgid "To URL"
+msgstr "目標網址"
+
+#: includes/settings.php:381
+msgid "Action"
+msgstr "操作"
+
+#: includes/settings.php:391
+msgid "Delete"
+msgstr "刪除"
+
+#: includes/settings.php:399
+msgid "No redirects configured yet."
+msgstr "尚未設定任何重新導向規則。"
+
+#: includes/settings.php:404
+msgid "From URL (path or regex)"
+msgstr "來源網址（路徑或正規表示式）"
+
+#: includes/settings.php:413
+msgid "Add Redirect"
+msgstr "新增重新導向"
+
+#: includes/setup-wizard.php:17
+msgid "Unauthorized access."
+msgstr "未經授權的存取。"
+
+#: includes/setup-wizard.php:53
+msgid "Your Clarity SEO is set up. Pick your next move below."
+msgstr "您的 Clarity SEO 已設定完成，請選擇下一步操作。"
+
+#: includes/setup-wizard.php:54
+msgid "3 minutes to set the SEO basics for your whole site."
+msgstr "只要 3 分鐘，完成全站基礎 SEO 設定。"
+
+#: includes/setup-wizard.php:64
+msgid "Setup complete — nice work"
+msgstr "設定完成 — 做得好！"
+
+#: includes/setup-wizard.php:65
+msgid "You can revisit any of these settings any time."
+msgstr "您隨時都可以回來調整這些設定。"
+
+#: includes/setup-wizard.php:67
+msgid "Open dashboard"
+msgstr "開啟控制台"
+
+#: includes/setup-wizard.php:68
+msgid "Run SEO audit"
+msgstr "執行 SEO 稽核"
+
+#: includes/setup-wizard.php:69
+msgid "All settings"
+msgstr "所有設定"
+
+#: includes/setup-wizard.php:76
+msgid "One more thing — connect Search Console"
+msgstr "還差最後一步 — 連結 Search Console"
+
+#: includes/setup-wizard.php:77
+msgid "Install Google Site Kit (free) and your real keyword positions, impressions and clicks appear inside Clarity automatically. It's the single biggest value-add in the free version."
+msgstr "安裝免費的 Google Site Kit 外掛後，真實的關鍵字排名、曝光次數與點擊次數就會自動顯示在 Clarity 內，這是免費版最具價值的功能之一。"
+
+#: includes/setup-wizard.php:78
+msgid "Install Site Kit"
+msgstr "安裝 Site Kit"
+
+#: includes/setup-wizard.php:79
+msgid "See setup guide →"
+msgstr "查看設定指南 →"
+
+#: includes/setup-wizard.php:89
+msgid "Brand & schema"
+msgstr "品牌與 Schema"
+
+#: includes/setup-wizard.php:92 includes/setup-wizard.php:132
+msgid "Contact & social"
+msgstr "聯絡與社群"
+
+#: includes/setup-wizard.php:95 includes/setup-wizard.php:155
+msgid "Optional polish"
+msgstr "進階微調"
+
+#: includes/setup-wizard.php:97
+msgid "Save once at the end"
+msgstr "於最後步驟一次儲存"
+
+#: includes/setup-wizard.php:105
+msgid "Your brand & schema"
+msgstr "您的品牌與 Schema"
+
+#: includes/setup-wizard.php:106
+msgid "Powers your Organization schema and Open Graph defaults. Helps Google show your logo and name in search."
+msgstr "為您的 Organization Schema 與 Open Graph 預設值提供資料，協助 Google 在搜尋結果中顯示您的標誌與網站名稱。"
+
+#: includes/setup-wizard.php:109
+msgid "Organization / site description"
+msgstr "組織／網站描述"
+
+#: includes/setup-wizard.php:110
+msgid "A one-liner about what your site does."
+msgstr "用一句話說明您的網站內容或服務。"
+
+#: includes/setup-wizard.php:115
+msgid "Logo URL"
+msgstr "標誌圖片網址（Logo URL）"
+
+#: includes/setup-wizard.php:119
+msgid "Default share image (OG)"
+msgstr "預設分享圖片（OG）"
+
+#: includes/setup-wizard.php:125
+msgid "Default keywords"
+msgstr "預設關鍵字"
+
+#: includes/setup-wizard.php:126
+msgid "comma, separated, keywords"
+msgstr "以逗號分隔的關鍵字"
+
+#: includes/setup-wizard.php:133
+msgid "Lets Google show your phone number, social profiles and verified contact in rich results."
+msgstr "讓 Google 在複合式搜尋結果中顯示您的電話號碼、社群檔案與已驗證聯絡方式。"
+
+#: includes/setup-wizard.php:137
+msgid "Phone"
+msgstr "電話"
+
+#: includes/setup-wizard.php:141
+msgid "Type"
+msgstr "類型"
+
+#: includes/setup-wizard.php:147
+msgid "Social profiles"
+msgstr "社群個人檔案"
+
+#: includes/setup-wizard.php:149
+msgid "Comma-separated URLs"
+msgstr "以逗號分隔的網址"
+
+#: includes/setup-wizard.php:155
+msgid "skip if not relevant"
+msgstr "若不適用可略過"
+
+#: includes/setup-wizard.php:159
+msgid "Local SEO — business address"
+msgstr "在地商家 SEO — 營業地址"
+
+#: includes/setup-wizard.php:160
+msgid "Street, city, country (only if you have a physical location)"
+msgstr "街道、城市、國家／地區（僅限具實體據點之商家）"
+
+#: includes/setup-wizard.php:163
+msgid "Geo coordinates"
+msgstr "地理座標"
+
+#: includes/setup-wizard.php:171
+msgid "Auto-fill missing image alt text"
+msgstr "自動補齊缺少的圖片替代文字"
+
+#: includes/setup-wizard.php:171
+msgid "Uses post title as fallback alt when none is set."
+msgstr "當圖片未設定替代文字時，自動以文章標題作為備用替代文字。"
+
+#: includes/setup-wizard.php:178
+msgid "Finish setup →"
+msgstr "完成設定 →"
+
+#: includes/setup-wizard.php:179
+msgid "All fields are optional — Clarity SEO works fine with defaults."
+msgstr "所有欄位皆為選填 — 即使沿用預設值，Clarity SEO 也能正常運作。"
+
+#: includes/tracking.php:75
+msgid "Weekly SEO Report"
+msgstr "每週 SEO 報告"
+
+#: includes/tracking.php:76
+msgid "Keyword Positions:"
+msgstr "關鍵字排名："
+
+#: includes/v290-redesign.php:47 includes/v290-redesign.php:57
+msgid "Meta titles & descriptions"
+msgstr "Meta 標題與描述"
+
+#: includes/v290-redesign.php:49
+msgid "No published posts yet — add one to start optimising."
+msgstr "目前尚無已發佈文章 — 請先新增一篇文章以開始最佳化。"
+
+#: includes/v290-redesign.php:60
+#, php-format
+msgid "%1$d of %2$d posts have meta data (%3$d%%)"
+msgstr "%2$d 篇文章中有 %1$d 篇已設定 Meta 資料（%3$d%%）"
+
+#: includes/v290-redesign.php:61
+msgid "Generate missing →"
+msgstr "自動產生缺少項目 →"
+
+#: includes/v290-redesign.php:69
+msgid "XML sitemap"
+msgstr "XML 網站地圖"
+
+#: includes/v290-redesign.php:72
+#, php-format
+msgid "Live at %s"
+msgstr "已啟用於 %s"
+
+#: includes/v290-redesign.php:73
+msgid "View sitemap →"
+msgstr "檢視網站地圖 →"
+
+#: includes/v290-redesign.php:79
+msgid "AI search visibility (/llms.txt)"
+msgstr "AI 搜尋能見度 (/llms.txt)"
+
+#: includes/v290-redesign.php:81
+msgid "Site discoverable by ChatGPT / Claude / Gemini / Perplexity."
+msgstr "網站可被 ChatGPT／Claude／Gemini／Perplexity 輕鬆探索。"
+
+#: includes/v290-redesign.php:89
+msgid "Schema.org markup"
+msgstr "Schema.org 結構化資料標記"
+
+#: includes/v290-redesign.php:91
+msgid "Active on posts, pages and products."
+msgstr "已於文章、頁面與商品生效。"
+
+#: includes/v290-redesign.php:91
+msgid "Disabled in settings."
+msgstr "已於設定中停用。"
+
+#: includes/v290-redesign.php:107
+#, php-format
+msgid "Connected via Site Kit (%s) — keyword data live in Clarity."
+msgstr "已透過 Site Kit 連結（%s）— 關鍵字資料已即時同步至 Clarity。"
+
+#: includes/v290-redesign.php:108
+msgid "Connected — keyword position data flowing in."
+msgstr "已連結 — 關鍵字排名資料持續同步中。"
+
+#: includes/v290-redesign.php:110
+msgid "Not connected — connect for keyword tracking."
+msgstr "尚未連結 — 立即連結以啟用關鍵字追蹤。"
+
+#: includes/v290-redesign.php:112
+msgid "View keywords →"
+msgstr "檢視關鍵字 →"
+
+#: includes/v290-redesign.php:112
+msgid "Connect GSC →"
+msgstr "連結 GSC →"
+
+#: includes/v290-redesign.php:121
+msgid "Organization info"
+msgstr "組織資訊"
+
+#: includes/v290-redesign.php:123
+msgid "Logo and contact info configured."
+msgstr "已設定品牌標誌與聯絡資訊。"
+
+#: includes/v290-redesign.php:123
+msgid "Add a logo URL for richer Schema.org output."
+msgstr "新增標誌網址以產生更完整的 Schema.org 輸出。"
+
+#: includes/v290-redesign.php:144
+#, php-format
+msgid "Site SEO health: %1$d of %2$d things set up"
+msgstr "網站 SEO 健康度：已完成 %1$d / %2$d 項設定"
+
+#: includes/v290-redesign.php:147
+msgid "Click any item that needs attention to fix it."
+msgstr "點擊任何需要關注的項目即可立即修正。"
+
+#: includes/v290-redesign.php:191
+msgid "Connected · view performance"
+msgstr "已連結 · 檢視成效"
+
+#: includes/v290-redesign.php:191
+msgid "Connect for keyword tracking →"
+msgstr "連結以啟用關鍵字追蹤 →"
+
+#: includes/v290-redesign.php:200
+msgid "Traffic + behaviour"
+msgstr "流量與使用行為"
+
+#: includes/v290-redesign.php:209
+msgid "/llms.txt for ChatGPT, Claude, Gemini"
+msgstr "專為 ChatGPT、Claude、Gemini 打造的 /llms.txt"
+
+#: includes/v290-redesign.php:217
+msgid "Run full SEO audit"
+msgstr "執行完整 SEO 稽核"
+
+#: includes/v290-redesign.php:218
+msgid "30+ checks · one-click fixes"
+msgstr "30+ 項檢測 · 一鍵快速修正"

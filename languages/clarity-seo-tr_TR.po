@@ -1,0 +1,2066 @@
+# Copyright (C) 2026 PluginJoy by SiteBirds
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: clarity-seo 2.9.7\n"
+"Report-Msgid-Bugs-To: https://pluginjoy.com/support/\n"
+"POT-Creation-Date: 2026-12-16 10:01+0000\n"
+"PO-Revision-Date: 2026-12-16 10:01+0000\n"
+"Last-Translator: PluginJoy by SiteBirds <hello@sitebirds.com>\n"
+"Language-Team: Türkçe <hello@sitebirds.com>\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: clarity-seo\n"
+
+#: clarity-seo.php:394 clarity-seo.php:407
+msgid "Unauthorized"
+msgstr "Yetkisiz erişim"
+
+#: clarity-seo.php:503 includes/admin-menu.php:45 includes/settings.php:76
+msgid "Settings"
+msgstr "Ayarlar"
+
+#: clarity-seo.php:506
+msgid "Get Pro"
+msgstr "Pro'yu Edinin"
+
+#: clarity-seo.php:708
+msgid "Is Clarity SEO helping?"
+msgstr "Clarity SEO işinize yarıyor mu?"
+
+#: clarity-seo.php:709
+msgid "A 5-star review on WordPress.org takes 60 seconds and is the single biggest thing that helps other people discover the plugin. Thanks for considering it."
+msgstr "WordPress.org'da 5 yıldızlı bir değerlendirme yazmak yalnızca 60 saniye sürer ve başkalarının bu eklentiyi keşfetmesine en çok yardımcı olan şeydir. Zaman ayırdığınız için teşekkürler."
+
+#: clarity-seo.php:713
+msgid "Leave a 5-star review"
+msgstr "5 yıldızlı değerlendirme bırakın"
+
+#: clarity-seo.php:716
+msgid "I already reviewed"
+msgstr "Zaten değerlendirdim"
+
+#: clarity-seo.php:719
+msgid "Maybe later"
+msgstr "Belki daha sonra"
+
+#: clarity-seo.php:782
+msgid "Helpful? A review on WordPress.org helps other site owners discover Clarity SEO."
+msgstr "Faydalı oldu mu? WordPress.org'da bırakacağınız bir değerlendirme diğer site sahiplerinin Clarity SEO'yu keşfetmesine yardımcı olur."
+
+#: clarity-seo.php:784
+msgid "Leave a review →"
+msgstr "Değerlendirme yazın →"
+
+#: clarity-seo.php:787
+msgid "Dismiss"
+msgstr "Kapat"
+
+#: clarity-seo.php:837
+msgid "Get the free AI SEO checklist + product updates"
+msgstr "Ücretsiz yapay zeka SEO kontrol listesini + ürün güncellemelerini alın"
+
+#: clarity-seo.php:838
+msgid "Roughly one email per month. Unsubscribe anytime, no spam. We will also let you know when new features ship."
+msgstr "Ayda yaklaşık bir e-posta. İstediğiniz zaman abonelikten çıkabilirsiniz, spam yok. Yeni özellikler yayınlandığında da size haber vereceğiz."
+
+#: clarity-seo.php:842
+msgid "Subscribe me"
+msgstr "Beni abone yap"
+
+#: clarity-seo.php:844
+msgid "No thanks"
+msgstr "Hayır, teşekkürler"
+
+#: clarity-seo.php:870
+msgid "Please enter a valid email."
+msgstr "Lütfen geçerli bir e-posta adresi girin."
+
+#: clarity-seo.php:876
+msgid "Thanks! Check your inbox for the AI SEO checklist."
+msgstr "Teşekkürler! Yapay zeka SEO kontrol listesi için gelen kutunuzu kontrol edin."
+
+#: clarity-seo.php:877
+msgid "Could not subscribe right now. Try again later."
+msgstr "Şu anda abone olunamadı. Daha sonra tekrar deneyin."
+
+#: clarity-seo.php:878
+msgid "Network error. Try again later."
+msgstr "Ağ hatası. Daha sonra tekrar deneyin."
+
+#: includes/admin-header.php:69 includes/admin-menu.php:127
+#: includes/admin-menu.php:130 includes/admin-menu.php:535
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/admin-header.php:70
+msgid "License, Pro settings, and AI visibility — all your Pro features in one place."
+msgstr "Lisans, Pro ayarları ve yapay zeka görünürlüğü — tüm Pro özellikleriniz tek yerde."
+
+#: includes/admin-header.php:75
+msgid "License"
+msgstr "Lisans"
+
+#: includes/admin-header.php:76
+msgid "Pro Settings"
+msgstr "Pro Ayarları"
+
+#: includes/admin-header.php:77
+msgid "AI Visibility"
+msgstr "Yapay Zeka Görünürlüğü"
+
+#: includes/admin-header.php:86 includes/admin-menu.php:56
+#: includes/admin-menu.php:57
+msgid "Upgrade to Pro"
+msgstr "Pro'ya Yükselt"
+
+#: includes/admin-header.php:87
+msgid "Unlock AI Visibility, advanced schema, GSC keyword tracking and more."
+msgstr "Yapay Zeka Görünürlüğü, gelişmiş Schema, GSC anahtar kelime takibi ve daha fazlasının kilidini açın."
+
+#: includes/admin-menu.php:25 includes/admin-menu.php:26
+msgid "Clarity SEO"
+msgstr "Clarity SEO"
+
+#: includes/admin-menu.php:43 includes/admin-menu.php:295
+msgid "Dashboard"
+msgstr "Pano"
+
+#: includes/admin-menu.php:44 includes/audit.php:419
+msgid "SEO Audit"
+msgstr "SEO Denetimi"
+
+#: includes/admin-menu.php:48 includes/admin-menu.php:397
+#: includes/redirections.php:103 includes/settings.php:87
+msgid "404 Monitor"
+msgstr "404 İzleyici"
+
+#: includes/admin-menu.php:49 includes/audit.php:391
+#: includes/setup-wizard.php:51
+msgid "Setup Wizard"
+msgstr "Kurulum Sihirbazı"
+
+#: includes/admin-menu.php:296
+msgid "Lightweight SEO + AI search visibility — built for the AI search era."
+msgstr "Hafif SEO + yapay zeka arama görünürlüğü — yapay zeka arama çağı için tasarlandı."
+
+#: includes/admin-menu.php:318
+msgid "Finish your Setup Wizard"
+msgstr "Kurulum Sihirbazını tamamlayın"
+
+#: includes/admin-menu.php:319
+msgid "Get the best out of Clarity SEO — 3-minute setup walks you through the essentials."
+msgstr "Clarity SEO'dan en iyi şekilde yararlanın — 3 dakikalık kurulum temel ayarlarda size rehberlik eder."
+
+#: includes/admin-menu.php:320
+msgid "Start Setup"
+msgstr "Kurulumu Başlat"
+
+#: includes/admin-menu.php:326
+msgid "Setup complete"
+msgstr "Kurulum tamamlandı"
+
+#: includes/admin-menu.php:327
+msgid "Clarity is configured and running on your site."
+msgstr "Clarity sitenizde yapılandırıldı ve çalışıyor."
+
+#: includes/admin-menu.php:333
+msgid "Open Posts list"
+msgstr "Yazılar listesini aç"
+
+#: includes/admin-menu.php:333
+msgid "Posts"
+msgstr "Yazılar"
+
+#: includes/admin-menu.php:334
+msgid "Open Pages list"
+msgstr "Sayfalar listesini aç"
+
+#: includes/admin-menu.php:334 includes/gsc-sitekit.php:201
+msgid "Pages"
+msgstr "Sayfalar"
+
+#: includes/admin-menu.php:335
+msgid "Open 404 Monitor"
+msgstr "404 İzleyiciyi aç"
+
+#: includes/admin-menu.php:335 includes/audit.php:364
+msgid "404 Errors"
+msgstr "404 Hataları"
+
+#: includes/admin-menu.php:336
+msgid "Open 404 Monitor — last 7 days"
+msgstr "404 İzleyiciyi aç — son 7 gün"
+
+#: includes/admin-menu.php:336
+msgid "Last 7 Days"
+msgstr "Son 7 Gün"
+
+#: includes/admin-menu.php:341
+msgid "Quick Optimize"
+msgstr "Hızlı Optimizasyon"
+
+#: includes/admin-menu.php:342
+msgid "Auto-generate missing meta titles and descriptions for all published posts and pages."
+msgstr "Yayınlanmış tüm yazılar ve sayfalar için eksik meta başlıkları ve açıklamaları otomatik oluşturun."
+
+#: includes/admin-menu.php:344 includes/settings.php:333
+msgid "Generate Missing Meta Data"
+msgstr "Eksik Meta Verilerini Oluştur"
+
+#: includes/admin-menu.php:354
+msgid "Working..."
+msgstr "Çalışıyor..."
+
+#: includes/admin-menu.php:367 includes/settings.php:354
+msgid "Done!"
+msgstr "Tamamlandı!"
+
+#: includes/admin-menu.php:368
+msgid "titles"
+msgstr "başlık"
+
+#: includes/admin-menu.php:369
+msgid "descriptions generated"
+msgstr "açıklama oluşturuldu"
+
+#: includes/admin-menu.php:370 includes/settings.php:354
+msgid "posts checked"
+msgstr "yazı kontrol edildi"
+
+#: includes/admin-menu.php:380
+msgid "Network error"
+msgstr "Ağ hatası"
+
+#: includes/admin-menu.php:389
+msgid "Free Features"
+msgstr "Ücretsiz Özellikler"
+
+#: includes/admin-menu.php:391
+msgid "Meta Tags & Open Graph"
+msgstr "Meta Etiketler ve Open Graph"
+
+#: includes/admin-menu.php:392
+msgid "Schema.org Markup"
+msgstr "Schema.org İşaretlemesi"
+
+#: includes/admin-menu.php:393 includes/audit.php:58
+msgid "XML Sitemap"
+msgstr "XML Site Haritası"
+
+#: includes/admin-menu.php:394
+msgid "Readability Analysis"
+msgstr "Okunabilirlik Analizi"
+
+#: includes/admin-menu.php:395
+msgid "Focus Keywords"
+msgstr "Odak Anahtar Kelimeler"
+
+#: includes/admin-menu.php:396
+msgid "301 Redirects"
+msgstr "301 Yönlendirmeleri"
+
+#: includes/admin-menu.php:398
+msgid "GSC Integration"
+msgstr "GSC Entegrasyonu"
+
+#: includes/admin-menu.php:402
+msgid "Quick Links"
+msgstr "Hızlı Bağlantılar"
+
+#: includes/admin-menu.php:404 includes/audit.php:61
+msgid "View Sitemap"
+msgstr "Site Haritasını Görüntüle"
+
+#: includes/admin-menu.php:405
+msgid "View Robots.txt"
+msgstr "Robots.txt Dosyasını Görüntüle"
+
+#: includes/admin-menu.php:406 includes/settings.php:202
+#: includes/v290-redesign.php:102
+msgid "Google Search Console"
+msgstr "Google Search Console"
+
+#: includes/admin-menu.php:407
+msgid "PluginJoy.com"
+msgstr "PluginJoy.com"
+
+#: includes/admin-menu.php:418
+msgid "Clarity SEO Pro is unlocked on this site"
+msgstr "Clarity SEO Pro bu sitede etkinleştirildi"
+
+#: includes/admin-menu.php:419
+msgid "AI Meta Suggestions, AI Visibility Tracker, Advanced Schema and priority support are now active. Open any post to see the AI metabox in the sidebar, or visit AI Visibility to set up tracking."
+msgstr "Yapay Zeka Meta Önerileri, Yapay Zeka Görünürlük Takibi, Gelişmiş Schema ve öncelikli destek artık etkin. Kenar çubuğundaki yapay zeka meta kutusunu görmek için herhangi bir yazıyı açın veya takip kurmak için Yapay Zeka Görünürlüğü sayfasına gidin."
+
+#: includes/admin-menu.php:422
+msgid "Open AI Visibility"
+msgstr "Yapay Zeka Görünürlüğünü Aç"
+
+#: includes/admin-menu.php:423
+msgid "License details →"
+msgstr "Lisans ayrıntıları →"
+
+#: includes/admin-menu.php:433
+msgid "Premium AI included. Click and it works."
+msgstr "Premium yapay zeka dahil. Tıklayın, hemen çalışsın."
+
+#: includes/admin-menu.php:434
+msgid "No OpenAI or Claude account needed. Pro includes monthly AI credits powered by Claude Sonnet 4.6 (top-tier quality). AI Meta Suggestions, AI Visibility Tracker, advanced schema, and priority support — for non-technical users too."
+msgstr "OpenAI veya Claude hesabına gerek yok. Pro, Claude Sonnet 4.6 (üst düzey kalite) ile güçlendirilmiş aylık yapay zeka kredileri içerir. Yapay Zeka Meta Önerileri, Yapay Zeka Görünürlük Takibi, gelişmiş Schema ve öncelikli destek — teknik bilgisi olmayan kullanıcılar için de kolay."
+
+#: includes/admin-menu.php:435
+msgid "From €4.95/mo · 50 AI credits/mo included · top up any time"
+msgstr "Aylık €4,95'ten başlayan fiyatlarla · Aylık 50 yapay zeka kredisi dahil · İstediğiniz zaman kredi yükleyin"
+
+#: includes/admin-menu.php:438 includes/admin-menu.php:494
+msgid "Get Clarity SEO Pro"
+msgstr "Clarity SEO Pro'yu Edinin"
+
+#: includes/admin-menu.php:439
+msgid "See Free vs Pro →"
+msgstr "Ücretsiz vs Pro karşılaştırması →"
+
+#: includes/admin-menu.php:448
+#, php-format
+msgid "Made with ❤️ by %s"
+msgstr "%s tarafından ❤️ ile yapıldı"
+
+#: includes/admin-menu.php:450
+msgid "pluginjoy.com"
+msgstr "pluginjoy.com"
+
+#: includes/admin-menu.php:452 includes/admin-menu.php:597
+msgid "Support"
+msgstr "Destek"
+
+#: includes/admin-menu.php:454
+msgid "Leave a Review"
+msgstr "Değerlendirme Yazın"
+
+#: includes/admin-menu.php:490
+msgid "Clarity SEO Pro"
+msgstr "Clarity SEO Pro"
+
+#: includes/admin-menu.php:491
+msgid "The lightweight WordPress SEO plugin — built for the AI search era."
+msgstr "Yapay zeka arama çağı için geliştirilmiş hafif WordPress SEO eklentisi."
+
+#: includes/admin-menu.php:492
+msgid "Get AI Meta Suggestions, AI Visibility tracking across ChatGPT, Claude, Gemini and Perplexity, advanced schema, multi-language SEO, and priority support. Same lightweight footprint, much sharper toolkit."
+msgstr "Yapay Zeka Meta Önerileri, ChatGPT, Claude, Gemini ve Perplexity genelinde Yapay Zeka Görünürlük takibi, gelişmiş Schema, çok dilli SEO ve öncelikli destek edinin. Aynı hafif yapı, çok daha güçlü araç seti."
+
+#: includes/admin-menu.php:495
+msgid "Run free SEO audit first"
+msgstr "Önce ücretsiz SEO denetimi çalıştırın"
+
+#: includes/admin-menu.php:498
+msgid "✓ All free features included"
+msgstr "✓ Tüm ücretsiz özellikler dahil"
+
+#: includes/admin-menu.php:499
+msgid "✓ 30-day money-back guarantee"
+msgstr "✓ 30 gün para iade garantisi"
+
+#: includes/admin-menu.php:500
+msgid "✓ Priority support"
+msgstr "✓ Öncelikli destek"
+
+#: includes/admin-menu.php:515
+msgid "What you already have. What Pro adds."
+msgstr "Hâlihazırda sahip olduklarınız. Pro'nun ekledikleri."
+
+#: includes/admin-menu.php:519
+msgid "Free"
+msgstr "Ücretsiz"
+
+#: includes/admin-menu.php:520
+msgid "The lightweight foundation"
+msgstr "Hafif ve sağlam temel"
+
+#: includes/admin-menu.php:523
+msgid "Meta tags, Open Graph & Twitter Cards"
+msgstr "Meta etiketler, Open Graph ve Twitter Cards"
+
+#: includes/admin-menu.php:524
+msgid "Schema.org markup (16+ types)"
+msgstr "Schema.org işaretlemesi (16+ tür)"
+
+#: includes/admin-menu.php:525
+msgid "Dynamic XML sitemap"
+msgstr "Dinamik XML site haritası"
+
+#: includes/admin-menu.php:526
+msgid "301 redirect manager + 404 monitor"
+msgstr "301 yönlendirme yöneticisi + 404 izleyici"
+
+#: includes/admin-menu.php:527
+msgid "Readability & focus keywords"
+msgstr "Okunabilirlik ve odak anahtar kelimeler"
+
+#: includes/admin-menu.php:528
+msgid "Google Search Console integration"
+msgstr "Google Search Console entegrasyonu"
+
+#: includes/admin-menu.php:529
+msgid "30-point SEO audit"
+msgstr "30 noktalı SEO denetimi"
+
+#: includes/admin-menu.php:530
+msgid "Yoast & Rank Math import"
+msgstr "Yoast ve Rank Math içe aktarma"
+
+#: includes/admin-menu.php:536
+msgid "AI-first SEO superpowers"
+msgstr "Yapay zeka odaklı SEO süper güçleri"
+
+#: includes/admin-menu.php:539
+msgid "AI Meta Suggestions"
+msgstr "Yapay Zeka Meta Önerileri"
+
+#: includes/admin-menu.php:539
+msgid "titles & descriptions written for you"
+msgstr "sizin için yazılmış başlıklar ve açıklamalar"
+
+#: includes/admin-menu.php:540
+msgid "AI Visibility Tracker"
+msgstr "Yapay Zeka Görünürlük Takibi"
+
+#: includes/admin-menu.php:540
+msgid "see how you appear in ChatGPT, Claude, Gemini, Perplexity"
+msgstr "ChatGPT, Claude, Gemini ve Perplexity'de nasıl göründüğünüzü izleyin"
+
+#: includes/admin-menu.php:541
+msgid "Advanced Schema Pack"
+msgstr "Gelişmiş Schema Paketi"
+
+#: includes/admin-menu.php:541
+msgid "Recipe, HowTo, Event, Course, Job, Software"
+msgstr "Tarif (Recipe), Nasıl Yapılır (HowTo), Etkinlik (Event), Kurs (Course), İş İlanı (Job), Yazılım (Software)"
+
+#: includes/admin-menu.php:542
+msgid "Multi-language SEO"
+msgstr "Çok Dilli SEO"
+
+#: includes/admin-menu.php:542
+msgid "hreflang automation + AI translation hints"
+msgstr "hreflang otomasyonu + yapay zeka çeviri ipuçları"
+
+#: includes/admin-menu.php:543
+msgid "WooCommerce SEO Pro"
+msgstr "WooCommerce SEO Pro"
+
+#: includes/admin-menu.php:543
+msgid "dynamic variables + variant-aware schema"
+msgstr "dinamik değişkenler + varyant destekli Schema"
+
+#: includes/admin-menu.php:544
+msgid "Bulk operations"
+msgstr "Toplu işlemler"
+
+#: includes/admin-menu.php:544
+msgid "AI-bulk meta edit, bulk schema apply"
+msgstr "Yapay zeka destekli toplu meta düzenleme, toplu Schema uygulama"
+
+#: includes/admin-menu.php:545 includes/admin-menu.php:567
+msgid "Priority support"
+msgstr "Öncelikli destek"
+
+#: includes/admin-menu.php:545
+msgid "24h response, direct dev access"
+msgstr "24 saat yanıt süresi, geliştiriciye doğrudan erişim"
+
+#: includes/admin-menu.php:548
+msgid "See Pro pricing"
+msgstr "Pro fiyatlandırmasını gör"
+
+#: includes/admin-menu.php:556
+msgid "Why upgrade to Pro?"
+msgstr "Neden Pro'ya yükseltmelisiniz?"
+
+#: includes/admin-menu.php:559
+msgid "AI is the new search"
+msgstr "Yapay zeka yeni arama motorudur"
+
+#: includes/admin-menu.php:560
+msgid "A growing share of search now happens inside ChatGPT, Claude, Gemini and Perplexity. Most SEO plugins are still optimising for Google only. Pro tracks and improves your visibility across all of them."
+msgstr "Aramaların giderek büyüyen bir kısmı artık ChatGPT, Claude, Gemini ve Perplexity içinde gerçekleşiyor. Çoğu SEO eklentisi hâlâ yalnızca Google için optimizasyon yapıyor. Pro ise tümünde görünürlüğünüzü takip eder ve artırır."
+
+#: includes/admin-menu.php:563
+msgid "Same speed, more power"
+msgstr "Aynı hız, daha fazla güç"
+
+#: includes/admin-menu.php:564
+msgid "Clarity SEO is under 100KB and adds zero JS/CSS to your frontend. Pro keeps that promise — all heavy lifting happens in admin or scheduled jobs, never on visitor requests."
+msgstr "Clarity SEO 100KB'nin altındadır ve ön yüzünüze sıfır JS/CSS ekler. Pro bu sözü korur — tüm ağır işlemler yönetim panelinde veya zamanlanmış görevlerde çalışır, ziyaretçi isteklerini asla yavaşlatmaz."
+
+#: includes/admin-menu.php:568
+msgid "Direct line to the developer with 24-hour response on business days. Setup help, custom schema questions, edge cases — we have you covered."
+msgstr "İş günlerinde 24 saat yanıt süresiyle geliştiriciye doğrudan erişim. Kurulum yardımı, özel Schema soruları, uç durumlar — yanınızdayız."
+
+#: includes/admin-menu.php:576
+msgid "Ready to rank in Google AND in ChatGPT?"
+msgstr "Hem Google'da HEM DE ChatGPT'de üst sıralarda yer almaya hazır mısınız?"
+
+#: includes/admin-menu.php:577
+msgid "Get Clarity SEO Pro from PluginJoy. Annual subscription with all updates, or lifetime license. 30-day money-back guarantee."
+msgstr "Clarity SEO Pro'yu PluginJoy üzerinden edinin. Tüm güncellemeleri içeren yıllık abonelik veya ömür boyu lisans. 30 gün para iade garantisi."
+
+#: includes/admin-menu.php:578
+msgid "Get Clarity SEO Pro on PluginJoy"
+msgstr "PluginJoy'da Clarity SEO Pro'yu Edinin"
+
+#: includes/admin-menu.php:585
+msgid "Looking for AI chatbot, lead capture and bookings on top of your site?"
+msgstr "Sitenizin üzerine yapay zeka sohbet botu, potansiyel müşteri toplama ve rezervasyon mu eklemek istiyorsunuz?"
+
+#: includes/admin-menu.php:586
+msgid "Try our companion product SiteBirds — a separate layer that complements Clarity SEO without replacing it."
+msgstr "Tamamlayıcı ürünümüz SiteBirds'ü deneyin — Clarity SEO'nun yerini almadan onu tamamlayan ayrı bir büyüme katmanı."
+
+#: includes/admin-menu.php:588
+msgid "Visit sitebirds.com"
+msgstr "sitebirds.com'u ziyaret edin"
+
+#: includes/admin-menu.php:593
+#, php-format
+msgid "Clarity SEO by %s"
+msgstr "%s tarafından geliştirilen Clarity SEO"
+
+#: includes/admin-menu.php:599
+msgid "Leave a review"
+msgstr "Değerlendirme yazın"
+
+#: includes/audit-filters.php:175
+msgid "Posts missing a meta title"
+msgstr "Meta başlığı eksik yazılar"
+
+#: includes/audit-filters.php:175
+msgid "These posts don't have a Clarity SEO meta title yet. Edit a post → fill the \"SEO Title\" field in the Clarity metabox. Or use"
+msgstr "Bu yazılarda henüz bir Clarity SEO meta başlığı yok. Bir yazıyı düzenleyin → Clarity meta kutusundaki \"Meta Başlık\" alanını doldurun. Veya şunu kullanın:"
+
+#: includes/audit-filters.php:176
+msgid "Posts missing a meta description"
+msgstr "Meta açıklaması eksik yazılar"
+
+#: includes/audit-filters.php:176
+msgid "These posts don't have a Clarity SEO meta description yet. Edit a post → fill the \"Meta Description\" field in the Clarity metabox. Or use"
+msgstr "Bu yazılarda henüz bir Clarity SEO meta açıklaması yok. Bir yazıyı düzenleyin → Clarity meta kutusundaki \"Meta Açıklama\" alanını doldurun. Veya şunu kullanın:"
+
+#: includes/audit-filters.php:177
+msgid "Posts shorter than 300 words"
+msgstr "300 kelimeden kısa yazılar"
+
+#: includes/audit-filters.php:177
+msgid "Search engines treat thin content poorly. Expand each post to at least 300 words covering the topic thoroughly."
+msgstr "Arama motorları zayıf içeriği olumsuz değerlendirir. Konuyu kapsamlı biçimde ele almak için her yazıyı en az 300 kelimeye genişletin."
+
+#: includes/audit-filters.php:178
+msgid "Posts with low keyword density"
+msgstr "Anahtar kelime yoğunluğu düşük yazılar"
+
+#: includes/audit-filters.php:178
+msgid "Your focus keyword appears less than 0.5% of the time. Edit the post and naturally include the keyword more often (don't overdo it — 1-2% is healthy)."
+msgstr "Odak anahtar kelimeniz içeriğin %0,5'inden daha azında geçiyor. Yazıyı düzenleyin ve anahtar kelimeyi daha sık doğal biçimde ekleyin (abartmayın — %1-2 sağlıklıdır)."
+
+#: includes/audit-filters.php:179
+msgid "Posts without internal links"
+msgstr "İç bağlantısı olmayan yazılar"
+
+#: includes/audit-filters.php:179
+msgid "Add at least one link to another page on your site. Internal links help search engines understand site structure and keep readers exploring."
+msgstr "Sitenizdeki başka bir sayfaya en az bir bağlantı ekleyin. İç bağlantılar arama motorlarının site yapısını anlamasına yardımcı olur ve okuyucuları sitede tutar."
+
+#: includes/audit-filters.php:180
+msgid "Posts with long paragraphs"
+msgstr "Uzun paragraflı yazılar"
+
+#: includes/audit-filters.php:180
+msgid "These posts have paragraphs over 150 words. Break them up — short paragraphs (40-80 words) read much easier on screen."
+msgstr "Bu yazılarda 150 kelimeden uzun paragraflar var. Paragrafları bölün — kısa paragraflar (40-80 kelime) ekranda çok daha rahat okunur."
+
+#: includes/audit-filters.php:181
+msgid "Posts with duplicate titles"
+msgstr "Yinelenen başlıklı yazılar"
+
+#: includes/audit-filters.php:181
+msgid "Two or more posts share the same title — Google may treat them as duplicates. Rewrite at least one title to be unique."
+msgstr "İki veya daha fazla yazı aynı başlığı paylaşıyor — Google bunları kopya içerik olarak değerlendirebilir. En az bir başlığı benzersiz olacak şekilde yeniden yazın."
+
+#: includes/audit-filters.php:197
+msgid "Auto-generate for all posts →"
+msgstr "Tüm yazılar için otomatik oluştur →"
+
+#: includes/audit-filters.php:201
+msgid "× Clear filter"
+msgstr "× Filtreyi temizle"
+
+#: includes/audit-filters.php:202
+msgid "Back to SEO Audit"
+msgstr "SEO Denetimine Dön"
+
+#: includes/audit.php:38
+msgid "HTTPS Enabled"
+msgstr "HTTPS Etkin"
+
+#: includes/audit.php:39
+msgid "Checks if your site uses HTTPS."
+msgstr "Sitenizin HTTPS kullanıp kullanmadığını kontrol eder."
+
+#: includes/audit.php:41
+msgid "Learn How"
+msgstr "Nasıl Yapılır"
+
+#: includes/audit.php:47
+msgid "Permalink Structure"
+msgstr "Kalıcı Bağlantı Yapısı"
+
+#: includes/audit.php:48
+msgid "Ensures user-friendly URL structures."
+msgstr "Kullanıcı dostu URL yapılarını doğrular."
+
+#: includes/audit.php:50
+msgid "Check"
+msgstr "Kontrol Et"
+
+#: includes/audit.php:59
+msgid "Verifies if sitemap.xml is accessible."
+msgstr "sitemap.xml dosyasının erişilebilir olup olmadığını doğrular."
+
+#: includes/audit.php:68
+msgid "Robots.txt Exists"
+msgstr "Robots.txt Mevcut"
+
+#: includes/audit.php:69
+msgid "Checks for robots.txt file."
+msgstr "robots.txt dosyasını kontrol eder."
+
+#: includes/audit.php:71 includes/audit.php:367
+msgid "View"
+msgstr "Görüntüle"
+
+#: includes/audit.php:88
+msgid "Image Alt Tags"
+msgstr "Görsel Alt Etiketleri"
+
+#: includes/audit.php:89
+msgid "Ensures images have alt attributes."
+msgstr "Görsellerin alt özniteliklerine sahip olmasını sağlar."
+
+#: includes/audit.php:91
+msgid "Add alt text →"
+msgstr "Alt metin ekle →"
+
+#: includes/audit.php:99 includes/audit.php:113
+msgid "Meta Titles"
+msgstr "Meta Başlıklar"
+
+#: includes/audit.php:100 includes/audit.php:106
+msgid "Add at least one post to start the audit."
+msgstr "Denetimi başlatmak için en az bir yazı ekleyin."
+
+#: includes/audit.php:102 includes/audit.php:108 includes/v290-redesign.php:50
+msgid "Add post →"
+msgstr "Yazı ekle →"
+
+#: includes/audit.php:105 includes/audit.php:122
+msgid "Meta Descriptions"
+msgstr "Meta Açıklamalar"
+
+#: includes/audit.php:114
+msgid "Posts and pages with a Clarity SEO meta title."
+msgstr "Clarity SEO meta başlığı bulunan yazılar ve sayfalar."
+
+#: includes/audit.php:116 includes/audit.php:125
+msgid "Auto-generate missing →"
+msgstr "Eksikleri otomatik oluştur →"
+
+#: includes/audit.php:123
+msgid "Posts and pages with a Clarity SEO meta description."
+msgstr "Clarity SEO meta açıklaması bulunan yazılar ve sayfalar."
+
+#: includes/audit.php:131
+msgid "Canonical Tags"
+msgstr "Canonical Etiketleri"
+
+#: includes/audit.php:132
+msgid "Ensures canonical URLs are set."
+msgstr "Canonical URL'lerin ayarlı olduğundan emin olur."
+
+#: includes/audit.php:139
+msgid "Mobile Friendly"
+msgstr "Mobil Uyumlu"
+
+#: includes/audit.php:140
+msgid "Check with Google Mobile-Friendly Test."
+msgstr "Google Mobil Uyumluluk Testi ile kontrol edin."
+
+#: includes/audit.php:142 includes/audit.php:150
+msgid "Test Now"
+msgstr "Şimdi Test Et"
+
+#: includes/audit.php:147
+msgid "Page Speed"
+msgstr "Sayfa Hızı"
+
+#: includes/audit.php:148
+msgid "Test site speed with PageSpeed Insights."
+msgstr "PageSpeed Insights ile site hızını test edin."
+
+#: includes/audit.php:155
+msgid "Broken Links"
+msgstr "Kırık Bağlantılar"
+
+#: includes/audit.php:156
+msgid "Check 404 monitor for broken internal links."
+msgstr "Kırık iç bağlantılar için 404 izleyiciyi kontrol edin."
+
+#: includes/audit.php:158
+msgid "View 404s"
+msgstr "404'leri Görüntüle"
+
+#: includes/audit.php:165
+msgid "Duplicate Titles"
+msgstr "Yinelenen Başlıklar"
+
+#: includes/audit.php:166
+msgid "Checks for duplicate post titles."
+msgstr "Yinelenen yazı başlıklarını kontrol eder."
+
+#: includes/audit.php:168
+msgid "Show duplicates →"
+msgstr "Yinelenenleri göster →"
+
+#: includes/audit.php:179
+msgid "Content Length"
+msgstr "İçerik Uzunluğu"
+
+#: includes/audit.php:180
+msgid "Posts should have 300+ words for SEO."
+msgstr "SEO için yazılar 300+ kelime olmalıdır."
+
+#: includes/audit.php:182
+msgid "Show short posts →"
+msgstr "Kısa yazıları göster →"
+
+#: includes/audit.php:201
+msgid "Keyword Density"
+msgstr "Anahtar Kelime Yoğunluğu"
+
+#: includes/audit.php:202
+msgid "Checks focus keyword usage."
+msgstr "Odak anahtar kelime kullanımını kontrol eder."
+
+#: includes/audit.php:204
+msgid "Show low-density posts →"
+msgstr "Düşük yoğunluklu yazıları göster →"
+
+#: includes/audit.php:215
+msgid "Internal Links"
+msgstr "İç Bağlantılar"
+
+#: includes/audit.php:216
+msgid "Ensures posts have internal links."
+msgstr "Yazılarda iç bağlantı bulunmasını sağlar."
+
+#: includes/audit.php:218 includes/audit.php:266
+msgid "Show posts →"
+msgstr "Yazıları göster →"
+
+#: includes/audit.php:241
+msgid "External Links"
+msgstr "Dış Bağlantılar"
+
+#: includes/audit.php:242
+msgid "External links add credibility."
+msgstr "Dış bağlantılar güvenilirlik katar."
+
+#: includes/audit.php:263
+msgid "Readability"
+msgstr "Okunabilirlik"
+
+#: includes/audit.php:264
+msgid "Flesch-Kincaid score above 60."
+msgstr "60'ın üzerinde Flesch-Kincaid puanı."
+
+#: includes/audit.php:277
+msgid "GSC Connected"
+msgstr "GSC Bağlı"
+
+#: includes/audit.php:278
+msgid "Google Search Console integration — pulls keyword data into Clarity."
+msgstr "Google Search Console entegrasyonu — anahtar kelime verilerini Clarity içine çeker."
+
+#: includes/audit.php:281
+msgid "View data"
+msgstr "Verileri görüntüle"
+
+#: includes/audit.php:282
+msgid "Connect Search Console"
+msgstr "Search Console'u Bağla"
+
+#: includes/audit.php:288
+msgid "Social Links"
+msgstr "Sosyal Bağlantılar"
+
+#: includes/audit.php:289
+msgid "Social profiles for schema."
+msgstr "Schema için sosyal medya profilleri."
+
+#: includes/audit.php:291
+msgid "Add social →"
+msgstr "Sosyal profil ekle →"
+
+#: includes/audit.php:297
+msgid "Organization Logo"
+msgstr "Kuruluş Logosu"
+
+#: includes/audit.php:298
+msgid "Logo for schema markup."
+msgstr "Schema işaretlemesi için logo."
+
+#: includes/audit.php:300 includes/v290-redesign.php:124
+msgid "Add logo →"
+msgstr "Logo ekle →"
+
+#: includes/audit.php:306
+msgid "Contact Info"
+msgstr "İletişim Bilgileri"
+
+#: includes/audit.php:307
+msgid "Contact phone for schema."
+msgstr "Schema için iletişim telefonu."
+
+#: includes/audit.php:309
+msgid "Add contact →"
+msgstr "İletişim bilgisi ekle →"
+
+#: includes/audit.php:320
+msgid "Schema Markup"
+msgstr "Schema İşaretlemesi"
+
+#: includes/audit.php:321
+msgid "Schema types set on posts."
+msgstr "Yazılarda ayarlı Schema türleri."
+
+#: includes/audit.php:323 includes/v290-redesign.php:92
+msgid "Schema settings →"
+msgstr "Schema ayarları →"
+
+#: includes/audit.php:329
+msgid "Auto Image Alt"
+msgstr "Otomatik Görsel Alt Metni"
+
+#: includes/audit.php:330
+msgid "Auto-generate alt text on upload."
+msgstr "Yükleme sırasında otomatik alt metin oluşturur."
+
+#: includes/audit.php:332
+msgid "Enable auto-alt →"
+msgstr "Otomatik alt metni etkinleştir →"
+
+#: includes/audit.php:338
+msgid "Local SEO"
+msgstr "Yerel SEO"
+
+#: includes/audit.php:339
+msgid "Business address for local schema."
+msgstr "Yerel Schema için işletme adresi."
+
+#: includes/audit.php:341
+msgid "Add address →"
+msgstr "Adres ekle →"
+
+#: includes/audit.php:346
+msgid "Breadcrumbs"
+msgstr "Gezinti Yolu (Breadcrumbs)"
+
+#: includes/audit.php:347
+msgid "Use [clarity_seo_breadcrumbs] shortcode."
+msgstr "[clarity_seo_breadcrumbs] kısa kodunu kullanın."
+
+#: includes/audit.php:355 includes/settings.php:85
+msgid "Redirects"
+msgstr "Yönlendirmeler"
+
+#: includes/audit.php:356
+msgid "Redirect manager configured."
+msgstr "Yönlendirme yöneticisi yapılandırıldı."
+
+#: includes/audit.php:358
+msgid "Manage →"
+msgstr "Yönet →"
+
+#: includes/audit.php:365
+msgid "Monitor broken URLs."
+msgstr "Kırık URL'leri izleyin."
+
+#: includes/audit.php:373
+msgid "Keyword Tracking"
+msgstr "Anahtar Kelime Takibi"
+
+#: includes/audit.php:374
+msgid "Track keyword positions via GSC."
+msgstr "GSC üzerinden anahtar kelime sıralamalarını takip edin."
+
+#: includes/audit.php:376
+msgid "Add keywords →"
+msgstr "Anahtar kelime ekle →"
+
+#: includes/audit.php:382
+msgid "Default OG Image"
+msgstr "Varsayılan OG Görseli"
+
+#: includes/audit.php:383
+msgid "Fallback image for social sharing."
+msgstr "Sosyal paylaşımlar için yedek görsel."
+
+#: includes/audit.php:385
+msgid "Set OG image →"
+msgstr "OG görseli ayarla →"
+
+#: includes/audit.php:392
+msgid "Initial configuration completed."
+msgstr "Başlangıç yapılandırması tamamlandı."
+
+#: includes/audit.php:394
+msgid "Run Wizard"
+msgstr "Sihirbazı Çalıştır"
+
+#: includes/audit.php:404
+msgid "AI Search Readiness (/llms.txt)"
+msgstr "Yapay Zeka Arama Hazırlığı (/llms.txt)"
+
+#: includes/audit.php:405
+msgid "Verifies /llms.txt is reachable and AI crawlers (GPTBot, ClaudeBot, PerplexityBot) are welcomed."
+msgstr "/llms.txt dosyasının erişilebilir olduğunu ve yapay zeka tarayıcılarına (GPTBot, ClaudeBot, PerplexityBot) izin verildiğini doğrular."
+
+#: includes/audit.php:409 includes/v290-redesign.php:82
+msgid "View /llms.txt →"
+msgstr "/llms.txt dosyasını görüntüle →"
+
+#: includes/audit.php:419
+msgid "Run 30+ automated SEO checks across your site."
+msgstr "Siteniz genelinde 30'dan fazla otomatik SEO kontrolü çalıştırın."
+
+#: includes/audit.php:426
+#, php-format
+msgid "%1$d passed · %2$d warnings · %3$d failed"
+msgstr "%1$d başarılı · %2$d uyarı · %3$d başarısız"
+
+#: includes/audit.php:428
+msgid "Filter the results below to focus on what needs fixing."
+msgstr "Düzeltilmesi gerekenlere odaklanmak için aşağıdaki sonuçları filtreleyin."
+
+#: includes/audit.php:432
+#, php-format
+msgid "All (%d)"
+msgstr "Tümü (%d)"
+
+#: includes/audit.php:434
+#, php-format
+msgid "Failed (%d)"
+msgstr "Başarısız (%d)"
+
+#: includes/audit.php:436
+#, php-format
+msgid "Warnings (%d)"
+msgstr "Uyarılar (%d)"
+
+#: includes/audit.php:438
+#, php-format
+msgid "Passed (%d)"
+msgstr "Başarılı (%d)"
+
+#: includes/audit.php:446
+msgid "Pass"
+msgstr "Başarılı"
+
+#: includes/audit.php:448
+msgid "Fail"
+msgstr "Başarısız"
+
+#: includes/audit.php:450
+msgid "Warning"
+msgstr "Uyarı"
+
+#: includes/audit.php:476
+msgid "⚡ Fix this →"
+msgstr "⚡ Bunu düzelt →"
+
+#: includes/breadcrumbs.php:26
+msgid "Home"
+msgstr "Ana Sayfa"
+
+#: includes/breadcrumbs.php:80
+#, php-format
+msgid "Search: %s"
+msgstr "Arama: %s"
+
+#: includes/conflict-detector.php:72
+msgid "Heads up — another SEO plugin is active"
+msgstr "Dikkat — başka bir SEO eklentisi etkin"
+
+#: includes/conflict-detector.php:78
+#, php-format
+msgid "Clarity SEO detected %s running alongside it. Two SEO plugins both writing meta tags can produce duplicates and confuse Google — usually you only want one active."
+msgstr "Clarity SEO yanında %s eklentisinin çalıştığını algıladı. Aynı anda meta etiket yazan iki SEO eklentisi yinelenen etiketler üretebilir ve Google'ın kafasını karıştırabilir — genellikle yalnızca birinin etkin olması gerekir."
+
+#: includes/conflict-detector.php:84
+msgid "Pick one of the two:"
+msgstr "İkisinden birini seçin:"
+
+#: includes/conflict-detector.php:85
+msgid "Keep your existing SEO plugin and deactivate Clarity, OR deactivate the other and let Clarity handle SEO (lightweight + AI search + Site Kit GSC inside Clarity)."
+msgstr "Mevcut SEO eklentinizi koruyup Clarity'yi devre dışı bırakın VEYA diğerini devre dışı bırakıp SEO işini Clarity'ye bırakın (hafif yapı + yapay zeka araması + Clarity içinde Site Kit GSC)."
+
+#: includes/conflict-detector.php:89
+#, php-format
+msgid "Open %s →"
+msgstr "%s eklentisini aç →"
+
+#: includes/conflict-detector.php:90
+msgid "Clarity settings →"
+msgstr "Clarity ayarları →"
+
+#: includes/conflict-detector.php:91
+msgid "I know what I'm doing — dismiss"
+msgstr "Ne yaptığımı biliyorum — kapat"
+
+#: includes/database.php:197
+msgid "Security check failed"
+msgstr "Güvenlik kontrolü başarısız oldu"
+
+#: includes/database.php:201 includes/redirections.php:79
+msgid "Unauthorized access"
+msgstr "Yetkisiz erişim"
+
+#: includes/gsc-sitekit.php:125
+msgid "Search performance (28d)"
+msgstr "Arama performansı (28g)"
+
+#: includes/gsc-sitekit.php:127
+msgid "View all →"
+msgstr "Tümünü görüntüle →"
+
+#: includes/gsc-sitekit.php:131 includes/gsc-sitekit.php:222
+#: includes/gsc-sitekit.php:347 includes/gsc-sitekit.php:443
+msgid "Clicks"
+msgstr "Tıklamalar"
+
+#: includes/gsc-sitekit.php:135 includes/gsc-sitekit.php:223
+#: includes/gsc-sitekit.php:348 includes/gsc-sitekit.php:444
+msgid "Impressions"
+msgstr "Gösterimler"
+
+#: includes/gsc-sitekit.php:139
+msgid "Top keyword"
+msgstr "En iyi anahtar kelime"
+
+#: includes/gsc-sitekit.php:199
+msgid "Overview"
+msgstr "Genel Bakış"
+
+#: includes/gsc-sitekit.php:200
+msgid "Keywords"
+msgstr "Anahtar Kelimeler"
+
+#: includes/gsc-sitekit.php:202
+msgid "Countries"
+msgstr "Ülkeler"
+
+#: includes/gsc-sitekit.php:203 includes/rank-tracker.php:124
+msgid "Rank tracker"
+msgstr "Sıralama takipçisi"
+
+#: includes/gsc-sitekit.php:224 includes/gsc-sitekit.php:445
+msgid "CTR"
+msgstr "TO (CTR)"
+
+#: includes/gsc-sitekit.php:225
+msgid "Avg position"
+msgstr "Ort. konum"
+
+#: includes/gsc-sitekit.php:233
+#, php-format
+msgid "Live Search Console data for property %s — last %s."
+msgstr "%s mülkü için canlı Search Console verileri — son %s."
+
+#: includes/gsc-sitekit.php:234
+msgid "Open in GSC →"
+msgstr "GSC'de aç →"
+
+#: includes/gsc-sitekit.php:240 includes/rank-tracker.php:157
+msgid "Keyword"
+msgstr "Anahtar Kelime"
+
+#: includes/gsc-sitekit.php:245
+msgid "Page"
+msgstr "Sayfa"
+
+#: includes/gsc-sitekit.php:250
+msgid "Country"
+msgstr "Ülke"
+
+#: includes/gsc-sitekit.php:260
+msgid "Data via Google Site Kit · cached 6h · GSC reports lag 2–3 days."
+msgstr "Veriler Google Site Kit üzerinden alınır · 6 saat önbelleklenir · GSC raporları 2–3 gün gecikmeli gelir."
+
+#: includes/gsc-sitekit.php:261
+msgid "Site Kit dashboard"
+msgstr "Site Kit panosu"
+
+#: includes/gsc-sitekit.php:301
+msgid "Not enough data to chart yet."
+msgstr "Grafik oluşturmak için henüz yeterli veri yok."
+
+#: includes/gsc-sitekit.php:351
+#, php-format
+msgid "%d days"
+msgstr "%d gün"
+
+#: includes/gsc-sitekit.php:406
+msgid "no prior data"
+msgstr "önceki veri yok"
+
+#: includes/gsc-sitekit.php:426
+msgid "vs prev"
+msgstr "önceki döneme göre"
+
+#: includes/gsc-sitekit.php:435
+msgid "No data yet — Search Console has a 2–3 day reporting lag."
+msgstr "Henüz veri yok — Search Console raporlarında 2–3 günlük gecikme olur."
+
+#: includes/gsc-sitekit.php:446
+msgid "Position"
+msgstr "Konum"
+
+#: includes/image-seo.php:52
+msgid "Find text is required."
+msgstr "Aranacak metin gereklidir."
+
+#: includes/image-seo.php:78
+#, php-format
+msgid "Bulk alt updated: %d of %d images processed."
+msgstr "Toplu alt metin güncellendi: %d / %d görsel işlendi."
+
+#: includes/import-export.php:88
+#, php-format
+msgid "Import from %1$s complete: %2$d posts imported, %3$d skipped (already had data)."
+msgstr "%1$s içe aktarma tamamlandı: %2$d yazı içe aktarıldı, %3$d atlandı (verisi zaten mevcuttu)."
+
+#: includes/metabox.php:32
+msgid "Clarity SEO Settings"
+msgstr "Clarity SEO Ayarları"
+
+#: includes/metabox.php:121
+msgid "Improve: Shorten sentences, use common words."
+msgstr "İyileştirin: Cümleleri kısaltın, yaygın kelimeler kullanın."
+
+#: includes/metabox.php:122
+msgid "Good: Easy to read."
+msgstr "İyi: Okuması kolay."
+
+#: includes/metabox.php:131
+msgid "High — consider reducing."
+msgstr "Yüksek — azaltmayı düşünün."
+
+#: includes/metabox.php:133
+msgid "Low — add more naturally."
+msgstr "Düşük — doğal biçimde biraz daha ekleyin."
+
+#: includes/metabox.php:135
+msgid "Optimal."
+msgstr "İdeal."
+
+#: includes/metabox.php:178
+msgid "Meta Title"
+msgstr "Meta Başlık"
+
+#: includes/metabox.php:181 includes/metabox.php:190 includes/metabox.php:404
+msgid "characters"
+msgstr "karakter"
+
+#: includes/metabox.php:182
+msgid "sweet spot: 30–60"
+msgstr "ideal aralık: 30–60"
+
+#: includes/metabox.php:187
+msgid "Meta Description"
+msgstr "Meta Açıklama"
+
+#: includes/metabox.php:191
+msgid "sweet spot: 120–160"
+msgstr "ideal aralık: 120–160"
+
+#: includes/metabox.php:212
+msgid "Add a meta description to see a preview here."
+msgstr "Burada önizleme görmek için bir meta açıklaması ekleyin."
+
+#: includes/metabox.php:222
+msgid "Google preview"
+msgstr "Google önizlemesi"
+
+#: includes/metabox.php:224
+msgid "Desktop"
+msgstr "Masaüstü"
+
+#: includes/metabox.php:225
+msgid "Mobile"
+msgstr "Mobil"
+
+#: includes/metabox.php:307
+msgid "Meta Keywords:"
+msgstr "Meta Anahtar Kelimeler:"
+
+#: includes/metabox.php:312
+msgid "Focus Keywords:"
+msgstr "Odak Anahtar Kelimeler:"
+
+#: includes/metabox.php:313
+msgid "primary keyword"
+msgstr "birincil anahtar kelime"
+
+#: includes/metabox.php:317
+msgid "OG Image URL:"
+msgstr "OG Görsel URL'si:"
+
+#: includes/metabox.php:322
+msgid "Service Schema Description:"
+msgstr "Hizmet Schema Açıklaması:"
+
+#: includes/metabox.php:327
+msgid "Schema Type:"
+msgstr "Schema Türü:"
+
+#: includes/metabox.php:334
+msgid "Disable Schema on this Post"
+msgstr "Bu Yazıda Schema'yı Devre Dışı Bırak"
+
+#: includes/metabox.php:341
+msgid "Noindex / Nofollow this Post"
+msgstr "Bu Yazıyı Noindex / Nofollow Yap"
+
+#: includes/metabox.php:347
+msgid "Readability Score:"
+msgstr "Okunabilirlik Puanı:"
+
+#: includes/metabox.php:353
+msgid "Keyword Density:"
+msgstr "Anahtar Kelime Yoğunluğu:"
+
+#: includes/metabox.php:359
+msgid "SEO Score:"
+msgstr "SEO Puanı:"
+
+#: includes/metabox.php:364
+msgid "Internal Linking Suggestions:"
+msgstr "İç Bağlantı Önerileri:"
+
+#: includes/metabox.php:372
+msgid "No suggestions — Add focus keywords to see related posts."
+msgstr "Öneri yok — İlgili yazıları görmek için odak anahtar kelime ekleyin."
+
+#: includes/metabox.php:409
+msgid "characters (recommended: 120-160)"
+msgstr "karakter (önerilen: 120-160)"
+
+#: includes/metabox.php:537
+msgid "SEO"
+msgstr "SEO"
+
+#: includes/rank-tracker.php:125
+msgid "FREE"
+msgstr "ÜCRETSİZ"
+
+#: includes/rank-tracker.php:128
+#, php-format
+msgid "Track up to %d keywords. We fetch their position daily from your Search Console data — see if you're climbing or slipping."
+msgstr "En fazla %d anahtar kelimeyi takip edin. Konumlarını her gün Search Console verilerinizden çekeriz — yükseliyor musunuz yoksa geriliyor musunuz görün."
+
+#: includes/rank-tracker.php:133
+msgid "Connect Site Kit first."
+msgstr "Önce Site Kit'i bağlayın."
+
+#: includes/rank-tracker.php:134
+msgid "The rank tracker reads position data from your Search Console connection."
+msgstr "Sıralama takipçisi konum verilerini Search Console bağlantınızdan okur."
+
+#: includes/rank-tracker.php:142
+#, php-format
+msgid "Your %d keywords (one per line)"
+msgstr "%d anahtar kelimeniz (her satıra bir tane)"
+
+#: includes/rank-tracker.php:144
+msgid "wordpress seo plugin&#10;lightweight seo&#10;ai search visibility"
+msgstr "wordpress seo eklentisi&#10;hafif seo&#10;yapay zeka arama görünürlüğü"
+
+#: includes/rank-tracker.php:146
+msgid "Updates daily. Tip: pick keywords you actually rank for or want to."
+msgstr "Günlük güncellenir. İpucu: Gerçekten sıralandığınız veya sıralanmak istediğiniz anahtar kelimeleri seçin."
+
+#: includes/rank-tracker.php:147
+msgid "Save & refresh"
+msgstr "Kaydet ve yenile"
+
+#: includes/rank-tracker.php:152
+msgid "Add your first keyword above to start tracking."
+msgstr "Takibe başlamak için yukarıdan ilk anahtar kelimenizi ekleyin."
+
+#: includes/rank-tracker.php:158
+msgid "Current"
+msgstr "Mevcut"
+
+#: includes/rank-tracker.php:159
+msgid "Change"
+msgstr "Değişim"
+
+#: includes/rank-tracker.php:160
+msgid "30-day trend"
+msgstr "30 günlük eğilim"
+
+#: includes/rank-tracker.php:201
+#, php-format
+msgid "Last refresh: %s"
+msgstr "Son yenileme: %s"
+
+#: includes/rank-tracker.php:203
+msgid "No history yet — first fetch runs daily."
+msgstr "Henüz geçmiş yok — ilk veri çekimi günlük olarak çalışır."
+
+#: includes/rank-tracker.php:206
+msgid "Refresh now"
+msgstr "Şimdi yenile"
+
+#: includes/rank-tracker.php:211
+msgid "Want more?"
+msgstr "Daha fazlasını mı istiyorsunuz?"
+
+#: includes/rank-tracker.php:212
+msgid "Clarity Pro tracks 100 keywords, keeps 12 months of history, refreshes hourly, and emails you on rank drops."
+msgstr "Clarity Pro 100 anahtar kelimeyi takip eder, 12 aylık geçmişi saklar, saatlik yeniler ve sıralama düşüşlerinde size e-posta gönderir."
+
+#: includes/rank-tracker.php:213 includes/settings.php:287
+msgid "See Pro →"
+msgstr "Pro'yu İncele →"
+
+#: includes/redirections.php:89
+msgid "All 404 logs cleared."
+msgstr "Tüm 404 kayıtları temizlendi."
+
+#: includes/redirections.php:103
+msgid "Track broken URLs and create 301 redirects with regex support."
+msgstr "Kırık URL'leri takip edin ve regex desteğiyle 301 yönlendirmeleri oluşturun."
+
+#: includes/redirections.php:111
+msgid "Export CSV"
+msgstr "CSV Dışa Aktar"
+
+#: includes/redirections.php:117
+msgid "Clear All"
+msgstr "Tümünü Temizle"
+
+#: includes/redirections.php:117
+msgid "Are you sure?"
+msgstr "Emin misiniz?"
+
+#: includes/redirections.php:124
+#, php-format
+msgid "%s items"
+msgstr "%s öğe"
+
+#: includes/redirections.php:129
+msgid "&laquo;"
+msgstr "&laquo;"
+
+#: includes/redirections.php:130
+msgid "&raquo;"
+msgstr "&raquo;"
+
+#: includes/redirections.php:142
+msgid "URL"
+msgstr "URL"
+
+#: includes/redirections.php:143
+msgid "Count"
+msgstr "Sayı"
+
+#: includes/redirections.php:144
+msgid "First Seen"
+msgstr "İlk Görülme"
+
+#: includes/redirections.php:145
+msgid "Last Seen"
+msgstr "Son Görülme"
+
+#: includes/redirections.php:146
+msgid "Referer"
+msgstr "Yönlendiren (Referer)"
+
+#: includes/redirections.php:166
+msgid "Direct"
+msgstr "Doğrudan"
+
+#: includes/redirections.php:185
+msgid "No 404 errors logged yet."
+msgstr "Henüz kayıtlı 404 hatası yok."
+
+#: includes/score-engine.php:76
+msgid "Meta title set (30-60 chars)"
+msgstr "Meta başlık ayarlı (30-60 karakter)"
+
+#: includes/score-engine.php:79
+msgid "Write a meta title between 30 and 60 characters."
+msgstr "30 ile 60 karakter arasında bir meta başlık yazın."
+
+#: includes/score-engine.php:83
+msgid "Meta description set (120-160 chars)"
+msgstr "Meta açıklama ayarlı (120-160 karakter)"
+
+#: includes/score-engine.php:86
+msgid "Write a meta description between 120 and 160 characters."
+msgstr "120 ile 160 karakter arasında bir meta açıklama yazın."
+
+#: includes/score-engine.php:90
+msgid "Focus keyword set"
+msgstr "Odak anahtar kelime belirlendi"
+
+#: includes/score-engine.php:93
+msgid "Add at least one focus keyword."
+msgstr "En az bir odak anahtar kelime ekleyin."
+
+#: includes/score-engine.php:97
+msgid "Focus keyword in meta title"
+msgstr "Meta başlıkta odak anahtar kelime var"
+
+#: includes/score-engine.php:100
+msgid "Include your focus keyword in the meta title."
+msgstr "Odak anahtar kelimenizi meta başlığa ekleyin."
+
+#: includes/score-engine.php:104
+msgid "Focus keyword in first 100 words"
+msgstr "İlk 100 kelimede odak anahtar kelime var"
+
+#: includes/score-engine.php:107
+msgid "Use your focus keyword early in the post body."
+msgstr "Odak anahtar kelimenizi yazı gövdesinin başlarında kullanın."
+
+#: includes/score-engine.php:111
+msgid "At least 300 words of content"
+msgstr "En az 300 kelimelik içerik"
+
+#: includes/score-engine.php:114
+msgid "Expand the post to at least 300 words."
+msgstr "Yazıyı en az 300 kelimeye genişletin."
+
+#: includes/score-engine.php:118
+msgid "At least one internal link"
+msgstr "En az bir iç bağlantı"
+
+#: includes/score-engine.php:121
+msgid "Add at least one link to another page on your site."
+msgstr "Sitenizdeki başka bir sayfaya en az bir bağlantı ekleyin."
+
+#: includes/score-engine.php:125
+msgid "At least one image with alt text"
+msgstr "Alt metinli en az bir görsel"
+
+#: includes/score-engine.php:128
+msgid "Add an image with descriptive alt text."
+msgstr "Açıklayıcı alt metne sahip bir görsel ekleyin."
+
+#: includes/score-engine.php:132
+msgid "Open Graph image set"
+msgstr "Open Graph görseli ayarlı"
+
+#: includes/score-engine.php:135
+msgid "Set a featured image or OG image."
+msgstr "Bir öne çıkan görsel veya OG görseli belirleyin."
+
+#: includes/score-engine.php:170
+msgid "Schema.org markup enabled for this post"
+msgstr "Bu yazı için Schema.org işaretlemesi etkin"
+
+#: includes/score-engine.php:173
+msgid "Enable Schema.org markup in the Clarity SEO metabox."
+msgstr "Clarity SEO meta kutusunda Schema.org işaretlemesini etkinleştirin."
+
+#: includes/score-engine.php:177
+msgid "Plain-English summary (meta description)"
+msgstr "Sade dilde özet (meta açıklama)"
+
+#: includes/score-engine.php:180
+msgid "Write a meta description ≥ 100 chars — this is what LLMs quote."
+msgstr "En az 100 karakterlik bir meta açıklama yazın — büyük dil modelleri (LLM) bunu alıntılar."
+
+#: includes/score-engine.php:184
+msgid "Question-style heading (FAQ-extractable by LLMs)"
+msgstr "Soru biçiminde başlık (LLM'ler tarafından SSS olarak çıkarılabilir)"
+
+#: includes/score-engine.php:187
+msgid "Add at least one H2 or H3 that asks a question. Example: \"How does X work?\""
+msgstr "Soru soran en az bir H2 veya H3 başlık ekleyin. Örnek: \"X nasıl çalışır?\""
+
+#: includes/score-engine.php:191
+msgid "Structured content (3+ H2 sections)"
+msgstr "Yapılandırılmış içerik (3+ H2 bölümü)"
+
+#: includes/score-engine.php:194
+msgid "Add at least 3 H2 headings — LLMs use structure to navigate content."
+msgstr "En az 3 adet H2 başlığı ekleyin — LLM'ler içerikte gezinmek için bu yapıyı kullanır."
+
+#: includes/score-engine.php:198
+msgid "Lists or steps (LLM-friendly format)"
+msgstr "Listeler veya adımlar (LLM dostu biçim)"
+
+#: includes/score-engine.php:201
+msgid "Use at least one bulleted or numbered list — LLMs extract these as answers."
+msgstr "En az bir madde işaretli veya numaralı liste kullanın — LLM'ler bunları yanıt olarak çıkarır."
+
+#: includes/score-engine.php:205
+msgid "External source / citation (builds trust)"
+msgstr "Dış kaynak / atıf (güven oluşturur)"
+
+#: includes/score-engine.php:208
+msgid "Link to at least one external authoritative source — LLMs weight citation graph."
+msgstr "En az bir güvenilir dış kaynağa bağlantı verin — LLM'ler atıf grafiğini dikkate alır."
+
+#: includes/score-engine.php:212
+msgid "Length 800-2,500 words (LLM extraction sweet spot)"
+msgstr "800-2.500 kelime uzunluğu (LLM çıkarımı için ideal aralık)"
+
+#: includes/score-engine.php:215
+msgid "LLMs prefer 800-2,500 word posts. Current: "
+msgstr "LLM'ler 800-2.500 kelimelik yazıları tercih eder. Mevcut: "
+
+#: includes/score-engine.php:219
+msgid "Author byline (E-E-A-T signal)"
+msgstr "Yazar imzası (E-E-A-T sinyali)"
+
+#: includes/score-engine.php:222
+msgid "Assign an author with a filled bio."
+msgstr "Biyografisi doldurulmuş bir yazar atayın."
+
+#: includes/score-engine.php:226
+msgid "Updated within last 12 months (recency signal)"
+msgstr "Son 12 ay içinde güncellendi (güncellik sinyali)"
+
+#: includes/score-engine.php:229
+msgid "Refresh / re-publish the post. LLMs prefer recent sources."
+msgstr "Yazıyı yenileyin / yeniden yayınlayın. LLM'ler güncel kaynakları tercih eder."
+
+#: includes/score-engine.php:276
+msgid "SEO Score"
+msgstr "SEO Puanı"
+
+#: includes/score-engine.php:277
+msgid "AI Search Score"
+msgstr "Yapay Zeka Arama Puanı"
+
+#: includes/score-engine.php:279
+msgid "Click an unchecked item below to see what to fix."
+msgstr "Neyi düzelteceğinizi görmek için aşağıda işaretsiz bir öğeye tıklayın."
+
+#: includes/score-engine.php:280
+msgid "SEO = Google blue links · AI Search = ChatGPT/Claude/Gemini citation readiness"
+msgstr "SEO = Google mavi bağlantıları · Yapay Zeka Araması = ChatGPT/Claude/Gemini kaynak gösterim hazırlığı"
+
+#: includes/score-engine.php:290
+#, php-format
+msgid "Checklist (SEO: %1$d/%2$d · AI Search: %3$d/%4$d)"
+msgstr "Kontrol Listesi (SEO: %1$d/%2$d · Yapay Zeka Araması: %3$d/%4$d)"
+
+#: includes/score-engine.php:297
+msgid "SEO Checks"
+msgstr "SEO Kontrolleri"
+
+#: includes/score-engine.php:308
+msgid "AI Search Checks"
+msgstr "Yapay Zeka Arama Kontrolleri"
+
+#: includes/settings.php:76
+msgid "Configure default SEO, schema, Google Search Console and AI search behavior."
+msgstr "Varsayılan SEO, Schema, Google Search Console ve yapay zeka arama davranışını yapılandırın."
+
+#: includes/settings.php:82
+msgid "General"
+msgstr "Genel"
+
+#: includes/settings.php:83
+msgid "Schema & Local"
+msgstr "Schema ve Yerel"
+
+#: includes/settings.php:84
+msgid "Search Console"
+msgstr "Search Console"
+
+#: includes/settings.php:88
+msgid "Tools"
+msgstr "Araçlar"
+
+#: includes/settings.php:163
+msgid "Organization Schema"
+msgstr "Kuruluş (Organization) Schema"
+
+#: includes/settings.php:165 includes/settings.php:172
+#: includes/settings.php:181 includes/settings.php:188
+msgid "Enabled"
+msgstr "Etkin"
+
+#: includes/settings.php:166 includes/settings.php:173
+#: includes/settings.php:182 includes/settings.php:189
+msgid "Disabled"
+msgstr "Devre Dışı"
+
+#: includes/settings.php:170
+msgid "FAQ Schema"
+msgstr "SSS (FAQ) Schema"
+
+#: includes/settings.php:179
+msgid "Video Schema"
+msgstr "Video Schema"
+
+#: includes/settings.php:186
+msgid "Multiple Schema Types"
+msgstr "Çoklu Schema Türleri"
+
+#: includes/settings.php:205
+msgid "See your real keyword positions, impressions and clicks inside Clarity — without writing a single line of code."
+msgstr "Tek satır kod yazmadan gerçek anahtar kelime sıralamalarınızı, gösterimlerinizi ve tıklamalarınızı doğrudan Clarity içinde görün."
+
+#: includes/settings.php:231
+msgid "Search Console is connected to Google Site Kit"
+msgstr "Search Console, Google Site Kit'e bağlı"
+
+#: includes/settings.php:233
+#, php-format
+msgid "Property %s. View your keyword performance in the Site Kit dashboard."
+msgstr "%s mülkü. Anahtar kelime performansınızı Site Kit panosunda görüntüleyin."
+
+#: includes/settings.php:235
+msgid "Open Site Kit dashboard"
+msgstr "Site Kit panosunu aç"
+
+#: includes/settings.php:244 includes/settings.php:252
+msgid "1 step away from keyword tracking"
+msgstr "Anahtar kelime takibine 1 adım kaldı"
+
+#: includes/settings.php:245
+msgid "You have Google Site Kit installed. Connect its Search Console module — Clarity reads from it automatically."
+msgstr "Google Site Kit kurulu. Search Console modülünü bağlayın — Clarity verileri oradan otomatik olarak okur."
+
+#: includes/settings.php:246
+msgid "Open Site Kit settings →"
+msgstr "Site Kit ayarlarını aç →"
+
+#: includes/settings.php:253
+msgid "Google Site Kit is installed but not activated. Activate it and Clarity pulls Search Console data for you automatically."
+msgstr "Google Site Kit kurulu ancak etkin değil. Etkinleştirdiğinizde Clarity Search Console verilerini sizin için otomatik olarak çeker."
+
+#: includes/settings.php:254
+msgid "Activate Site Kit →"
+msgstr "Site Kit'i Etkinleştir →"
+
+#: includes/settings.php:265
+msgid "Use Google Site Kit (recommended)"
+msgstr "Google Site Kit kullanın (önerilen)"
+
+#: includes/settings.php:266
+msgid "Google's own free plugin. Sign in with your Google account once — no copying keys, no expiring tokens."
+msgstr "Google'ın kendi ücretsiz eklentisi. Google hesabınızla bir kez oturum açın — anahtar kopyalamak yok, süresi dolan belirteçler yok."
+
+#: includes/settings.php:270
+msgid "How it works:"
+msgstr "Nasıl çalışır:"
+
+#: includes/settings.php:271
+msgid "Install Site Kit, click \"Sign in with Google\", give it Search Console access. Clarity reads the connection from Site Kit — no setup on this page."
+msgstr "Site Kit'i kurun, \"Google ile Oturum Aç\" düğmesine tıklayın ve Search Console erişimi verin. Clarity bağlantıyı Site Kit'ten okur — bu sayfada ek kurulum gerekmez."
+
+#: includes/settings.php:274
+msgid "Install Site Kit (free)"
+msgstr "Site Kit'i Kur (ücretsiz)"
+
+#: includes/settings.php:275
+msgid "Learn more →"
+msgstr "Daha fazla bilgi →"
+
+#: includes/settings.php:284
+msgid "Even simpler with Clarity Pro"
+msgstr "Clarity Pro ile daha da basit"
+
+#: includes/settings.php:285
+msgid "One-click \"Connect with Google\" — no extra plugins. Keyword reports + AI search visibility inside Clarity."
+msgstr "Tek tıkla \"Google ile Bağlan\" — ekstra eklenti yok. Anahtar kelime raporları + yapay zeka arama görünürlüğü Clarity içinde."
+
+#: includes/settings.php:292
+msgid "Advanced: paste an access token manually (developers only)"
+msgstr "Gelişmiş: Erişim belirtecini manuel yapıştırın (yalnızca geliştiriciler)"
+
+#: includes/settings.php:295
+#, php-format
+msgid "For developers comfortable with OAuth: get a token via the %s using the scope %s, then paste below. Tokens expire after ~1 hour."
+msgstr "OAuth konusunda deneyimli geliştiriciler için: %s üzerinden %s kapsamıyla bir belirteç alın, ardından aşağıya yapıştırın. Belirteçlerin süresi ~1 saat sonra dolar."
+
+#: includes/settings.php:297
+msgid "Access Token"
+msgstr "Erişim Belirteci"
+
+#: includes/settings.php:301
+msgid "Site URL"
+msgstr "Site URL'si"
+
+#: includes/settings.php:303
+msgid "Format: sc-domain:yourdomain.com (Domain property) or https://yourdomain.com/ (URL prefix property)"
+msgstr "Biçim: sc-domain:yourdomain.com (Alan adı mülkü) veya https://yourdomain.com/ (URL ön eki mülkü)"
+
+#: includes/settings.php:312
+msgid "Import meta titles, descriptions, and focus keywords from another SEO plugin. Existing Clarity SEO data will not be overwritten."
+msgstr "Başka bir SEO eklentisinden meta başlıkları, açıklamaları ve odak anahtar kelimeleri içe aktarın. Mevcut Clarity SEO verilerinin üzerine yazılmaz."
+
+#: includes/settings.php:315
+msgid "Import Source"
+msgstr "İçe Aktarma Kaynağı"
+
+#: includes/settings.php:322
+msgid "Import SEO data? Existing Clarity SEO fields will not be overwritten."
+msgstr "SEO verileri içe aktarılsın mı? Mevcut Clarity SEO alanlarının üzerine yazılmayacaktır."
+
+#: includes/settings.php:322
+msgid "Import Now"
+msgstr "Şimdi İçe Aktar"
+
+#: includes/settings.php:329
+msgid "Quick Tools"
+msgstr "Hızlı Araçlar"
+
+#: includes/settings.php:330
+msgid "Auto-generate meta titles and descriptions for all published posts and pages that don't have them yet."
+msgstr "Henüz meta verisi olmayan tüm yayınlanmış yazılar ve sayfalar için meta başlık ve açıklamaları otomatik oluşturun."
+
+#: includes/settings.php:343
+msgid "Generate meta titles and descriptions for all posts missing them?"
+msgstr "Eksik olan tüm yazılar için meta başlık ve açıklamalar oluşturulsun mu?"
+
+#: includes/settings.php:345
+msgid "Processing..."
+msgstr "İşleniyor..."
+
+#: includes/settings.php:354
+msgid "titles,"
+msgstr "başlık,"
+
+#: includes/settings.php:354
+msgid "descriptions generated."
+msgstr "açıklama oluşturuldu."
+
+#: includes/settings.php:357
+msgid "Error occurred."
+msgstr "Bir hata oluştu."
+
+#: includes/settings.php:363
+msgid "Request failed."
+msgstr "İstek başarısız oldu."
+
+#: includes/settings.php:379
+msgid "From URL"
+msgstr "Kaynak URL"
+
+#: includes/settings.php:380 includes/settings.php:408
+msgid "To URL"
+msgstr "Hedef URL"
+
+#: includes/settings.php:381
+msgid "Action"
+msgstr "İşlem"
+
+#: includes/settings.php:391
+msgid "Delete"
+msgstr "Sil"
+
+#: includes/settings.php:399
+msgid "No redirects configured yet."
+msgstr "Henüz yapılandırılmış yönlendirme yok."
+
+#: includes/settings.php:404
+msgid "From URL (path or regex)"
+msgstr "Kaynak URL (yol veya regex)"
+
+#: includes/settings.php:413
+msgid "Add Redirect"
+msgstr "Yönlendirme Ekle"
+
+#: includes/setup-wizard.php:17
+msgid "Unauthorized access."
+msgstr "Yetkisiz erişim."
+
+#: includes/setup-wizard.php:53
+msgid "Your Clarity SEO is set up. Pick your next move below."
+msgstr "Clarity SEO kurulumunuz hazır. Aşağıdan sonraki adımınızı seçin."
+
+#: includes/setup-wizard.php:54
+msgid "3 minutes to set the SEO basics for your whole site."
+msgstr "Tüm sitenizin temel SEO ayarlarını yapmak için 3 dakika."
+
+#: includes/setup-wizard.php:64
+msgid "Setup complete — nice work"
+msgstr "Kurulum tamamlandı — harika iş"
+
+#: includes/setup-wizard.php:65
+msgid "You can revisit any of these settings any time."
+msgstr "Bu ayarların herhangi birine dilediğiniz zaman geri dönebilirsiniz."
+
+#: includes/setup-wizard.php:67
+msgid "Open dashboard"
+msgstr "Panoyu aç"
+
+#: includes/setup-wizard.php:68
+msgid "Run SEO audit"
+msgstr "SEO denetimi çalıştır"
+
+#: includes/setup-wizard.php:69
+msgid "All settings"
+msgstr "Tüm ayarlar"
+
+#: includes/setup-wizard.php:76
+msgid "One more thing — connect Search Console"
+msgstr "Bir şey daha — Search Console'u bağlayın"
+
+#: includes/setup-wizard.php:77
+msgid "Install Google Site Kit (free) and your real keyword positions, impressions and clicks appear inside Clarity automatically. It's the single biggest value-add in the free version."
+msgstr "Google Site Kit'i (ücretsiz) kurun; gerçek anahtar kelime sıralamalarınız, gösterimleriniz ve tıklamalarınız Clarity içinde otomatik olarak görünsün. Ücretsiz sürümdeki en büyük katma değer budur."
+
+#: includes/setup-wizard.php:78
+msgid "Install Site Kit"
+msgstr "Site Kit'i Kur"
+
+#: includes/setup-wizard.php:79
+msgid "See setup guide →"
+msgstr "Kurulum rehberini gör →"
+
+#: includes/setup-wizard.php:89
+msgid "Brand & schema"
+msgstr "Marka ve Schema"
+
+#: includes/setup-wizard.php:92 includes/setup-wizard.php:132
+msgid "Contact & social"
+msgstr "İletişim ve sosyal medya"
+
+#: includes/setup-wizard.php:95 includes/setup-wizard.php:155
+msgid "Optional polish"
+msgstr "İsteğe bağlı ince ayarlar"
+
+#: includes/setup-wizard.php:97
+msgid "Save once at the end"
+msgstr "Sonda tek seferde kaydedin"
+
+#: includes/setup-wizard.php:105
+msgid "Your brand & schema"
+msgstr "Markanız ve Schema"
+
+#: includes/setup-wizard.php:106
+msgid "Powers your Organization schema and Open Graph defaults. Helps Google show your logo and name in search."
+msgstr "Kuruluş (Organization) Schema ve Open Graph varsayılanlarını besler. Google'ın arama sonuçlarında logonuzu ve adınızı göstermesine yardımcı olur."
+
+#: includes/setup-wizard.php:109
+msgid "Organization / site description"
+msgstr "Kuruluş / site açıklaması"
+
+#: includes/setup-wizard.php:110
+msgid "A one-liner about what your site does."
+msgstr "Sitenizin ne yaptığına dair tek satırlık özet."
+
+#: includes/setup-wizard.php:115
+msgid "Logo URL"
+msgstr "Logo URL'si"
+
+#: includes/setup-wizard.php:119
+msgid "Default share image (OG)"
+msgstr "Varsayılan paylaşım görseli (OG)"
+
+#: includes/setup-wizard.php:125
+msgid "Default keywords"
+msgstr "Varsayılan anahtar kelimeler"
+
+#: includes/setup-wizard.php:126
+msgid "comma, separated, keywords"
+msgstr "virgülle, ayrılmış, anahtar kelimeler"
+
+#: includes/setup-wizard.php:133
+msgid "Lets Google show your phone number, social profiles and verified contact in rich results."
+msgstr "Google'ın zengin sonuçlarda telefon numaranızı, sosyal profillerinizi ve doğrulanmış iletişim bilgilerinizi göstermesini sağlar."
+
+#: includes/setup-wizard.php:137
+msgid "Phone"
+msgstr "Telefon"
+
+#: includes/setup-wizard.php:141
+msgid "Type"
+msgstr "Tür"
+
+#: includes/setup-wizard.php:147
+msgid "Social profiles"
+msgstr "Sosyal medya profilleri"
+
+#: includes/setup-wizard.php:149
+msgid "Comma-separated URLs"
+msgstr "Virgülle ayrılmış URL'ler"
+
+#: includes/setup-wizard.php:155
+msgid "skip if not relevant"
+msgstr "ilgili değilse atlayın"
+
+#: includes/setup-wizard.php:159
+msgid "Local SEO — business address"
+msgstr "Yerel SEO — işletme adresi"
+
+#: includes/setup-wizard.php:160
+msgid "Street, city, country (only if you have a physical location)"
+msgstr "Sokak, şehir, ülke (yalnızca fiziksel bir konumunuz varsa)"
+
+#: includes/setup-wizard.php:163
+msgid "Geo coordinates"
+msgstr "Coğrafi koordinatlar"
+
+#: includes/setup-wizard.php:171
+msgid "Auto-fill missing image alt text"
+msgstr "Eksik görsel alt metinlerini otomatik doldur"
+
+#: includes/setup-wizard.php:171
+msgid "Uses post title as fallback alt when none is set."
+msgstr "Ayarlanmadığında yedek alt metin olarak yazı başlığını kullanır."
+
+#: includes/setup-wizard.php:178
+msgid "Finish setup →"
+msgstr "Kurulumu tamamla →"
+
+#: includes/setup-wizard.php:179
+msgid "All fields are optional — Clarity SEO works fine with defaults."
+msgstr "Tüm alanlar isteğe bağlıdır — Clarity SEO varsayılan değerlerle sorunsuz çalışır."
+
+#: includes/tracking.php:75
+msgid "Weekly SEO Report"
+msgstr "Haftalık SEO Raporu"
+
+#: includes/tracking.php:76
+msgid "Keyword Positions:"
+msgstr "Anahtar Kelime Konumları:"
+
+#: includes/v290-redesign.php:47 includes/v290-redesign.php:57
+msgid "Meta titles & descriptions"
+msgstr "Meta başlıklar ve açıklamalar"
+
+#: includes/v290-redesign.php:49
+msgid "No published posts yet — add one to start optimising."
+msgstr "Henüz yayınlanmış yazı yok — optimizasyona başlamak için bir yazı ekleyin."
+
+#: includes/v290-redesign.php:60
+#, php-format
+msgid "%1$d of %2$d posts have meta data (%3$d%%)"
+msgstr "%2$d yazıdan %1$d tanesinde meta verisi var (%%%3$d)"
+
+#: includes/v290-redesign.php:61
+msgid "Generate missing →"
+msgstr "Eksikleri oluştur →"
+
+#: includes/v290-redesign.php:69
+msgid "XML sitemap"
+msgstr "XML site haritası"
+
+#: includes/v290-redesign.php:72
+#, php-format
+msgid "Live at %s"
+msgstr "%s adresinde yayında"
+
+#: includes/v290-redesign.php:73
+msgid "View sitemap →"
+msgstr "Site haritasını görüntüle →"
+
+#: includes/v290-redesign.php:79
+msgid "AI search visibility (/llms.txt)"
+msgstr "Yapay zeka arama görünürlüğü (/llms.txt)"
+
+#: includes/v290-redesign.php:81
+msgid "Site discoverable by ChatGPT / Claude / Gemini / Perplexity."
+msgstr "Site ChatGPT / Claude / Gemini / Perplexity tarafından keşfedilebilir."
+
+#: includes/v290-redesign.php:89
+msgid "Schema.org markup"
+msgstr "Schema.org işaretlemesi"
+
+#: includes/v290-redesign.php:91
+msgid "Active on posts, pages and products."
+msgstr "Yazılarda, sayfalarda ve ürünlerde etkin."
+
+#: includes/v290-redesign.php:91
+msgid "Disabled in settings."
+msgstr "Ayarlarda devre dışı bırakıldı."
+
+#: includes/v290-redesign.php:107
+#, php-format
+msgid "Connected via Site Kit (%s) — keyword data live in Clarity."
+msgstr "Site Kit (%s) üzerinden bağlı — anahtar kelime verileri Clarity içinde canlı."
+
+#: includes/v290-redesign.php:108
+msgid "Connected — keyword position data flowing in."
+msgstr "Bağlı — anahtar kelime konum verileri akıyor."
+
+#: includes/v290-redesign.php:110
+msgid "Not connected — connect for keyword tracking."
+msgstr "Bağlı değil — anahtar kelime takibi için bağlayın."
+
+#: includes/v290-redesign.php:112
+msgid "View keywords →"
+msgstr "Anahtar kelimeleri görüntüle →"
+
+#: includes/v290-redesign.php:112
+msgid "Connect GSC →"
+msgstr "GSC'yi Bağla →"
+
+#: includes/v290-redesign.php:121
+msgid "Organization info"
+msgstr "Kuruluş bilgileri"
+
+#: includes/v290-redesign.php:123
+msgid "Logo and contact info configured."
+msgstr "Logo ve iletişim bilgileri yapılandırıldı."
+
+#: includes/v290-redesign.php:123
+msgid "Add a logo URL for richer Schema.org output."
+msgstr "Daha zengin Schema.org çıktısı için bir logo URL'si ekleyin."
+
+#: includes/v290-redesign.php:144
+#, php-format
+msgid "Site SEO health: %1$d of %2$d things set up"
+msgstr "Site SEO sağlığı: %2$d öğeden %1$d tanesi yapılandırıldı"
+
+#: includes/v290-redesign.php:147
+msgid "Click any item that needs attention to fix it."
+msgstr "Düzeltmek için ilgi gerektiren herhangi bir öğeye tıklayın."
+
+#: includes/v290-redesign.php:191
+msgid "Connected · view performance"
+msgstr "Bağlı · performansı görüntüle"
+
+#: includes/v290-redesign.php:191
+msgid "Connect for keyword tracking →"
+msgstr "Anahtar kelime takibi için bağlan →"
+
+#: includes/v290-redesign.php:200
+msgid "Traffic + behaviour"
+msgstr "Trafik + davranış"
+
+#: includes/v290-redesign.php:209
+msgid "/llms.txt for ChatGPT, Claude, Gemini"
+msgstr "ChatGPT, Claude ve Gemini için /llms.txt"
+
+#: includes/v290-redesign.php:217
+msgid "Run full SEO audit"
+msgstr "Tam SEO denetimi çalıştır"
+
+#: includes/v290-redesign.php:218
+msgid "30+ checks · one-click fixes"
+msgstr "30+ kontrol · tek tıkla düzeltmeler"

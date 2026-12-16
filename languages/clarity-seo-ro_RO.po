@@ -1,0 +1,2066 @@
+# Copyright (C) 2026 PluginJoy by SiteBirds
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: clarity-seo 2.9.7\n"
+"Report-Msgid-Bugs-To: https://pluginjoy.com/support/\n"
+"POT-Creation-Date: 2026-12-16 10:01+0000\n"
+"PO-Revision-Date: 2026-12-16 10:01+0000\n"
+"Last-Translator: PluginJoy by SiteBirds <hello@sitebirds.com>\n"
+"Language-Team: Română <hello@sitebirds.com>\n"
+"Language: ro_RO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : ((n == 0 || (n % 100 > 0 && n % 100 < 20)) ? 1 : 2);\n"
+"X-Domain: clarity-seo\n"
+
+#: clarity-seo.php:394 clarity-seo.php:407
+msgid "Unauthorized"
+msgstr "Neautorizat"
+
+#: clarity-seo.php:503 includes/admin-menu.php:45 includes/settings.php:76
+msgid "Settings"
+msgstr "Setări"
+
+#: clarity-seo.php:506
+msgid "Get Pro"
+msgstr "Obține Pro"
+
+#: clarity-seo.php:708
+msgid "Is Clarity SEO helping?"
+msgstr "Te ajută Clarity SEO?"
+
+#: clarity-seo.php:709
+msgid "A 5-star review on WordPress.org takes 60 seconds and is the single biggest thing that helps other people discover the plugin. Thanks for considering it."
+msgstr "O recenzie de 5 stele pe WordPress.org durează 60 de secunde și este cel mai important lucru care îi ajută pe alții să descopere pluginul. Îți mulțumim că iei acest lucru în considerare."
+
+#: clarity-seo.php:713
+msgid "Leave a 5-star review"
+msgstr "Lasă o recenzie de 5 stele"
+
+#: clarity-seo.php:716
+msgid "I already reviewed"
+msgstr "Am lăsat deja o recenzie"
+
+#: clarity-seo.php:719
+msgid "Maybe later"
+msgstr "Poate mai târziu"
+
+#: clarity-seo.php:782
+msgid "Helpful? A review on WordPress.org helps other site owners discover Clarity SEO."
+msgstr "Util? O recenzie pe WordPress.org îi ajută și pe alți proprietari de site-uri să descopere Clarity SEO."
+
+#: clarity-seo.php:784
+msgid "Leave a review →"
+msgstr "Lasă o recenzie →"
+
+#: clarity-seo.php:787
+msgid "Dismiss"
+msgstr "Închide"
+
+#: clarity-seo.php:837
+msgid "Get the free AI SEO checklist + product updates"
+msgstr "Primește gratuit lista de verificare AI SEO + noutăți despre produs"
+
+#: clarity-seo.php:838
+msgid "Roughly one email per month. Unsubscribe anytime, no spam. We will also let you know when new features ship."
+msgstr "Aproximativ un e-mail pe lună. Te poți dezabona oricând, fără spam. Te vom anunța și când lansăm funcționalități noi."
+
+#: clarity-seo.php:842
+msgid "Subscribe me"
+msgstr "Abonează-mă"
+
+#: clarity-seo.php:844
+msgid "No thanks"
+msgstr "Nu, mulțumesc"
+
+#: clarity-seo.php:870
+msgid "Please enter a valid email."
+msgstr "Te rugăm să introduci o adresă de e-mail validă."
+
+#: clarity-seo.php:876
+msgid "Thanks! Check your inbox for the AI SEO checklist."
+msgstr "Mulțumim! Verifică-ți căsuța de e-mail pentru lista de verificare AI SEO."
+
+#: clarity-seo.php:877
+msgid "Could not subscribe right now. Try again later."
+msgstr "Nu am putut finaliza abonarea acum. Încearcă din nou mai târziu."
+
+#: clarity-seo.php:878
+msgid "Network error. Try again later."
+msgstr "Eroare de rețea. Încearcă din nou mai târziu."
+
+#: includes/admin-header.php:69 includes/admin-menu.php:127
+#: includes/admin-menu.php:130 includes/admin-menu.php:535
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/admin-header.php:70
+msgid "License, Pro settings, and AI visibility — all your Pro features in one place."
+msgstr "Licență, setări Pro și vizibilitate AI — toate funcționalitățile tale Pro într-un singur loc."
+
+#: includes/admin-header.php:75
+msgid "License"
+msgstr "Licență"
+
+#: includes/admin-header.php:76
+msgid "Pro Settings"
+msgstr "Setări Pro"
+
+#: includes/admin-header.php:77
+msgid "AI Visibility"
+msgstr "Vizibilitate AI"
+
+#: includes/admin-header.php:86 includes/admin-menu.php:56
+#: includes/admin-menu.php:57
+msgid "Upgrade to Pro"
+msgstr "Treci la Pro"
+
+#: includes/admin-header.php:87
+msgid "Unlock AI Visibility, advanced schema, GSC keyword tracking and more."
+msgstr "Deblochează Vizibilitate AI, scheme avansate, monitorizare cuvinte cheie GSC și multe altele."
+
+#: includes/admin-menu.php:25 includes/admin-menu.php:26
+msgid "Clarity SEO"
+msgstr "Clarity SEO"
+
+#: includes/admin-menu.php:43 includes/admin-menu.php:295
+msgid "Dashboard"
+msgstr "Panou de control"
+
+#: includes/admin-menu.php:44 includes/audit.php:419
+msgid "SEO Audit"
+msgstr "Audit SEO"
+
+#: includes/admin-menu.php:48 includes/admin-menu.php:397
+#: includes/redirections.php:103 includes/settings.php:87
+msgid "404 Monitor"
+msgstr "Monitor 404"
+
+#: includes/admin-menu.php:49 includes/audit.php:391
+#: includes/setup-wizard.php:51
+msgid "Setup Wizard"
+msgstr "Asistent de configurare"
+
+#: includes/admin-menu.php:296
+msgid "Lightweight SEO + AI search visibility — built for the AI search era."
+msgstr "SEO ușor + vizibilitate în căutarea AI — creat pentru era căutării cu AI."
+
+#: includes/admin-menu.php:318
+msgid "Finish your Setup Wizard"
+msgstr "Finalizează asistentul de configurare"
+
+#: includes/admin-menu.php:319
+msgid "Get the best out of Clarity SEO — 3-minute setup walks you through the essentials."
+msgstr "Profită la maximum de Clarity SEO — configurarea de 3 minute te ghidează prin setările esențiale."
+
+#: includes/admin-menu.php:320
+msgid "Start Setup"
+msgstr "Începe configurarea"
+
+#: includes/admin-menu.php:326
+msgid "Setup complete"
+msgstr "Configurare finalizată"
+
+#: includes/admin-menu.php:327
+msgid "Clarity is configured and running on your site."
+msgstr "Clarity este configurat și funcționează pe site-ul tău."
+
+#: includes/admin-menu.php:333
+msgid "Open Posts list"
+msgstr "Deschide lista de articole"
+
+#: includes/admin-menu.php:333
+msgid "Posts"
+msgstr "Articole"
+
+#: includes/admin-menu.php:334
+msgid "Open Pages list"
+msgstr "Deschide lista de pagini"
+
+#: includes/admin-menu.php:334 includes/gsc-sitekit.php:201
+msgid "Pages"
+msgstr "Pagini"
+
+#: includes/admin-menu.php:335
+msgid "Open 404 Monitor"
+msgstr "Deschide Monitorul 404"
+
+#: includes/admin-menu.php:335 includes/audit.php:364
+msgid "404 Errors"
+msgstr "Erori 404"
+
+#: includes/admin-menu.php:336
+msgid "Open 404 Monitor — last 7 days"
+msgstr "Deschide Monitorul 404 — ultimele 7 zile"
+
+#: includes/admin-menu.php:336
+msgid "Last 7 Days"
+msgstr "Ultimele 7 zile"
+
+#: includes/admin-menu.php:341
+msgid "Quick Optimize"
+msgstr "Optimizare rapidă"
+
+#: includes/admin-menu.php:342
+msgid "Auto-generate missing meta titles and descriptions for all published posts and pages."
+msgstr "Generează automat titlurile și descrierile meta lipsă pentru toate articolele și paginile publicate."
+
+#: includes/admin-menu.php:344 includes/settings.php:333
+msgid "Generate Missing Meta Data"
+msgstr "Generează metadatele lipsă"
+
+#: includes/admin-menu.php:354
+msgid "Working..."
+msgstr "Se procesează..."
+
+#: includes/admin-menu.php:367 includes/settings.php:354
+msgid "Done!"
+msgstr "Gata!"
+
+#: includes/admin-menu.php:368
+msgid "titles"
+msgstr "titluri"
+
+#: includes/admin-menu.php:369
+msgid "descriptions generated"
+msgstr "descrieri generate"
+
+#: includes/admin-menu.php:370 includes/settings.php:354
+msgid "posts checked"
+msgstr "articole verificate"
+
+#: includes/admin-menu.php:380
+msgid "Network error"
+msgstr "Eroare de rețea"
+
+#: includes/admin-menu.php:389
+msgid "Free Features"
+msgstr "Funcționalități gratuite"
+
+#: includes/admin-menu.php:391
+msgid "Meta Tags & Open Graph"
+msgstr "Etichete meta și Open Graph"
+
+#: includes/admin-menu.php:392
+msgid "Schema.org Markup"
+msgstr "Marcaj Schema.org"
+
+#: includes/admin-menu.php:393 includes/audit.php:58
+msgid "XML Sitemap"
+msgstr "Sitemap XML"
+
+#: includes/admin-menu.php:394
+msgid "Readability Analysis"
+msgstr "Analiză de lizibilitate"
+
+#: includes/admin-menu.php:395
+msgid "Focus Keywords"
+msgstr "Cuvinte cheie principale"
+
+#: includes/admin-menu.php:396
+msgid "301 Redirects"
+msgstr "Redirecționări 301"
+
+#: includes/admin-menu.php:398
+msgid "GSC Integration"
+msgstr "Integrare GSC"
+
+#: includes/admin-menu.php:402
+msgid "Quick Links"
+msgstr "Linkuri rapide"
+
+#: includes/admin-menu.php:404 includes/audit.php:61
+msgid "View Sitemap"
+msgstr "Vezi Sitemap"
+
+#: includes/admin-menu.php:405
+msgid "View Robots.txt"
+msgstr "Vezi Robots.txt"
+
+#: includes/admin-menu.php:406 includes/settings.php:202
+#: includes/v290-redesign.php:102
+msgid "Google Search Console"
+msgstr "Google Search Console"
+
+#: includes/admin-menu.php:407
+msgid "PluginJoy.com"
+msgstr "PluginJoy.com"
+
+#: includes/admin-menu.php:418
+msgid "Clarity SEO Pro is unlocked on this site"
+msgstr "Clarity SEO Pro este activat pe acest site"
+
+#: includes/admin-menu.php:419
+msgid "AI Meta Suggestions, AI Visibility Tracker, Advanced Schema and priority support are now active. Open any post to see the AI metabox in the sidebar, or visit AI Visibility to set up tracking."
+msgstr "Sugestiile Meta AI, Monitorul de Vizibilitate AI, schemele avansate și suportul prioritar sunt acum active. Deschide orice articol pentru a vedea caseta AI în bara laterală sau accesează Vizibilitate AI pentru a configura monitorizarea."
+
+#: includes/admin-menu.php:422
+msgid "Open AI Visibility"
+msgstr "Deschide Vizibilitate AI"
+
+#: includes/admin-menu.php:423
+msgid "License details →"
+msgstr "Detalii licență →"
+
+#: includes/admin-menu.php:433
+msgid "Premium AI included. Click and it works."
+msgstr "AI premium inclus. Un clic și funcționează."
+
+#: includes/admin-menu.php:434
+msgid "No OpenAI or Claude account needed. Pro includes monthly AI credits powered by Claude Sonnet 4.6 (top-tier quality). AI Meta Suggestions, AI Visibility Tracker, advanced schema, and priority support — for non-technical users too."
+msgstr "Nu ai nevoie de cont OpenAI sau Claude. Versiunea Pro include credite AI lunare bazate pe Claude Sonnet 4.6 (calitate de top). Sugestii Meta AI, Monitor de Vizibilitate AI, scheme avansate și suport prioritar — inclusiv pentru utilizatori fără experiență tehnică."
+
+#: includes/admin-menu.php:435
+msgid "From €4.95/mo · 50 AI credits/mo included · top up any time"
+msgstr "De la 4,95 €/lună · 50 de credite AI/lună incluse · reîncarcă oricând"
+
+#: includes/admin-menu.php:438 includes/admin-menu.php:494
+msgid "Get Clarity SEO Pro"
+msgstr "Obține Clarity SEO Pro"
+
+#: includes/admin-menu.php:439
+msgid "See Free vs Pro →"
+msgstr "Vezi Gratuit vs Pro →"
+
+#: includes/admin-menu.php:448
+#, php-format
+msgid "Made with ❤️ by %s"
+msgstr "Creat cu ❤️ de %s"
+
+#: includes/admin-menu.php:450
+msgid "pluginjoy.com"
+msgstr "pluginjoy.com"
+
+#: includes/admin-menu.php:452 includes/admin-menu.php:597
+msgid "Support"
+msgstr "Suport"
+
+#: includes/admin-menu.php:454
+msgid "Leave a Review"
+msgstr "Lasă o recenzie"
+
+#: includes/admin-menu.php:490
+msgid "Clarity SEO Pro"
+msgstr "Clarity SEO Pro"
+
+#: includes/admin-menu.php:491
+msgid "The lightweight WordPress SEO plugin — built for the AI search era."
+msgstr "Pluginul SEO ușor pentru WordPress — creat pentru era căutării cu AI."
+
+#: includes/admin-menu.php:492
+msgid "Get AI Meta Suggestions, AI Visibility tracking across ChatGPT, Claude, Gemini and Perplexity, advanced schema, multi-language SEO, and priority support. Same lightweight footprint, much sharper toolkit."
+msgstr "Obține Sugestii Meta AI, monitorizare Vizibilitate AI în ChatGPT, Claude, Gemini și Perplexity, scheme avansate, SEO multilingv și suport prioritar. Aceeași amprentă ușoară, un set de instrumente mult mai puternic."
+
+#: includes/admin-menu.php:495
+msgid "Run free SEO audit first"
+msgstr "Rulează mai întâi auditul SEO gratuit"
+
+#: includes/admin-menu.php:498
+msgid "✓ All free features included"
+msgstr "✓ Toate funcționalitățile gratuite incluse"
+
+#: includes/admin-menu.php:499
+msgid "✓ 30-day money-back guarantee"
+msgstr "✓ Garanție de rambursare 30 de zile"
+
+#: includes/admin-menu.php:500
+msgid "✓ Priority support"
+msgstr "✓ Suport prioritar"
+
+#: includes/admin-menu.php:515
+msgid "What you already have. What Pro adds."
+msgstr "Ce ai deja. Ce adaugă Pro."
+
+#: includes/admin-menu.php:519
+msgid "Free"
+msgstr "Gratuit"
+
+#: includes/admin-menu.php:520
+msgid "The lightweight foundation"
+msgstr "Fundația ușoară și rapidă"
+
+#: includes/admin-menu.php:523
+msgid "Meta tags, Open Graph & Twitter Cards"
+msgstr "Etichete meta, Open Graph și Twitter Cards"
+
+#: includes/admin-menu.php:524
+msgid "Schema.org markup (16+ types)"
+msgstr "Marcaj Schema.org (16+ tipuri)"
+
+#: includes/admin-menu.php:525
+msgid "Dynamic XML sitemap"
+msgstr "Sitemap XML dinamic"
+
+#: includes/admin-menu.php:526
+msgid "301 redirect manager + 404 monitor"
+msgstr "Manager de redirecționări 301 + monitor 404"
+
+#: includes/admin-menu.php:527
+msgid "Readability & focus keywords"
+msgstr "Lizibilitate și cuvinte cheie principale"
+
+#: includes/admin-menu.php:528
+msgid "Google Search Console integration"
+msgstr "Integrare Google Search Console"
+
+#: includes/admin-menu.php:529
+msgid "30-point SEO audit"
+msgstr "Audit SEO în 30 de puncte"
+
+#: includes/admin-menu.php:530
+msgid "Yoast & Rank Math import"
+msgstr "Import din Yoast și Rank Math"
+
+#: includes/admin-menu.php:536
+msgid "AI-first SEO superpowers"
+msgstr "Superputeri SEO orientate spre AI"
+
+#: includes/admin-menu.php:539
+msgid "AI Meta Suggestions"
+msgstr "Sugestii Meta AI"
+
+#: includes/admin-menu.php:539
+msgid "titles & descriptions written for you"
+msgstr "titluri și descrieri scrise pentru tine"
+
+#: includes/admin-menu.php:540
+msgid "AI Visibility Tracker"
+msgstr "Monitor de Vizibilitate AI"
+
+#: includes/admin-menu.php:540
+msgid "see how you appear in ChatGPT, Claude, Gemini, Perplexity"
+msgstr "vezi cum apari în ChatGPT, Claude, Gemini, Perplexity"
+
+#: includes/admin-menu.php:541
+msgid "Advanced Schema Pack"
+msgstr "Pachet de scheme avansate"
+
+#: includes/admin-menu.php:541
+msgid "Recipe, HowTo, Event, Course, Job, Software"
+msgstr "Rețetă, Ghid (HowTo), Eveniment, Curs, Job, Software"
+
+#: includes/admin-menu.php:542
+msgid "Multi-language SEO"
+msgstr "SEO multilingv"
+
+#: includes/admin-menu.php:542
+msgid "hreflang automation + AI translation hints"
+msgstr "automatizare hreflang + sugestii de traducere AI"
+
+#: includes/admin-menu.php:543
+msgid "WooCommerce SEO Pro"
+msgstr "WooCommerce SEO Pro"
+
+#: includes/admin-menu.php:543
+msgid "dynamic variables + variant-aware schema"
+msgstr "variabile dinamice + scheme adaptate variantelor de produs"
+
+#: includes/admin-menu.php:544
+msgid "Bulk operations"
+msgstr "Operațiuni în bloc"
+
+#: includes/admin-menu.php:544
+msgid "AI-bulk meta edit, bulk schema apply"
+msgstr "editare meta AI în bloc, aplicare scheme în bloc"
+
+#: includes/admin-menu.php:545 includes/admin-menu.php:567
+msgid "Priority support"
+msgstr "Suport prioritar"
+
+#: includes/admin-menu.php:545
+msgid "24h response, direct dev access"
+msgstr "răspuns în 24h, acces direct la dezvoltator"
+
+#: includes/admin-menu.php:548
+msgid "See Pro pricing"
+msgstr "Vezi prețurile Pro"
+
+#: includes/admin-menu.php:556
+msgid "Why upgrade to Pro?"
+msgstr "De ce să treci la Pro?"
+
+#: includes/admin-menu.php:559
+msgid "AI is the new search"
+msgstr "AI este noua căutare"
+
+#: includes/admin-menu.php:560
+msgid "A growing share of search now happens inside ChatGPT, Claude, Gemini and Perplexity. Most SEO plugins are still optimising for Google only. Pro tracks and improves your visibility across all of them."
+msgstr "O pondere tot mai mare a căutărilor are loc acum în ChatGPT, Claude, Gemini și Perplexity. Majoritatea pluginurilor SEO optimizează încă doar pentru Google. Pro îți monitorizează și îmbunătățește vizibilitatea în toate acestea."
+
+#: includes/admin-menu.php:563
+msgid "Same speed, more power"
+msgstr "Aceeași viteză, mai multă putere"
+
+#: includes/admin-menu.php:564
+msgid "Clarity SEO is under 100KB and adds zero JS/CSS to your frontend. Pro keeps that promise — all heavy lifting happens in admin or scheduled jobs, never on visitor requests."
+msgstr "Clarity SEO are sub 100 KB și adaugă zero JS/CSS în frontend. Pro păstrează această promisiune — tot procesul intensiv rulează în administrare sau prin sarcini programate, niciodată la cererile vizitatorilor."
+
+#: includes/admin-menu.php:568
+msgid "Direct line to the developer with 24-hour response on business days. Setup help, custom schema questions, edge cases — we have you covered."
+msgstr "Linie directă către dezvoltator cu răspuns în 24 de ore în zilele lucrătoare. Ajutor la configurare, întrebări despre scheme personalizate, cazuri speciale — ne ocupăm de tot."
+
+#: includes/admin-menu.php:576
+msgid "Ready to rank in Google AND in ChatGPT?"
+msgstr "Gata să te clasezi atât în Google, CÂT ȘI în ChatGPT?"
+
+#: includes/admin-menu.php:577
+msgid "Get Clarity SEO Pro from PluginJoy. Annual subscription with all updates, or lifetime license. 30-day money-back guarantee."
+msgstr "Obține Clarity SEO Pro de pe PluginJoy. Abonament anual cu toate actualizările sau licență pe viață. Garanție de rambursare 30 de zile."
+
+#: includes/admin-menu.php:578
+msgid "Get Clarity SEO Pro on PluginJoy"
+msgstr "Obține Clarity SEO Pro pe PluginJoy"
+
+#: includes/admin-menu.php:585
+msgid "Looking for AI chatbot, lead capture and bookings on top of your site?"
+msgstr "Cauți un chatbot AI, captare de leaduri și programări peste site-ul tău?"
+
+#: includes/admin-menu.php:586
+msgid "Try our companion product SiteBirds — a separate layer that complements Clarity SEO without replacing it."
+msgstr "Încearcă produsul nostru complementar SiteBirds — un strat separat care completează Clarity SEO fără să îl înlocuiască."
+
+#: includes/admin-menu.php:588
+msgid "Visit sitebirds.com"
+msgstr "Vizitează sitebirds.com"
+
+#: includes/admin-menu.php:593
+#, php-format
+msgid "Clarity SEO by %s"
+msgstr "Clarity SEO de la %s"
+
+#: includes/admin-menu.php:599
+msgid "Leave a review"
+msgstr "Lasă o recenzie"
+
+#: includes/audit-filters.php:175
+msgid "Posts missing a meta title"
+msgstr "Articole fără titlu meta"
+
+#: includes/audit-filters.php:175
+msgid "These posts don't have a Clarity SEO meta title yet. Edit a post → fill the \"SEO Title\" field in the Clarity metabox. Or use"
+msgstr "Aceste articole nu au încă un titlu meta Clarity SEO. Editează un articol → completează câmpul „Titlu SEO” din caseta Clarity. Sau folosește"
+
+#: includes/audit-filters.php:176
+msgid "Posts missing a meta description"
+msgstr "Articole fără descriere meta"
+
+#: includes/audit-filters.php:176
+msgid "These posts don't have a Clarity SEO meta description yet. Edit a post → fill the \"Meta Description\" field in the Clarity metabox. Or use"
+msgstr "Aceste articole nu au încă o descriere meta Clarity SEO. Editează un articol → completează câmpul „Descriere meta” din caseta Clarity. Sau folosește"
+
+#: includes/audit-filters.php:177
+msgid "Posts shorter than 300 words"
+msgstr "Articole mai scurte de 300 de cuvinte"
+
+#: includes/audit-filters.php:177
+msgid "Search engines treat thin content poorly. Expand each post to at least 300 words covering the topic thoroughly."
+msgstr "Motoarele de căutare penalizează conținutul subțire. Extinde fiecare articol la cel puțin 300 de cuvinte, acoperind subiectul în detaliu."
+
+#: includes/audit-filters.php:178
+msgid "Posts with low keyword density"
+msgstr "Articole cu densitate scăzută a cuvântului cheie"
+
+#: includes/audit-filters.php:178
+msgid "Your focus keyword appears less than 0.5% of the time. Edit the post and naturally include the keyword more often (don't overdo it — 1-2% is healthy)."
+msgstr "Cuvântul tău cheie principal apare în mai puțin de 0,5% din text. Editează articolul și include-l mai des în mod natural (fără excese — 1-2% este sănătos)."
+
+#: includes/audit-filters.php:179
+msgid "Posts without internal links"
+msgstr "Articole fără linkuri interne"
+
+#: includes/audit-filters.php:179
+msgid "Add at least one link to another page on your site. Internal links help search engines understand site structure and keep readers exploring."
+msgstr "Adaugă cel puțin un link către o altă pagină de pe site-ul tău. Linkurile interne ajută motoarele de căutare să înțeleagă structura site-ului și mențin cititorii implicați."
+
+#: includes/audit-filters.php:180
+msgid "Posts with long paragraphs"
+msgstr "Articole cu paragrafe lungi"
+
+#: includes/audit-filters.php:180
+msgid "These posts have paragraphs over 150 words. Break them up — short paragraphs (40-80 words) read much easier on screen."
+msgstr "Aceste articole au paragrafe de peste 150 de cuvinte. Împarte-le — paragrafele scurte (40-80 de cuvinte) sunt mult mai ușor de citit pe ecran."
+
+#: includes/audit-filters.php:181
+msgid "Posts with duplicate titles"
+msgstr "Articole cu titluri duplicate"
+
+#: includes/audit-filters.php:181
+msgid "Two or more posts share the same title — Google may treat them as duplicates. Rewrite at least one title to be unique."
+msgstr "Două sau mai multe articole au același titlu — Google le poate considera duplicate. Rescrie cel puțin un titlu pentru a fi unic."
+
+#: includes/audit-filters.php:197
+msgid "Auto-generate for all posts →"
+msgstr "Generează automat pentru toate articolele →"
+
+#: includes/audit-filters.php:201
+msgid "× Clear filter"
+msgstr "× Șterge filtrul"
+
+#: includes/audit-filters.php:202
+msgid "Back to SEO Audit"
+msgstr "Înapoi la Audit SEO"
+
+#: includes/audit.php:38
+msgid "HTTPS Enabled"
+msgstr "HTTPS activat"
+
+#: includes/audit.php:39
+msgid "Checks if your site uses HTTPS."
+msgstr "Verifică dacă site-ul tău folosește HTTPS."
+
+#: includes/audit.php:41
+msgid "Learn How"
+msgstr "Află cum"
+
+#: includes/audit.php:47
+msgid "Permalink Structure"
+msgstr "Structura legăturilor permanente"
+
+#: includes/audit.php:48
+msgid "Ensures user-friendly URL structures."
+msgstr "Asigură structuri de URL prietenoase pentru utilizatori."
+
+#: includes/audit.php:50
+msgid "Check"
+msgstr "Verifică"
+
+#: includes/audit.php:59
+msgid "Verifies if sitemap.xml is accessible."
+msgstr "Verifică dacă sitemap.xml este accesibil."
+
+#: includes/audit.php:68
+msgid "Robots.txt Exists"
+msgstr "Robots.txt există"
+
+#: includes/audit.php:69
+msgid "Checks for robots.txt file."
+msgstr "Verifică existența fișierului robots.txt."
+
+#: includes/audit.php:71 includes/audit.php:367
+msgid "View"
+msgstr "Vezi"
+
+#: includes/audit.php:88
+msgid "Image Alt Tags"
+msgstr "Atribute alt la imagini"
+
+#: includes/audit.php:89
+msgid "Ensures images have alt attributes."
+msgstr "Asigură că imaginile au atribute alt."
+
+#: includes/audit.php:91
+msgid "Add alt text →"
+msgstr "Adaugă text alt →"
+
+#: includes/audit.php:99 includes/audit.php:113
+msgid "Meta Titles"
+msgstr "Titluri meta"
+
+#: includes/audit.php:100 includes/audit.php:106
+msgid "Add at least one post to start the audit."
+msgstr "Adaugă cel puțin un articol pentru a începe auditul."
+
+#: includes/audit.php:102 includes/audit.php:108 includes/v290-redesign.php:50
+msgid "Add post →"
+msgstr "Adaugă articol →"
+
+#: includes/audit.php:105 includes/audit.php:122
+msgid "Meta Descriptions"
+msgstr "Descrieri meta"
+
+#: includes/audit.php:114
+msgid "Posts and pages with a Clarity SEO meta title."
+msgstr "Articole și pagini care au un titlu meta Clarity SEO."
+
+#: includes/audit.php:116 includes/audit.php:125
+msgid "Auto-generate missing →"
+msgstr "Generează automat ce lipsește →"
+
+#: includes/audit.php:123
+msgid "Posts and pages with a Clarity SEO meta description."
+msgstr "Articole și pagini care au o descriere meta Clarity SEO."
+
+#: includes/audit.php:131
+msgid "Canonical Tags"
+msgstr "Etichete canonice"
+
+#: includes/audit.php:132
+msgid "Ensures canonical URLs are set."
+msgstr "Asigură că URL-urile canonice sunt setate."
+
+#: includes/audit.php:139
+msgid "Mobile Friendly"
+msgstr "Optimizat pentru mobil"
+
+#: includes/audit.php:140
+msgid "Check with Google Mobile-Friendly Test."
+msgstr "Verifică cu testul Google Mobile-Friendly."
+
+#: includes/audit.php:142 includes/audit.php:150
+msgid "Test Now"
+msgstr "Testează acum"
+
+#: includes/audit.php:147
+msgid "Page Speed"
+msgstr "Viteza paginii"
+
+#: includes/audit.php:148
+msgid "Test site speed with PageSpeed Insights."
+msgstr "Testează viteza site-ului cu PageSpeed Insights."
+
+#: includes/audit.php:155
+msgid "Broken Links"
+msgstr "Linkuri nefuncționale"
+
+#: includes/audit.php:156
+msgid "Check 404 monitor for broken internal links."
+msgstr "Verifică monitorul 404 pentru linkuri interne nefuncționale."
+
+#: includes/audit.php:158
+msgid "View 404s"
+msgstr "Vezi erorile 404"
+
+#: includes/audit.php:165
+msgid "Duplicate Titles"
+msgstr "Titluri duplicate"
+
+#: includes/audit.php:166
+msgid "Checks for duplicate post titles."
+msgstr "Verifică existența titlurilor de articole duplicate."
+
+#: includes/audit.php:168
+msgid "Show duplicates →"
+msgstr "Arată duplicatele →"
+
+#: includes/audit.php:179
+msgid "Content Length"
+msgstr "Lungimea conținutului"
+
+#: includes/audit.php:180
+msgid "Posts should have 300+ words for SEO."
+msgstr "Articolele ar trebui să aibă peste 300 de cuvinte pentru SEO."
+
+#: includes/audit.php:182
+msgid "Show short posts →"
+msgstr "Arată articolele scurte →"
+
+#: includes/audit.php:201
+msgid "Keyword Density"
+msgstr "Densitatea cuvintelor cheie"
+
+#: includes/audit.php:202
+msgid "Checks focus keyword usage."
+msgstr "Verifică utilizarea cuvântului cheie principal."
+
+#: includes/audit.php:204
+msgid "Show low-density posts →"
+msgstr "Arată articolele cu densitate scăzută →"
+
+#: includes/audit.php:215
+msgid "Internal Links"
+msgstr "Linkuri interne"
+
+#: includes/audit.php:216
+msgid "Ensures posts have internal links."
+msgstr "Asigură că articolele conțin linkuri interne."
+
+#: includes/audit.php:218 includes/audit.php:266
+msgid "Show posts →"
+msgstr "Arată articolele →"
+
+#: includes/audit.php:241
+msgid "External Links"
+msgstr "Linkuri externe"
+
+#: includes/audit.php:242
+msgid "External links add credibility."
+msgstr "Linkurile externe cresc credibilitatea."
+
+#: includes/audit.php:263
+msgid "Readability"
+msgstr "Lizibilitate"
+
+#: includes/audit.php:264
+msgid "Flesch-Kincaid score above 60."
+msgstr "Scor Flesch-Kincaid peste 60."
+
+#: includes/audit.php:277
+msgid "GSC Connected"
+msgstr "GSC conectat"
+
+#: includes/audit.php:278
+msgid "Google Search Console integration — pulls keyword data into Clarity."
+msgstr "Integrare Google Search Console — aduce datele despre cuvinte cheie în Clarity."
+
+#: includes/audit.php:281
+msgid "View data"
+msgstr "Vezi datele"
+
+#: includes/audit.php:282
+msgid "Connect Search Console"
+msgstr "Conectează Search Console"
+
+#: includes/audit.php:288
+msgid "Social Links"
+msgstr "Linkuri sociale"
+
+#: includes/audit.php:289
+msgid "Social profiles for schema."
+msgstr "Profiluri sociale pentru schemă."
+
+#: includes/audit.php:291
+msgid "Add social →"
+msgstr "Adaugă profiluri sociale →"
+
+#: includes/audit.php:297
+msgid "Organization Logo"
+msgstr "Logo organizație"
+
+#: includes/audit.php:298
+msgid "Logo for schema markup."
+msgstr "Logo pentru marcajul Schema.org."
+
+#: includes/audit.php:300 includes/v290-redesign.php:124
+msgid "Add logo →"
+msgstr "Adaugă logo →"
+
+#: includes/audit.php:306
+msgid "Contact Info"
+msgstr "Date de contact"
+
+#: includes/audit.php:307
+msgid "Contact phone for schema."
+msgstr "Telefon de contact pentru schemă."
+
+#: includes/audit.php:309
+msgid "Add contact →"
+msgstr "Adaugă contact →"
+
+#: includes/audit.php:320
+msgid "Schema Markup"
+msgstr "Marcaj Schema"
+
+#: includes/audit.php:321
+msgid "Schema types set on posts."
+msgstr "Tipuri de schemă configurate pe articole."
+
+#: includes/audit.php:323 includes/v290-redesign.php:92
+msgid "Schema settings →"
+msgstr "Setări schemă →"
+
+#: includes/audit.php:329
+msgid "Auto Image Alt"
+msgstr "Alt automat pentru imagini"
+
+#: includes/audit.php:330
+msgid "Auto-generate alt text on upload."
+msgstr "Generează automat text alt la încărcare."
+
+#: includes/audit.php:332
+msgid "Enable auto-alt →"
+msgstr "Activează alt automat →"
+
+#: includes/audit.php:338
+msgid "Local SEO"
+msgstr "SEO local"
+
+#: includes/audit.php:339
+msgid "Business address for local schema."
+msgstr "Adresa firmei pentru schema locală."
+
+#: includes/audit.php:341
+msgid "Add address →"
+msgstr "Adaugă adresă →"
+
+#: includes/audit.php:346
+msgid "Breadcrumbs"
+msgstr "Breadcrumbs"
+
+#: includes/audit.php:347
+msgid "Use [clarity_seo_breadcrumbs] shortcode."
+msgstr "Folosește shortcode-ul [clarity_seo_breadcrumbs]."
+
+#: includes/audit.php:355 includes/settings.php:85
+msgid "Redirects"
+msgstr "Redirecționări"
+
+#: includes/audit.php:356
+msgid "Redirect manager configured."
+msgstr "Manager de redirecționări configurat."
+
+#: includes/audit.php:358
+msgid "Manage →"
+msgstr "Gestionează →"
+
+#: includes/audit.php:365
+msgid "Monitor broken URLs."
+msgstr "Monitorizează URL-urile nefuncționale."
+
+#: includes/audit.php:373
+msgid "Keyword Tracking"
+msgstr "Monitorizare cuvinte cheie"
+
+#: includes/audit.php:374
+msgid "Track keyword positions via GSC."
+msgstr "Monitorizează pozițiile cuvintelor cheie prin GSC."
+
+#: includes/audit.php:376
+msgid "Add keywords →"
+msgstr "Adaugă cuvinte cheie →"
+
+#: includes/audit.php:382
+msgid "Default OG Image"
+msgstr "Imagine OG implicită"
+
+#: includes/audit.php:383
+msgid "Fallback image for social sharing."
+msgstr "Imagine de rezervă pentru distribuirea pe rețelele sociale."
+
+#: includes/audit.php:385
+msgid "Set OG image →"
+msgstr "Setează imaginea OG →"
+
+#: includes/audit.php:392
+msgid "Initial configuration completed."
+msgstr "Configurarea inițială a fost finalizată."
+
+#: includes/audit.php:394
+msgid "Run Wizard"
+msgstr "Rulează asistentul"
+
+#: includes/audit.php:404
+msgid "AI Search Readiness (/llms.txt)"
+msgstr "Pregătire pentru căutarea AI (/llms.txt)"
+
+#: includes/audit.php:405
+msgid "Verifies /llms.txt is reachable and AI crawlers (GPTBot, ClaudeBot, PerplexityBot) are welcomed."
+msgstr "Verifică dacă /llms.txt este accesibil și dacă crawlerii AI (GPTBot, ClaudeBot, PerplexityBot) au acces permis."
+
+#: includes/audit.php:409 includes/v290-redesign.php:82
+msgid "View /llms.txt →"
+msgstr "Vezi /llms.txt →"
+
+#: includes/audit.php:419
+msgid "Run 30+ automated SEO checks across your site."
+msgstr "Rulează peste 30 de verificări SEO automate pe întregul site."
+
+#: includes/audit.php:426
+#, php-format
+msgid "%1$d passed · %2$d warnings · %3$d failed"
+msgstr "%1$d trecute · %2$d avertismente · %3$d eșuate"
+
+#: includes/audit.php:428
+msgid "Filter the results below to focus on what needs fixing."
+msgstr "Filtrează rezultatele de mai jos pentru a te concentra pe ce trebuie remediat."
+
+#: includes/audit.php:432
+#, php-format
+msgid "All (%d)"
+msgstr "Toate (%d)"
+
+#: includes/audit.php:434
+#, php-format
+msgid "Failed (%d)"
+msgstr "Eșuate (%d)"
+
+#: includes/audit.php:436
+#, php-format
+msgid "Warnings (%d)"
+msgstr "Avertismente (%d)"
+
+#: includes/audit.php:438
+#, php-format
+msgid "Passed (%d)"
+msgstr "Trecute (%d)"
+
+#: includes/audit.php:446
+msgid "Pass"
+msgstr "Trecut"
+
+#: includes/audit.php:448
+msgid "Fail"
+msgstr "Eșuat"
+
+#: includes/audit.php:450
+msgid "Warning"
+msgstr "Avertisment"
+
+#: includes/audit.php:476
+msgid "⚡ Fix this →"
+msgstr "⚡ Remediază →"
+
+#: includes/breadcrumbs.php:26
+msgid "Home"
+msgstr "Acasă"
+
+#: includes/breadcrumbs.php:80
+#, php-format
+msgid "Search: %s"
+msgstr "Căutare: %s"
+
+#: includes/conflict-detector.php:72
+msgid "Heads up — another SEO plugin is active"
+msgstr "Atenție — un alt plugin SEO este activ"
+
+#: includes/conflict-detector.php:78
+#, php-format
+msgid "Clarity SEO detected %s running alongside it. Two SEO plugins both writing meta tags can produce duplicates and confuse Google — usually you only want one active."
+msgstr "Clarity SEO a detectat că %s rulează simultan. Două pluginuri SEO care scriu ambele etichete meta pot produce duplicate și pot deruta Google — de obicei este bine să ai activ unul singur."
+
+#: includes/conflict-detector.php:84
+msgid "Pick one of the two:"
+msgstr "Alege una dintre cele două variante:"
+
+#: includes/conflict-detector.php:85
+msgid "Keep your existing SEO plugin and deactivate Clarity, OR deactivate the other and let Clarity handle SEO (lightweight + AI search + Site Kit GSC inside Clarity)."
+msgstr "Păstrează pluginul SEO existent și dezactivează Clarity, SAU dezactivează celălalt plugin și lasă Clarity să gestioneze SEO (ușor + căutare AI + Site Kit GSC direct în Clarity)."
+
+#: includes/conflict-detector.php:89
+#, php-format
+msgid "Open %s →"
+msgstr "Deschide %s →"
+
+#: includes/conflict-detector.php:90
+msgid "Clarity settings →"
+msgstr "Setări Clarity →"
+
+#: includes/conflict-detector.php:91
+msgid "I know what I'm doing — dismiss"
+msgstr "Știu ce fac — închide"
+
+#: includes/database.php:197
+msgid "Security check failed"
+msgstr "Verificarea de securitate a eșuat"
+
+#: includes/database.php:201 includes/redirections.php:79
+msgid "Unauthorized access"
+msgstr "Acces neautorizat"
+
+#: includes/gsc-sitekit.php:125
+msgid "Search performance (28d)"
+msgstr "Performanță în căutare (28z)"
+
+#: includes/gsc-sitekit.php:127
+msgid "View all →"
+msgstr "Vezi tot →"
+
+#: includes/gsc-sitekit.php:131 includes/gsc-sitekit.php:222
+#: includes/gsc-sitekit.php:347 includes/gsc-sitekit.php:443
+msgid "Clicks"
+msgstr "Clicuri"
+
+#: includes/gsc-sitekit.php:135 includes/gsc-sitekit.php:223
+#: includes/gsc-sitekit.php:348 includes/gsc-sitekit.php:444
+msgid "Impressions"
+msgstr "Afișări"
+
+#: includes/gsc-sitekit.php:139
+msgid "Top keyword"
+msgstr "Cuvânt cheie de top"
+
+#: includes/gsc-sitekit.php:199
+msgid "Overview"
+msgstr "Prezentare generală"
+
+#: includes/gsc-sitekit.php:200
+msgid "Keywords"
+msgstr "Cuvinte cheie"
+
+#: includes/gsc-sitekit.php:202
+msgid "Countries"
+msgstr "Țări"
+
+#: includes/gsc-sitekit.php:203 includes/rank-tracker.php:124
+msgid "Rank tracker"
+msgstr "Monitor de poziții"
+
+#: includes/gsc-sitekit.php:224 includes/gsc-sitekit.php:445
+msgid "CTR"
+msgstr "CTR"
+
+#: includes/gsc-sitekit.php:225
+msgid "Avg position"
+msgstr "Poziție medie"
+
+#: includes/gsc-sitekit.php:233
+#, php-format
+msgid "Live Search Console data for property %s — last %s."
+msgstr "Date Search Console live pentru proprietatea %s — ultimele %s."
+
+#: includes/gsc-sitekit.php:234
+msgid "Open in GSC →"
+msgstr "Deschide în GSC →"
+
+#: includes/gsc-sitekit.php:240 includes/rank-tracker.php:157
+msgid "Keyword"
+msgstr "Cuvânt cheie"
+
+#: includes/gsc-sitekit.php:245
+msgid "Page"
+msgstr "Pagină"
+
+#: includes/gsc-sitekit.php:250
+msgid "Country"
+msgstr "Țară"
+
+#: includes/gsc-sitekit.php:260
+msgid "Data via Google Site Kit · cached 6h · GSC reports lag 2–3 days."
+msgstr "Date prin Google Site Kit · stocate în cache 6h · rapoartele GSC au o întârziere de 2–3 zile."
+
+#: includes/gsc-sitekit.php:261
+msgid "Site Kit dashboard"
+msgstr "Panou Site Kit"
+
+#: includes/gsc-sitekit.php:301
+msgid "Not enough data to chart yet."
+msgstr "Nu există încă suficiente date pentru grafic."
+
+#: includes/gsc-sitekit.php:351
+#, php-format
+msgid "%d days"
+msgstr "%d zile"
+
+#: includes/gsc-sitekit.php:406
+msgid "no prior data"
+msgstr "fără date anterioare"
+
+#: includes/gsc-sitekit.php:426
+msgid "vs prev"
+msgstr "vs anterior"
+
+#: includes/gsc-sitekit.php:435
+msgid "No data yet — Search Console has a 2–3 day reporting lag."
+msgstr "Nu există date încă — Search Console are o întârziere de raportare de 2–3 zile."
+
+#: includes/gsc-sitekit.php:446
+msgid "Position"
+msgstr "Poziție"
+
+#: includes/image-seo.php:52
+msgid "Find text is required."
+msgstr "Textul de căutat este obligatoriu."
+
+#: includes/image-seo.php:78
+#, php-format
+msgid "Bulk alt updated: %d of %d images processed."
+msgstr "Texte alt actualizate în bloc: %d din %d imagini procesate."
+
+#: includes/import-export.php:88
+#, php-format
+msgid "Import from %1$s complete: %2$d posts imported, %3$d skipped (already had data)."
+msgstr "Importul din %1$s s-a încheiat: %2$d articole importate, %3$d omise (aveau deja date)."
+
+#: includes/metabox.php:32
+msgid "Clarity SEO Settings"
+msgstr "Setări Clarity SEO"
+
+#: includes/metabox.php:121
+msgid "Improve: Shorten sentences, use common words."
+msgstr "De îmbunătățit: scurtează propozițiile și folosește cuvinte uzuale."
+
+#: includes/metabox.php:122
+msgid "Good: Easy to read."
+msgstr "Bun: ușor de citit."
+
+#: includes/metabox.php:131
+msgid "High — consider reducing."
+msgstr "Ridicată — ia în calcul reducerea."
+
+#: includes/metabox.php:133
+msgid "Low — add more naturally."
+msgstr "Scăzută — adaugă mai natural."
+
+#: includes/metabox.php:135
+msgid "Optimal."
+msgstr "Optimă."
+
+#: includes/metabox.php:178
+msgid "Meta Title"
+msgstr "Titlu meta"
+
+#: includes/metabox.php:181 includes/metabox.php:190 includes/metabox.php:404
+msgid "characters"
+msgstr "caractere"
+
+#: includes/metabox.php:182
+msgid "sweet spot: 30–60"
+msgstr "interval ideal: 30–60"
+
+#: includes/metabox.php:187
+msgid "Meta Description"
+msgstr "Descriere meta"
+
+#: includes/metabox.php:191
+msgid "sweet spot: 120–160"
+msgstr "interval ideal: 120–160"
+
+#: includes/metabox.php:212
+msgid "Add a meta description to see a preview here."
+msgstr "Adaugă o descriere meta pentru a vedea o previzualizare aici."
+
+#: includes/metabox.php:222
+msgid "Google preview"
+msgstr "Previzualizare Google"
+
+#: includes/metabox.php:224
+msgid "Desktop"
+msgstr "Desktop"
+
+#: includes/metabox.php:225
+msgid "Mobile"
+msgstr "Mobil"
+
+#: includes/metabox.php:307
+msgid "Meta Keywords:"
+msgstr "Cuvinte cheie meta:"
+
+#: includes/metabox.php:312
+msgid "Focus Keywords:"
+msgstr "Cuvinte cheie principale:"
+
+#: includes/metabox.php:313
+msgid "primary keyword"
+msgstr "cuvânt cheie principal"
+
+#: includes/metabox.php:317
+msgid "OG Image URL:"
+msgstr "URL imagine OG:"
+
+#: includes/metabox.php:322
+msgid "Service Schema Description:"
+msgstr "Descriere schemă Serviciu:"
+
+#: includes/metabox.php:327
+msgid "Schema Type:"
+msgstr "Tip schemă:"
+
+#: includes/metabox.php:334
+msgid "Disable Schema on this Post"
+msgstr "Dezactivează Schema pentru acest articol"
+
+#: includes/metabox.php:341
+msgid "Noindex / Nofollow this Post"
+msgstr "Noindex / Nofollow pentru acest articol"
+
+#: includes/metabox.php:347
+msgid "Readability Score:"
+msgstr "Scor lizibilitate:"
+
+#: includes/metabox.php:353
+msgid "Keyword Density:"
+msgstr "Densitate cuvinte cheie:"
+
+#: includes/metabox.php:359
+msgid "SEO Score:"
+msgstr "Scor SEO:"
+
+#: includes/metabox.php:364
+msgid "Internal Linking Suggestions:"
+msgstr "Sugestii de linkuri interne:"
+
+#: includes/metabox.php:372
+msgid "No suggestions — Add focus keywords to see related posts."
+msgstr "Nicio sugestie — adaugă cuvinte cheie principale pentru a vedea articole similare."
+
+#: includes/metabox.php:409
+msgid "characters (recommended: 120-160)"
+msgstr "caractere (recomandat: 120-160)"
+
+#: includes/metabox.php:537
+msgid "SEO"
+msgstr "SEO"
+
+#: includes/rank-tracker.php:125
+msgid "FREE"
+msgstr "GRATUIT"
+
+#: includes/rank-tracker.php:128
+#, php-format
+msgid "Track up to %d keywords. We fetch their position daily from your Search Console data — see if you're climbing or slipping."
+msgstr "Monitorizează până la %d cuvinte cheie. Preluăm zilnic poziția lor din datele Search Console — vezi dacă urci sau cobori în clasament."
+
+#: includes/rank-tracker.php:133
+msgid "Connect Site Kit first."
+msgstr "Conectează mai întâi Site Kit."
+
+#: includes/rank-tracker.php:134
+msgid "The rank tracker reads position data from your Search Console connection."
+msgstr "Monitorul de poziții citește datele de clasare din conexiunea ta Search Console."
+
+#: includes/rank-tracker.php:142
+#, php-format
+msgid "Your %d keywords (one per line)"
+msgstr "Cele %d cuvinte cheie ale tale (câte unul pe linie)"
+
+#: includes/rank-tracker.php:144
+msgid "wordpress seo plugin&#10;lightweight seo&#10;ai search visibility"
+msgstr "plugin seo wordpress&#10;seo ușor&#10;vizibilitate căutare ai"
+
+#: includes/rank-tracker.php:146
+msgid "Updates daily. Tip: pick keywords you actually rank for or want to."
+msgstr "Se actualizează zilnic. Sfat: alege cuvinte cheie pentru care te clasezi deja sau pentru care vrei să te clasezi."
+
+#: includes/rank-tracker.php:147
+msgid "Save & refresh"
+msgstr "Salvează și actualizează"
+
+#: includes/rank-tracker.php:152
+msgid "Add your first keyword above to start tracking."
+msgstr "Adaugă primul cuvânt cheie mai sus pentru a începe monitorizarea."
+
+#: includes/rank-tracker.php:158
+msgid "Current"
+msgstr "Actual"
+
+#: includes/rank-tracker.php:159
+msgid "Change"
+msgstr "Evoluție"
+
+#: includes/rank-tracker.php:160
+msgid "30-day trend"
+msgstr "Tendință 30 de zile"
+
+#: includes/rank-tracker.php:201
+#, php-format
+msgid "Last refresh: %s"
+msgstr "Ultima actualizare: %s"
+
+#: includes/rank-tracker.php:203
+msgid "No history yet — first fetch runs daily."
+msgstr "Nu există istoric încă — prima preluare rulează zilnic."
+
+#: includes/rank-tracker.php:206
+msgid "Refresh now"
+msgstr "Actualizează acum"
+
+#: includes/rank-tracker.php:211
+msgid "Want more?"
+msgstr "Vrei mai mult?"
+
+#: includes/rank-tracker.php:212
+msgid "Clarity Pro tracks 100 keywords, keeps 12 months of history, refreshes hourly, and emails you on rank drops."
+msgstr "Clarity Pro monitorizează 100 de cuvinte cheie, păstrează 12 luni de istoric, actualizează la fiecare oră și îți trimite alerte pe e-mail la scăderi de poziție."
+
+#: includes/rank-tracker.php:213 includes/settings.php:287
+msgid "See Pro →"
+msgstr "Vezi Pro →"
+
+#: includes/redirections.php:89
+msgid "All 404 logs cleared."
+msgstr "Toate jurnalele 404 au fost șterse."
+
+#: includes/redirections.php:103
+msgid "Track broken URLs and create 301 redirects with regex support."
+msgstr "Monitorizează URL-urile nefuncționale și creează redirecționări 301 cu suport regex."
+
+#: includes/redirections.php:111
+msgid "Export CSV"
+msgstr "Exportă CSV"
+
+#: includes/redirections.php:117
+msgid "Clear All"
+msgstr "Șterge tot"
+
+#: includes/redirections.php:117
+msgid "Are you sure?"
+msgstr "Ești sigur?"
+
+#: includes/redirections.php:124
+#, php-format
+msgid "%s items"
+msgstr "%s elemente"
+
+#: includes/redirections.php:129
+msgid "&laquo;"
+msgstr "&laquo;"
+
+#: includes/redirections.php:130
+msgid "&raquo;"
+msgstr "&raquo;"
+
+#: includes/redirections.php:142
+msgid "URL"
+msgstr "URL"
+
+#: includes/redirections.php:143
+msgid "Count"
+msgstr "Număr"
+
+#: includes/redirections.php:144
+msgid "First Seen"
+msgstr "Prima apariție"
+
+#: includes/redirections.php:145
+msgid "Last Seen"
+msgstr "Ultima apariție"
+
+#: includes/redirections.php:146
+msgid "Referer"
+msgstr "Referrer"
+
+#: includes/redirections.php:166
+msgid "Direct"
+msgstr "Direct"
+
+#: includes/redirections.php:185
+msgid "No 404 errors logged yet."
+msgstr "Nu s-au înregistrat încă erori 404."
+
+#: includes/score-engine.php:76
+msgid "Meta title set (30-60 chars)"
+msgstr "Titlu meta setat (30-60 caractere)"
+
+#: includes/score-engine.php:79
+msgid "Write a meta title between 30 and 60 characters."
+msgstr "Scrie un titlu meta între 30 și 60 de caractere."
+
+#: includes/score-engine.php:83
+msgid "Meta description set (120-160 chars)"
+msgstr "Descriere meta setată (120-160 caractere)"
+
+#: includes/score-engine.php:86
+msgid "Write a meta description between 120 and 160 characters."
+msgstr "Scrie o descriere meta între 120 și 160 de caractere."
+
+#: includes/score-engine.php:90
+msgid "Focus keyword set"
+msgstr "Cuvânt cheie principal setat"
+
+#: includes/score-engine.php:93
+msgid "Add at least one focus keyword."
+msgstr "Adaugă cel puțin un cuvânt cheie principal."
+
+#: includes/score-engine.php:97
+msgid "Focus keyword in meta title"
+msgstr "Cuvânt cheie principal în titlul meta"
+
+#: includes/score-engine.php:100
+msgid "Include your focus keyword in the meta title."
+msgstr "Include cuvântul cheie principal în titlul meta."
+
+#: includes/score-engine.php:104
+msgid "Focus keyword in first 100 words"
+msgstr "Cuvânt cheie principal în primele 100 de cuvinte"
+
+#: includes/score-engine.php:107
+msgid "Use your focus keyword early in the post body."
+msgstr "Folosește cuvântul cheie principal devreme în corpul articolului."
+
+#: includes/score-engine.php:111
+msgid "At least 300 words of content"
+msgstr "Cel puțin 300 de cuvinte de conținut"
+
+#: includes/score-engine.php:114
+msgid "Expand the post to at least 300 words."
+msgstr "Extinde articolul la cel puțin 300 de cuvinte."
+
+#: includes/score-engine.php:118
+msgid "At least one internal link"
+msgstr "Cel puțin un link intern"
+
+#: includes/score-engine.php:121
+msgid "Add at least one link to another page on your site."
+msgstr "Adaugă cel puțin un link către o altă pagină de pe site-ul tău."
+
+#: includes/score-engine.php:125
+msgid "At least one image with alt text"
+msgstr "Cel puțin o imagine cu text alt"
+
+#: includes/score-engine.php:128
+msgid "Add an image with descriptive alt text."
+msgstr "Adaugă o imagine cu text alt descriptiv."
+
+#: includes/score-engine.php:132
+msgid "Open Graph image set"
+msgstr "Imagine Open Graph setată"
+
+#: includes/score-engine.php:135
+msgid "Set a featured image or OG image."
+msgstr "Setează o imagine reprezentativă sau o imagine OG."
+
+#: includes/score-engine.php:170
+msgid "Schema.org markup enabled for this post"
+msgstr "Marcaj Schema.org activat pentru acest articol"
+
+#: includes/score-engine.php:173
+msgid "Enable Schema.org markup in the Clarity SEO metabox."
+msgstr "Activează marcajul Schema.org în caseta Clarity SEO."
+
+#: includes/score-engine.php:177
+msgid "Plain-English summary (meta description)"
+msgstr "Rezumat clar și concis (descriere meta)"
+
+#: includes/score-engine.php:180
+msgid "Write a meta description ≥ 100 chars — this is what LLMs quote."
+msgstr "Scrie o descriere meta ≥ 100 de caractere — aceasta este citată de modelele LLM."
+
+#: includes/score-engine.php:184
+msgid "Question-style heading (FAQ-extractable by LLMs)"
+msgstr "Subtitlu sub formă de întrebare (extrabil ca FAQ de către LLM)"
+
+#: includes/score-engine.php:187
+msgid "Add at least one H2 or H3 that asks a question. Example: \"How does X work?\""
+msgstr "Adaugă cel puțin un H2 sau H3 sub formă de întrebare. Exemplu: „Cum funcționează X?”"
+
+#: includes/score-engine.php:191
+msgid "Structured content (3+ H2 sections)"
+msgstr "Conținut structurat (3+ secțiuni H2)"
+
+#: includes/score-engine.php:194
+msgid "Add at least 3 H2 headings — LLMs use structure to navigate content."
+msgstr "Adaugă cel puțin 3 subtitluri H2 — modelele LLM folosesc structura pentru a naviga conținutul."
+
+#: includes/score-engine.php:198
+msgid "Lists or steps (LLM-friendly format)"
+msgstr "Liste sau pași (format prietenos pentru LLM)"
+
+#: includes/score-engine.php:201
+msgid "Use at least one bulleted or numbered list — LLMs extract these as answers."
+msgstr "Folosește cel puțin o listă cu marcatori sau numerotată — modelele LLM le extrag ca răspunsuri."
+
+#: includes/score-engine.php:205
+msgid "External source / citation (builds trust)"
+msgstr "Sursă externă / citare (construiește încredere)"
+
+#: includes/score-engine.php:208
+msgid "Link to at least one external authoritative source — LLMs weight citation graph."
+msgstr "Adaugă un link către cel puțin o sursă externă de autoritate — modelele LLM cântăresc graful de citări."
+
+#: includes/score-engine.php:212
+msgid "Length 800-2,500 words (LLM extraction sweet spot)"
+msgstr "Lungime 800-2.500 de cuvinte (interval ideal pentru extracție LLM)"
+
+#: includes/score-engine.php:215
+msgid "LLMs prefer 800-2,500 word posts. Current: "
+msgstr "Modelele LLM preferă articole de 800-2.500 de cuvinte. Actual: "
+
+#: includes/score-engine.php:219
+msgid "Author byline (E-E-A-T signal)"
+msgstr "Semnătura autorului (semnal E-E-A-T)"
+
+#: includes/score-engine.php:222
+msgid "Assign an author with a filled bio."
+msgstr "Atribuie un autor cu biografia completată."
+
+#: includes/score-engine.php:226
+msgid "Updated within last 12 months (recency signal)"
+msgstr "Actualizat în ultimele 12 luni (semnal de actualitate)"
+
+#: includes/score-engine.php:229
+msgid "Refresh / re-publish the post. LLMs prefer recent sources."
+msgstr "Actualizează / republică articolul. Modelele LLM preferă surse recente."
+
+#: includes/score-engine.php:276
+msgid "SEO Score"
+msgstr "Scor SEO"
+
+#: includes/score-engine.php:277
+msgid "AI Search Score"
+msgstr "Scor căutare AI"
+
+#: includes/score-engine.php:279
+msgid "Click an unchecked item below to see what to fix."
+msgstr "Fă clic pe un element nebifat de mai jos pentru a vedea ce trebuie remediat."
+
+#: includes/score-engine.php:280
+msgid "SEO = Google blue links · AI Search = ChatGPT/Claude/Gemini citation readiness"
+msgstr "SEO = rezultate Google · Căutare AI = pregătire pentru citare în ChatGPT/Claude/Gemini"
+
+#: includes/score-engine.php:290
+#, php-format
+msgid "Checklist (SEO: %1$d/%2$d · AI Search: %3$d/%4$d)"
+msgstr "Listă de verificare (SEO: %1$d/%2$d · Căutare AI: %3$d/%4$d)"
+
+#: includes/score-engine.php:297
+msgid "SEO Checks"
+msgstr "Verificări SEO"
+
+#: includes/score-engine.php:308
+msgid "AI Search Checks"
+msgstr "Verificări căutare AI"
+
+#: includes/settings.php:76
+msgid "Configure default SEO, schema, Google Search Console and AI search behavior."
+msgstr "Configurează setările implicite de SEO, schemă, Google Search Console și căutare AI."
+
+#: includes/settings.php:82
+msgid "General"
+msgstr "General"
+
+#: includes/settings.php:83
+msgid "Schema & Local"
+msgstr "Schemă și Local"
+
+#: includes/settings.php:84
+msgid "Search Console"
+msgstr "Search Console"
+
+#: includes/settings.php:88
+msgid "Tools"
+msgstr "Unelte"
+
+#: includes/settings.php:163
+msgid "Organization Schema"
+msgstr "Schemă Organizație"
+
+#: includes/settings.php:165 includes/settings.php:172
+#: includes/settings.php:181 includes/settings.php:188
+msgid "Enabled"
+msgstr "Activat"
+
+#: includes/settings.php:166 includes/settings.php:173
+#: includes/settings.php:182 includes/settings.php:189
+msgid "Disabled"
+msgstr "Dezactivat"
+
+#: includes/settings.php:170
+msgid "FAQ Schema"
+msgstr "Schemă FAQ"
+
+#: includes/settings.php:179
+msgid "Video Schema"
+msgstr "Schemă Video"
+
+#: includes/settings.php:186
+msgid "Multiple Schema Types"
+msgstr "Tipuri multiple de schemă"
+
+#: includes/settings.php:205
+msgid "See your real keyword positions, impressions and clicks inside Clarity — without writing a single line of code."
+msgstr "Vezi pozițiile reale ale cuvintelor cheie, afișările și clicurile direct în Clarity — fără să scrii o singură linie de cod."
+
+#: includes/settings.php:231
+msgid "Search Console is connected to Google Site Kit"
+msgstr "Search Console este conectat la Google Site Kit"
+
+#: includes/settings.php:233
+#, php-format
+msgid "Property %s. View your keyword performance in the Site Kit dashboard."
+msgstr "Proprietatea %s. Vezi performanța cuvintelor cheie în panoul Site Kit."
+
+#: includes/settings.php:235
+msgid "Open Site Kit dashboard"
+msgstr "Deschide panoul Site Kit"
+
+#: includes/settings.php:244 includes/settings.php:252
+msgid "1 step away from keyword tracking"
+msgstr "La un singur pas de monitorizarea cuvintelor cheie"
+
+#: includes/settings.php:245
+msgid "You have Google Site Kit installed. Connect its Search Console module — Clarity reads from it automatically."
+msgstr "Ai deja instalat Google Site Kit. Conectează modulul Search Console — Clarity preia datele automat."
+
+#: includes/settings.php:246
+msgid "Open Site Kit settings →"
+msgstr "Deschide setările Site Kit →"
+
+#: includes/settings.php:253
+msgid "Google Site Kit is installed but not activated. Activate it and Clarity pulls Search Console data for you automatically."
+msgstr "Google Site Kit este instalat, dar nu este activat. Activează-l și Clarity va prelua automat datele din Search Console."
+
+#: includes/settings.php:254
+msgid "Activate Site Kit →"
+msgstr "Activează Site Kit →"
+
+#: includes/settings.php:265
+msgid "Use Google Site Kit (recommended)"
+msgstr "Folosește Google Site Kit (recomandat)"
+
+#: includes/settings.php:266
+msgid "Google's own free plugin. Sign in with your Google account once — no copying keys, no expiring tokens."
+msgstr "Pluginul oficial gratuit de la Google. Te conectezi o singură dată cu contul Google — fără chei de copiat, fără tokenuri care expiră."
+
+#: includes/settings.php:270
+msgid "How it works:"
+msgstr "Cum funcționează:"
+
+#: includes/settings.php:271
+msgid "Install Site Kit, click \"Sign in with Google\", give it Search Console access. Clarity reads the connection from Site Kit — no setup on this page."
+msgstr "Instalează Site Kit, fă clic pe „Conectare cu Google” și acordă acces la Search Console. Clarity citește conexiunea din Site Kit — fără configurări pe această pagină."
+
+#: includes/settings.php:274
+msgid "Install Site Kit (free)"
+msgstr "Instalează Site Kit (gratuit)"
+
+#: includes/settings.php:275
+msgid "Learn more →"
+msgstr "Află mai multe →"
+
+#: includes/settings.php:284
+msgid "Even simpler with Clarity Pro"
+msgstr "Și mai simplu cu Clarity Pro"
+
+#: includes/settings.php:285
+msgid "One-click \"Connect with Google\" — no extra plugins. Keyword reports + AI search visibility inside Clarity."
+msgstr "„Conectare cu Google” dintr-un clic — fără pluginuri suplimentare. Rapoarte de cuvinte cheie + vizibilitate în căutarea AI direct în Clarity."
+
+#: includes/settings.php:292
+msgid "Advanced: paste an access token manually (developers only)"
+msgstr "Avansat: lipește manual un token de acces (doar pentru dezvoltatori)"
+
+#: includes/settings.php:295
+#, php-format
+msgid "For developers comfortable with OAuth: get a token via the %s using the scope %s, then paste below. Tokens expire after ~1 hour."
+msgstr "Pentru dezvoltatori familiarizați cu OAuth: obține un token prin %s folosind domeniul (scope) %s, apoi lipește-l mai jos. Tokenurile expiră după ~1 oră."
+
+#: includes/settings.php:297
+msgid "Access Token"
+msgstr "Token de acces"
+
+#: includes/settings.php:301
+msgid "Site URL"
+msgstr "URL site"
+
+#: includes/settings.php:303
+msgid "Format: sc-domain:yourdomain.com (Domain property) or https://yourdomain.com/ (URL prefix property)"
+msgstr "Format: sc-domain:yourdomain.com (Proprietate domeniu) sau https://yourdomain.com/ (Proprietate prefix URL)"
+
+#: includes/settings.php:312
+msgid "Import meta titles, descriptions, and focus keywords from another SEO plugin. Existing Clarity SEO data will not be overwritten."
+msgstr "Importă titlurile meta, descrierile și cuvintele cheie principale dintr-un alt plugin SEO. Datele existente Clarity SEO nu vor fi suprascrise."
+
+#: includes/settings.php:315
+msgid "Import Source"
+msgstr "Sursă de import"
+
+#: includes/settings.php:322
+msgid "Import SEO data? Existing Clarity SEO fields will not be overwritten."
+msgstr "Imporți datele SEO? Câmpurile existente Clarity SEO nu vor fi suprascrise."
+
+#: includes/settings.php:322
+msgid "Import Now"
+msgstr "Importă acum"
+
+#: includes/settings.php:329
+msgid "Quick Tools"
+msgstr "Unelte rapide"
+
+#: includes/settings.php:330
+msgid "Auto-generate meta titles and descriptions for all published posts and pages that don't have them yet."
+msgstr "Generează automat titluri și descrieri meta pentru toate articolele și paginile publicate care nu le au încă."
+
+#: includes/settings.php:343
+msgid "Generate meta titles and descriptions for all posts missing them?"
+msgstr "Generezi titluri și descrieri meta pentru toate articolele din care lipsesc?"
+
+#: includes/settings.php:345
+msgid "Processing..."
+msgstr "Se procesează..."
+
+#: includes/settings.php:354
+msgid "titles,"
+msgstr "titluri,"
+
+#: includes/settings.php:354
+msgid "descriptions generated."
+msgstr "descrieri generate."
+
+#: includes/settings.php:357
+msgid "Error occurred."
+msgstr "A apărut o eroare."
+
+#: includes/settings.php:363
+msgid "Request failed."
+msgstr "Cererea a eșuat."
+
+#: includes/settings.php:379
+msgid "From URL"
+msgstr "De la URL"
+
+#: includes/settings.php:380 includes/settings.php:408
+msgid "To URL"
+msgstr "Către URL"
+
+#: includes/settings.php:381
+msgid "Action"
+msgstr "Acțiune"
+
+#: includes/settings.php:391
+msgid "Delete"
+msgstr "Șterge"
+
+#: includes/settings.php:399
+msgid "No redirects configured yet."
+msgstr "Nu există redirecționări configurate încă."
+
+#: includes/settings.php:404
+msgid "From URL (path or regex)"
+msgstr "De la URL (cale sau regex)"
+
+#: includes/settings.php:413
+msgid "Add Redirect"
+msgstr "Adaugă redirecționare"
+
+#: includes/setup-wizard.php:17
+msgid "Unauthorized access."
+msgstr "Acces neautorizat."
+
+#: includes/setup-wizard.php:53
+msgid "Your Clarity SEO is set up. Pick your next move below."
+msgstr "Clarity SEO este configurat. Alege următorul pas mai jos."
+
+#: includes/setup-wizard.php:54
+msgid "3 minutes to set the SEO basics for your whole site."
+msgstr "3 minute pentru a configura elementele de bază SEO pentru întregul site."
+
+#: includes/setup-wizard.php:64
+msgid "Setup complete — nice work"
+msgstr "Configurare finalizată — excelent!"
+
+#: includes/setup-wizard.php:65
+msgid "You can revisit any of these settings any time."
+msgstr "Poți reveni oricând asupra oricăreia dintre aceste setări."
+
+#: includes/setup-wizard.php:67
+msgid "Open dashboard"
+msgstr "Deschide panoul de control"
+
+#: includes/setup-wizard.php:68
+msgid "Run SEO audit"
+msgstr "Rulează auditul SEO"
+
+#: includes/setup-wizard.php:69
+msgid "All settings"
+msgstr "Toate setările"
+
+#: includes/setup-wizard.php:76
+msgid "One more thing — connect Search Console"
+msgstr "Încă un lucru — conectează Search Console"
+
+#: includes/setup-wizard.php:77
+msgid "Install Google Site Kit (free) and your real keyword positions, impressions and clicks appear inside Clarity automatically. It's the single biggest value-add in the free version."
+msgstr "Instalează Google Site Kit (gratuit) și pozițiile reale ale cuvintelor cheie, afișările și clicurile apar automat în Clarity. Este cel mai mare plus de valoare din versiunea gratuită."
+
+#: includes/setup-wizard.php:78
+msgid "Install Site Kit"
+msgstr "Instalează Site Kit"
+
+#: includes/setup-wizard.php:79
+msgid "See setup guide →"
+msgstr "Vezi ghidul de configurare →"
+
+#: includes/setup-wizard.php:89
+msgid "Brand & schema"
+msgstr "Brand și schemă"
+
+#: includes/setup-wizard.php:92 includes/setup-wizard.php:132
+msgid "Contact & social"
+msgstr "Contact și social"
+
+#: includes/setup-wizard.php:95 includes/setup-wizard.php:155
+msgid "Optional polish"
+msgstr "Retușuri opționale"
+
+#: includes/setup-wizard.php:97
+msgid "Save once at the end"
+msgstr "Salvează o singură dată la final"
+
+#: includes/setup-wizard.php:105
+msgid "Your brand & schema"
+msgstr "Brandul și schema ta"
+
+#: includes/setup-wizard.php:106
+msgid "Powers your Organization schema and Open Graph defaults. Helps Google show your logo and name in search."
+msgstr "Alimentează schema Organization și valorile implicite Open Graph. Ajută Google să îți afișeze logo-ul și numele în căutări."
+
+#: includes/setup-wizard.php:109
+msgid "Organization / site description"
+msgstr "Descriere organizație / site"
+
+#: includes/setup-wizard.php:110
+msgid "A one-liner about what your site does."
+msgstr "O frază scurtă despre ce face site-ul tău."
+
+#: includes/setup-wizard.php:115
+msgid "Logo URL"
+msgstr "URL logo"
+
+#: includes/setup-wizard.php:119
+msgid "Default share image (OG)"
+msgstr "Imagine implicită de distribuire (OG)"
+
+#: includes/setup-wizard.php:125
+msgid "Default keywords"
+msgstr "Cuvinte cheie implicite"
+
+#: includes/setup-wizard.php:126
+msgid "comma, separated, keywords"
+msgstr "cuvinte, cheie, separate, prin, virgulă"
+
+#: includes/setup-wizard.php:133
+msgid "Lets Google show your phone number, social profiles and verified contact in rich results."
+msgstr "Permite Google să afișeze numărul tău de telefon, profilurile sociale și contactul verificat în rezultatele îmbogățite."
+
+#: includes/setup-wizard.php:137
+msgid "Phone"
+msgstr "Telefon"
+
+#: includes/setup-wizard.php:141
+msgid "Type"
+msgstr "Tip"
+
+#: includes/setup-wizard.php:147
+msgid "Social profiles"
+msgstr "Profiluri sociale"
+
+#: includes/setup-wizard.php:149
+msgid "Comma-separated URLs"
+msgstr "URL-uri separate prin virgulă"
+
+#: includes/setup-wizard.php:155
+msgid "skip if not relevant"
+msgstr "omite dacă nu este relevant"
+
+#: includes/setup-wizard.php:159
+msgid "Local SEO — business address"
+msgstr "SEO local — adresa firmei"
+
+#: includes/setup-wizard.php:160
+msgid "Street, city, country (only if you have a physical location)"
+msgstr "Stradă, oraș, țară (doar dacă ai o locație fizică)"
+
+#: includes/setup-wizard.php:163
+msgid "Geo coordinates"
+msgstr "Coordonate geografice"
+
+#: includes/setup-wizard.php:171
+msgid "Auto-fill missing image alt text"
+msgstr "Completează automat textul alt lipsă la imagini"
+
+#: includes/setup-wizard.php:171
+msgid "Uses post title as fallback alt when none is set."
+msgstr "Folosește titlul articolului ca text alt de rezervă atunci când nu este setat unul."
+
+#: includes/setup-wizard.php:178
+msgid "Finish setup →"
+msgstr "Finalizează configurarea →"
+
+#: includes/setup-wizard.php:179
+msgid "All fields are optional — Clarity SEO works fine with defaults."
+msgstr "Toate câmpurile sunt opționale — Clarity SEO funcționează foarte bine și cu valorile implicite."
+
+#: includes/tracking.php:75
+msgid "Weekly SEO Report"
+msgstr "Raport SEO săptămânal"
+
+#: includes/tracking.php:76
+msgid "Keyword Positions:"
+msgstr "Poziții cuvinte cheie:"
+
+#: includes/v290-redesign.php:47 includes/v290-redesign.php:57
+msgid "Meta titles & descriptions"
+msgstr "Titluri și descrieri meta"
+
+#: includes/v290-redesign.php:49
+msgid "No published posts yet — add one to start optimising."
+msgstr "Niciun articol publicat încă — adaugă unul pentru a începe optimizarea."
+
+#: includes/v290-redesign.php:60
+#, php-format
+msgid "%1$d of %2$d posts have meta data (%3$d%%)"
+msgstr "%1$d din %2$d articole au metadate (%3$d%%)"
+
+#: includes/v290-redesign.php:61
+msgid "Generate missing →"
+msgstr "Generează ce lipsește →"
+
+#: includes/v290-redesign.php:69
+msgid "XML sitemap"
+msgstr "Sitemap XML"
+
+#: includes/v290-redesign.php:72
+#, php-format
+msgid "Live at %s"
+msgstr "Activ la %s"
+
+#: includes/v290-redesign.php:73
+msgid "View sitemap →"
+msgstr "Vezi sitemap →"
+
+#: includes/v290-redesign.php:79
+msgid "AI search visibility (/llms.txt)"
+msgstr "Vizibilitate în căutarea AI (/llms.txt)"
+
+#: includes/v290-redesign.php:81
+msgid "Site discoverable by ChatGPT / Claude / Gemini / Perplexity."
+msgstr "Site descoperibil de ChatGPT / Claude / Gemini / Perplexity."
+
+#: includes/v290-redesign.php:89
+msgid "Schema.org markup"
+msgstr "Marcaj Schema.org"
+
+#: includes/v290-redesign.php:91
+msgid "Active on posts, pages and products."
+msgstr "Activ pe articole, pagini și produse."
+
+#: includes/v290-redesign.php:91
+msgid "Disabled in settings."
+msgstr "Dezactivat în setări."
+
+#: includes/v290-redesign.php:107
+#, php-format
+msgid "Connected via Site Kit (%s) — keyword data live in Clarity."
+msgstr "Conectat prin Site Kit (%s) — datele despre cuvinte cheie sunt live în Clarity."
+
+#: includes/v290-redesign.php:108
+msgid "Connected — keyword position data flowing in."
+msgstr "Conectat — datele despre pozițiile cuvintelor cheie sunt preluate automat."
+
+#: includes/v290-redesign.php:110
+msgid "Not connected — connect for keyword tracking."
+msgstr "Neconectat — conectează-te pentru monitorizarea cuvintelor cheie."
+
+#: includes/v290-redesign.php:112
+msgid "View keywords →"
+msgstr "Vezi cuvintele cheie →"
+
+#: includes/v290-redesign.php:112
+msgid "Connect GSC →"
+msgstr "Conectează GSC →"
+
+#: includes/v290-redesign.php:121
+msgid "Organization info"
+msgstr "Informații organizație"
+
+#: includes/v290-redesign.php:123
+msgid "Logo and contact info configured."
+msgstr "Logo și date de contact configurate."
+
+#: includes/v290-redesign.php:123
+msgid "Add a logo URL for richer Schema.org output."
+msgstr "Adaugă un URL de logo pentru un marcaj Schema.org mai bogat."
+
+#: includes/v290-redesign.php:144
+#, php-format
+msgid "Site SEO health: %1$d of %2$d things set up"
+msgstr "Starea SEO a site-ului: %1$d din %2$d elemente configurate"
+
+#: includes/v290-redesign.php:147
+msgid "Click any item that needs attention to fix it."
+msgstr "Fă clic pe orice element care necesită atenție pentru a-l remedia."
+
+#: includes/v290-redesign.php:191
+msgid "Connected · view performance"
+msgstr "Conectat · vezi performanța"
+
+#: includes/v290-redesign.php:191
+msgid "Connect for keyword tracking →"
+msgstr "Conectează pentru monitorizarea cuvintelor cheie →"
+
+#: includes/v290-redesign.php:200
+msgid "Traffic + behaviour"
+msgstr "Trafic + comportament"
+
+#: includes/v290-redesign.php:209
+msgid "/llms.txt for ChatGPT, Claude, Gemini"
+msgstr "/llms.txt pentru ChatGPT, Claude, Gemini"
+
+#: includes/v290-redesign.php:217
+msgid "Run full SEO audit"
+msgstr "Rulează auditul SEO complet"
+
+#: includes/v290-redesign.php:218
+msgid "30+ checks · one-click fixes"
+msgstr "30+ verificări · remedieri dintr-un clic"

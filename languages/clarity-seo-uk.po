@@ -1,0 +1,2066 @@
+# Copyright (C) 2026 PluginJoy by SiteBirds
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: clarity-seo 2.9.7\n"
+"Report-Msgid-Bugs-To: https://pluginjoy.com/support/\n"
+"POT-Creation-Date: 2026-12-16 10:01+0000\n"
+"PO-Revision-Date: 2026-12-16 10:01+0000\n"
+"Last-Translator: PluginJoy by SiteBirds <hello@sitebirds.com>\n"
+"Language-Team: Українська <hello@sitebirds.com>\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Domain: clarity-seo\n"
+
+#: clarity-seo.php:394 clarity-seo.php:407
+msgid "Unauthorized"
+msgstr "Немає доступу"
+
+#: clarity-seo.php:503 includes/admin-menu.php:45 includes/settings.php:76
+msgid "Settings"
+msgstr "Налаштування"
+
+#: clarity-seo.php:506
+msgid "Get Pro"
+msgstr "Отримати Pro"
+
+#: clarity-seo.php:708
+msgid "Is Clarity SEO helping?"
+msgstr "Чи допомагає вам Clarity SEO?"
+
+#: clarity-seo.php:709
+msgid "A 5-star review on WordPress.org takes 60 seconds and is the single biggest thing that helps other people discover the plugin. Thanks for considering it."
+msgstr "Відгук на 5 зірок на WordPress.org займає 60 секунд і найкраще допомагає іншим користувачам відкрити для себе цей плагін. Дякуємо, що знайшли час."
+
+#: clarity-seo.php:713
+msgid "Leave a 5-star review"
+msgstr "Залишити відгук на 5 зірок"
+
+#: clarity-seo.php:716
+msgid "I already reviewed"
+msgstr "Я вже залишив(-ла) відгук"
+
+#: clarity-seo.php:719
+msgid "Maybe later"
+msgstr "Можливо, пізніше"
+
+#: clarity-seo.php:782
+msgid "Helpful? A review on WordPress.org helps other site owners discover Clarity SEO."
+msgstr "Корисно? Відгук на WordPress.org допомагає іншим власникам сайтів знайти Clarity SEO."
+
+#: clarity-seo.php:784
+msgid "Leave a review →"
+msgstr "Залишити відгук →"
+
+#: clarity-seo.php:787
+msgid "Dismiss"
+msgstr "Закрити"
+
+#: clarity-seo.php:837
+msgid "Get the free AI SEO checklist + product updates"
+msgstr "Отримайте безкоштовний чекліст з ШІ-SEO + новини про оновлення"
+
+#: clarity-seo.php:838
+msgid "Roughly one email per month. Unsubscribe anytime, no spam. We will also let you know when new features ship."
+msgstr "Приблизно один лист на місяць. Відписатися можна будь-коли, без спаму. Також повідомимо вас про вихід нових функцій."
+
+#: clarity-seo.php:842
+msgid "Subscribe me"
+msgstr "Підписатися"
+
+#: clarity-seo.php:844
+msgid "No thanks"
+msgstr "Ні, дякую"
+
+#: clarity-seo.php:870
+msgid "Please enter a valid email."
+msgstr "Будь ласка, введіть коректну електронну адресу."
+
+#: clarity-seo.php:876
+msgid "Thanks! Check your inbox for the AI SEO checklist."
+msgstr "Дякуємо! Перевірте поштову скриньку — чекліст з ШІ-SEO вже надіслано."
+
+#: clarity-seo.php:877
+msgid "Could not subscribe right now. Try again later."
+msgstr "Зараз не вдалося оформити підписку. Спробуйте пізніше."
+
+#: clarity-seo.php:878
+msgid "Network error. Try again later."
+msgstr "Помилка мережі. Спробуйте пізніше."
+
+#: includes/admin-header.php:69 includes/admin-menu.php:127
+#: includes/admin-menu.php:130 includes/admin-menu.php:535
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/admin-header.php:70
+msgid "License, Pro settings, and AI visibility — all your Pro features in one place."
+msgstr "Ліцензія, налаштування Pro та видимість у ШІ — усі можливості Pro в одному місці."
+
+#: includes/admin-header.php:75
+msgid "License"
+msgstr "Ліцензія"
+
+#: includes/admin-header.php:76
+msgid "Pro Settings"
+msgstr "Налаштування Pro"
+
+#: includes/admin-header.php:77
+msgid "AI Visibility"
+msgstr "Видимість у ШІ"
+
+#: includes/admin-header.php:86 includes/admin-menu.php:56
+#: includes/admin-menu.php:57
+msgid "Upgrade to Pro"
+msgstr "Оновитися до Pro"
+
+#: includes/admin-header.php:87
+msgid "Unlock AI Visibility, advanced schema, GSC keyword tracking and more."
+msgstr "Відкрийте видимість у ШІ, розширену розмітку Schema, відстеження ключових слів GSC та інше."
+
+#: includes/admin-menu.php:25 includes/admin-menu.php:26
+msgid "Clarity SEO"
+msgstr "Clarity SEO"
+
+#: includes/admin-menu.php:43 includes/admin-menu.php:295
+msgid "Dashboard"
+msgstr "Панель керування"
+
+#: includes/admin-menu.php:44 includes/audit.php:419
+msgid "SEO Audit"
+msgstr "SEO-аудит"
+
+#: includes/admin-menu.php:48 includes/admin-menu.php:397
+#: includes/redirections.php:103 includes/settings.php:87
+msgid "404 Monitor"
+msgstr "Монітор 404"
+
+#: includes/admin-menu.php:49 includes/audit.php:391
+#: includes/setup-wizard.php:51
+msgid "Setup Wizard"
+msgstr "Майстер налаштування"
+
+#: includes/admin-menu.php:296
+msgid "Lightweight SEO + AI search visibility — built for the AI search era."
+msgstr "Легкий SEO-плагін + видимість у ШІ-пошуку — створено для епохи пошуку з ШІ."
+
+#: includes/admin-menu.php:318
+msgid "Finish your Setup Wizard"
+msgstr "Завершіть роботу з майстром налаштування"
+
+#: includes/admin-menu.php:319
+msgid "Get the best out of Clarity SEO — 3-minute setup walks you through the essentials."
+msgstr "Використовуйте Clarity SEO на повну — 3-хвилинне налаштування проведе вас крізь головні параметри."
+
+#: includes/admin-menu.php:320
+msgid "Start Setup"
+msgstr "Почати налаштування"
+
+#: includes/admin-menu.php:326
+msgid "Setup complete"
+msgstr "Налаштування завершено"
+
+#: includes/admin-menu.php:327
+msgid "Clarity is configured and running on your site."
+msgstr "Clarity налаштовано та активовано на вашому сайті."
+
+#: includes/admin-menu.php:333
+msgid "Open Posts list"
+msgstr "Відкрити список записів"
+
+#: includes/admin-menu.php:333
+msgid "Posts"
+msgstr "Записи"
+
+#: includes/admin-menu.php:334
+msgid "Open Pages list"
+msgstr "Відкрити список сторінок"
+
+#: includes/admin-menu.php:334 includes/gsc-sitekit.php:201
+msgid "Pages"
+msgstr "Сторінки"
+
+#: includes/admin-menu.php:335
+msgid "Open 404 Monitor"
+msgstr "Відкрити монітор 404"
+
+#: includes/admin-menu.php:335 includes/audit.php:364
+msgid "404 Errors"
+msgstr "Помилки 404"
+
+#: includes/admin-menu.php:336
+msgid "Open 404 Monitor — last 7 days"
+msgstr "Відкрити монітор 404 — останні 7 днів"
+
+#: includes/admin-menu.php:336
+msgid "Last 7 Days"
+msgstr "Останні 7 днів"
+
+#: includes/admin-menu.php:341
+msgid "Quick Optimize"
+msgstr "Швидка оптимізація"
+
+#: includes/admin-menu.php:342
+msgid "Auto-generate missing meta titles and descriptions for all published posts and pages."
+msgstr "Автоматично згенеруйте відсутні метазаголовки та метаописи для всіх опублікованих записів і сторінок."
+
+#: includes/admin-menu.php:344 includes/settings.php:333
+msgid "Generate Missing Meta Data"
+msgstr "Згенерувати відсутні метадані"
+
+#: includes/admin-menu.php:354
+msgid "Working..."
+msgstr "Виконується..."
+
+#: includes/admin-menu.php:367 includes/settings.php:354
+msgid "Done!"
+msgstr "Готово!"
+
+#: includes/admin-menu.php:368
+msgid "titles"
+msgstr "заголовків"
+
+#: includes/admin-menu.php:369
+msgid "descriptions generated"
+msgstr "описів згенеровано"
+
+#: includes/admin-menu.php:370 includes/settings.php:354
+msgid "posts checked"
+msgstr "записів перевірено"
+
+#: includes/admin-menu.php:380
+msgid "Network error"
+msgstr "Помилка мережі"
+
+#: includes/admin-menu.php:389
+msgid "Free Features"
+msgstr "Безкоштовні функції"
+
+#: includes/admin-menu.php:391
+msgid "Meta Tags & Open Graph"
+msgstr "Метатеги та Open Graph"
+
+#: includes/admin-menu.php:392
+msgid "Schema.org Markup"
+msgstr "Розмітка Schema.org"
+
+#: includes/admin-menu.php:393 includes/audit.php:58
+msgid "XML Sitemap"
+msgstr "XML-карта сайту"
+
+#: includes/admin-menu.php:394
+msgid "Readability Analysis"
+msgstr "Аналіз читабельності"
+
+#: includes/admin-menu.php:395
+msgid "Focus Keywords"
+msgstr "Фокусні ключові слова"
+
+#: includes/admin-menu.php:396
+msgid "301 Redirects"
+msgstr "301-перенаправлення"
+
+#: includes/admin-menu.php:398
+msgid "GSC Integration"
+msgstr "Інтеграція з GSC"
+
+#: includes/admin-menu.php:402
+msgid "Quick Links"
+msgstr "Швидкі посилання"
+
+#: includes/admin-menu.php:404 includes/audit.php:61
+msgid "View Sitemap"
+msgstr "Переглянути карту сайту"
+
+#: includes/admin-menu.php:405
+msgid "View Robots.txt"
+msgstr "Переглянути robots.txt"
+
+#: includes/admin-menu.php:406 includes/settings.php:202
+#: includes/v290-redesign.php:102
+msgid "Google Search Console"
+msgstr "Google Search Console"
+
+#: includes/admin-menu.php:407
+msgid "PluginJoy.com"
+msgstr "PluginJoy.com"
+
+#: includes/admin-menu.php:418
+msgid "Clarity SEO Pro is unlocked on this site"
+msgstr "Clarity SEO Pro активовано на цьому сайті"
+
+#: includes/admin-menu.php:419
+msgid "AI Meta Suggestions, AI Visibility Tracker, Advanced Schema and priority support are now active. Open any post to see the AI metabox in the sidebar, or visit AI Visibility to set up tracking."
+msgstr "ШІ-метапропозиції, трекер видимості у ШІ, розширена розмітка Schema та пріоритетна підтримка вже активні. Відкрийте будь-який запис, щоб побачити ШІ-метабокс на бічній панелі, або перейдіть до розділу «Видимість у ШІ», щоб налаштувати відстеження."
+
+#: includes/admin-menu.php:422
+msgid "Open AI Visibility"
+msgstr "Відкрити видимість у ШІ"
+
+#: includes/admin-menu.php:423
+msgid "License details →"
+msgstr "Деталі ліцензії →"
+
+#: includes/admin-menu.php:433
+msgid "Premium AI included. Click and it works."
+msgstr "Преміальний ШІ вже включено. Натисніть — і все працює."
+
+#: includes/admin-menu.php:434
+msgid "No OpenAI or Claude account needed. Pro includes monthly AI credits powered by Claude Sonnet 4.6 (top-tier quality). AI Meta Suggestions, AI Visibility Tracker, advanced schema, and priority support — for non-technical users too."
+msgstr "Акаунт OpenAI чи Claude не потрібен. Pro включає щомісячні ШІ-кредити на базі Claude Sonnet 4.6 (найвищий рівень якості). ШІ-метапропозиції, трекер видимості у ШІ, розширена розмітка Schema та пріоритетна підтримка — зручно навіть для нетехнічних користувачів."
+
+#: includes/admin-menu.php:435
+msgid "From €4.95/mo · 50 AI credits/mo included · top up any time"
+msgstr "Від €4,95/міс · 50 ШІ-кредитів/міс у тарифі · поповнюйте будь-коли"
+
+#: includes/admin-menu.php:438 includes/admin-menu.php:494
+msgid "Get Clarity SEO Pro"
+msgstr "Отримати Clarity SEO Pro"
+
+#: includes/admin-menu.php:439
+msgid "See Free vs Pro →"
+msgstr "Порівняти Free та Pro →"
+
+#: includes/admin-menu.php:448
+#, php-format
+msgid "Made with ❤️ by %s"
+msgstr "Створено з ❤️ командою %s"
+
+#: includes/admin-menu.php:450
+msgid "pluginjoy.com"
+msgstr "pluginjoy.com"
+
+#: includes/admin-menu.php:452 includes/admin-menu.php:597
+msgid "Support"
+msgstr "Підтримка"
+
+#: includes/admin-menu.php:454
+msgid "Leave a Review"
+msgstr "Залишити відгук"
+
+#: includes/admin-menu.php:490
+msgid "Clarity SEO Pro"
+msgstr "Clarity SEO Pro"
+
+#: includes/admin-menu.php:491
+msgid "The lightweight WordPress SEO plugin — built for the AI search era."
+msgstr "Легкий SEO-плагін для WordPress — створений для епохи ШІ-пошуку."
+
+#: includes/admin-menu.php:492
+msgid "Get AI Meta Suggestions, AI Visibility tracking across ChatGPT, Claude, Gemini and Perplexity, advanced schema, multi-language SEO, and priority support. Same lightweight footprint, much sharper toolkit."
+msgstr "Отримайте ШІ-метапропозиції, відстеження видимості в ChatGPT, Claude, Gemini та Perplexity, розширену розмітку Schema, багатомовне SEO та пріоритетну підтримку. Та сама легкість, значно потужніший інструментарій."
+
+#: includes/admin-menu.php:495
+msgid "Run free SEO audit first"
+msgstr "Спочатку запустити безкоштовний SEO-аудит"
+
+#: includes/admin-menu.php:498
+msgid "✓ All free features included"
+msgstr "✓ Усі безкоштовні функції включено"
+
+#: includes/admin-menu.php:499
+msgid "✓ 30-day money-back guarantee"
+msgstr "✓ 30-денна гарантія повернення коштів"
+
+#: includes/admin-menu.php:500
+msgid "✓ Priority support"
+msgstr "✓ Пріоритетна підтримка"
+
+#: includes/admin-menu.php:515
+msgid "What you already have. What Pro adds."
+msgstr "Що у вас уже є. Що додає Pro."
+
+#: includes/admin-menu.php:519
+msgid "Free"
+msgstr "Безкоштовно"
+
+#: includes/admin-menu.php:520
+msgid "The lightweight foundation"
+msgstr "Легка й надійна основа"
+
+#: includes/admin-menu.php:523
+msgid "Meta tags, Open Graph & Twitter Cards"
+msgstr "Метатеги, Open Graph та Twitter Cards"
+
+#: includes/admin-menu.php:524
+msgid "Schema.org markup (16+ types)"
+msgstr "Розмітка Schema.org (16+ типів)"
+
+#: includes/admin-menu.php:525
+msgid "Dynamic XML sitemap"
+msgstr "Динамічна XML-карта сайту"
+
+#: includes/admin-menu.php:526
+msgid "301 redirect manager + 404 monitor"
+msgstr "Менеджер 301-перенаправлень + монітор 404"
+
+#: includes/admin-menu.php:527
+msgid "Readability & focus keywords"
+msgstr "Читабельність і фокусні ключові слова"
+
+#: includes/admin-menu.php:528
+msgid "Google Search Console integration"
+msgstr "Інтеграція з Google Search Console"
+
+#: includes/admin-menu.php:529
+msgid "30-point SEO audit"
+msgstr "SEO-аудит за 30 пунктами"
+
+#: includes/admin-menu.php:530
+msgid "Yoast & Rank Math import"
+msgstr "Імпорт із Yoast та Rank Math"
+
+#: includes/admin-menu.php:536
+msgid "AI-first SEO superpowers"
+msgstr "Суперможливості ШІ-SEO"
+
+#: includes/admin-menu.php:539
+msgid "AI Meta Suggestions"
+msgstr "ШІ-метапропозиції"
+
+#: includes/admin-menu.php:539
+msgid "titles & descriptions written for you"
+msgstr "заголовки й описи пишуться за вас"
+
+#: includes/admin-menu.php:540
+msgid "AI Visibility Tracker"
+msgstr "Трекер видимості у ШІ"
+
+#: includes/admin-menu.php:540
+msgid "see how you appear in ChatGPT, Claude, Gemini, Perplexity"
+msgstr "перевіряйте, як ви представлені в ChatGPT, Claude, Gemini, Perplexity"
+
+#: includes/admin-menu.php:541
+msgid "Advanced Schema Pack"
+msgstr "Пакет розширеної Schema"
+
+#: includes/admin-menu.php:541
+msgid "Recipe, HowTo, Event, Course, Job, Software"
+msgstr "Recipe, HowTo, Event, Course, Job, Software"
+
+#: includes/admin-menu.php:542
+msgid "Multi-language SEO"
+msgstr "Багатомовне SEO"
+
+#: includes/admin-menu.php:542
+msgid "hreflang automation + AI translation hints"
+msgstr "автоматизація hreflang + ШІ-підказки для перекладу"
+
+#: includes/admin-menu.php:543
+msgid "WooCommerce SEO Pro"
+msgstr "WooCommerce SEO Pro"
+
+#: includes/admin-menu.php:543
+msgid "dynamic variables + variant-aware schema"
+msgstr "динамічні змінні + розмітка Schema з урахуванням варіацій"
+
+#: includes/admin-menu.php:544
+msgid "Bulk operations"
+msgstr "Масові операції"
+
+#: includes/admin-menu.php:544
+msgid "AI-bulk meta edit, bulk schema apply"
+msgstr "масове ШІ-редагування метаданих, масове застосування Schema"
+
+#: includes/admin-menu.php:545 includes/admin-menu.php:567
+msgid "Priority support"
+msgstr "Пріоритетна підтримка"
+
+#: includes/admin-menu.php:545
+msgid "24h response, direct dev access"
+msgstr "відповідь до 24 год, прямий зв’язок із розробником"
+
+#: includes/admin-menu.php:548
+msgid "See Pro pricing"
+msgstr "Переглянути тарифи Pro"
+
+#: includes/admin-menu.php:556
+msgid "Why upgrade to Pro?"
+msgstr "Чому варто оновитися до Pro?"
+
+#: includes/admin-menu.php:559
+msgid "AI is the new search"
+msgstr "ШІ — це новий пошук"
+
+#: includes/admin-menu.php:560
+msgid "A growing share of search now happens inside ChatGPT, Claude, Gemini and Perplexity. Most SEO plugins are still optimising for Google only. Pro tracks and improves your visibility across all of them."
+msgstr "Дедалі більша частка пошуку відбувається в ChatGPT, Claude, Gemini та Perplexity. Більшість SEO-плагінів досі оптимізують лише під Google. Pro відстежує й посилює вашу видимість у всіх цих системах."
+
+#: includes/admin-menu.php:563
+msgid "Same speed, more power"
+msgstr "Та сама швидкість, більше потужності"
+
+#: includes/admin-menu.php:564
+msgid "Clarity SEO is under 100KB and adds zero JS/CSS to your frontend. Pro keeps that promise — all heavy lifting happens in admin or scheduled jobs, never on visitor requests."
+msgstr "Clarity SEO важить менше 100 КБ і не додає жодного JS/CSS на фронтенд. Pro зберігає цю обіцянку — усе навантаження відбувається в адмінпанелі або за розкладом, ніколи під час запитів відвідувачів."
+
+#: includes/admin-menu.php:568
+msgid "Direct line to the developer with 24-hour response on business days. Setup help, custom schema questions, edge cases — we have you covered."
+msgstr "Прямий зв’язок із розробником із відповіддю протягом 24 годин у робочі дні. Допомога з налаштуванням, питання щодо кастомної Schema, нестандартні випадки — ми завжди допоможемо."
+
+#: includes/admin-menu.php:576
+msgid "Ready to rank in Google AND in ChatGPT?"
+msgstr "Готові ранжуватися в Google І в ChatGPT?"
+
+#: includes/admin-menu.php:577
+msgid "Get Clarity SEO Pro from PluginJoy. Annual subscription with all updates, or lifetime license. 30-day money-back guarantee."
+msgstr "Отримайте Clarity SEO Pro на PluginJoy. Річна підписка з усіма оновленнями або довічна ліцензія. 30-денна гарантія повернення коштів."
+
+#: includes/admin-menu.php:578
+msgid "Get Clarity SEO Pro on PluginJoy"
+msgstr "Отримати Clarity SEO Pro на PluginJoy"
+
+#: includes/admin-menu.php:585
+msgid "Looking for AI chatbot, lead capture and bookings on top of your site?"
+msgstr "Шукаєте ШІ-чатбота, збір заявок і бронювання поверх вашого сайту?"
+
+#: includes/admin-menu.php:586
+msgid "Try our companion product SiteBirds — a separate layer that complements Clarity SEO without replacing it."
+msgstr "Спробуйте наш супутній продукт SiteBirds — окремий шар зростання, який доповнює Clarity SEO, не замінюючи його."
+
+#: includes/admin-menu.php:588
+msgid "Visit sitebirds.com"
+msgstr "Перейти на sitebirds.com"
+
+#: includes/admin-menu.php:593
+#, php-format
+msgid "Clarity SEO by %s"
+msgstr "Clarity SEO від %s"
+
+#: includes/admin-menu.php:599
+msgid "Leave a review"
+msgstr "Залишити відгук"
+
+#: includes/audit-filters.php:175
+msgid "Posts missing a meta title"
+msgstr "Записи без метазаголовка"
+
+#: includes/audit-filters.php:175
+msgid "These posts don't have a Clarity SEO meta title yet. Edit a post → fill the \"SEO Title\" field in the Clarity metabox. Or use"
+msgstr "У цих записах ще немає метазаголовка Clarity SEO. Відредагуйте запис → заповніть поле «SEO-заголовок» у метабоксі Clarity. Або скористайтеся функцією"
+
+#: includes/audit-filters.php:176
+msgid "Posts missing a meta description"
+msgstr "Записи без метаопису"
+
+#: includes/audit-filters.php:176
+msgid "These posts don't have a Clarity SEO meta description yet. Edit a post → fill the \"Meta Description\" field in the Clarity metabox. Or use"
+msgstr "У цих записах ще немає метаопису Clarity SEO. Відредагуйте запис → заповніть поле «Метаопис» у метабоксі Clarity. Або скористайтеся функцією"
+
+#: includes/audit-filters.php:177
+msgid "Posts shorter than 300 words"
+msgstr "Записи коротші за 300 слів"
+
+#: includes/audit-filters.php:177
+msgid "Search engines treat thin content poorly. Expand each post to at least 300 words covering the topic thoroughly."
+msgstr "Пошукові системи погано оцінюють надто короткий контент. Розширте кожен запис щонайменше до 300 слів, детально розкривши тему."
+
+#: includes/audit-filters.php:178
+msgid "Posts with low keyword density"
+msgstr "Записи з низькою щільністю ключових слів"
+
+#: includes/audit-filters.php:178
+msgid "Your focus keyword appears less than 0.5% of the time. Edit the post and naturally include the keyword more often (don't overdo it — 1-2% is healthy)."
+msgstr "Ваше фокусне ключове слово трапляється менш ніж у 0,5% тексту. Відредагуйте запис і природно вживайте його частіше (не перестарайтеся — 1–2% є оптимальним показником)."
+
+#: includes/audit-filters.php:179
+msgid "Posts without internal links"
+msgstr "Записи без внутрішніх посилань"
+
+#: includes/audit-filters.php:179
+msgid "Add at least one link to another page on your site. Internal links help search engines understand site structure and keep readers exploring."
+msgstr "Додайте принаймні одне посилання на іншу сторінку вашого сайту. Внутрішні посилання допомагають пошуковим системам зрозуміти структуру сайту й утримують читачів."
+
+#: includes/audit-filters.php:180
+msgid "Posts with long paragraphs"
+msgstr "Записи з надто довгими абзацами"
+
+#: includes/audit-filters.php:180
+msgid "These posts have paragraphs over 150 words. Break them up — short paragraphs (40-80 words) read much easier on screen."
+msgstr "У цих записах є абзаци понад 150 слів. Розбийте їх — короткі абзаци (40–80 слів) набагато легше читати з екрана."
+
+#: includes/audit-filters.php:181
+msgid "Posts with duplicate titles"
+msgstr "Записи з дубльованими заголовками"
+
+#: includes/audit-filters.php:181
+msgid "Two or more posts share the same title — Google may treat them as duplicates. Rewrite at least one title to be unique."
+msgstr "Два або більше записів мають однаковий заголовок — Google може сприйняти їх як дублікати. Перепишіть щонайменше один заголовок, щоб зробити його унікальним."
+
+#: includes/audit-filters.php:197
+msgid "Auto-generate for all posts →"
+msgstr "Автоматично згенерувати для всіх записів →"
+
+#: includes/audit-filters.php:201
+msgid "× Clear filter"
+msgstr "× Очистити фільтр"
+
+#: includes/audit-filters.php:202
+msgid "Back to SEO Audit"
+msgstr "Назад до SEO-аудиту"
+
+#: includes/audit.php:38
+msgid "HTTPS Enabled"
+msgstr "HTTPS увімкнено"
+
+#: includes/audit.php:39
+msgid "Checks if your site uses HTTPS."
+msgstr "Перевіряє, чи використовує ваш сайт HTTPS."
+
+#: includes/audit.php:41
+msgid "Learn How"
+msgstr "Дізнатися як"
+
+#: includes/audit.php:47
+msgid "Permalink Structure"
+msgstr "Структура постійних посилань"
+
+#: includes/audit.php:48
+msgid "Ensures user-friendly URL structures."
+msgstr "Забезпечує зручну для користувачів структуру URL."
+
+#: includes/audit.php:50
+msgid "Check"
+msgstr "Перевірити"
+
+#: includes/audit.php:59
+msgid "Verifies if sitemap.xml is accessible."
+msgstr "Перевіряє, чи доступний файл sitemap.xml."
+
+#: includes/audit.php:68
+msgid "Robots.txt Exists"
+msgstr "Наявність robots.txt"
+
+#: includes/audit.php:69
+msgid "Checks for robots.txt file."
+msgstr "Перевіряє наявність файлу robots.txt."
+
+#: includes/audit.php:71 includes/audit.php:367
+msgid "View"
+msgstr "Переглянути"
+
+#: includes/audit.php:88
+msgid "Image Alt Tags"
+msgstr "Атрибути alt зображень"
+
+#: includes/audit.php:89
+msgid "Ensures images have alt attributes."
+msgstr "Перевіряє, чи мають зображення атрибути alt."
+
+#: includes/audit.php:91
+msgid "Add alt text →"
+msgstr "Додати alt-текст →"
+
+#: includes/audit.php:99 includes/audit.php:113
+msgid "Meta Titles"
+msgstr "Метазаголовки"
+
+#: includes/audit.php:100 includes/audit.php:106
+msgid "Add at least one post to start the audit."
+msgstr "Додайте щонайменше один запис, щоб розпочати аудит."
+
+#: includes/audit.php:102 includes/audit.php:108 includes/v290-redesign.php:50
+msgid "Add post →"
+msgstr "Додати запис →"
+
+#: includes/audit.php:105 includes/audit.php:122
+msgid "Meta Descriptions"
+msgstr "Метаописи"
+
+#: includes/audit.php:114
+msgid "Posts and pages with a Clarity SEO meta title."
+msgstr "Записи та сторінки з метазаголовком Clarity SEO."
+
+#: includes/audit.php:116 includes/audit.php:125
+msgid "Auto-generate missing →"
+msgstr "Згенерувати відсутні →"
+
+#: includes/audit.php:123
+msgid "Posts and pages with a Clarity SEO meta description."
+msgstr "Записи та сторінки з метаописом Clarity SEO."
+
+#: includes/audit.php:131
+msgid "Canonical Tags"
+msgstr "Канонічні теги"
+
+#: includes/audit.php:132
+msgid "Ensures canonical URLs are set."
+msgstr "Перевіряє, чи задано канонічні URL."
+
+#: includes/audit.php:139
+msgid "Mobile Friendly"
+msgstr "Адаптивність для мобільних"
+
+#: includes/audit.php:140
+msgid "Check with Google Mobile-Friendly Test."
+msgstr "Перевірте за допомогою тесту оптимізації для мобільних від Google."
+
+#: includes/audit.php:142 includes/audit.php:150
+msgid "Test Now"
+msgstr "Перевірити зараз"
+
+#: includes/audit.php:147
+msgid "Page Speed"
+msgstr "Швидкість сторінки"
+
+#: includes/audit.php:148
+msgid "Test site speed with PageSpeed Insights."
+msgstr "Перевірте швидкість сайту в PageSpeed Insights."
+
+#: includes/audit.php:155
+msgid "Broken Links"
+msgstr "Биті посилання"
+
+#: includes/audit.php:156
+msgid "Check 404 monitor for broken internal links."
+msgstr "Перевірте монітор 404 на наявність битих внутрішніх посилань."
+
+#: includes/audit.php:158
+msgid "View 404s"
+msgstr "Переглянути 404"
+
+#: includes/audit.php:165
+msgid "Duplicate Titles"
+msgstr "Дубльовані заголовки"
+
+#: includes/audit.php:166
+msgid "Checks for duplicate post titles."
+msgstr "Перевіряє наявність однакових заголовків записів."
+
+#: includes/audit.php:168
+msgid "Show duplicates →"
+msgstr "Показати дублікати →"
+
+#: includes/audit.php:179
+msgid "Content Length"
+msgstr "Обсяг контенту"
+
+#: includes/audit.php:180
+msgid "Posts should have 300+ words for SEO."
+msgstr "Для SEO записи мають містити від 300 слів."
+
+#: includes/audit.php:182
+msgid "Show short posts →"
+msgstr "Показати короткі записи →"
+
+#: includes/audit.php:201
+msgid "Keyword Density"
+msgstr "Щільність ключових слів"
+
+#: includes/audit.php:202
+msgid "Checks focus keyword usage."
+msgstr "Перевіряє використання фокусного ключового слова."
+
+#: includes/audit.php:204
+msgid "Show low-density posts →"
+msgstr "Показати записи з низькою щільністю →"
+
+#: includes/audit.php:215
+msgid "Internal Links"
+msgstr "Внутрішні посилання"
+
+#: includes/audit.php:216
+msgid "Ensures posts have internal links."
+msgstr "Перевіряє, чи містять записи внутрішні посилання."
+
+#: includes/audit.php:218 includes/audit.php:266
+msgid "Show posts →"
+msgstr "Показати записи →"
+
+#: includes/audit.php:241
+msgid "External Links"
+msgstr "Зовнішні посилання"
+
+#: includes/audit.php:242
+msgid "External links add credibility."
+msgstr "Зовнішні посилання підвищують довіру до контенту."
+
+#: includes/audit.php:263
+msgid "Readability"
+msgstr "Читабельність"
+
+#: includes/audit.php:264
+msgid "Flesch-Kincaid score above 60."
+msgstr "Індекс Флеша–Кінкейда вище 60."
+
+#: includes/audit.php:277
+msgid "GSC Connected"
+msgstr "GSC підключено"
+
+#: includes/audit.php:278
+msgid "Google Search Console integration — pulls keyword data into Clarity."
+msgstr "Інтеграція з Google Search Console — завантажує дані про ключові слова в Clarity."
+
+#: includes/audit.php:281
+msgid "View data"
+msgstr "Переглянути дані"
+
+#: includes/audit.php:282
+msgid "Connect Search Console"
+msgstr "Підключити Search Console"
+
+#: includes/audit.php:288
+msgid "Social Links"
+msgstr "Посилання на соцмережі"
+
+#: includes/audit.php:289
+msgid "Social profiles for schema."
+msgstr "Профілі соцмереж для розмітки Schema."
+
+#: includes/audit.php:291
+msgid "Add social →"
+msgstr "Додати соцмережі →"
+
+#: includes/audit.php:297
+msgid "Organization Logo"
+msgstr "Логотип організації"
+
+#: includes/audit.php:298
+msgid "Logo for schema markup."
+msgstr "Логотип для розмітки Schema."
+
+#: includes/audit.php:300 includes/v290-redesign.php:124
+msgid "Add logo →"
+msgstr "Додати логотип →"
+
+#: includes/audit.php:306
+msgid "Contact Info"
+msgstr "Контактна інформація"
+
+#: includes/audit.php:307
+msgid "Contact phone for schema."
+msgstr "Контактний телефон для розмітки Schema."
+
+#: includes/audit.php:309
+msgid "Add contact →"
+msgstr "Додати контакти →"
+
+#: includes/audit.php:320
+msgid "Schema Markup"
+msgstr "Розмітка Schema"
+
+#: includes/audit.php:321
+msgid "Schema types set on posts."
+msgstr "Типи Schema, задані для записів."
+
+#: includes/audit.php:323 includes/v290-redesign.php:92
+msgid "Schema settings →"
+msgstr "Налаштування Schema →"
+
+#: includes/audit.php:329
+msgid "Auto Image Alt"
+msgstr "Автоматичний alt для зображень"
+
+#: includes/audit.php:330
+msgid "Auto-generate alt text on upload."
+msgstr "Автоматично генерувати alt-текст під час завантаження."
+
+#: includes/audit.php:332
+msgid "Enable auto-alt →"
+msgstr "Увімкнути авто-alt →"
+
+#: includes/audit.php:338
+msgid "Local SEO"
+msgstr "Локальне SEO"
+
+#: includes/audit.php:339
+msgid "Business address for local schema."
+msgstr "Адреса компанії для локальної розмітки Schema."
+
+#: includes/audit.php:341
+msgid "Add address →"
+msgstr "Додати адресу →"
+
+#: includes/audit.php:346
+msgid "Breadcrumbs"
+msgstr "Навігаційні ланцюжки"
+
+#: includes/audit.php:347
+msgid "Use [clarity_seo_breadcrumbs] shortcode."
+msgstr "Використовуйте шорткод [clarity_seo_breadcrumbs]."
+
+#: includes/audit.php:355 includes/settings.php:85
+msgid "Redirects"
+msgstr "Перенаправлення"
+
+#: includes/audit.php:356
+msgid "Redirect manager configured."
+msgstr "Менеджер перенаправлень налаштовано."
+
+#: includes/audit.php:358
+msgid "Manage →"
+msgstr "Керувати →"
+
+#: includes/audit.php:365
+msgid "Monitor broken URLs."
+msgstr "Відстежуйте биті URL."
+
+#: includes/audit.php:373
+msgid "Keyword Tracking"
+msgstr "Відстеження ключових слів"
+
+#: includes/audit.php:374
+msgid "Track keyword positions via GSC."
+msgstr "Відстежуйте позиції ключових слів через GSC."
+
+#: includes/audit.php:376
+msgid "Add keywords →"
+msgstr "Додати ключові слова →"
+
+#: includes/audit.php:382
+msgid "Default OG Image"
+msgstr "Зображення OG за замовчуванням"
+
+#: includes/audit.php:383
+msgid "Fallback image for social sharing."
+msgstr "Резервне зображення для поширення в соцмережах."
+
+#: includes/audit.php:385
+msgid "Set OG image →"
+msgstr "Задати OG-зображення →"
+
+#: includes/audit.php:392
+msgid "Initial configuration completed."
+msgstr "Початкове налаштування завершено."
+
+#: includes/audit.php:394
+msgid "Run Wizard"
+msgstr "Запустити майстер"
+
+#: includes/audit.php:404
+msgid "AI Search Readiness (/llms.txt)"
+msgstr "Готовність до ШІ-пошуку (/llms.txt)"
+
+#: includes/audit.php:405
+msgid "Verifies /llms.txt is reachable and AI crawlers (GPTBot, ClaudeBot, PerplexityBot) are welcomed."
+msgstr "Перевіряє доступність /llms.txt та відкритість для ШІ-краулерів (GPTBot, ClaudeBot, PerplexityBot)."
+
+#: includes/audit.php:409 includes/v290-redesign.php:82
+msgid "View /llms.txt →"
+msgstr "Переглянути /llms.txt →"
+
+#: includes/audit.php:419
+msgid "Run 30+ automated SEO checks across your site."
+msgstr "Запустіть понад 30 автоматичних SEO-перевірок на вашому сайті."
+
+#: includes/audit.php:426
+#, php-format
+msgid "%1$d passed · %2$d warnings · %3$d failed"
+msgstr "%1$d пройдено · %2$d попереджень · %3$d помилок"
+
+#: includes/audit.php:428
+msgid "Filter the results below to focus on what needs fixing."
+msgstr "Відфільтруйте результати нижче, щоб зосередитися на тому, що потребує виправлення."
+
+#: includes/audit.php:432
+#, php-format
+msgid "All (%d)"
+msgstr "Усі (%d)"
+
+#: includes/audit.php:434
+#, php-format
+msgid "Failed (%d)"
+msgstr "Помилки (%d)"
+
+#: includes/audit.php:436
+#, php-format
+msgid "Warnings (%d)"
+msgstr "Попередження (%d)"
+
+#: includes/audit.php:438
+#, php-format
+msgid "Passed (%d)"
+msgstr "Пройдено (%d)"
+
+#: includes/audit.php:446
+msgid "Pass"
+msgstr "Пройдено"
+
+#: includes/audit.php:448
+msgid "Fail"
+msgstr "Помилка"
+
+#: includes/audit.php:450
+msgid "Warning"
+msgstr "Попередження"
+
+#: includes/audit.php:476
+msgid "⚡ Fix this →"
+msgstr "⚡ Виправити →"
+
+#: includes/breadcrumbs.php:26
+msgid "Home"
+msgstr "Головна"
+
+#: includes/breadcrumbs.php:80
+#, php-format
+msgid "Search: %s"
+msgstr "Пошук: %s"
+
+#: includes/conflict-detector.php:72
+msgid "Heads up — another SEO plugin is active"
+msgstr "Зверніть увагу — активний інший SEO-плагін"
+
+#: includes/conflict-detector.php:78
+#, php-format
+msgid "Clarity SEO detected %s running alongside it. Two SEO plugins both writing meta tags can produce duplicates and confuse Google — usually you only want one active."
+msgstr "Clarity SEO виявив активний плагін %s. Два SEO-плагіни, що одночасно виводять метатеги, можуть створювати дублікати та спантеличувати Google — зазвичай варто залишати активним лише один."
+
+#: includes/conflict-detector.php:84
+msgid "Pick one of the two:"
+msgstr "Оберіть один із варіантів:"
+
+#: includes/conflict-detector.php:85
+msgid "Keep your existing SEO plugin and deactivate Clarity, OR deactivate the other and let Clarity handle SEO (lightweight + AI search + Site Kit GSC inside Clarity)."
+msgstr "Залиште попередній SEO-плагін і деактивуйте Clarity, АБО деактивуйте інший плагін і довірте SEO Clarity (легкість + ШІ-пошук + Site Kit GSC прямо в Clarity)."
+
+#: includes/conflict-detector.php:89
+#, php-format
+msgid "Open %s →"
+msgstr "Відкрити %s →"
+
+#: includes/conflict-detector.php:90
+msgid "Clarity settings →"
+msgstr "Налаштування Clarity →"
+
+#: includes/conflict-detector.php:91
+msgid "I know what I'm doing — dismiss"
+msgstr "Я знаю, що роблю — приховати"
+
+#: includes/database.php:197
+msgid "Security check failed"
+msgstr "Помилка перевірки безпеки"
+
+#: includes/database.php:201 includes/redirections.php:79
+msgid "Unauthorized access"
+msgstr "Неавторизований доступ"
+
+#: includes/gsc-sitekit.php:125
+msgid "Search performance (28d)"
+msgstr "Ефективність у пошуку (28 дн.)"
+
+#: includes/gsc-sitekit.php:127
+msgid "View all →"
+msgstr "Переглянути все →"
+
+#: includes/gsc-sitekit.php:131 includes/gsc-sitekit.php:222
+#: includes/gsc-sitekit.php:347 includes/gsc-sitekit.php:443
+msgid "Clicks"
+msgstr "Кліки"
+
+#: includes/gsc-sitekit.php:135 includes/gsc-sitekit.php:223
+#: includes/gsc-sitekit.php:348 includes/gsc-sitekit.php:444
+msgid "Impressions"
+msgstr "Покази"
+
+#: includes/gsc-sitekit.php:139
+msgid "Top keyword"
+msgstr "Топ-ключове слово"
+
+#: includes/gsc-sitekit.php:199
+msgid "Overview"
+msgstr "Огляд"
+
+#: includes/gsc-sitekit.php:200
+msgid "Keywords"
+msgstr "Ключові слова"
+
+#: includes/gsc-sitekit.php:202
+msgid "Countries"
+msgstr "Країни"
+
+#: includes/gsc-sitekit.php:203 includes/rank-tracker.php:124
+msgid "Rank tracker"
+msgstr "Трекер позицій"
+
+#: includes/gsc-sitekit.php:224 includes/gsc-sitekit.php:445
+msgid "CTR"
+msgstr "CTR"
+
+#: includes/gsc-sitekit.php:225
+msgid "Avg position"
+msgstr "Сер. позиція"
+
+#: includes/gsc-sitekit.php:233
+#, php-format
+msgid "Live Search Console data for property %s — last %s."
+msgstr "Актуальні дані Search Console для ресурсу %s — за останні %s."
+
+#: includes/gsc-sitekit.php:234
+msgid "Open in GSC →"
+msgstr "Відкрити в GSC →"
+
+#: includes/gsc-sitekit.php:240 includes/rank-tracker.php:157
+msgid "Keyword"
+msgstr "Ключове слово"
+
+#: includes/gsc-sitekit.php:245
+msgid "Page"
+msgstr "Сторінка"
+
+#: includes/gsc-sitekit.php:250
+msgid "Country"
+msgstr "Країна"
+
+#: includes/gsc-sitekit.php:260
+msgid "Data via Google Site Kit · cached 6h · GSC reports lag 2–3 days."
+msgstr "Дані через Google Site Kit · кеш 6 год · звіти GSC оновлюються із затримкою 2–3 дні."
+
+#: includes/gsc-sitekit.php:261
+msgid "Site Kit dashboard"
+msgstr "Панель Site Kit"
+
+#: includes/gsc-sitekit.php:301
+msgid "Not enough data to chart yet."
+msgstr "Ще недостатньо даних для побудови графіка."
+
+#: includes/gsc-sitekit.php:351
+#, php-format
+msgid "%d days"
+msgstr "%d дн."
+
+#: includes/gsc-sitekit.php:406
+msgid "no prior data"
+msgstr "немає попередніх даних"
+
+#: includes/gsc-sitekit.php:426
+msgid "vs prev"
+msgstr "проти попер."
+
+#: includes/gsc-sitekit.php:435
+msgid "No data yet — Search Console has a 2–3 day reporting lag."
+msgstr "Даних ще немає — у Search Console звіти надходять із затримкою 2–3 дні."
+
+#: includes/gsc-sitekit.php:446
+msgid "Position"
+msgstr "Позиція"
+
+#: includes/image-seo.php:52
+msgid "Find text is required."
+msgstr "Потрібно вказати текст для пошуку."
+
+#: includes/image-seo.php:78
+#, php-format
+msgid "Bulk alt updated: %d of %d images processed."
+msgstr "Масове оновлення alt-тексту завершено: оброблено %d із %d зображень."
+
+#: includes/import-export.php:88
+#, php-format
+msgid "Import from %1$s complete: %2$d posts imported, %3$d skipped (already had data)."
+msgstr "Імпорт із %1$s завершено: імпортовано %2$d записів, пропущено %3$d (вже мали дані)."
+
+#: includes/metabox.php:32
+msgid "Clarity SEO Settings"
+msgstr "Налаштування Clarity SEO"
+
+#: includes/metabox.php:121
+msgid "Improve: Shorten sentences, use common words."
+msgstr "Покращити: скоротіть речення, використовуйте простіші слова."
+
+#: includes/metabox.php:122
+msgid "Good: Easy to read."
+msgstr "Добре: текст легко читається."
+
+#: includes/metabox.php:131
+msgid "High — consider reducing."
+msgstr "Зависока — варто зменшити."
+
+#: includes/metabox.php:133
+msgid "Low — add more naturally."
+msgstr "Занизька — додайте органічніше."
+
+#: includes/metabox.php:135
+msgid "Optimal."
+msgstr "Оптимально."
+
+#: includes/metabox.php:178
+msgid "Meta Title"
+msgstr "Метазаголовок"
+
+#: includes/metabox.php:181 includes/metabox.php:190 includes/metabox.php:404
+msgid "characters"
+msgstr "символів"
+
+#: includes/metabox.php:182
+msgid "sweet spot: 30–60"
+msgstr "оптимально: 30–60"
+
+#: includes/metabox.php:187
+msgid "Meta Description"
+msgstr "Метаопис"
+
+#: includes/metabox.php:191
+msgid "sweet spot: 120–160"
+msgstr "оптимально: 120–160"
+
+#: includes/metabox.php:212
+msgid "Add a meta description to see a preview here."
+msgstr "Додайте метаопис, щоб побачити попередній перегляд тут."
+
+#: includes/metabox.php:222
+msgid "Google preview"
+msgstr "Попередній перегляд у Google"
+
+#: includes/metabox.php:224
+msgid "Desktop"
+msgstr "Комп’ютер"
+
+#: includes/metabox.php:225
+msgid "Mobile"
+msgstr "Мобільний"
+
+#: includes/metabox.php:307
+msgid "Meta Keywords:"
+msgstr "Мета-ключові слова:"
+
+#: includes/metabox.php:312
+msgid "Focus Keywords:"
+msgstr "Фокусні ключові слова:"
+
+#: includes/metabox.php:313
+msgid "primary keyword"
+msgstr "основне ключове слово"
+
+#: includes/metabox.php:317
+msgid "OG Image URL:"
+msgstr "URL зображення OG:"
+
+#: includes/metabox.php:322
+msgid "Service Schema Description:"
+msgstr "Опис для Service Schema:"
+
+#: includes/metabox.php:327
+msgid "Schema Type:"
+msgstr "Тип Schema:"
+
+#: includes/metabox.php:334
+msgid "Disable Schema on this Post"
+msgstr "Вимкнути Schema для цього запису"
+
+#: includes/metabox.php:341
+msgid "Noindex / Nofollow this Post"
+msgstr "Noindex / Nofollow для цього запису"
+
+#: includes/metabox.php:347
+msgid "Readability Score:"
+msgstr "Оцінка читабельності:"
+
+#: includes/metabox.php:353
+msgid "Keyword Density:"
+msgstr "Щільність ключових слів:"
+
+#: includes/metabox.php:359
+msgid "SEO Score:"
+msgstr "Оцінка SEO:"
+
+#: includes/metabox.php:364
+msgid "Internal Linking Suggestions:"
+msgstr "Пропозиції внутрішньої перелінковки:"
+
+#: includes/metabox.php:372
+msgid "No suggestions — Add focus keywords to see related posts."
+msgstr "Немає пропозицій — додайте фокусні ключові слова, щоб побачити пов’язані записи."
+
+#: includes/metabox.php:409
+msgid "characters (recommended: 120-160)"
+msgstr "символів (рекомендовано: 120–160)"
+
+#: includes/metabox.php:537
+msgid "SEO"
+msgstr "SEO"
+
+#: includes/rank-tracker.php:125
+msgid "FREE"
+msgstr "FREE"
+
+#: includes/rank-tracker.php:128
+#, php-format
+msgid "Track up to %d keywords. We fetch their position daily from your Search Console data — see if you're climbing or slipping."
+msgstr "Відстежуйте до %d ключових слів. Ми щодня отримуємо їхні позиції з ваших даних Search Console — бачте, чи зростаєте ви, чи втрачаєте позиції."
+
+#: includes/rank-tracker.php:133
+msgid "Connect Site Kit first."
+msgstr "Спочатку підключіть Site Kit."
+
+#: includes/rank-tracker.php:134
+msgid "The rank tracker reads position data from your Search Console connection."
+msgstr "Трекер позицій зчитує дані про позиції з вашого підключення Search Console."
+
+#: includes/rank-tracker.php:142
+#, php-format
+msgid "Your %d keywords (one per line)"
+msgstr "Ваші %d ключових слів (по одному в рядку)"
+
+#: includes/rank-tracker.php:144
+msgid "wordpress seo plugin&#10;lightweight seo&#10;ai search visibility"
+msgstr "seo плагін wordpress&#10;легкий seo плагін&#10;видимість у ШІ-пошуку"
+
+#: includes/rank-tracker.php:146
+msgid "Updates daily. Tip: pick keywords you actually rank for or want to."
+msgstr "Оновлюється щодня. Порада: обирайте ключові слова, за якими ви вже ранжуєтесь або прагнете ранжуватися."
+
+#: includes/rank-tracker.php:147
+msgid "Save & refresh"
+msgstr "Зберегти й оновити"
+
+#: includes/rank-tracker.php:152
+msgid "Add your first keyword above to start tracking."
+msgstr "Додайте перше ключове слово вище, щоб розпочати відстеження."
+
+#: includes/rank-tracker.php:158
+msgid "Current"
+msgstr "Поточна"
+
+#: includes/rank-tracker.php:159
+msgid "Change"
+msgstr "Зміна"
+
+#: includes/rank-tracker.php:160
+msgid "30-day trend"
+msgstr "Тренд за 30 днів"
+
+#: includes/rank-tracker.php:201
+#, php-format
+msgid "Last refresh: %s"
+msgstr "Останнє оновлення: %s"
+
+#: includes/rank-tracker.php:203
+msgid "No history yet — first fetch runs daily."
+msgstr "Історії ще немає — перше оновлення запускається щодня."
+
+#: includes/rank-tracker.php:206
+msgid "Refresh now"
+msgstr "Оновити зараз"
+
+#: includes/rank-tracker.php:211
+msgid "Want more?"
+msgstr "Потрібно більше?"
+
+#: includes/rank-tracker.php:212
+msgid "Clarity Pro tracks 100 keywords, keeps 12 months of history, refreshes hourly, and emails you on rank drops."
+msgstr "Clarity Pro відстежує 100 ключових слів, зберігає історію за 12 місяців, оновлює дані щогодини та надсилає листи при падінні позицій."
+
+#: includes/rank-tracker.php:213 includes/settings.php:287
+msgid "See Pro →"
+msgstr "Дивитися Pro →"
+
+#: includes/redirections.php:89
+msgid "All 404 logs cleared."
+msgstr "Усі журнали 404 очищено."
+
+#: includes/redirections.php:103
+msgid "Track broken URLs and create 301 redirects with regex support."
+msgstr "Відстежуйте биті URL та створюйте 301-перенаправлення з підтримкою регулярних виразів."
+
+#: includes/redirections.php:111
+msgid "Export CSV"
+msgstr "Експортувати CSV"
+
+#: includes/redirections.php:117
+msgid "Clear All"
+msgstr "Очистити все"
+
+#: includes/redirections.php:117
+msgid "Are you sure?"
+msgstr "Ви впевнені?"
+
+#: includes/redirections.php:124
+#, php-format
+msgid "%s items"
+msgstr "%s елементів"
+
+#: includes/redirections.php:129
+msgid "&laquo;"
+msgstr "&laquo;"
+
+#: includes/redirections.php:130
+msgid "&raquo;"
+msgstr "&raquo;"
+
+#: includes/redirections.php:142
+msgid "URL"
+msgstr "URL"
+
+#: includes/redirections.php:143
+msgid "Count"
+msgstr "Кількість"
+
+#: includes/redirections.php:144
+msgid "First Seen"
+msgstr "Перша поява"
+
+#: includes/redirections.php:145
+msgid "Last Seen"
+msgstr "Остання поява"
+
+#: includes/redirections.php:146
+msgid "Referer"
+msgstr "Джерело (Referer)"
+
+#: includes/redirections.php:166
+msgid "Direct"
+msgstr "Прямий перехід"
+
+#: includes/redirections.php:185
+msgid "No 404 errors logged yet."
+msgstr "Помилок 404 ще не зафіксовано."
+
+#: includes/score-engine.php:76
+msgid "Meta title set (30-60 chars)"
+msgstr "Метазаголовок задано (30–60 символів)"
+
+#: includes/score-engine.php:79
+msgid "Write a meta title between 30 and 60 characters."
+msgstr "Напишіть метазаголовок завдовжки від 30 до 60 символів."
+
+#: includes/score-engine.php:83
+msgid "Meta description set (120-160 chars)"
+msgstr "Метаопис задано (120–160 символів)"
+
+#: includes/score-engine.php:86
+msgid "Write a meta description between 120 and 160 characters."
+msgstr "Напишіть метаопис завдовжки від 120 до 160 символів."
+
+#: includes/score-engine.php:90
+msgid "Focus keyword set"
+msgstr "Фокусне ключове слово задано"
+
+#: includes/score-engine.php:93
+msgid "Add at least one focus keyword."
+msgstr "Додайте щонайменше одне фокусне ключове слово."
+
+#: includes/score-engine.php:97
+msgid "Focus keyword in meta title"
+msgstr "Фокусне ключове слово є в метазаголовку"
+
+#: includes/score-engine.php:100
+msgid "Include your focus keyword in the meta title."
+msgstr "Додайте фокусне ключове слово до метазаголовка."
+
+#: includes/score-engine.php:104
+msgid "Focus keyword in first 100 words"
+msgstr "Фокусне ключове слово є в перших 100 словах"
+
+#: includes/score-engine.php:107
+msgid "Use your focus keyword early in the post body."
+msgstr "Використайте фокусне ключове слово на початку тексту запису."
+
+#: includes/score-engine.php:111
+msgid "At least 300 words of content"
+msgstr "Щонайменше 300 слів контенту"
+
+#: includes/score-engine.php:114
+msgid "Expand the post to at least 300 words."
+msgstr "Розширте запис принаймні до 300 слів."
+
+#: includes/score-engine.php:118
+msgid "At least one internal link"
+msgstr "Щонайменше одне внутрішнє посилання"
+
+#: includes/score-engine.php:121
+msgid "Add at least one link to another page on your site."
+msgstr "Додайте хоча б одне посилання на іншу сторінку вашого сайту."
+
+#: includes/score-engine.php:125
+msgid "At least one image with alt text"
+msgstr "Щонайменше одне зображення з alt-текстом"
+
+#: includes/score-engine.php:128
+msgid "Add an image with descriptive alt text."
+msgstr "Додайте зображення з описовим alt-текстом."
+
+#: includes/score-engine.php:132
+msgid "Open Graph image set"
+msgstr "Зображення Open Graph задано"
+
+#: includes/score-engine.php:135
+msgid "Set a featured image or OG image."
+msgstr "Задайте зображення запису або зображення OG."
+
+#: includes/score-engine.php:170
+msgid "Schema.org markup enabled for this post"
+msgstr "Розмітку Schema.org увімкнено для цього запису"
+
+#: includes/score-engine.php:173
+msgid "Enable Schema.org markup in the Clarity SEO metabox."
+msgstr "Увімкніть розмітку Schema.org у метабоксі Clarity SEO."
+
+#: includes/score-engine.php:177
+msgid "Plain-English summary (meta description)"
+msgstr "Зрозумілий стислий виклад (метаопис)"
+
+#: includes/score-engine.php:180
+msgid "Write a meta description ≥ 100 chars — this is what LLMs quote."
+msgstr "Напишіть метаопис ≥ 100 символів — саме його цитують LLM."
+
+#: includes/score-engine.php:184
+msgid "Question-style heading (FAQ-extractable by LLMs)"
+msgstr "Заголовок у формі запитання (зручно для FAQ-цитування LLM)"
+
+#: includes/score-engine.php:187
+msgid "Add at least one H2 or H3 that asks a question. Example: \"How does X work?\""
+msgstr "Додайте принаймні один заголовок H2 або H3 у формі запитання. Наприклад: «Як працює X?»"
+
+#: includes/score-engine.php:191
+msgid "Structured content (3+ H2 sections)"
+msgstr "Структурований контент (3+ розділів H2)"
+
+#: includes/score-engine.php:194
+msgid "Add at least 3 H2 headings — LLMs use structure to navigate content."
+msgstr "Додайте щонайменше 3 заголовки H2 — LLM використовують структуру для навігації контентом."
+
+#: includes/score-engine.php:198
+msgid "Lists or steps (LLM-friendly format)"
+msgstr "Списки або кроки (зручний формат для LLM)"
+
+#: includes/score-engine.php:201
+msgid "Use at least one bulleted or numbered list — LLMs extract these as answers."
+msgstr "Використовуйте принаймні один маркований або нумерований список — LLM витягують їх як відповіді."
+
+#: includes/score-engine.php:205
+msgid "External source / citation (builds trust)"
+msgstr "Зовнішнє джерело / цитування (підвищує довіру)"
+
+#: includes/score-engine.php:208
+msgid "Link to at least one external authoritative source — LLMs weight citation graph."
+msgstr "Додайте посилання принаймні на одне авторитетне зовнішнє джерело — LLM враховують граф цитування."
+
+#: includes/score-engine.php:212
+msgid "Length 800-2,500 words (LLM extraction sweet spot)"
+msgstr "Обсяг 800–2500 слів (оптимально для LLM)"
+
+#: includes/score-engine.php:215
+msgid "LLMs prefer 800-2,500 word posts. Current: "
+msgstr "LLM надають перевагу записам обсягом 800–2500 слів. Поточний обсяг: "
+
+#: includes/score-engine.php:219
+msgid "Author byline (E-E-A-T signal)"
+msgstr "Ім’я автора (сигнал E-E-A-T)"
+
+#: includes/score-engine.php:222
+msgid "Assign an author with a filled bio."
+msgstr "Призначте автора із заповненою біографією."
+
+#: includes/score-engine.php:226
+msgid "Updated within last 12 months (recency signal)"
+msgstr "Оновлено за останні 12 місяців (сигнал актуальності)"
+
+#: includes/score-engine.php:229
+msgid "Refresh / re-publish the post. LLMs prefer recent sources."
+msgstr "Оновіть або повторно опублікуйте запис. LLM надають перевагу свіжим джерелам."
+
+#: includes/score-engine.php:276
+msgid "SEO Score"
+msgstr "Оцінка SEO"
+
+#: includes/score-engine.php:277
+msgid "AI Search Score"
+msgstr "Оцінка ШІ-пошуку"
+
+#: includes/score-engine.php:279
+msgid "Click an unchecked item below to see what to fix."
+msgstr "Натисніть на невиконаний пункт нижче, щоб побачити, що потрібно виправити."
+
+#: includes/score-engine.php:280
+msgid "SEO = Google blue links · AI Search = ChatGPT/Claude/Gemini citation readiness"
+msgstr "SEO = класичні посилання Google · ШІ-пошук = готовність до цитування в ChatGPT/Claude/Gemini"
+
+#: includes/score-engine.php:290
+#, php-format
+msgid "Checklist (SEO: %1$d/%2$d · AI Search: %3$d/%4$d)"
+msgstr "Чекліст (SEO: %1$d/%2$d · ШІ-пошук: %3$d/%4$d)"
+
+#: includes/score-engine.php:297
+msgid "SEO Checks"
+msgstr "Перевірки SEO"
+
+#: includes/score-engine.php:308
+msgid "AI Search Checks"
+msgstr "Перевірки ШІ-пошуку"
+
+#: includes/settings.php:76
+msgid "Configure default SEO, schema, Google Search Console and AI search behavior."
+msgstr "Налаштуйте стандартну поведінку SEO, Schema, Google Search Console та ШІ-пошуку."
+
+#: includes/settings.php:82
+msgid "General"
+msgstr "Загальні"
+
+#: includes/settings.php:83
+msgid "Schema & Local"
+msgstr "Schema та локальне SEO"
+
+#: includes/settings.php:84
+msgid "Search Console"
+msgstr "Search Console"
+
+#: includes/settings.php:88
+msgid "Tools"
+msgstr "Інструменти"
+
+#: includes/settings.php:163
+msgid "Organization Schema"
+msgstr "Schema організації"
+
+#: includes/settings.php:165 includes/settings.php:172
+#: includes/settings.php:181 includes/settings.php:188
+msgid "Enabled"
+msgstr "Увімкнено"
+
+#: includes/settings.php:166 includes/settings.php:173
+#: includes/settings.php:182 includes/settings.php:189
+msgid "Disabled"
+msgstr "Вимкнено"
+
+#: includes/settings.php:170
+msgid "FAQ Schema"
+msgstr "FAQ Schema"
+
+#: includes/settings.php:179
+msgid "Video Schema"
+msgstr "Video Schema"
+
+#: includes/settings.php:186
+msgid "Multiple Schema Types"
+msgstr "Кілька типів Schema"
+
+#: includes/settings.php:205
+msgid "See your real keyword positions, impressions and clicks inside Clarity — without writing a single line of code."
+msgstr "Переглядайте реальні позиції ключових слів, покази та кліки прямо в Clarity — без жодного рядка коду."
+
+#: includes/settings.php:231
+msgid "Search Console is connected to Google Site Kit"
+msgstr "Search Console підключено через Google Site Kit"
+
+#: includes/settings.php:233
+#, php-format
+msgid "Property %s. View your keyword performance in the Site Kit dashboard."
+msgstr "Ресурс %s. Переглядайте ефективність ключових слів на панелі Site Kit."
+
+#: includes/settings.php:235
+msgid "Open Site Kit dashboard"
+msgstr "Відкрити панель Site Kit"
+
+#: includes/settings.php:244 includes/settings.php:252
+msgid "1 step away from keyword tracking"
+msgstr "1 крок до відстеження ключових слів"
+
+#: includes/settings.php:245
+msgid "You have Google Site Kit installed. Connect its Search Console module — Clarity reads from it automatically."
+msgstr "У вас уже встановлено Google Site Kit. Підключіть його модуль Search Console — Clarity зчитуватиме дані автоматично."
+
+#: includes/settings.php:246
+msgid "Open Site Kit settings →"
+msgstr "Відкрити налаштування Site Kit →"
+
+#: includes/settings.php:253
+msgid "Google Site Kit is installed but not activated. Activate it and Clarity pulls Search Console data for you automatically."
+msgstr "Google Site Kit встановлено, але не активовано. Активуйте його — і Clarity автоматично підтягуватиме дані Search Console."
+
+#: includes/settings.php:254
+msgid "Activate Site Kit →"
+msgstr "Активувати Site Kit →"
+
+#: includes/settings.php:265
+msgid "Use Google Site Kit (recommended)"
+msgstr "Використовуйте Google Site Kit (рекомендовано)"
+
+#: includes/settings.php:266
+msgid "Google's own free plugin. Sign in with your Google account once — no copying keys, no expiring tokens."
+msgstr "Офіційний безкоштовний плагін Google. Увійдіть в акаунт Google один раз — без копіювання ключів і токенів, що закінчуються."
+
+#: includes/settings.php:270
+msgid "How it works:"
+msgstr "Як це працює:"
+
+#: includes/settings.php:271
+msgid "Install Site Kit, click \"Sign in with Google\", give it Search Console access. Clarity reads the connection from Site Kit — no setup on this page."
+msgstr "Встановіть Site Kit, натисніть «Увійти через Google» та надайте доступ до Search Console. Clarity зчитує підключення із Site Kit — жодних налаштувань на цій сторінці не потрібно."
+
+#: includes/settings.php:274
+msgid "Install Site Kit (free)"
+msgstr "Встановити Site Kit (безкоштовно)"
+
+#: includes/settings.php:275
+msgid "Learn more →"
+msgstr "Дізнатися більше →"
+
+#: includes/settings.php:284
+msgid "Even simpler with Clarity Pro"
+msgstr "Ще простіше з Clarity Pro"
+
+#: includes/settings.php:285
+msgid "One-click \"Connect with Google\" — no extra plugins. Keyword reports + AI search visibility inside Clarity."
+msgstr "Підключення «Увійти через Google» в один клік — без додаткових плагінів. Звіти щодо ключових слів + видимість у ШІ-пошуку прямо в Clarity."
+
+#: includes/settings.php:292
+msgid "Advanced: paste an access token manually (developers only)"
+msgstr "Додатково: вставити токен доступу вручну (лише для розробників)"
+
+#: includes/settings.php:295
+#, php-format
+msgid "For developers comfortable with OAuth: get a token via the %s using the scope %s, then paste below. Tokens expire after ~1 hour."
+msgstr "Для розробників, знайомих з OAuth: отримайте токен через %s з областю доступу %s і вставте нижче. Токени діють приблизно 1 годину."
+
+#: includes/settings.php:297
+msgid "Access Token"
+msgstr "Токен доступу"
+
+#: includes/settings.php:301
+msgid "Site URL"
+msgstr "URL сайту"
+
+#: includes/settings.php:303
+msgid "Format: sc-domain:yourdomain.com (Domain property) or https://yourdomain.com/ (URL prefix property)"
+msgstr "Формат: sc-domain:yourdomain.com (доменний ресурс) або https://yourdomain.com/ (ресурс із префіксом URL)"
+
+#: includes/settings.php:312
+msgid "Import meta titles, descriptions, and focus keywords from another SEO plugin. Existing Clarity SEO data will not be overwritten."
+msgstr "Імпортуйте метазаголовки, описи та фокусні ключові слова з іншого SEO-плагіна. Наявні дані Clarity SEO не буде перезаписано."
+
+#: includes/settings.php:315
+msgid "Import Source"
+msgstr "Джерело імпорту"
+
+#: includes/settings.php:322
+msgid "Import SEO data? Existing Clarity SEO fields will not be overwritten."
+msgstr "Імпортувати SEO-дані? Наявні поля Clarity SEO не буде перезаписано."
+
+#: includes/settings.php:322
+msgid "Import Now"
+msgstr "Імпортувати зараз"
+
+#: includes/settings.php:329
+msgid "Quick Tools"
+msgstr "Швидкі інструменти"
+
+#: includes/settings.php:330
+msgid "Auto-generate meta titles and descriptions for all published posts and pages that don't have them yet."
+msgstr "Автоматично згенеруйте метазаголовки й метаописи для всіх опублікованих записів і сторінок, де їх ще немає."
+
+#: includes/settings.php:343
+msgid "Generate meta titles and descriptions for all posts missing them?"
+msgstr "Згенерувати метазаголовки та метаописи для всіх записів, у яких вони відсутні?"
+
+#: includes/settings.php:345
+msgid "Processing..."
+msgstr "Обробка..."
+
+#: includes/settings.php:354
+msgid "titles,"
+msgstr "заголовків,"
+
+#: includes/settings.php:354
+msgid "descriptions generated."
+msgstr "описів згенеровано."
+
+#: includes/settings.php:357
+msgid "Error occurred."
+msgstr "Сталася помилка."
+
+#: includes/settings.php:363
+msgid "Request failed."
+msgstr "Помилка запиту."
+
+#: includes/settings.php:379
+msgid "From URL"
+msgstr "Вихідний URL"
+
+#: includes/settings.php:380 includes/settings.php:408
+msgid "To URL"
+msgstr "Цільовий URL"
+
+#: includes/settings.php:381
+msgid "Action"
+msgstr "Дія"
+
+#: includes/settings.php:391
+msgid "Delete"
+msgstr "Видалити"
+
+#: includes/settings.php:399
+msgid "No redirects configured yet."
+msgstr "Перенаправлень ще не налаштовано."
+
+#: includes/settings.php:404
+msgid "From URL (path or regex)"
+msgstr "Вихідний URL (шлях або regex)"
+
+#: includes/settings.php:413
+msgid "Add Redirect"
+msgstr "Додати перенаправлення"
+
+#: includes/setup-wizard.php:17
+msgid "Unauthorized access."
+msgstr "Неавторизований доступ."
+
+#: includes/setup-wizard.php:53
+msgid "Your Clarity SEO is set up. Pick your next move below."
+msgstr "Ваш Clarity SEO налаштовано. Оберіть наступний крок нижче."
+
+#: includes/setup-wizard.php:54
+msgid "3 minutes to set the SEO basics for your whole site."
+msgstr "3 хвилини, щоб задати базове SEO для всього сайту."
+
+#: includes/setup-wizard.php:64
+msgid "Setup complete — nice work"
+msgstr "Налаштування завершено — чудова робота"
+
+#: includes/setup-wizard.php:65
+msgid "You can revisit any of these settings any time."
+msgstr "Ви можете повернутися до будь-якого з цих налаштувань у будь-який момент."
+
+#: includes/setup-wizard.php:67
+msgid "Open dashboard"
+msgstr "Відкрити панель керування"
+
+#: includes/setup-wizard.php:68
+msgid "Run SEO audit"
+msgstr "Запустити SEO-аудит"
+
+#: includes/setup-wizard.php:69
+msgid "All settings"
+msgstr "Усі налаштування"
+
+#: includes/setup-wizard.php:76
+msgid "One more thing — connect Search Console"
+msgstr "І ще одне — підключіть Search Console"
+
+#: includes/setup-wizard.php:77
+msgid "Install Google Site Kit (free) and your real keyword positions, impressions and clicks appear inside Clarity automatically. It's the single biggest value-add in the free version."
+msgstr "Встановіть Google Site Kit (безкоштовно) — і реальні позиції ключових слів, покази та кліки автоматично з’являться в Clarity. Це найбільша перевага безкоштовної версії."
+
+#: includes/setup-wizard.php:78
+msgid "Install Site Kit"
+msgstr "Встановити Site Kit"
+
+#: includes/setup-wizard.php:79
+msgid "See setup guide →"
+msgstr "Переглянути інструкцію →"
+
+#: includes/setup-wizard.php:89
+msgid "Brand & schema"
+msgstr "Бренд і Schema"
+
+#: includes/setup-wizard.php:92 includes/setup-wizard.php:132
+msgid "Contact & social"
+msgstr "Контакти й соцмережі"
+
+#: includes/setup-wizard.php:95 includes/setup-wizard.php:155
+msgid "Optional polish"
+msgstr "Додаткові штрихи"
+
+#: includes/setup-wizard.php:97
+msgid "Save once at the end"
+msgstr "Збережіть один раз наприкінці"
+
+#: includes/setup-wizard.php:105
+msgid "Your brand & schema"
+msgstr "Ваш бренд і Schema"
+
+#: includes/setup-wizard.php:106
+msgid "Powers your Organization schema and Open Graph defaults. Helps Google show your logo and name in search."
+msgstr "Живить вашу розмітку Organization Schema та стандартні параметри Open Graph. Допомагає Google показувати ваш логотип і назву в пошуку."
+
+#: includes/setup-wizard.php:109
+msgid "Organization / site description"
+msgstr "Опис організації / сайту"
+
+#: includes/setup-wizard.php:110
+msgid "A one-liner about what your site does."
+msgstr "Одне речення про те, чим займається ваш сайт."
+
+#: includes/setup-wizard.php:115
+msgid "Logo URL"
+msgstr "URL логотипа"
+
+#: includes/setup-wizard.php:119
+msgid "Default share image (OG)"
+msgstr "Зображення для поширення за замовчуванням (OG)"
+
+#: includes/setup-wizard.php:125
+msgid "Default keywords"
+msgstr "Ключові слова за замовчуванням"
+
+#: includes/setup-wizard.php:126
+msgid "comma, separated, keywords"
+msgstr "ключові, слова, через, кому"
+
+#: includes/setup-wizard.php:133
+msgid "Lets Google show your phone number, social profiles and verified contact in rich results."
+msgstr "Дозволяє Google показувати ваш номер телефону, профілі соцмереж і підтверджені контакти у розширених результатах."
+
+#: includes/setup-wizard.php:137
+msgid "Phone"
+msgstr "Телефон"
+
+#: includes/setup-wizard.php:141
+msgid "Type"
+msgstr "Тип"
+
+#: includes/setup-wizard.php:147
+msgid "Social profiles"
+msgstr "Профілі соцмереж"
+
+#: includes/setup-wizard.php:149
+msgid "Comma-separated URLs"
+msgstr "URL-адреси через кому"
+
+#: includes/setup-wizard.php:155
+msgid "skip if not relevant"
+msgstr "пропустіть, якщо не актуально"
+
+#: includes/setup-wizard.php:159
+msgid "Local SEO — business address"
+msgstr "Локальне SEO — адреса компанії"
+
+#: includes/setup-wizard.php:160
+msgid "Street, city, country (only if you have a physical location)"
+msgstr "Вулиця, місто, країна (лише якщо маєте фізичну адресу)"
+
+#: includes/setup-wizard.php:163
+msgid "Geo coordinates"
+msgstr "Геокоординати"
+
+#: includes/setup-wizard.php:171
+msgid "Auto-fill missing image alt text"
+msgstr "Автозаповнення відсутнього alt-тексту зображень"
+
+#: includes/setup-wizard.php:171
+msgid "Uses post title as fallback alt when none is set."
+msgstr "Використовує заголовок запису як резервний alt-текст, якщо його не вказано."
+
+#: includes/setup-wizard.php:178
+msgid "Finish setup →"
+msgstr "Завершити налаштування →"
+
+#: includes/setup-wizard.php:179
+msgid "All fields are optional — Clarity SEO works fine with defaults."
+msgstr "Усі поля необов’язкові — Clarity SEO чудово працює зі стандартними налаштуваннями."
+
+#: includes/tracking.php:75
+msgid "Weekly SEO Report"
+msgstr "Щотижневий SEO-звіт"
+
+#: includes/tracking.php:76
+msgid "Keyword Positions:"
+msgstr "Позиції ключових слів:"
+
+#: includes/v290-redesign.php:47 includes/v290-redesign.php:57
+msgid "Meta titles & descriptions"
+msgstr "Метазаголовки й метаописи"
+
+#: includes/v290-redesign.php:49
+msgid "No published posts yet — add one to start optimising."
+msgstr "Опублікованих записів ще немає — додайте перший, щоб почати оптимізацію."
+
+#: includes/v290-redesign.php:60
+#, php-format
+msgid "%1$d of %2$d posts have meta data (%3$d%%)"
+msgstr "%1$d із %2$d записів мають метадані (%3$d%%)"
+
+#: includes/v290-redesign.php:61
+msgid "Generate missing →"
+msgstr "Згенерувати відсутні →"
+
+#: includes/v290-redesign.php:69
+msgid "XML sitemap"
+msgstr "XML-карта сайту"
+
+#: includes/v290-redesign.php:72
+#, php-format
+msgid "Live at %s"
+msgstr "Доступна за адресою %s"
+
+#: includes/v290-redesign.php:73
+msgid "View sitemap →"
+msgstr "Переглянути карту сайту →"
+
+#: includes/v290-redesign.php:79
+msgid "AI search visibility (/llms.txt)"
+msgstr "Видимість у ШІ-пошуку (/llms.txt)"
+
+#: includes/v290-redesign.php:81
+msgid "Site discoverable by ChatGPT / Claude / Gemini / Perplexity."
+msgstr "Сайт доступний для виявлення ChatGPT / Claude / Gemini / Perplexity."
+
+#: includes/v290-redesign.php:89
+msgid "Schema.org markup"
+msgstr "Розмітка Schema.org"
+
+#: includes/v290-redesign.php:91
+msgid "Active on posts, pages and products."
+msgstr "Активна для записів, сторінок і товарів."
+
+#: includes/v290-redesign.php:91
+msgid "Disabled in settings."
+msgstr "Вимкнено в налаштуваннях."
+
+#: includes/v290-redesign.php:107
+#, php-format
+msgid "Connected via Site Kit (%s) — keyword data live in Clarity."
+msgstr "Підключено через Site Kit (%s) — дані про ключові слова доступні в Clarity."
+
+#: includes/v290-redesign.php:108
+msgid "Connected — keyword position data flowing in."
+msgstr "Підключено — дані про позиції ключових слів надходять."
+
+#: includes/v290-redesign.php:110
+msgid "Not connected — connect for keyword tracking."
+msgstr "Не підключено — підключіть для відстеження ключових слів."
+
+#: includes/v290-redesign.php:112
+msgid "View keywords →"
+msgstr "Переглянути ключові слова →"
+
+#: includes/v290-redesign.php:112
+msgid "Connect GSC →"
+msgstr "Підключити GSC →"
+
+#: includes/v290-redesign.php:121
+msgid "Organization info"
+msgstr "Дані організації"
+
+#: includes/v290-redesign.php:123
+msgid "Logo and contact info configured."
+msgstr "Логотип і контактні дані налаштовано."
+
+#: includes/v290-redesign.php:123
+msgid "Add a logo URL for richer Schema.org output."
+msgstr "Додайте URL логотипа для багатшої розмітки Schema.org."
+
+#: includes/v290-redesign.php:144
+#, php-format
+msgid "Site SEO health: %1$d of %2$d things set up"
+msgstr "Стан SEO сайту: налаштовано %1$d із %2$d пунктів"
+
+#: includes/v290-redesign.php:147
+msgid "Click any item that needs attention to fix it."
+msgstr "Натисніть на будь-який пункт, що потребує уваги, щоб виправити його."
+
+#: includes/v290-redesign.php:191
+msgid "Connected · view performance"
+msgstr "Підключено · переглянути показники"
+
+#: includes/v290-redesign.php:191
+msgid "Connect for keyword tracking →"
+msgstr "Підключити для відстеження ключових слів →"
+
+#: includes/v290-redesign.php:200
+msgid "Traffic + behaviour"
+msgstr "Трафік + поведінка"
+
+#: includes/v290-redesign.php:209
+msgid "/llms.txt for ChatGPT, Claude, Gemini"
+msgstr "/llms.txt для ChatGPT, Claude, Gemini"
+
+#: includes/v290-redesign.php:217
+msgid "Run full SEO audit"
+msgstr "Запустити повний SEO-аудит"
+
+#: includes/v290-redesign.php:218
+msgid "30+ checks · one-click fixes"
+msgstr "30+ перевірок · виправлення в один клік"

@@ -1,0 +1,2066 @@
+# Copyright (C) 2026 PluginJoy by SiteBirds
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: clarity-seo 2.9.7\n"
+"Report-Msgid-Bugs-To: https://pluginjoy.com/support/\n"
+"POT-Creation-Date: 2026-12-16 10:01+0000\n"
+"PO-Revision-Date: 2026-12-16 10:01+0000\n"
+"Last-Translator: PluginJoy by SiteBirds <hello@sitebirds.com>\n"
+"Language-Team: 한국어 <hello@sitebirds.com>\n"
+"Language: ko_KR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: clarity-seo\n"
+
+#: clarity-seo.php:394 clarity-seo.php:407
+msgid "Unauthorized"
+msgstr "권한이 없습니다"
+
+#: clarity-seo.php:503 includes/admin-menu.php:45 includes/settings.php:76
+msgid "Settings"
+msgstr "설정"
+
+#: clarity-seo.php:506
+msgid "Get Pro"
+msgstr "Pro 구매"
+
+#: clarity-seo.php:708
+msgid "Is Clarity SEO helping?"
+msgstr "Clarity SEO가 도움이 되고 있나요?"
+
+#: clarity-seo.php:709
+msgid "A 5-star review on WordPress.org takes 60 seconds and is the single biggest thing that helps other people discover the plugin. Thanks for considering it."
+msgstr "WordPress.org에 별 5개 리뷰를 남기는 데 60초면 충분하며, 다른 사용자들이 이 플러그인을 발견하는 데 가장 큰 힘이 됩니다. 검토해 주셔서 감사합니다."
+
+#: clarity-seo.php:713
+msgid "Leave a 5-star review"
+msgstr "별 5개 리뷰 남기기"
+
+#: clarity-seo.php:716
+msgid "I already reviewed"
+msgstr "이미 리뷰를 남겼습니다"
+
+#: clarity-seo.php:719
+msgid "Maybe later"
+msgstr "나중에 하기"
+
+#: clarity-seo.php:782
+msgid "Helpful? A review on WordPress.org helps other site owners discover Clarity SEO."
+msgstr "도움이 되셨나요? WordPress.org 리뷰는 다른 사이트 운영자가 Clarity SEO를 발견하는 데 큰 도움이 됩니다."
+
+#: clarity-seo.php:784
+msgid "Leave a review →"
+msgstr "리뷰 남기기 →"
+
+#: clarity-seo.php:787
+msgid "Dismiss"
+msgstr "닫기"
+
+#: clarity-seo.php:837
+msgid "Get the free AI SEO checklist + product updates"
+msgstr "무료 AI SEO 체크리스트 + 제품 업데이트 받기"
+
+#: clarity-seo.php:838
+msgid "Roughly one email per month. Unsubscribe anytime, no spam. We will also let you know when new features ship."
+msgstr "월 1회 정도 이메일을 보내드립니다. 스팸 없이 언제든 구독을 취소할 수 있으며, 새 기능 출시 소식도 전해드립니다."
+
+#: clarity-seo.php:842
+msgid "Subscribe me"
+msgstr "구독하기"
+
+#: clarity-seo.php:844
+msgid "No thanks"
+msgstr "괜찮습니다"
+
+#: clarity-seo.php:870
+msgid "Please enter a valid email."
+msgstr "올바른 이메일 주소를 입력해 주세요."
+
+#: clarity-seo.php:876
+msgid "Thanks! Check your inbox for the AI SEO checklist."
+msgstr "감사합니다! 받은편지함에서 AI SEO 체크리스트를 확인하세요."
+
+#: clarity-seo.php:877
+msgid "Could not subscribe right now. Try again later."
+msgstr "지금은 구독을 처리할 수 없습니다. 잠시 후 다시 시도해 주세요."
+
+#: clarity-seo.php:878
+msgid "Network error. Try again later."
+msgstr "네트워크 오류가 발생했습니다. 잠시 후 다시 시도해 주세요."
+
+#: includes/admin-header.php:69 includes/admin-menu.php:127
+#: includes/admin-menu.php:130 includes/admin-menu.php:535
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/admin-header.php:70
+msgid "License, Pro settings, and AI visibility — all your Pro features in one place."
+msgstr "라이선스, Pro 설정, AI 가시성 등 모든 Pro 기능을 한곳에서 관리하세요."
+
+#: includes/admin-header.php:75
+msgid "License"
+msgstr "라이선스"
+
+#: includes/admin-header.php:76
+msgid "Pro Settings"
+msgstr "Pro 설정"
+
+#: includes/admin-header.php:77
+msgid "AI Visibility"
+msgstr "AI 가시성"
+
+#: includes/admin-header.php:86 includes/admin-menu.php:56
+#: includes/admin-menu.php:57
+msgid "Upgrade to Pro"
+msgstr "Pro로 업그레이드"
+
+#: includes/admin-header.php:87
+msgid "Unlock AI Visibility, advanced schema, GSC keyword tracking and more."
+msgstr "AI 가시성, 고급 스키마, GSC 키워드 추적 등 다양한 기능을 잠금 해제하세요."
+
+#: includes/admin-menu.php:25 includes/admin-menu.php:26
+msgid "Clarity SEO"
+msgstr "Clarity SEO"
+
+#: includes/admin-menu.php:43 includes/admin-menu.php:295
+msgid "Dashboard"
+msgstr "대시보드"
+
+#: includes/admin-menu.php:44 includes/audit.php:419
+msgid "SEO Audit"
+msgstr "SEO 감사"
+
+#: includes/admin-menu.php:48 includes/admin-menu.php:397
+#: includes/redirections.php:103 includes/settings.php:87
+msgid "404 Monitor"
+msgstr "404 모니터"
+
+#: includes/admin-menu.php:49 includes/audit.php:391
+#: includes/setup-wizard.php:51
+msgid "Setup Wizard"
+msgstr "설정 마법사"
+
+#: includes/admin-menu.php:296
+msgid "Lightweight SEO + AI search visibility — built for the AI search era."
+msgstr "AI 검색 시대를 위해 설계된 초경량 SEO + AI 검색 가시성 플러그인."
+
+#: includes/admin-menu.php:318
+msgid "Finish your Setup Wizard"
+msgstr "설정 마법사 완료하기"
+
+#: includes/admin-menu.php:319
+msgid "Get the best out of Clarity SEO — 3-minute setup walks you through the essentials."
+msgstr "Clarity SEO를 최대한 활용하세요 — 3분 설정으로 핵심 구성을 빠르게 안내해 드립니다."
+
+#: includes/admin-menu.php:320
+msgid "Start Setup"
+msgstr "설정 시작"
+
+#: includes/admin-menu.php:326
+msgid "Setup complete"
+msgstr "설정 완료"
+
+#: includes/admin-menu.php:327
+msgid "Clarity is configured and running on your site."
+msgstr "Clarity가 사이트에 구성되어 정상 실행 중입니다."
+
+#: includes/admin-menu.php:333
+msgid "Open Posts list"
+msgstr "글 목록 열기"
+
+#: includes/admin-menu.php:333
+msgid "Posts"
+msgstr "글"
+
+#: includes/admin-menu.php:334
+msgid "Open Pages list"
+msgstr "페이지 목록 열기"
+
+#: includes/admin-menu.php:334 includes/gsc-sitekit.php:201
+msgid "Pages"
+msgstr "페이지"
+
+#: includes/admin-menu.php:335
+msgid "Open 404 Monitor"
+msgstr "404 모니터 열기"
+
+#: includes/admin-menu.php:335 includes/audit.php:364
+msgid "404 Errors"
+msgstr "404 오류"
+
+#: includes/admin-menu.php:336
+msgid "Open 404 Monitor — last 7 days"
+msgstr "404 모니터 열기 — 최근 7일"
+
+#: includes/admin-menu.php:336
+msgid "Last 7 Days"
+msgstr "최근 7일"
+
+#: includes/admin-menu.php:341
+msgid "Quick Optimize"
+msgstr "빠른 최적화"
+
+#: includes/admin-menu.php:342
+msgid "Auto-generate missing meta titles and descriptions for all published posts and pages."
+msgstr "공개된 모든 글과 페이지에서 누락된 메타 제목과 메타 설명을 자동으로 생성합니다."
+
+#: includes/admin-menu.php:344 includes/settings.php:333
+msgid "Generate Missing Meta Data"
+msgstr "누락된 메타 데이터 생성"
+
+#: includes/admin-menu.php:354
+msgid "Working..."
+msgstr "작업 중..."
+
+#: includes/admin-menu.php:367 includes/settings.php:354
+msgid "Done!"
+msgstr "완료!"
+
+#: includes/admin-menu.php:368
+msgid "titles"
+msgstr "개 제목"
+
+#: includes/admin-menu.php:369
+msgid "descriptions generated"
+msgstr "개 설명 생성됨"
+
+#: includes/admin-menu.php:370 includes/settings.php:354
+msgid "posts checked"
+msgstr "개 글 확인됨"
+
+#: includes/admin-menu.php:380
+msgid "Network error"
+msgstr "네트워크 오류"
+
+#: includes/admin-menu.php:389
+msgid "Free Features"
+msgstr "무료 기능"
+
+#: includes/admin-menu.php:391
+msgid "Meta Tags & Open Graph"
+msgstr "메타 태그 및 오픈 그래프"
+
+#: includes/admin-menu.php:392
+msgid "Schema.org Markup"
+msgstr "Schema.org 마크업"
+
+#: includes/admin-menu.php:393 includes/audit.php:58
+msgid "XML Sitemap"
+msgstr "XML 사이트맵"
+
+#: includes/admin-menu.php:394
+msgid "Readability Analysis"
+msgstr "가독성 분석"
+
+#: includes/admin-menu.php:395
+msgid "Focus Keywords"
+msgstr "포커스 키워드"
+
+#: includes/admin-menu.php:396
+msgid "301 Redirects"
+msgstr "301 리디렉션"
+
+#: includes/admin-menu.php:398
+msgid "GSC Integration"
+msgstr "GSC 연동"
+
+#: includes/admin-menu.php:402
+msgid "Quick Links"
+msgstr "빠른 링크"
+
+#: includes/admin-menu.php:404 includes/audit.php:61
+msgid "View Sitemap"
+msgstr "사이트맵 보기"
+
+#: includes/admin-menu.php:405
+msgid "View Robots.txt"
+msgstr "Robots.txt 보기"
+
+#: includes/admin-menu.php:406 includes/settings.php:202
+#: includes/v290-redesign.php:102
+msgid "Google Search Console"
+msgstr "Google Search Console"
+
+#: includes/admin-menu.php:407
+msgid "PluginJoy.com"
+msgstr "PluginJoy.com"
+
+#: includes/admin-menu.php:418
+msgid "Clarity SEO Pro is unlocked on this site"
+msgstr "이 사이트에서 Clarity SEO Pro가 잠금 해제되었습니다"
+
+#: includes/admin-menu.php:419
+msgid "AI Meta Suggestions, AI Visibility Tracker, Advanced Schema and priority support are now active. Open any post to see the AI metabox in the sidebar, or visit AI Visibility to set up tracking."
+msgstr "AI 메타 제안, AI 가시성 트래커, 고급 스키마 및 우선 지원이 이제 활성화되었습니다. 아무 글이나 열어 사이드바의 AI 메타박스를 확인하거나 AI 가시성 메뉴에서 추적을 설정하세요."
+
+#: includes/admin-menu.php:422
+msgid "Open AI Visibility"
+msgstr "AI 가시성 열기"
+
+#: includes/admin-menu.php:423
+msgid "License details →"
+msgstr "라이선스 상세 정보 →"
+
+#: includes/admin-menu.php:433
+msgid "Premium AI included. Click and it works."
+msgstr "프리미엄 AI 기본 포함. 클릭 한 번으로 바로 작동합니다."
+
+#: includes/admin-menu.php:434
+msgid "No OpenAI or Claude account needed. Pro includes monthly AI credits powered by Claude Sonnet 4.6 (top-tier quality). AI Meta Suggestions, AI Visibility Tracker, advanced schema, and priority support — for non-technical users too."
+msgstr "OpenAI나 Claude 계정이 필요 없습니다. Pro 플랜에는 최상급 품질의 Claude Sonnet 4.6 기반 월간 AI 크레딧이 포함되어 있습니다. 비전문가도 쉽게 쓰는 AI 메타 제안, AI 가시성 트래커, 고급 스키마 및 우선 지원을 경험하세요."
+
+#: includes/admin-menu.php:435
+msgid "From €4.95/mo · 50 AI credits/mo included · top up any time"
+msgstr "월 €4.95부터 · 월 50 AI 크레딧 포함 · 언제든 추가 충전 가능"
+
+#: includes/admin-menu.php:438 includes/admin-menu.php:494
+msgid "Get Clarity SEO Pro"
+msgstr "Clarity SEO Pro 구매"
+
+#: includes/admin-menu.php:439
+msgid "See Free vs Pro →"
+msgstr "Free vs Pro 비교 보기 →"
+
+#: includes/admin-menu.php:448
+#, php-format
+msgid "Made with ❤️ by %s"
+msgstr "%s에서 ❤️을 담아 제작"
+
+#: includes/admin-menu.php:450
+msgid "pluginjoy.com"
+msgstr "pluginjoy.com"
+
+#: includes/admin-menu.php:452 includes/admin-menu.php:597
+msgid "Support"
+msgstr "지원"
+
+#: includes/admin-menu.php:454
+msgid "Leave a Review"
+msgstr "리뷰 남기기"
+
+#: includes/admin-menu.php:490
+msgid "Clarity SEO Pro"
+msgstr "Clarity SEO Pro"
+
+#: includes/admin-menu.php:491
+msgid "The lightweight WordPress SEO plugin — built for the AI search era."
+msgstr "AI 검색 시대를 위해 설계된 초경량 워드프레스 SEO 플러그인."
+
+#: includes/admin-menu.php:492
+msgid "Get AI Meta Suggestions, AI Visibility tracking across ChatGPT, Claude, Gemini and Perplexity, advanced schema, multi-language SEO, and priority support. Same lightweight footprint, much sharper toolkit."
+msgstr "AI 메타 제안, ChatGPT·Claude·Gemini·Perplexity AI 가시성 추적, 고급 스키마, 다국어 SEO 및 우선 지원을 누리세요. 동일한 초경량 구조에 훨씬 강력한 도구를 더했습니다."
+
+#: includes/admin-menu.php:495
+msgid "Run free SEO audit first"
+msgstr "먼저 무료 SEO 감사 실행"
+
+#: includes/admin-menu.php:498
+msgid "✓ All free features included"
+msgstr "✓ 모든 무료 기능 포함"
+
+#: includes/admin-menu.php:499
+msgid "✓ 30-day money-back guarantee"
+msgstr "✓ 30일 환불 보장"
+
+#: includes/admin-menu.php:500
+msgid "✓ Priority support"
+msgstr "✓ 우선 지원"
+
+#: includes/admin-menu.php:515
+msgid "What you already have. What Pro adds."
+msgstr "이미 보유한 기능과 Pro에 추가되는 기능"
+
+#: includes/admin-menu.php:519
+msgid "Free"
+msgstr "무료"
+
+#: includes/admin-menu.php:520
+msgid "The lightweight foundation"
+msgstr "가볍고 탄탄한 기본기"
+
+#: includes/admin-menu.php:523
+msgid "Meta tags, Open Graph & Twitter Cards"
+msgstr "메타 태그, 오픈 그래프 및 트위터 카드"
+
+#: includes/admin-menu.php:524
+msgid "Schema.org markup (16+ types)"
+msgstr "Schema.org 마크업 (16종 이상)"
+
+#: includes/admin-menu.php:525
+msgid "Dynamic XML sitemap"
+msgstr "동적 XML 사이트맵"
+
+#: includes/admin-menu.php:526
+msgid "301 redirect manager + 404 monitor"
+msgstr "301 리디렉션 관리자 + 404 모니터"
+
+#: includes/admin-menu.php:527
+msgid "Readability & focus keywords"
+msgstr "가독성 분석 및 포커스 키워드"
+
+#: includes/admin-menu.php:528
+msgid "Google Search Console integration"
+msgstr "Google Search Console 연동"
+
+#: includes/admin-menu.php:529
+msgid "30-point SEO audit"
+msgstr "30개 항목 SEO 감사"
+
+#: includes/admin-menu.php:530
+msgid "Yoast & Rank Math import"
+msgstr "Yoast 및 Rank Math 가져오기"
+
+#: includes/admin-menu.php:536
+msgid "AI-first SEO superpowers"
+msgstr "AI 중심 SEO 핵심 기능"
+
+#: includes/admin-menu.php:539
+msgid "AI Meta Suggestions"
+msgstr "AI 메타 제안"
+
+#: includes/admin-menu.php:539
+msgid "titles & descriptions written for you"
+msgstr "클릭을 유도하는 제목과 설명을 AI가 자동 작성"
+
+#: includes/admin-menu.php:540
+msgid "AI Visibility Tracker"
+msgstr "AI 가시성 트래커"
+
+#: includes/admin-menu.php:540
+msgid "see how you appear in ChatGPT, Claude, Gemini, Perplexity"
+msgstr "ChatGPT, Claude, Gemini, Perplexity에서 브랜드 노출 현황 확인"
+
+#: includes/admin-menu.php:541
+msgid "Advanced Schema Pack"
+msgstr "고급 스키마 팩"
+
+#: includes/admin-menu.php:541
+msgid "Recipe, HowTo, Event, Course, Job, Software"
+msgstr "Recipe, HowTo, Event, Course, Job, Software"
+
+#: includes/admin-menu.php:542
+msgid "Multi-language SEO"
+msgstr "다국어 SEO"
+
+#: includes/admin-menu.php:542
+msgid "hreflang automation + AI translation hints"
+msgstr "hreflang 자동화 + AI 번역 힌트"
+
+#: includes/admin-menu.php:543
+msgid "WooCommerce SEO Pro"
+msgstr "WooCommerce SEO Pro"
+
+#: includes/admin-menu.php:543
+msgid "dynamic variables + variant-aware schema"
+msgstr "동적 변수 + 상품 옵션(변형) 인식 스키마"
+
+#: includes/admin-menu.php:544
+msgid "Bulk operations"
+msgstr "일괄 작업"
+
+#: includes/admin-menu.php:544
+msgid "AI-bulk meta edit, bulk schema apply"
+msgstr "AI 메타 일괄 편집, 스키마 일괄 적용"
+
+#: includes/admin-menu.php:545 includes/admin-menu.php:567
+msgid "Priority support"
+msgstr "우선 지원"
+
+#: includes/admin-menu.php:545
+msgid "24h response, direct dev access"
+msgstr "24시간 이내 응답, 개발자 직접 지원"
+
+#: includes/admin-menu.php:548
+msgid "See Pro pricing"
+msgstr "Pro 요금 보기"
+
+#: includes/admin-menu.php:556
+msgid "Why upgrade to Pro?"
+msgstr "왜 Pro로 업그레이드해야 할까요?"
+
+#: includes/admin-menu.php:559
+msgid "AI is the new search"
+msgstr "AI가 새로운 검색입니다"
+
+#: includes/admin-menu.php:560
+msgid "A growing share of search now happens inside ChatGPT, Claude, Gemini and Perplexity. Most SEO plugins are still optimising for Google only. Pro tracks and improves your visibility across all of them."
+msgstr "점점 더 많은 검색이 ChatGPT, Claude, Gemini, Perplexity 안에서 이루어지고 있습니다. 대부분의 SEO 플러그인은 여전히 Google만 최적화합니다. Pro는 모든 AI 검색 엔진에서의 가시성을 추적하고 개선합니다."
+
+#: includes/admin-menu.php:563
+msgid "Same speed, more power"
+msgstr "동일한 속도, 더 강력한 성능"
+
+#: includes/admin-menu.php:564
+msgid "Clarity SEO is under 100KB and adds zero JS/CSS to your frontend. Pro keeps that promise — all heavy lifting happens in admin or scheduled jobs, never on visitor requests."
+msgstr "Clarity SEO는 100KB 미만이며 프런트엔드에 JS/CSS를 전혀 추가하지 않습니다. Pro도 이 원칙을 유지합니다 — 모든 무거운 작업은 관리자 화면이나 예약 작업에서만 처리되며 방문자 요청에는 영향을 주지 않습니다."
+
+#: includes/admin-menu.php:568
+msgid "Direct line to the developer with 24-hour response on business days. Setup help, custom schema questions, edge cases — we have you covered."
+msgstr "영업일 기준 24시간 내 응답하는 개발자 직접 지원 채널. 초기 설정 도움, 맞춤 스키마 문의, 예외 상황까지 확실하게 지원합니다."
+
+#: includes/admin-menu.php:576
+msgid "Ready to rank in Google AND in ChatGPT?"
+msgstr "Google과 ChatGPT 모두에서 상위 노출될 준비가 되셨나요?"
+
+#: includes/admin-menu.php:577
+msgid "Get Clarity SEO Pro from PluginJoy. Annual subscription with all updates, or lifetime license. 30-day money-back guarantee."
+msgstr "PluginJoy에서 Clarity SEO Pro를 만나보세요. 모든 업데이트가 포함된 연간 구독 또는 평생 라이선스를 제공합니다. 30일 환불 보장."
+
+#: includes/admin-menu.php:578
+msgid "Get Clarity SEO Pro on PluginJoy"
+msgstr "PluginJoy에서 Clarity SEO Pro 구매하기"
+
+#: includes/admin-menu.php:585
+msgid "Looking for AI chatbot, lead capture and bookings on top of your site?"
+msgstr "사이트에 AI 챗봇, 리드 수집, 예약 기능까지 더하고 싶으신가요?"
+
+#: includes/admin-menu.php:586
+msgid "Try our companion product SiteBirds — a separate layer that complements Clarity SEO without replacing it."
+msgstr "자매 제품 SiteBirds를 사용해 보세요 — Clarity SEO를 대체하지 않고 보완하는 별도의 성장 레이어입니다."
+
+#: includes/admin-menu.php:588
+msgid "Visit sitebirds.com"
+msgstr "sitebirds.com 방문하기"
+
+#: includes/admin-menu.php:593
+#, php-format
+msgid "Clarity SEO by %s"
+msgstr "%s의 Clarity SEO"
+
+#: includes/admin-menu.php:599
+msgid "Leave a review"
+msgstr "리뷰 남기기"
+
+#: includes/audit-filters.php:175
+msgid "Posts missing a meta title"
+msgstr "메타 제목이 누락된 글"
+
+#: includes/audit-filters.php:175
+msgid "These posts don't have a Clarity SEO meta title yet. Edit a post → fill the \"SEO Title\" field in the Clarity metabox. Or use"
+msgstr "이 글들에는 아직 Clarity SEO 메타 제목이 없습니다. 글을 편집해 Clarity 메타박스의 \"SEO 제목\" 필드를 입력하거나 다음 기능을 사용하세요:"
+
+#: includes/audit-filters.php:176
+msgid "Posts missing a meta description"
+msgstr "메타 설명이 누락된 글"
+
+#: includes/audit-filters.php:176
+msgid "These posts don't have a Clarity SEO meta description yet. Edit a post → fill the \"Meta Description\" field in the Clarity metabox. Or use"
+msgstr "이 글들에는 아직 Clarity SEO 메타 설명이 없습니다. 글을 편집해 Clarity 메타박스의 \"메타 설명\" 필드를 입력하거나 다음 기능을 사용하세요:"
+
+#: includes/audit-filters.php:177
+msgid "Posts shorter than 300 words"
+msgstr "300단어 미만의 짧은 글"
+
+#: includes/audit-filters.php:177
+msgid "Search engines treat thin content poorly. Expand each post to at least 300 words covering the topic thoroughly."
+msgstr "검색 엔진은 내용이 빈약한 콘텐츠를 낮게 평가합니다. 주제를 충실히 다루도록 각 글을 최소 300단어 이상으로 보강하세요."
+
+#: includes/audit-filters.php:178
+msgid "Posts with low keyword density"
+msgstr "키워드 밀도가 낮은 글"
+
+#: includes/audit-filters.php:178
+msgid "Your focus keyword appears less than 0.5% of the time. Edit the post and naturally include the keyword more often (don't overdo it — 1-2% is healthy)."
+msgstr "포커스 키워드 출현 비율이 0.5% 미만입니다. 글을 편집해 키워드를 자연스럽게 더 포함하세요(과도한 반복은 피하고 1~2%가 이상적입니다)."
+
+#: includes/audit-filters.php:179
+msgid "Posts without internal links"
+msgstr "내부 링크가 없는 글"
+
+#: includes/audit-filters.php:179
+msgid "Add at least one link to another page on your site. Internal links help search engines understand site structure and keep readers exploring."
+msgstr "사이트 내 다른 페이지로 연결되는 링크를 최소 1개 이상 추가하세요. 내부 링크는 검색 엔진이 사이트 구조를 이해하고 독자가 계속 탐색하도록 돕습니다."
+
+#: includes/audit-filters.php:180
+msgid "Posts with long paragraphs"
+msgstr "문단이 긴 글"
+
+#: includes/audit-filters.php:180
+msgid "These posts have paragraphs over 150 words. Break them up — short paragraphs (40-80 words) read much easier on screen."
+msgstr "이 글들에는 150단어를 초과하는 문단이 있습니다. 화면에서 읽기 편하도록 짧은 문단(40~80단어)으로 나누세요."
+
+#: includes/audit-filters.php:181
+msgid "Posts with duplicate titles"
+msgstr "제목이 중복된 글"
+
+#: includes/audit-filters.php:181
+msgid "Two or more posts share the same title — Google may treat them as duplicates. Rewrite at least one title to be unique."
+msgstr "둘 이상의 글이 같은 제목을 공유하고 있어 Google이 중복 콘텐츠로 간주할 수 있습니다. 최소 하나의 제목을 고유하게 수정하세요."
+
+#: includes/audit-filters.php:197
+msgid "Auto-generate for all posts →"
+msgstr "모든 글에 대해 자동 생성 →"
+
+#: includes/audit-filters.php:201
+msgid "× Clear filter"
+msgstr "× 필터 지우기"
+
+#: includes/audit-filters.php:202
+msgid "Back to SEO Audit"
+msgstr "SEO 감사로 돌아가기"
+
+#: includes/audit.php:38
+msgid "HTTPS Enabled"
+msgstr "HTTPS 활성화됨"
+
+#: includes/audit.php:39
+msgid "Checks if your site uses HTTPS."
+msgstr "사이트가 HTTPS를 사용하는지 확인합니다."
+
+#: includes/audit.php:41
+msgid "Learn How"
+msgstr "방법 알아보기"
+
+#: includes/audit.php:47
+msgid "Permalink Structure"
+msgstr "고유주소 구조"
+
+#: includes/audit.php:48
+msgid "Ensures user-friendly URL structures."
+msgstr "사용자 친화적인 URL 구조를 사용하는지 확인합니다."
+
+#: includes/audit.php:50
+msgid "Check"
+msgstr "확인"
+
+#: includes/audit.php:59
+msgid "Verifies if sitemap.xml is accessible."
+msgstr "sitemap.xml에 정상적으로 접근할 수 있는지 확인합니다."
+
+#: includes/audit.php:68
+msgid "Robots.txt Exists"
+msgstr "Robots.txt 존재 여부"
+
+#: includes/audit.php:69
+msgid "Checks for robots.txt file."
+msgstr "robots.txt 파일이 있는지 확인합니다."
+
+#: includes/audit.php:71 includes/audit.php:367
+msgid "View"
+msgstr "보기"
+
+#: includes/audit.php:88
+msgid "Image Alt Tags"
+msgstr "이미지 Alt 태그"
+
+#: includes/audit.php:89
+msgid "Ensures images have alt attributes."
+msgstr "이미지에 alt 속성이 설정되어 있는지 확인합니다."
+
+#: includes/audit.php:91
+msgid "Add alt text →"
+msgstr "대체 텍스트 추가 →"
+
+#: includes/audit.php:99 includes/audit.php:113
+msgid "Meta Titles"
+msgstr "메타 제목"
+
+#: includes/audit.php:100 includes/audit.php:106
+msgid "Add at least one post to start the audit."
+msgstr "감사를 시작하려면 글을 최소 1개 이상 추가하세요."
+
+#: includes/audit.php:102 includes/audit.php:108 includes/v290-redesign.php:50
+msgid "Add post →"
+msgstr "글 추가 →"
+
+#: includes/audit.php:105 includes/audit.php:122
+msgid "Meta Descriptions"
+msgstr "메타 설명"
+
+#: includes/audit.php:114
+msgid "Posts and pages with a Clarity SEO meta title."
+msgstr "Clarity SEO 메타 제목이 설정된 글과 페이지입니다."
+
+#: includes/audit.php:116 includes/audit.php:125
+msgid "Auto-generate missing →"
+msgstr "누락된 항목 자동 생성 →"
+
+#: includes/audit.php:123
+msgid "Posts and pages with a Clarity SEO meta description."
+msgstr "Clarity SEO 메타 설명이 설정된 글과 페이지입니다."
+
+#: includes/audit.php:131
+msgid "Canonical Tags"
+msgstr "표준(Canonical) 태그"
+
+#: includes/audit.php:132
+msgid "Ensures canonical URLs are set."
+msgstr "표준(Canonical) URL이 설정되어 있는지 확인합니다."
+
+#: includes/audit.php:139
+msgid "Mobile Friendly"
+msgstr "모바일 친화성"
+
+#: includes/audit.php:140
+msgid "Check with Google Mobile-Friendly Test."
+msgstr "Google 모바일 친화성 테스트로 확인하세요."
+
+#: includes/audit.php:142 includes/audit.php:150
+msgid "Test Now"
+msgstr "지금 테스트"
+
+#: includes/audit.php:147
+msgid "Page Speed"
+msgstr "페이지 속도"
+
+#: includes/audit.php:148
+msgid "Test site speed with PageSpeed Insights."
+msgstr "PageSpeed Insights로 사이트 속도를 테스트하세요."
+
+#: includes/audit.php:155
+msgid "Broken Links"
+msgstr "깨진 링크"
+
+#: includes/audit.php:156
+msgid "Check 404 monitor for broken internal links."
+msgstr "404 모니터에서 깨진 내부 링크를 확인하세요."
+
+#: includes/audit.php:158
+msgid "View 404s"
+msgstr "404 보기"
+
+#: includes/audit.php:165
+msgid "Duplicate Titles"
+msgstr "중복 제목"
+
+#: includes/audit.php:166
+msgid "Checks for duplicate post titles."
+msgstr "중복된 글 제목이 있는지 확인합니다."
+
+#: includes/audit.php:168
+msgid "Show duplicates →"
+msgstr "중복 항목 보기 →"
+
+#: includes/audit.php:179
+msgid "Content Length"
+msgstr "콘텐츠 길이"
+
+#: includes/audit.php:180
+msgid "Posts should have 300+ words for SEO."
+msgstr "SEO를 위해 글은 300단어 이상 작성하는 것이 좋습니다."
+
+#: includes/audit.php:182
+msgid "Show short posts →"
+msgstr "짧은 글 보기 →"
+
+#: includes/audit.php:201
+msgid "Keyword Density"
+msgstr "키워드 밀도"
+
+#: includes/audit.php:202
+msgid "Checks focus keyword usage."
+msgstr "포커스 키워드 사용 비율을 확인합니다."
+
+#: includes/audit.php:204
+msgid "Show low-density posts →"
+msgstr "밀도 낮은 글 보기 →"
+
+#: includes/audit.php:215
+msgid "Internal Links"
+msgstr "내부 링크"
+
+#: includes/audit.php:216
+msgid "Ensures posts have internal links."
+msgstr "글에 내부 링크가 포함되어 있는지 확인합니다."
+
+#: includes/audit.php:218 includes/audit.php:266
+msgid "Show posts →"
+msgstr "글 보기 →"
+
+#: includes/audit.php:241
+msgid "External Links"
+msgstr "외부 링크"
+
+#: includes/audit.php:242
+msgid "External links add credibility."
+msgstr "외부 링크는 콘텐츠의 신뢰도를 높여 줍니다."
+
+#: includes/audit.php:263
+msgid "Readability"
+msgstr "가독성"
+
+#: includes/audit.php:264
+msgid "Flesch-Kincaid score above 60."
+msgstr "Flesch-Kincaid 점수 60점 이상."
+
+#: includes/audit.php:277
+msgid "GSC Connected"
+msgstr "GSC 연결됨"
+
+#: includes/audit.php:278
+msgid "Google Search Console integration — pulls keyword data into Clarity."
+msgstr "Google Search Console 연동 — Clarity로 키워드 데이터를 가져옵니다."
+
+#: includes/audit.php:281
+msgid "View data"
+msgstr "데이터 보기"
+
+#: includes/audit.php:282
+msgid "Connect Search Console"
+msgstr "Search Console 연결"
+
+#: includes/audit.php:288
+msgid "Social Links"
+msgstr "소셜 링크"
+
+#: includes/audit.php:289
+msgid "Social profiles for schema."
+msgstr "스키마용 소셜 프로필."
+
+#: includes/audit.php:291
+msgid "Add social →"
+msgstr "소셜 추가 →"
+
+#: includes/audit.php:297
+msgid "Organization Logo"
+msgstr "조직 로고"
+
+#: includes/audit.php:298
+msgid "Logo for schema markup."
+msgstr "스키마 마크업용 로고."
+
+#: includes/audit.php:300 includes/v290-redesign.php:124
+msgid "Add logo →"
+msgstr "로고 추가 →"
+
+#: includes/audit.php:306
+msgid "Contact Info"
+msgstr "연락처 정보"
+
+#: includes/audit.php:307
+msgid "Contact phone for schema."
+msgstr "스키마용 연락처 전화번호."
+
+#: includes/audit.php:309
+msgid "Add contact →"
+msgstr "연락처 추가 →"
+
+#: includes/audit.php:320
+msgid "Schema Markup"
+msgstr "스키마 마크업"
+
+#: includes/audit.php:321
+msgid "Schema types set on posts."
+msgstr "글에 설정된 스키마 유형."
+
+#: includes/audit.php:323 includes/v290-redesign.php:92
+msgid "Schema settings →"
+msgstr "스키마 설정 →"
+
+#: includes/audit.php:329
+msgid "Auto Image Alt"
+msgstr "이미지 자동 Alt"
+
+#: includes/audit.php:330
+msgid "Auto-generate alt text on upload."
+msgstr "업로드 시 대체 텍스트를 자동 생성합니다."
+
+#: includes/audit.php:332
+msgid "Enable auto-alt →"
+msgstr "자동 Alt 활성화 →"
+
+#: includes/audit.php:338
+msgid "Local SEO"
+msgstr "로컬 SEO"
+
+#: includes/audit.php:339
+msgid "Business address for local schema."
+msgstr "로컬 스키마용 사업장 주소."
+
+#: includes/audit.php:341
+msgid "Add address →"
+msgstr "주소 추가 →"
+
+#: includes/audit.php:346
+msgid "Breadcrumbs"
+msgstr "브레드크럼"
+
+#: includes/audit.php:347
+msgid "Use [clarity_seo_breadcrumbs] shortcode."
+msgstr "[clarity_seo_breadcrumbs] 숏코드를 사용하세요."
+
+#: includes/audit.php:355 includes/settings.php:85
+msgid "Redirects"
+msgstr "리디렉션"
+
+#: includes/audit.php:356
+msgid "Redirect manager configured."
+msgstr "리디렉션 관리자가 구성되었습니다."
+
+#: includes/audit.php:358
+msgid "Manage →"
+msgstr "관리 →"
+
+#: includes/audit.php:365
+msgid "Monitor broken URLs."
+msgstr "깨진 URL을 모니터링합니다."
+
+#: includes/audit.php:373
+msgid "Keyword Tracking"
+msgstr "키워드 추적"
+
+#: includes/audit.php:374
+msgid "Track keyword positions via GSC."
+msgstr "GSC를 통해 키워드 순위를 추적합니다."
+
+#: includes/audit.php:376
+msgid "Add keywords →"
+msgstr "키워드 추가 →"
+
+#: includes/audit.php:382
+msgid "Default OG Image"
+msgstr "기본 OG 이미지"
+
+#: includes/audit.php:383
+msgid "Fallback image for social sharing."
+msgstr "소셜 공유 시 사용할 기본 대체 이미지."
+
+#: includes/audit.php:385
+msgid "Set OG image →"
+msgstr "OG 이미지 설정 →"
+
+#: includes/audit.php:392
+msgid "Initial configuration completed."
+msgstr "초기 구성이 완료되었습니다."
+
+#: includes/audit.php:394
+msgid "Run Wizard"
+msgstr "마법사 실행"
+
+#: includes/audit.php:404
+msgid "AI Search Readiness (/llms.txt)"
+msgstr "AI 검색 준비 상태 (/llms.txt)"
+
+#: includes/audit.php:405
+msgid "Verifies /llms.txt is reachable and AI crawlers (GPTBot, ClaudeBot, PerplexityBot) are welcomed."
+msgstr "/llms.txt에 정상 접근 가능한지 및 AI 크롤러(GPTBot, ClaudeBot, PerplexityBot)가 허용되는지 확인합니다."
+
+#: includes/audit.php:409 includes/v290-redesign.php:82
+msgid "View /llms.txt →"
+msgstr "/llms.txt 보기 →"
+
+#: includes/audit.php:419
+msgid "Run 30+ automated SEO checks across your site."
+msgstr "사이트 전반에서 30개 이상의 자동 SEO 점검을 실행합니다."
+
+#: includes/audit.php:426
+#, php-format
+msgid "%1$d passed · %2$d warnings · %3$d failed"
+msgstr "통과 %1$d · 경고 %2$d · 실패 %3$d"
+
+#: includes/audit.php:428
+msgid "Filter the results below to focus on what needs fixing."
+msgstr "아래 결과를 필터링하여 수정이 필요한 항목에 집중하세요."
+
+#: includes/audit.php:432
+#, php-format
+msgid "All (%d)"
+msgstr "전체 (%d)"
+
+#: includes/audit.php:434
+#, php-format
+msgid "Failed (%d)"
+msgstr "실패 (%d)"
+
+#: includes/audit.php:436
+#, php-format
+msgid "Warnings (%d)"
+msgstr "경고 (%d)"
+
+#: includes/audit.php:438
+#, php-format
+msgid "Passed (%d)"
+msgstr "통과 (%d)"
+
+#: includes/audit.php:446
+msgid "Pass"
+msgstr "통과"
+
+#: includes/audit.php:448
+msgid "Fail"
+msgstr "실패"
+
+#: includes/audit.php:450
+msgid "Warning"
+msgstr "경고"
+
+#: includes/audit.php:476
+msgid "⚡ Fix this →"
+msgstr "⚡ 수정하기 →"
+
+#: includes/breadcrumbs.php:26
+msgid "Home"
+msgstr "홈"
+
+#: includes/breadcrumbs.php:80
+#, php-format
+msgid "Search: %s"
+msgstr "검색: %s"
+
+#: includes/conflict-detector.php:72
+msgid "Heads up — another SEO plugin is active"
+msgstr "주의 — 다른 SEO 플러그인이 활성화되어 있습니다"
+
+#: includes/conflict-detector.php:78
+#, php-format
+msgid "Clarity SEO detected %s running alongside it. Two SEO plugins both writing meta tags can produce duplicates and confuse Google — usually you only want one active."
+msgstr "Clarity SEO와 함께 %s 플러그인이 실행 중인 것이 감지되었습니다. 두 개의 SEO 플러그인이 동시에 메타 태그를 출력하면 중복이 발생하여 Google 검색에 혼란을 줄 수 있으므로 보통 하나만 활성화하는 것이 좋습니다."
+
+#: includes/conflict-detector.php:84
+msgid "Pick one of the two:"
+msgstr "둘 중 하나를 선택하세요:"
+
+#: includes/conflict-detector.php:85
+msgid "Keep your existing SEO plugin and deactivate Clarity, OR deactivate the other and let Clarity handle SEO (lightweight + AI search + Site Kit GSC inside Clarity)."
+msgstr "기존 SEO 플러그인을 유지하고 Clarity를 비활성화하거나, 다른 플러그인을 비활성화하고 Clarity가 SEO를 담당하도록 설정하세요(초경량 + AI 검색 + Clarity 내 Site Kit GSC 연동)."
+
+#: includes/conflict-detector.php:89
+#, php-format
+msgid "Open %s →"
+msgstr "%s 열기 →"
+
+#: includes/conflict-detector.php:90
+msgid "Clarity settings →"
+msgstr "Clarity 설정 →"
+
+#: includes/conflict-detector.php:91
+msgid "I know what I'm doing — dismiss"
+msgstr "내용을 이해했습니다 — 닫기"
+
+#: includes/database.php:197
+msgid "Security check failed"
+msgstr "보안 확인에 실패했습니다"
+
+#: includes/database.php:201 includes/redirections.php:79
+msgid "Unauthorized access"
+msgstr "권한 없는 접근입니다"
+
+#: includes/gsc-sitekit.php:125
+msgid "Search performance (28d)"
+msgstr "검색 실적 (28일)"
+
+#: includes/gsc-sitekit.php:127
+msgid "View all →"
+msgstr "모두 보기 →"
+
+#: includes/gsc-sitekit.php:131 includes/gsc-sitekit.php:222
+#: includes/gsc-sitekit.php:347 includes/gsc-sitekit.php:443
+msgid "Clicks"
+msgstr "클릭수"
+
+#: includes/gsc-sitekit.php:135 includes/gsc-sitekit.php:223
+#: includes/gsc-sitekit.php:348 includes/gsc-sitekit.php:444
+msgid "Impressions"
+msgstr "노출수"
+
+#: includes/gsc-sitekit.php:139
+msgid "Top keyword"
+msgstr "상위 키워드"
+
+#: includes/gsc-sitekit.php:199
+msgid "Overview"
+msgstr "개요"
+
+#: includes/gsc-sitekit.php:200
+msgid "Keywords"
+msgstr "키워드"
+
+#: includes/gsc-sitekit.php:202
+msgid "Countries"
+msgstr "국가"
+
+#: includes/gsc-sitekit.php:203 includes/rank-tracker.php:124
+msgid "Rank tracker"
+msgstr "순위 트래커"
+
+#: includes/gsc-sitekit.php:224 includes/gsc-sitekit.php:445
+msgid "CTR"
+msgstr "CTR"
+
+#: includes/gsc-sitekit.php:225
+msgid "Avg position"
+msgstr "평균 게재순위"
+
+#: includes/gsc-sitekit.php:233
+#, php-format
+msgid "Live Search Console data for property %s — last %s."
+msgstr "%s 속성의 실시간 Search Console 데이터 — 최근 %s."
+
+#: includes/gsc-sitekit.php:234
+msgid "Open in GSC →"
+msgstr "GSC에서 열기 →"
+
+#: includes/gsc-sitekit.php:240 includes/rank-tracker.php:157
+msgid "Keyword"
+msgstr "키워드"
+
+#: includes/gsc-sitekit.php:245
+msgid "Page"
+msgstr "페이지"
+
+#: includes/gsc-sitekit.php:250
+msgid "Country"
+msgstr "국가"
+
+#: includes/gsc-sitekit.php:260
+msgid "Data via Google Site Kit · cached 6h · GSC reports lag 2–3 days."
+msgstr "Google Site Kit 제공 데이터 · 6시간 캐시 · GSC 리포트는 2~3일 지연됩니다."
+
+#: includes/gsc-sitekit.php:261
+msgid "Site Kit dashboard"
+msgstr "Site Kit 대시보드"
+
+#: includes/gsc-sitekit.php:301
+msgid "Not enough data to chart yet."
+msgstr "차트를 표시할 데이터가 아직 충분하지 않습니다."
+
+#: includes/gsc-sitekit.php:351
+#, php-format
+msgid "%d days"
+msgstr "%d일"
+
+#: includes/gsc-sitekit.php:406
+msgid "no prior data"
+msgstr "이전 데이터 없음"
+
+#: includes/gsc-sitekit.php:426
+msgid "vs prev"
+msgstr "이전 기간 대비"
+
+#: includes/gsc-sitekit.php:435
+msgid "No data yet — Search Console has a 2–3 day reporting lag."
+msgstr "아직 데이터가 없습니다 — Search Console 리포트는 2~3일 지연됩니다."
+
+#: includes/gsc-sitekit.php:446
+msgid "Position"
+msgstr "게재순위"
+
+#: includes/image-seo.php:52
+msgid "Find text is required."
+msgstr "찾을 텍스트를 입력해야 합니다."
+
+#: includes/image-seo.php:78
+#, php-format
+msgid "Bulk alt updated: %d of %d images processed."
+msgstr "일괄 대체 텍스트 업데이트 완료: %d개 처리됨 (총 %d개 이미지)."
+
+#: includes/import-export.php:88
+#, php-format
+msgid "Import from %1$s complete: %2$d posts imported, %3$d skipped (already had data)."
+msgstr "%1$s에서 가져오기 완료: %2$d개 글 가져옴, %3$d개 건너뜀(기존 데이터 유지)."
+
+#: includes/metabox.php:32
+msgid "Clarity SEO Settings"
+msgstr "Clarity SEO 설정"
+
+#: includes/metabox.php:121
+msgid "Improve: Shorten sentences, use common words."
+msgstr "개선 필요: 문장을 짧게 줄이고 일상적인 단어를 사용하세요."
+
+#: includes/metabox.php:122
+msgid "Good: Easy to read."
+msgstr "좋음: 읽기 쉽습니다."
+
+#: includes/metabox.php:131
+msgid "High — consider reducing."
+msgstr "높음 — 빈도를 줄이는 것을 권장합니다."
+
+#: includes/metabox.php:133
+msgid "Low — add more naturally."
+msgstr "낮음 — 더 자연스럽게 추가해 보세요."
+
+#: includes/metabox.php:135
+msgid "Optimal."
+msgstr "최적입니다."
+
+#: includes/metabox.php:178
+msgid "Meta Title"
+msgstr "메타 제목"
+
+#: includes/metabox.php:181 includes/metabox.php:190 includes/metabox.php:404
+msgid "characters"
+msgstr "자"
+
+#: includes/metabox.php:182
+msgid "sweet spot: 30–60"
+msgstr "권장 범위: 30~60자"
+
+#: includes/metabox.php:187
+msgid "Meta Description"
+msgstr "메타 설명"
+
+#: includes/metabox.php:191
+msgid "sweet spot: 120–160"
+msgstr "권장 범위: 120~160자"
+
+#: includes/metabox.php:212
+msgid "Add a meta description to see a preview here."
+msgstr "메타 설명을 입력하면 여기에서 미리보기를 확인할 수 있습니다."
+
+#: includes/metabox.php:222
+msgid "Google preview"
+msgstr "Google 미리보기"
+
+#: includes/metabox.php:224
+msgid "Desktop"
+msgstr "데스크톱"
+
+#: includes/metabox.php:225
+msgid "Mobile"
+msgstr "모바일"
+
+#: includes/metabox.php:307
+msgid "Meta Keywords:"
+msgstr "메타 키워드:"
+
+#: includes/metabox.php:312
+msgid "Focus Keywords:"
+msgstr "포커스 키워드:"
+
+#: includes/metabox.php:313
+msgid "primary keyword"
+msgstr "기본 키워드"
+
+#: includes/metabox.php:317
+msgid "OG Image URL:"
+msgstr "OG 이미지 URL:"
+
+#: includes/metabox.php:322
+msgid "Service Schema Description:"
+msgstr "Service 스키마 설명:"
+
+#: includes/metabox.php:327
+msgid "Schema Type:"
+msgstr "스키마 유형:"
+
+#: includes/metabox.php:334
+msgid "Disable Schema on this Post"
+msgstr "이 글에서 스키마 비활성화"
+
+#: includes/metabox.php:341
+msgid "Noindex / Nofollow this Post"
+msgstr "이 글에 Noindex / Nofollow 적용"
+
+#: includes/metabox.php:347
+msgid "Readability Score:"
+msgstr "가독성 점수:"
+
+#: includes/metabox.php:353
+msgid "Keyword Density:"
+msgstr "키워드 밀도:"
+
+#: includes/metabox.php:359
+msgid "SEO Score:"
+msgstr "SEO 점수:"
+
+#: includes/metabox.php:364
+msgid "Internal Linking Suggestions:"
+msgstr "내부 링크 제안:"
+
+#: includes/metabox.php:372
+msgid "No suggestions — Add focus keywords to see related posts."
+msgstr "제안 없음 — 관련 글을 보려면 포커스 키워드를 추가하세요."
+
+#: includes/metabox.php:409
+msgid "characters (recommended: 120-160)"
+msgstr "자 (권장: 120~160자)"
+
+#: includes/metabox.php:537
+msgid "SEO"
+msgstr "SEO"
+
+#: includes/rank-tracker.php:125
+msgid "FREE"
+msgstr "무료"
+
+#: includes/rank-tracker.php:128
+#, php-format
+msgid "Track up to %d keywords. We fetch their position daily from your Search Console data — see if you're climbing or slipping."
+msgstr "최대 %d개의 키워드를 추적합니다. Search Console 데이터에서 매일 순위를 가져와 상승·하락 추이를 확인합니다."
+
+#: includes/rank-tracker.php:133
+msgid "Connect Site Kit first."
+msgstr "먼저 Site Kit을 연결하세요."
+
+#: includes/rank-tracker.php:134
+msgid "The rank tracker reads position data from your Search Console connection."
+msgstr "순위 트래커는 연결된 Search Console에서 게재순위 데이터를 읽어옵니다."
+
+#: includes/rank-tracker.php:142
+#, php-format
+msgid "Your %d keywords (one per line)"
+msgstr "추적할 키워드 %d개 (한 줄에 하나씩)"
+
+#: includes/rank-tracker.php:144
+msgid "wordpress seo plugin&#10;lightweight seo&#10;ai search visibility"
+msgstr "워드프레스 SEO 플러그인&#10;경량 SEO&#10;AI 검색 최적화 GEO"
+
+#: includes/rank-tracker.php:146
+msgid "Updates daily. Tip: pick keywords you actually rank for or want to."
+msgstr "매일 업데이트됩니다. 팁: 현재 순위가 잡히거나 노출을 목표로 하는 키워드를 선택하세요."
+
+#: includes/rank-tracker.php:147
+msgid "Save & refresh"
+msgstr "저장 및 새로고침"
+
+#: includes/rank-tracker.php:152
+msgid "Add your first keyword above to start tracking."
+msgstr "추적을 시작하려면 위에 첫 번째 키워드를 추가하세요."
+
+#: includes/rank-tracker.php:158
+msgid "Current"
+msgstr "현재"
+
+#: includes/rank-tracker.php:159
+msgid "Change"
+msgstr "변화"
+
+#: includes/rank-tracker.php:160
+msgid "30-day trend"
+msgstr "30일 추세"
+
+#: includes/rank-tracker.php:201
+#, php-format
+msgid "Last refresh: %s"
+msgstr "마지막 새로고침: %s"
+
+#: includes/rank-tracker.php:203
+msgid "No history yet — first fetch runs daily."
+msgstr "아직 기록이 없습니다 — 첫 데이터 수집은 매일 실행됩니다."
+
+#: includes/rank-tracker.php:206
+msgid "Refresh now"
+msgstr "지금 새로고침"
+
+#: includes/rank-tracker.php:211
+msgid "Want more?"
+msgstr "더 많은 기능이 필요하신가요?"
+
+#: includes/rank-tracker.php:212
+msgid "Clarity Pro tracks 100 keywords, keeps 12 months of history, refreshes hourly, and emails you on rank drops."
+msgstr "Clarity Pro는 100개 키워드 추적, 12개월 기록 보관, 매시간 새로고침, 순위 하락 시 이메일 알림을 제공합니다."
+
+#: includes/rank-tracker.php:213 includes/settings.php:287
+msgid "See Pro →"
+msgstr "Pro 보기 →"
+
+#: includes/redirections.php:89
+msgid "All 404 logs cleared."
+msgstr "모든 404 로그를 삭제했습니다."
+
+#: includes/redirections.php:103
+msgid "Track broken URLs and create 301 redirects with regex support."
+msgstr "깨진 URL을 추적하고 정규식(regex)을 지원하는 301 리디렉션을 생성합니다."
+
+#: includes/redirections.php:111
+msgid "Export CSV"
+msgstr "CSV 내보내기"
+
+#: includes/redirections.php:117
+msgid "Clear All"
+msgstr "모두 지우기"
+
+#: includes/redirections.php:117
+msgid "Are you sure?"
+msgstr "정말 진행하시겠습니까?"
+
+#: includes/redirections.php:124
+#, php-format
+msgid "%s items"
+msgstr "%s개 항목"
+
+#: includes/redirections.php:129
+msgid "&laquo;"
+msgstr "&laquo;"
+
+#: includes/redirections.php:130
+msgid "&raquo;"
+msgstr "&raquo;"
+
+#: includes/redirections.php:142
+msgid "URL"
+msgstr "URL"
+
+#: includes/redirections.php:143
+msgid "Count"
+msgstr "횟수"
+
+#: includes/redirections.php:144
+msgid "First Seen"
+msgstr "최초 감지"
+
+#: includes/redirections.php:145
+msgid "Last Seen"
+msgstr "최근 감지"
+
+#: includes/redirections.php:146
+msgid "Referer"
+msgstr "리퍼러"
+
+#: includes/redirections.php:166
+msgid "Direct"
+msgstr "직접 방문"
+
+#: includes/redirections.php:185
+msgid "No 404 errors logged yet."
+msgstr "아직 기록된 404 오류가 없습니다."
+
+#: includes/score-engine.php:76
+msgid "Meta title set (30-60 chars)"
+msgstr "메타 제목 설정됨 (30~60자)"
+
+#: includes/score-engine.php:79
+msgid "Write a meta title between 30 and 60 characters."
+msgstr "30~60자 길이의 메타 제목을 작성하세요."
+
+#: includes/score-engine.php:83
+msgid "Meta description set (120-160 chars)"
+msgstr "메타 설명 설정됨 (120~160자)"
+
+#: includes/score-engine.php:86
+msgid "Write a meta description between 120 and 160 characters."
+msgstr "120~160자 길이의 메타 설명을 작성하세요."
+
+#: includes/score-engine.php:90
+msgid "Focus keyword set"
+msgstr "포커스 키워드 설정됨"
+
+#: includes/score-engine.php:93
+msgid "Add at least one focus keyword."
+msgstr "포커스 키워드를 최소 1개 이상 추가하세요."
+
+#: includes/score-engine.php:97
+msgid "Focus keyword in meta title"
+msgstr "메타 제목에 포커스 키워드 포함"
+
+#: includes/score-engine.php:100
+msgid "Include your focus keyword in the meta title."
+msgstr "메타 제목에 포커스 키워드를 포함하세요."
+
+#: includes/score-engine.php:104
+msgid "Focus keyword in first 100 words"
+msgstr "처음 100단어 내 포커스 키워드 포함"
+
+#: includes/score-engine.php:107
+msgid "Use your focus keyword early in the post body."
+msgstr "글 본문 초반에 포커스 키워드를 사용하세요."
+
+#: includes/score-engine.php:111
+msgid "At least 300 words of content"
+msgstr "콘텐츠 300단어 이상"
+
+#: includes/score-engine.php:114
+msgid "Expand the post to at least 300 words."
+msgstr "글을 최소 300단어 이상으로 보강하세요."
+
+#: includes/score-engine.php:118
+msgid "At least one internal link"
+msgstr "내부 링크 1개 이상 포함"
+
+#: includes/score-engine.php:121
+msgid "Add at least one link to another page on your site."
+msgstr "사이트 내 다른 페이지로 연결되는 링크를 최소 1개 이상 추가하세요."
+
+#: includes/score-engine.php:125
+msgid "At least one image with alt text"
+msgstr "대체 텍스트가 있는 이미지 1개 이상"
+
+#: includes/score-engine.php:128
+msgid "Add an image with descriptive alt text."
+msgstr "설명이 담긴 대체 텍스트가 포함된 이미지를 추가하세요."
+
+#: includes/score-engine.php:132
+msgid "Open Graph image set"
+msgstr "오픈 그래프 이미지 설정됨"
+
+#: includes/score-engine.php:135
+msgid "Set a featured image or OG image."
+msgstr "특성 이미지 또는 OG 이미지를 설정하세요."
+
+#: includes/score-engine.php:170
+msgid "Schema.org markup enabled for this post"
+msgstr "이 글에 Schema.org 마크업 활성화됨"
+
+#: includes/score-engine.php:173
+msgid "Enable Schema.org markup in the Clarity SEO metabox."
+msgstr "Clarity SEO 메타박스에서 Schema.org 마크업을 활성화하세요."
+
+#: includes/score-engine.php:177
+msgid "Plain-English summary (meta description)"
+msgstr "명확한 요약 (메타 설명)"
+
+#: includes/score-engine.php:180
+msgid "Write a meta description ≥ 100 chars — this is what LLMs quote."
+msgstr "100자 이상의 메타 설명을 작성하세요 — LLM이 주로 인용하는 부분입니다."
+
+#: includes/score-engine.php:184
+msgid "Question-style heading (FAQ-extractable by LLMs)"
+msgstr "질문형 소제목 (LLM이 FAQ로 추출 가능)"
+
+#: includes/score-engine.php:187
+msgid "Add at least one H2 or H3 that asks a question. Example: \"How does X work?\""
+msgstr "질문 형식의 H2 또는 H3 제목을 최소 1개 추가하세요. 예: \"X는 어떻게 작동하나요?\""
+
+#: includes/score-engine.php:191
+msgid "Structured content (3+ H2 sections)"
+msgstr "구조화된 콘텐츠 (H2 섹션 3개 이상)"
+
+#: includes/score-engine.php:194
+msgid "Add at least 3 H2 headings — LLMs use structure to navigate content."
+msgstr "H2 제목을 최소 3개 이상 추가하세요 — LLM은 이 구조를 기준으로 콘텐츠를 탐색합니다."
+
+#: includes/score-engine.php:198
+msgid "Lists or steps (LLM-friendly format)"
+msgstr "목록 또는 단계별 구성 (LLM 친화 형식)"
+
+#: includes/score-engine.php:201
+msgid "Use at least one bulleted or numbered list — LLMs extract these as answers."
+msgstr "글머리 기호 또는 번호 매기기 목록을 최소 1개 사용하세요 — LLM이 답변으로 자주 추출합니다."
+
+#: includes/score-engine.php:205
+msgid "External source / citation (builds trust)"
+msgstr "외부 출처 / 인용 (신뢰도 향상)"
+
+#: includes/score-engine.php:208
+msgid "Link to at least one external authoritative source — LLMs weight citation graph."
+msgstr "신뢰할 수 있는 외부 출처에 최소 1개 이상 링크하세요 — LLM은 인용 관계를 중시합니다."
+
+#: includes/score-engine.php:212
+msgid "Length 800-2,500 words (LLM extraction sweet spot)"
+msgstr "분량 800~2,500단어 (LLM 추출 최적 구간)"
+
+#: includes/score-engine.php:215
+msgid "LLMs prefer 800-2,500 word posts. Current: "
+msgstr "LLM은 800~2,500단어 분량의 글을 선호합니다. 현재: "
+
+#: includes/score-engine.php:219
+msgid "Author byline (E-E-A-T signal)"
+msgstr "작성자 정보 (E-E-A-T 신호)"
+
+#: includes/score-engine.php:222
+msgid "Assign an author with a filled bio."
+msgstr "소개가 채워진 작성자를 지정하세요."
+
+#: includes/score-engine.php:226
+msgid "Updated within last 12 months (recency signal)"
+msgstr "최근 12개월 내 업데이트됨 (최신성 신호)"
+
+#: includes/score-engine.php:229
+msgid "Refresh / re-publish the post. LLMs prefer recent sources."
+msgstr "글을 최신 내용으로 업데이트하거나 다시 발행하세요. LLM은 최신 출처를 선호합니다."
+
+#: includes/score-engine.php:276
+msgid "SEO Score"
+msgstr "SEO 점수"
+
+#: includes/score-engine.php:277
+msgid "AI Search Score"
+msgstr "AI 검색 점수"
+
+#: includes/score-engine.php:279
+msgid "Click an unchecked item below to see what to fix."
+msgstr "아래에서 체크되지 않은 항목을 클릭해 수정 방법을 확인하세요."
+
+#: includes/score-engine.php:280
+msgid "SEO = Google blue links · AI Search = ChatGPT/Claude/Gemini citation readiness"
+msgstr "SEO = Google 검색 링크 · AI 검색 = ChatGPT/Claude/Gemini 인용 준비도"
+
+#: includes/score-engine.php:290
+#, php-format
+msgid "Checklist (SEO: %1$d/%2$d · AI Search: %3$d/%4$d)"
+msgstr "체크리스트 (SEO: %1$d/%2$d · AI 검색: %3$d/%4$d)"
+
+#: includes/score-engine.php:297
+msgid "SEO Checks"
+msgstr "SEO 점검"
+
+#: includes/score-engine.php:308
+msgid "AI Search Checks"
+msgstr "AI 검색 점검"
+
+#: includes/settings.php:76
+msgid "Configure default SEO, schema, Google Search Console and AI search behavior."
+msgstr "기본 SEO, 스키마, Google Search Console 및 AI 검색 동작을 설정합니다."
+
+#: includes/settings.php:82
+msgid "General"
+msgstr "일반"
+
+#: includes/settings.php:83
+msgid "Schema & Local"
+msgstr "스키마 및 로컬"
+
+#: includes/settings.php:84
+msgid "Search Console"
+msgstr "Search Console"
+
+#: includes/settings.php:88
+msgid "Tools"
+msgstr "도구"
+
+#: includes/settings.php:163
+msgid "Organization Schema"
+msgstr "Organization 스키마"
+
+#: includes/settings.php:165 includes/settings.php:172
+#: includes/settings.php:181 includes/settings.php:188
+msgid "Enabled"
+msgstr "활성화됨"
+
+#: includes/settings.php:166 includes/settings.php:173
+#: includes/settings.php:182 includes/settings.php:189
+msgid "Disabled"
+msgstr "비활성화됨"
+
+#: includes/settings.php:170
+msgid "FAQ Schema"
+msgstr "FAQ 스키마"
+
+#: includes/settings.php:179
+msgid "Video Schema"
+msgstr "Video 스키마"
+
+#: includes/settings.php:186
+msgid "Multiple Schema Types"
+msgstr "다중 스키마 유형"
+
+#: includes/settings.php:205
+msgid "See your real keyword positions, impressions and clicks inside Clarity — without writing a single line of code."
+msgstr "코드를 한 줄도 작성하지 않고 Clarity 안에서 실제 키워드 순위, 노출수, 클릭수를 확인하세요."
+
+#: includes/settings.php:231
+msgid "Search Console is connected to Google Site Kit"
+msgstr "Search Console이 Google Site Kit에 연결되어 있습니다"
+
+#: includes/settings.php:233
+#, php-format
+msgid "Property %s. View your keyword performance in the Site Kit dashboard."
+msgstr "%s 속성. Site Kit 대시보드에서 키워드 실적을 확인하세요."
+
+#: includes/settings.php:235
+msgid "Open Site Kit dashboard"
+msgstr "Site Kit 대시보드 열기"
+
+#: includes/settings.php:244 includes/settings.php:252
+msgid "1 step away from keyword tracking"
+msgstr "키워드 추적까지 단 1단계 남았습니다"
+
+#: includes/settings.php:245
+msgid "You have Google Site Kit installed. Connect its Search Console module — Clarity reads from it automatically."
+msgstr "Google Site Kit이 이미 설치되어 있습니다. Search Console 모듈을 연결하면 Clarity가 자동으로 데이터를 읽어옵니다."
+
+#: includes/settings.php:246
+msgid "Open Site Kit settings →"
+msgstr "Site Kit 설정 열기 →"
+
+#: includes/settings.php:253
+msgid "Google Site Kit is installed but not activated. Activate it and Clarity pulls Search Console data for you automatically."
+msgstr "Google Site Kit이 설치되어 있지만 비활성 상태입니다. 활성화하면 Clarity가 Search Console 데이터를 자동으로 가져옵니다."
+
+#: includes/settings.php:254
+msgid "Activate Site Kit →"
+msgstr "Site Kit 활성화 →"
+
+#: includes/settings.php:265
+msgid "Use Google Site Kit (recommended)"
+msgstr "Google Site Kit 사용 (권장)"
+
+#: includes/settings.php:266
+msgid "Google's own free plugin. Sign in with your Google account once — no copying keys, no expiring tokens."
+msgstr "Google 공식 무료 플러그인입니다. Google 계정으로 한 번만 로그인하면 키 복사나 토큰 만료 걱정 없이 바로 연동됩니다."
+
+#: includes/settings.php:270
+msgid "How it works:"
+msgstr "사용 방법:"
+
+#: includes/settings.php:271
+msgid "Install Site Kit, click \"Sign in with Google\", give it Search Console access. Clarity reads the connection from Site Kit — no setup on this page."
+msgstr "Site Kit을 설치하고 \"Google 계정으로 로그인\"을 클릭한 뒤 Search Console 권한을 허용하세요. Clarity가 Site Kit 연결을 자동으로 읽어오므로 이 페이지에서 별도 설정이 필요 없습니다."
+
+#: includes/settings.php:274
+msgid "Install Site Kit (free)"
+msgstr "Site Kit 설치 (무료)"
+
+#: includes/settings.php:275
+msgid "Learn more →"
+msgstr "자세히 알아보기 →"
+
+#: includes/settings.php:284
+msgid "Even simpler with Clarity Pro"
+msgstr "Clarity Pro로 더 간편하게"
+
+#: includes/settings.php:285
+msgid "One-click \"Connect with Google\" — no extra plugins. Keyword reports + AI search visibility inside Clarity."
+msgstr "추가 플러그인 없이 원클릭 \"Google 연결\". Clarity 안에서 키워드 리포트와 AI 검색 가시성을 바로 확인하세요."
+
+#: includes/settings.php:292
+msgid "Advanced: paste an access token manually (developers only)"
+msgstr "고급: 액세스 토큰 수동 붙여넣기 (개발자 전용)"
+
+#: includes/settings.php:295
+#, php-format
+msgid "For developers comfortable with OAuth: get a token via the %s using the scope %s, then paste below. Tokens expire after ~1 hour."
+msgstr "OAuth에 익숙한 개발자용: %s에서 %s 범위(scope)로 토큰을 발급받아 아래에 붙여넣으세요. 토큰은 약 1시간 후 만료됩니다."
+
+#: includes/settings.php:297
+msgid "Access Token"
+msgstr "액세스 토큰"
+
+#: includes/settings.php:301
+msgid "Site URL"
+msgstr "사이트 URL"
+
+#: includes/settings.php:303
+msgid "Format: sc-domain:yourdomain.com (Domain property) or https://yourdomain.com/ (URL prefix property)"
+msgstr "형식: sc-domain:yourdomain.com (도메인 속성) 또는 https://yourdomain.com/ (URL 접두어 속성)"
+
+#: includes/settings.php:312
+msgid "Import meta titles, descriptions, and focus keywords from another SEO plugin. Existing Clarity SEO data will not be overwritten."
+msgstr "다른 SEO 플러그인에서 메타 제목, 메타 설명, 포커스 키워드를 가져옵니다. 기존 Clarity SEO 데이터는 덮어쓰지 않습니다."
+
+#: includes/settings.php:315
+msgid "Import Source"
+msgstr "가져오기 원본"
+
+#: includes/settings.php:322
+msgid "Import SEO data? Existing Clarity SEO fields will not be overwritten."
+msgstr "SEO 데이터를 가져오시겠습니까? 기존 Clarity SEO 필드는 덮어쓰지 않습니다."
+
+#: includes/settings.php:322
+msgid "Import Now"
+msgstr "지금 가져오기"
+
+#: includes/settings.php:329
+msgid "Quick Tools"
+msgstr "빠른 도구"
+
+#: includes/settings.php:330
+msgid "Auto-generate meta titles and descriptions for all published posts and pages that don't have them yet."
+msgstr "아직 설정되지 않은 모든 공개 글과 페이지의 메타 제목과 메타 설명을 자동으로 생성합니다."
+
+#: includes/settings.php:343
+msgid "Generate meta titles and descriptions for all posts missing them?"
+msgstr "누락된 모든 글에 메타 제목과 메타 설명을 생성하시겠습니까?"
+
+#: includes/settings.php:345
+msgid "Processing..."
+msgstr "처리 중..."
+
+#: includes/settings.php:354
+msgid "titles,"
+msgstr "개 제목,"
+
+#: includes/settings.php:354
+msgid "descriptions generated."
+msgstr "개 설명이 생성되었습니다."
+
+#: includes/settings.php:357
+msgid "Error occurred."
+msgstr "오류가 발생했습니다."
+
+#: includes/settings.php:363
+msgid "Request failed."
+msgstr "요청에 실패했습니다."
+
+#: includes/settings.php:379
+msgid "From URL"
+msgstr "원본 URL"
+
+#: includes/settings.php:380 includes/settings.php:408
+msgid "To URL"
+msgstr "대상 URL"
+
+#: includes/settings.php:381
+msgid "Action"
+msgstr "작업"
+
+#: includes/settings.php:391
+msgid "Delete"
+msgstr "삭제"
+
+#: includes/settings.php:399
+msgid "No redirects configured yet."
+msgstr "아직 구성된 리디렉션이 없습니다."
+
+#: includes/settings.php:404
+msgid "From URL (path or regex)"
+msgstr "원본 URL (경로 또는 정규식)"
+
+#: includes/settings.php:413
+msgid "Add Redirect"
+msgstr "리디렉션 추가"
+
+#: includes/setup-wizard.php:17
+msgid "Unauthorized access."
+msgstr "권한 없는 접근입니다."
+
+#: includes/setup-wizard.php:53
+msgid "Your Clarity SEO is set up. Pick your next move below."
+msgstr "Clarity SEO 설정이 완료되었습니다. 아래에서 다음 작업을 선택하세요."
+
+#: includes/setup-wizard.php:54
+msgid "3 minutes to set the SEO basics for your whole site."
+msgstr "3분 만에 전체 사이트의 기본 SEO를 설정합니다."
+
+#: includes/setup-wizard.php:64
+msgid "Setup complete — nice work"
+msgstr "설정 완료 — 수고하셨습니다"
+
+#: includes/setup-wizard.php:65
+msgid "You can revisit any of these settings any time."
+msgstr "이 설정들은 언제든지 다시 변경할 수 있습니다."
+
+#: includes/setup-wizard.php:67
+msgid "Open dashboard"
+msgstr "대시보드 열기"
+
+#: includes/setup-wizard.php:68
+msgid "Run SEO audit"
+msgstr "SEO 감사 실행"
+
+#: includes/setup-wizard.php:69
+msgid "All settings"
+msgstr "모든 설정"
+
+#: includes/setup-wizard.php:76
+msgid "One more thing — connect Search Console"
+msgstr "한 가지 더 — Search Console 연결하기"
+
+#: includes/setup-wizard.php:77
+msgid "Install Google Site Kit (free) and your real keyword positions, impressions and clicks appear inside Clarity automatically. It's the single biggest value-add in the free version."
+msgstr "Google Site Kit(무료)을 설치하면 실제 키워드 순위, 노출수, 클릭수가 Clarity 안에 자동으로 표시됩니다. 무료 버전에서 가장 강력한 기능입니다."
+
+#: includes/setup-wizard.php:78
+msgid "Install Site Kit"
+msgstr "Site Kit 설치"
+
+#: includes/setup-wizard.php:79
+msgid "See setup guide →"
+msgstr "설정 가이드 보기 →"
+
+#: includes/setup-wizard.php:89
+msgid "Brand & schema"
+msgstr "브랜드 및 스키마"
+
+#: includes/setup-wizard.php:92 includes/setup-wizard.php:132
+msgid "Contact & social"
+msgstr "연락처 및 소셜"
+
+#: includes/setup-wizard.php:95 includes/setup-wizard.php:155
+msgid "Optional polish"
+msgstr "선택 세부 설정"
+
+#: includes/setup-wizard.php:97
+msgid "Save once at the end"
+msgstr "마지막에 한 번만 저장하세요"
+
+#: includes/setup-wizard.php:105
+msgid "Your brand & schema"
+msgstr "브랜드 및 스키마 정보"
+
+#: includes/setup-wizard.php:106
+msgid "Powers your Organization schema and Open Graph defaults. Helps Google show your logo and name in search."
+msgstr "Organization 스키마와 오픈 그래프 기본값에 사용됩니다. Google 검색에서 사이트 로고와 이름을 표시하는 데 도움이 됩니다."
+
+#: includes/setup-wizard.php:109
+msgid "Organization / site description"
+msgstr "조직 / 사이트 설명"
+
+#: includes/setup-wizard.php:110
+msgid "A one-liner about what your site does."
+msgstr "사이트가 무엇을 하는 곳인지 한 줄로 설명하세요."
+
+#: includes/setup-wizard.php:115
+msgid "Logo URL"
+msgstr "로고 URL"
+
+#: includes/setup-wizard.php:119
+msgid "Default share image (OG)"
+msgstr "기본 공유 이미지 (OG)"
+
+#: includes/setup-wizard.php:125
+msgid "Default keywords"
+msgstr "기본 키워드"
+
+#: includes/setup-wizard.php:126
+msgid "comma, separated, keywords"
+msgstr "쉼표로, 구분된, 키워드"
+
+#: includes/setup-wizard.php:133
+msgid "Lets Google show your phone number, social profiles and verified contact in rich results."
+msgstr "Google 리치 결과에 전화번호, 소셜 프로필 및 인증된 연락처가 표시되도록 돕습니다."
+
+#: includes/setup-wizard.php:137
+msgid "Phone"
+msgstr "전화번호"
+
+#: includes/setup-wizard.php:141
+msgid "Type"
+msgstr "유형"
+
+#: includes/setup-wizard.php:147
+msgid "Social profiles"
+msgstr "소셜 프로필"
+
+#: includes/setup-wizard.php:149
+msgid "Comma-separated URLs"
+msgstr "쉼표로 구분된 URL"
+
+#: includes/setup-wizard.php:155
+msgid "skip if not relevant"
+msgstr "해당 없으면 건너뛰세요"
+
+#: includes/setup-wizard.php:159
+msgid "Local SEO — business address"
+msgstr "로컬 SEO — 사업장 주소"
+
+#: includes/setup-wizard.php:160
+msgid "Street, city, country (only if you have a physical location)"
+msgstr "도로명, 도시, 국가 (실제 오프라인 사업장이 있는 경우에만 입력)"
+
+#: includes/setup-wizard.php:163
+msgid "Geo coordinates"
+msgstr "지리 좌표"
+
+#: includes/setup-wizard.php:171
+msgid "Auto-fill missing image alt text"
+msgstr "누락된 이미지 대체 텍스트 자동 채우기"
+
+#: includes/setup-wizard.php:171
+msgid "Uses post title as fallback alt when none is set."
+msgstr "대체 텍스트가 없는 경우 글 제목을 기본값으로 사용합니다."
+
+#: includes/setup-wizard.php:178
+msgid "Finish setup →"
+msgstr "설정 완료 →"
+
+#: includes/setup-wizard.php:179
+msgid "All fields are optional — Clarity SEO works fine with defaults."
+msgstr "모든 항목은 선택 사항입니다 — Clarity SEO는 기본값으로도 완벽하게 작동합니다."
+
+#: includes/tracking.php:75
+msgid "Weekly SEO Report"
+msgstr "주간 SEO 리포트"
+
+#: includes/tracking.php:76
+msgid "Keyword Positions:"
+msgstr "키워드 순위:"
+
+#: includes/v290-redesign.php:47 includes/v290-redesign.php:57
+msgid "Meta titles & descriptions"
+msgstr "메타 제목 및 설명"
+
+#: includes/v290-redesign.php:49
+msgid "No published posts yet — add one to start optimising."
+msgstr "아직 공개된 글이 없습니다 — 최적화를 시작하려면 글을 하나 추가하세요."
+
+#: includes/v290-redesign.php:60
+#, php-format
+msgid "%1$d of %2$d posts have meta data (%3$d%%)"
+msgstr "전체 %2$d개 글 중 %1$d개에 메타 데이터 있음 (%3$d%%)"
+
+#: includes/v290-redesign.php:61
+msgid "Generate missing →"
+msgstr "누락 항목 생성 →"
+
+#: includes/v290-redesign.php:69
+msgid "XML sitemap"
+msgstr "XML 사이트맵"
+
+#: includes/v290-redesign.php:72
+#, php-format
+msgid "Live at %s"
+msgstr "%s에서 실시간 제공 중"
+
+#: includes/v290-redesign.php:73
+msgid "View sitemap →"
+msgstr "사이트맵 보기 →"
+
+#: includes/v290-redesign.php:79
+msgid "AI search visibility (/llms.txt)"
+msgstr "AI 검색 가시성 (/llms.txt)"
+
+#: includes/v290-redesign.php:81
+msgid "Site discoverable by ChatGPT / Claude / Gemini / Perplexity."
+msgstr "ChatGPT / Claude / Gemini / Perplexity가 사이트를 탐색할 수 있습니다."
+
+#: includes/v290-redesign.php:89
+msgid "Schema.org markup"
+msgstr "Schema.org 마크업"
+
+#: includes/v290-redesign.php:91
+msgid "Active on posts, pages and products."
+msgstr "글, 페이지 및 상품에서 활성화됨."
+
+#: includes/v290-redesign.php:91
+msgid "Disabled in settings."
+msgstr "설정에서 비활성화됨."
+
+#: includes/v290-redesign.php:107
+#, php-format
+msgid "Connected via Site Kit (%s) — keyword data live in Clarity."
+msgstr "Site Kit(%s)으로 연결됨 — Clarity에서 키워드 데이터 실시간 제공 중."
+
+#: includes/v290-redesign.php:108
+msgid "Connected — keyword position data flowing in."
+msgstr "연결됨 — 키워드 순위 데이터를 정상 수신 중입니다."
+
+#: includes/v290-redesign.php:110
+msgid "Not connected — connect for keyword tracking."
+msgstr "연결 안 됨 — 키워드 추적을 위해 연결하세요."
+
+#: includes/v290-redesign.php:112
+msgid "View keywords →"
+msgstr "키워드 보기 →"
+
+#: includes/v290-redesign.php:112
+msgid "Connect GSC →"
+msgstr "GSC 연결 →"
+
+#: includes/v290-redesign.php:121
+msgid "Organization info"
+msgstr "조직 정보"
+
+#: includes/v290-redesign.php:123
+msgid "Logo and contact info configured."
+msgstr "로고와 연락처 정보가 구성되었습니다."
+
+#: includes/v290-redesign.php:123
+msgid "Add a logo URL for richer Schema.org output."
+msgstr "더 풍부한 Schema.org 출력을 위해 로고 URL을 추가하세요."
+
+#: includes/v290-redesign.php:144
+#, php-format
+msgid "Site SEO health: %1$d of %2$d things set up"
+msgstr "사이트 SEO 상태: %2$d개 항목 중 %1$d개 설정 완료"
+
+#: includes/v290-redesign.php:147
+msgid "Click any item that needs attention to fix it."
+msgstr "확인이 필요한 항목을 클릭해 바로 수정하세요."
+
+#: includes/v290-redesign.php:191
+msgid "Connected · view performance"
+msgstr "연결됨 · 실적 보기"
+
+#: includes/v290-redesign.php:191
+msgid "Connect for keyword tracking →"
+msgstr "키워드 추적을 위해 연결 →"
+
+#: includes/v290-redesign.php:200
+msgid "Traffic + behaviour"
+msgstr "트래픽 + 사용자 행동"
+
+#: includes/v290-redesign.php:209
+msgid "/llms.txt for ChatGPT, Claude, Gemini"
+msgstr "ChatGPT, Claude, Gemini용 /llms.txt"
+
+#: includes/v290-redesign.php:217
+msgid "Run full SEO audit"
+msgstr "전체 SEO 감사 실행"
+
+#: includes/v290-redesign.php:218
+msgid "30+ checks · one-click fixes"
+msgstr "30개 이상 점검 · 원클릭 수정"

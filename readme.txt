@@ -4,7 +4,7 @@ Donate link: https://pluginjoy.com/plugins/clarity-seo/
 Tags: seo, ai seo, schema, sitemap, redirects
 Requires at least: 5.8
 Tested up to: 6.9
-Stable tag: 2.9.6
+Stable tag: 2.9.7
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -224,6 +224,10 @@ The 404 monitor logs IP addresses and user agents for diagnostic purposes. This 
 8. Settings — schema toggles, redirects, GSC connection, and import from Yoast / Rank Math, all on one screen.
 
 == Changelog ==
+
+= 2.9.7 =
+* **New:** Complete native translations for 23 languages (24 incl. English: NL, DE, FR, ES, IT, PT-BR, JA, PL, KO, ZH-CN, ZH-TW, TR, SV, DA, NB, FI, CS, ID, VI, RU, RO, UK, AR) with fast WordPress 6.5+ `.l10n.php` files and updated `.pot` catalog.
+* **Improved:** Full WordPress 6.9 i18n compatibility (`Domain Path: /languages` and `init` textdomain loading).
 
 = 2.9.6 =
 * **Fixed (Critical UI):** Restored SEO Score and AI Search Score SVG donut charts in the post editor metabox (replaced `wp_kses_post` with a dedicated `clarity_seo_svg_kses()` allowlist so `<svg>`, `<circle>`, and `<text>` elements render cleanly).
