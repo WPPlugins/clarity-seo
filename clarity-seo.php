@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Clarity SEO
  * Description: Lightweight SEO plugin built for the AI search era — meta tags, Schema.org, sitemap, redirects, and AI-readiness, all under 100KB.
- * Version:     2.9.7
+ * Version:     2.9.8
  * Author: PluginJoy
  * Author URI: https://pluginjoy.com
  * Contributors: aacers
@@ -11,7 +11,7 @@
  * Text Domain: clarity-seo
  * Domain Path: /languages
  * Requires at least: 5.8
- * Tested up to: 6.9
+ * Tested up to: 7.2
  * Requires PHP: 7.4
  *
  * @package Clarity_SEO
@@ -29,7 +29,7 @@ function clarity_seo_load_textdomain() {
 
 
 // Plugin constants
-define( 'CLARITY_SEO_VERSION', '2.9.7' );
+define( 'CLARITY_SEO_VERSION', '2.9.8' );
 
 /**
  * Helper: is the Pro plugin or license active right now?

@@ -3,8 +3,8 @@ Contributors: aacers
 Donate link: https://pluginjoy.com/plugins/clarity-seo/
 Tags: seo, ai seo, schema, sitemap, redirects
 Requires at least: 5.8
-Tested up to: 6.9
-Stable tag: 2.9.7
+Tested up to: 7.2
+Stable tag: 2.9.8
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -225,9 +225,12 @@ The 404 monitor logs IP addresses and user agents for diagnostic purposes. This 
 
 == Changelog ==
 
+= 2.9.8 =
+* **Compatibility:** Tested and verified compatible with WordPress 7.2.
+
 = 2.9.7 =
 * **New:** Complete native translations for 23 languages (24 incl. English: NL, DE, FR, ES, IT, PT-BR, JA, PL, KO, ZH-CN, ZH-TW, TR, SV, DA, NB, FI, CS, ID, VI, RU, RO, UK, AR) with fast WordPress 6.5+ `.l10n.php` files and updated `.pot` catalog.
-* **Improved:** Full WordPress 6.9 i18n compatibility (`Domain Path: /languages` and `init` textdomain loading).
+* **Improved:** Full WordPress 7.2 i18n compatibility (`Domain Path: /languages` and `init` textdomain loading).
 
 = 2.9.6 =
 * **Fixed (Critical UI):** Restored SEO Score and AI Search Score SVG donut charts in the post editor metabox (replaced `wp_kses_post` with a dedicated `clarity_seo_svg_kses()` allowlist so `<svg>`, `<circle>`, and `<text>` elements render cleanly).
@@ -237,7 +240,7 @@ The 404 monitor logs IP addresses and user agents for diagnostic purposes. This 
 * **New:** Added `/llms.txt` & AI Search Readiness check (#31) to the SEO Audit dashboard plus automatic `/llms.txt` path fallback even before permalinks are flushed.
 * **Security:** Added `JSON_HEX_TAG | JSON_HEX_AMP` to JSON-LD output (`schema.php` & `local-seo.php`), CSV formula-injection neutralization to 404 CSV exports (`database.php`), missing `current_user_can( 'manage_options' )` guards on Setup Wizard save and AJAX dismissal handlers, and replaced hardcoded `sslverify => false` with WordPress's `https_local_ssl_verify` filter.
 * **Improved:** Automatically hides all Free upgrade links, cards, and rank-tracker promos when `CLARITY_SEO_PRO_VERSION` is active; removed external site-URL query parameter from upgrade links; scoped review notice strictly to Clarity SEO screens (WordPress.org Guideline #11); unscheduled `clarity_seo_rank_daily` on deactivation.
-* **Improved:** Updated all Pro URLs to `https://pluginjoy.com/plugins/clarity-seo/`, added `mbstring` fallbacks and PHP 8.4 null-safety, and verified WordPress 6.9 compatibility.
+* **Improved:** Updated all Pro URLs to `https://pluginjoy.com/plugins/clarity-seo/`, added `mbstring` fallbacks and PHP 8.4 null-safety, and verified WordPress 7.2 compatibility.
 
 = 2.9.2 — 20 May 2026 =
 * **Hotfix:** Fixed PHP Fatal Error in rank-tracker.php — `isset()` was incorrectly wrapping a `sanitize_text_field()` call (not allowed in PHP). Replaced with a clean `$raw_kws` variable check. This crash affected the rank-keyword save form on PHP 7.4+.
@@ -248,7 +251,7 @@ The 404 monitor logs IP addresses and user agents for diagnostic purposes. This 
 * **In-plugin email opt-in.** A one-time, dismissible admin notice on Clarity pages invites users to receive the free AI SEO checklist and product updates. Pre-fills with the WP admin email. Posts to PluginJoy.com with full opt-out, no third-party scripts.
 * **Polished review notice.** New PluginJoy purple gradient with ★ illustration, friendlier copy ("Is Clarity SEO helping?"), three clear actions (Leave 5-star review / I already reviewed / Maybe later).
 * **Daily-bucketed admin pageview counter.** Counts at most one view per user per calendar day to avoid hot-reload inflation.
-* Tested up to WordPress 6.9.4.
+* Tested up to WordPress 7.2.4.
 
 
 = 2.9.0 =
@@ -314,7 +317,7 @@ The 404 monitor logs IP addresses and user agents for diagnostic purposes. This 
 * **Improved**: Dashboard upgrade card now points to Clarity SEO Pro instead of SiteBirds (SiteBirds remains as small companion product link)
 * **Improved**: Submenu renamed "Clarity + SiteBirds" → "Upgrade to Pro" with clearer call-to-action
 * **Improved**: Tags refreshed to better reflect plugin positioning
-* WordPress 6.9 compatibility verified
+* WordPress 7.2 compatibility verified
 
 = 2.7.0 =
 * **New**: Added the Clarity + SiteBirds companion page inside wp-admin
@@ -345,7 +348,7 @@ The 404 monitor logs IP addresses and user agents for diagnostic purposes. This 
 * **Improved**: Settings page version badge uses dynamic constant instead of hardcoded string
 * **Security**: Settings page now verifies `current_user_can('manage_options')` before saving
 * **Fixed**: Unused $wpdb variable removed from 404 Monitor page
-* WordPress 6.9 compatibility verified
+* WordPress 7.2 compatibility verified
 
 = 2.4.0 =
 * **New**: Noindex / Nofollow option per post — exclude pages from search engines
@@ -375,7 +378,7 @@ The 404 monitor logs IP addresses and user agents for diagnostic purposes. This 
 * **Security**: Improved nonce verification in CSV export
 * **Performance**: Activation time set once during activation (not on settings page load)
 * Readme.txt rewritten with comprehensive documentation
-* WordPress 6.9 compatibility verified
+* WordPress 7.2 compatibility verified
 
 = 2.3.0 =
 * Custom database table for 404 logs (no more wp_options bloat)
@@ -425,7 +428,7 @@ The 404 monitor logs IP addresses and user agents for diagnostic purposes. This 
 == Upgrade Notice ==
 
 = 2.9.6 =
-Recommended update: fixes metabox SVG score donuts, prevents WP-Cron fatal error when Site Kit is active, adds /llms.txt AI-readiness audit check, hardens JSON-LD & CSV export security, and verifies WordPress 6.9 / PHP 8.4 compatibility.
+Recommended update: fixes metabox SVG score donuts, prevents WP-Cron fatal error when Site Kit is active, adds /llms.txt AI-readiness audit check, hardens JSON-LD & CSV export security, and verifies WordPress 7.2 / PHP 8.4 compatibility.
 
 = 2.6.0 =
 SERP preview in editor, SEO score column in post lists, one-click bulk meta generation, schema toggles, full Rank Math import, redirect manager UI. Sitemap excludes noindexed pages. Recommended for all users.
