@@ -449,9 +449,9 @@ function clarity_seo_dashboard_page() {
                     <span class="separator">•</span>
                     <a href="<?php echo esc_url( $site_url ); ?>" target="_blank"><?php esc_html_e( 'pluginjoy.com', 'clarity-seo' ); ?></a>
                     <span class="separator">•</span>
-                    <a href="https://wordpress.org/support/plugin/clarity-seo/" target="_blank"><?php esc_html_e( 'Support', 'clarity-seo' ); ?></a>
+                    <a href="https://wordpress.org/support/plugin/clarity-seo/" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Support', 'clarity-seo' ); ?></a>
                     <span class="separator">•</span>
-                    <a href="https://wordpress.org/plugins/clarity-seo/#reviews" target="_blank"><?php esc_html_e( 'Leave a Review', 'clarity-seo' ); ?></a>
+                    <a href="https://wordpress.org/support/plugin/clarity-seo/reviews/#new-post" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Leave a Review', 'clarity-seo' ); ?></a>
                 </p>
             </div>
         </div>
@@ -526,7 +526,7 @@ function clarity_seo_pro_page() {
                             <li><?php esc_html_e( '301 redirect manager + 404 monitor', 'clarity-seo' ); ?></li>
                             <li><?php esc_html_e( 'Readability & focus keywords', 'clarity-seo' ); ?></li>
                             <li><?php esc_html_e( 'Google Search Console integration', 'clarity-seo' ); ?></li>
-                            <li><?php esc_html_e( '30-point SEO audit', 'clarity-seo' ); ?></li>
+                            <li><?php esc_html_e( '31-point SEO audit (including /llms.txt check)', 'clarity-seo' ); ?></li>
                             <li><?php esc_html_e( 'Yoast & Rank Math import', 'clarity-seo' ); ?></li>
                         </ul>
                     </article>
@@ -561,7 +561,7 @@ function clarity_seo_pro_page() {
                     </div>
                     <div class="clarity-pro-card">
                         <h3>⚡ <?php esc_html_e( 'Same speed, more power', 'clarity-seo' ); ?></h3>
-                        <p><?php esc_html_e( 'Clarity SEO is under 100KB and adds zero JS/CSS to your frontend. Pro keeps that promise — all heavy lifting happens in admin or scheduled jobs, never on visitor requests.', 'clarity-seo' ); ?></p>
+                        <p><?php esc_html_e( 'Clarity SEO adds zero frontend JavaScript or CSS to your site. Pro keeps that promise — all heavy lifting happens in admin or scheduled jobs, never on visitor requests.', 'clarity-seo' ); ?></p>
                     </div>
                     <div class="clarity-pro-card">
                         <h3>🛟 <?php esc_html_e( 'Priority support', 'clarity-seo' ); ?></h3>
@@ -594,9 +594,9 @@ function clarity_seo_pro_page() {
                 <span>•</span>
                 <a href="<?php echo esc_url( $site_url ); ?>" target="_blank" rel="noopener">pluginjoy.com</a>
                 <span>•</span>
-                <a href="https://wordpress.org/support/plugin/clarity-seo/" target="_blank" rel="noopener"><?php esc_html_e( 'Support', 'clarity-seo' ); ?></a>
+                <a href="https://wordpress.org/support/plugin/clarity-seo/" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Support', 'clarity-seo' ); ?></a>
                 <span>•</span>
-                <a href="https://wordpress.org/plugins/clarity-seo/#reviews" target="_blank" rel="noopener"><?php esc_html_e( 'Leave a review', 'clarity-seo' ); ?></a>
+                <a href="https://wordpress.org/support/plugin/clarity-seo/reviews/#new-post" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Leave a review', 'clarity-seo' ); ?></a>
             </footer>
         </div>
     </div>

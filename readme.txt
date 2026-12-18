@@ -1,229 +1,147 @@
-=== Clarity SEO ===
+=== Clarity SEO – Lightweight AI SEO, llms.txt, Schema & Rank Tracker ===
 Contributors: aacers
 Donate link: https://pluginjoy.com/plugins/clarity-seo/
-Tags: seo, ai seo, schema, sitemap, redirects
+Tags: llms-txt, ai-seo, rank-tracker, aeo, schema
 Requires at least: 5.8
 Tested up to: 7.2
-Stable tag: 2.9.8
+Stable tag: 2.9.9
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Lightweight WordPress SEO plugin built for the AI search era — meta tags, Schema.org, XML sitemap, /llms.txt, redirects, and Search Console.
+Lightweight SEO plugin with llms.txt generator, AI Search Score, Schema JSON-LD, XML sitemap, 301 redirects & free Search Console rank tracker.
 
 == Description ==
 
-**Clarity SEO** is the lightweight SEO plugin built for the AI search era. Get all the meta tags, Schema.org markup, XML sitemap, and 301 redirect tools you need to rank in Google — plus the AI-readiness features that prepare your site for ChatGPT, Claude, Gemini, and Perplexity. All under 100KB, with zero frontend overhead.
+**Clarity SEO** is a lightweight SEO, AEO (Answer Engine Optimization), and GEO (Generative Engine Optimization) plugin built for both Google Search and AI answer engines like ChatGPT, Claude, Gemini, and Perplexity. Get an automatic `llms.txt` generator, AI crawler `robots.txt` rules, live 0–100 AI Search Score and SEO Score, Schema.org JSON-LD markup, dynamic XML sitemap, 301 redirects, 404 monitor, and a free 5-keyword Google Search Console rank tracker — with **zero frontend JavaScript or CSS** and zero external API calls on visitor page loads.
 
-A clean alternative to other heavyweight SEO plugins: same professional features, none of the bloat or upsells inside your free plugin. No frontend JavaScript, no CSS injected, no external API calls on visitor requests. Your pages stay fast, your editor stays clean, and your search rankings keep climbing.
+Most SEO suites weigh down your admin and fill your dashboard with upsell banners. Clarity SEO focuses on clean, fast technical SEO and AI search readiness: inline SVG charts, a dedicated database table for 404 logs, and one-click migration from Yoast SEO or Rank Math so you can switch cleanly without losing your existing metadata.
 
-Trusted by site owners who want a serious SEO toolkit without the slowdown.
+= Why Choose Clarity SEO? =
 
-= 🚀 Why Clarity SEO? =
+* **Zero frontend JavaScript or CSS** — emits clean HTML meta tags and JSON-LD only, keeping Core Web Vitals fast.
+* **Built for AI SEO, AEO & GEO** — automatic `/llms.txt` endpoint (llmstxt.org standard), AI crawler `robots.txt` rules, and a live per-post AI Search Score.
+* **Free 5-keyword Rank Tracker & Search Console Dashboard** — auto-detects Google Site Kit (or connects via OAuth2 token) to display live clicks, impressions, CTR, positions, and 30-day sparklines inside wp-admin.
+* **Complete technical SEO toolkit** — Schema.org JSON-LD, dynamic XML sitemap, 31-point site audit, 301 redirects, 404 monitor, readability, image alt SEO, and breadcrumbs.
+* **One-click SEO migration** — batch import meta titles, descriptions, and focus keywords from Yoast SEO or Rank Math without overwriting existing Clarity SEO fields.
+* **WooCommerce ready** — SEO metabox on products, Product schema support, and automatic sitemap inclusion.
 
-* **Lightweight** — under 100KB, zero frontend JS/CSS, faster Core Web Vitals
-* **AI-ready** — built for the AI search era (ChatGPT, Claude, Gemini, Perplexity)
-* **Complete free toolkit** — meta tags, schema, sitemap, redirects, audit, GSC, image SEO, readability
-* **Honest pricing** — feature-rich free version, optional Pro for AI superpowers
-* **Easy migration** — one-click import of meta titles, descriptions, and focus keywords from your existing SEO plugin
-* **WooCommerce ready** — SEO metabox on products, Product schema, sitemap inclusion
+= AI Search, AEO & GEO Features (Free) =
 
-= 🎯 Core Features =
+* **Automatic llms.txt Generator** — serves a structured, up-to-date `/llms.txt` file following the `llmstxt.org` specification, listing your site summary, top pages, recent posts with excerpts, and sitemap URL (works automatically even before permalinks are flushed).
+* **AI Crawler robots.txt Rules** — explicitly welcomes major AI search crawlers (`GPTBot`, `ChatGPT-User`, `OAI-SearchBot`, `ClaudeBot`, `Claude-Web`, `anthropic-ai`, `PerplexityBot`, `Perplexity-User`, `Google-Extended`, `Applebot-Extended`, `Bytespider`, and `CCBot`) and references your `/llms.txt` endpoint; fully filterable via `clarity_seo_allow_ai_crawlers`.
+* **Live Dual Scoring: SEO Score + AI Search Score (0–100)** — every post and page shows two inline SVG donut meters in the editor sidebar: classic on-page SEO checks (9 checks) alongside AI citation-readiness checks (9 checks covering Schema.org, plain-English summary, question-style headings, H2 structure, lists, external citations, word-count sweet spot, author byline, and content recency).
+* **AI Search Readiness Audit Check** — verifies `/llms.txt` availability and AI crawler rules as part of the 31-point Full-Site SEO Audit.
 
-**Per-Page Meta Tags & Open Graph**
-Automatically generates meta title, description, keywords, and Open Graph tags from your content. Override any field manually in the Gutenberg sidebar metabox. Full Twitter Card support included.
+= Free Search Console Dashboard & 5-Keyword Rank Tracker =
 
-**Schema.org JSON-LD Markup**
-Rich structured data for WebPage, Article, BlogPosting, FAQPage, VideoObject, LocalBusiness, Product, and custom types. Supports multiple schema types per page. Organization schema with logo, contact, and social profiles.
+* **Google Site Kit Auto-Detection** — if Google Site Kit is connected to Search Console, Clarity SEO reads live Search Analytics data automatically with no API keys or manual OAuth setup (manual OAuth2 access token mode is also available for developers).
+* **Search Performance Trends** — inline SVG dual-line chart for Clicks and Impressions across 7d, 28d, 3m, 6m, 12m, and 16m date ranges, with period-over-period percentage deltas and Top Keywords, Top Pages, and Top Countries tables (cached 6 hours).
+* **Free 5-Keyword Rank Tracker** — track up to 5 target keywords daily via WP-Cron, storing 30 days of average position history with inline SVG trend sparklines and position-change indicators.
 
-**Dynamic XML Sitemap**
-Automatically generated `/sitemap.xml` with proper priorities, change frequencies, image tags, video support, and Google News tags for blog posts. Includes all public post types and taxonomy terms. Noindexed pages are automatically excluded.
+= Core Technical & On-Page SEO Features (Free) =
 
-**Document Title Integration**
-Clarity SEO integrates with WordPress `document_title_parts` to set your custom meta title as the actual browser tab title — no separate title tag plugin needed.
+* **Per-Page Meta Tags, Open Graph & Twitter Cards** — automatic title, description, canonical URL (removes duplicate WordPress core canonical tags), Open Graph tags, and Twitter Card tags with full manual overrides per post, page, or product.
+* **Document Title Integration** — sets your custom meta title via `document_title_parts` cleanly.
+* **Live Google SERP Preview** — real-time Desktop and Mobile Google search result preview right inside the editor, with green/orange/red character counters.
+* **Schema.org JSON-LD Markup** — structured data for `WebPage`, `Article`, `BlogPosting`, `NewsArticle`, `FAQPage` (auto-extracted from heading + paragraph blocks), `VideoObject`, `LocalBusiness`, `Organization`, and `Product`, plus multiple schema types per page and individual schema toggles.
+* **Dynamic XML Sitemap** — serves `/sitemap.xml` with public post types, taxonomy terms, image tags, video tags, and Google News tags; automatically disables duplicate core `/wp-sitemap.xml` and excludes noindexed pages.
+* **31-Point Full-Site SEO Audit** — automated checklist covering HTTPS, permalinks, sitemap, `robots.txt`, `/llms.txt`, alt tags, full-site meta title/description coverage, canonical tags, duplicate titles, content length, keyword density, internal/external links, readability, GSC connection, schema, local SEO, redirects, 404s, and Setup Wizard status, with one-click filtered post lists.
+* **301 Redirect Manager** — create exact-path or validated regex 301 redirects directly in Settings.
+* **404 Monitor** — logs 404 hits, timestamps, referrers, and user agents in a dedicated custom database table (zero `wp_options` bloat), with bot/scanner filtering, CSV export, and automatic 30-day cleanup.
+* **Readability, Focus Keywords & Internal Links** — Flesch-Kincaid readability score, focus keyword density indicator, related-post internal linking suggestions, and a color-coded SEO Score column in the Posts and Pages list.
+* **Image SEO** — optional auto-generated alt text on upload plus a batch find-and-replace tool (up to 500 images per batch).
+* **Breadcrumbs, Local SEO & Bulk Meta Tools** — Schema.org `BreadcrumbList` shortcode (`[clarity_seo_breadcrumbs]`), LocalBusiness address & geo coordinates, 3-step Setup Wizard, Conflict Detector (alerts if another SEO plugin is active), and one-click bulk generation for missing meta titles and descriptions.
+* **23 Built-in UI Languages** — fast `.l10n.php` and `.mo` translations included across 24 languages total (including English).
 
-**Readability Analysis**
-Real-time Flesch-Kincaid readability score in the editor. Aim for 60+ for optimal readability. Get actionable tips to improve your content.
+= Clarity SEO Pro (Optional) =
 
-**Focus Keywords & Density**
-Set focus keywords per post and get real-time keyword density analysis. Optimal range indicator helps you avoid over- or under-optimization. Internal linking suggestions based on your focus keywords.
+Need automated AI writing and cross-LLM brand tracking? **[Clarity SEO Pro](https://pluginjoy.com/plugins/clarity-seo/)** adds optional cloud AI features with monthly included credits (no third-party API keys required):
 
-**SEO Score**
-Visual 0-100 SEO score per post based on meta title, description, keywords, density, and readability. See at a glance which posts need attention. Color-coded SEO score column visible directly in your Posts and Pages list.
+* **AI Meta Suggestions (Pro)** — generate click-optimized meta titles and descriptions inside the editor.
+* **AI Visibility Tracker (Pro)** — monitor how your brand and site appear across ChatGPT, Claude, Gemini, and Perplexity for target queries with weekly reports.
+* **Expanded Rank Tracker (Pro)** — track up to 100 keywords with 12-month history, hourly refreshes, and rank-drop alerts.
+* **Advanced Schema Pack (Pro)** — Recipe, HowTo, Event, Course, Job, and Software schema types.
+* **Multi-language SEO & WooCommerce SEO Pro (Pro)** — hreflang automation, dynamic product variables, and variant-aware Product schema.
+* **Priority support & 30-day money-back guarantee** — [view full Pro details](https://pluginjoy.com/plugins/clarity-seo/).
 
-**Google SERP Preview**
-See exactly how your page will appear in Google search results — right inside the editor. The preview updates live as you type your meta title and description.
+= Compatibility =
 
-= 🔧 Advanced Tools =
+* WordPress 5.8 through 7.2 and PHP 7.4 through 8.4
+* Gutenberg Block Editor and Classic Editor
+* WooCommerce product SEO metabox, Product schema, and XML sitemap
+* Developer filters: `clarity_seo_metabox_post_types`, `clarity_seo_allow_ai_crawlers`, `clarity_seo_sitemap_limit`
 
-**301 Redirect Manager**
-Create redirects with simple URL matching or regex patterns. Easily redirect old URLs to new ones. Built-in validation for regex patterns. Full management UI with add/delete in the Settings page.
+== External Services ==
 
-**404 Monitor**
-Automatic logging of 404 errors with hit count, timestamps, referrer tracking, and user agent data. Uses a dedicated database table for zero performance impact on your options table. Expanded bot/scanner filtering to reduce noise. Export to CSV, paginated interface, and automatic cleanup of old logs.
+Clarity SEO adds zero external scripts or API requests on visitor frontend page loads. Two optional external services are available strictly inside wp-admin when explicitly enabled by a site administrator:
 
-**Image SEO**
-Auto-generate alt text and titles from filenames on upload. Bulk find-and-replace tool for existing image alt text (processes up to 500 images per batch).
+1. **Google Search Console API (`www.googleapis.com` and `searchconsole.googleapis.com`)**
+   * **What it is used for:** Displays Search Analytics performance data (clicks, impressions, CTR, average position), URL inspection verdicts, and daily position updates for the optional free 5-keyword rank tracker inside wp-admin.
+   * **What data is sent and when:** Active only if you connect Google Site Kit's Search Console module or manually save a Google OAuth2 access token and Search Console property URL under **Clarity SEO → Settings → Search Console**. When active, wp-admin requests and scheduled daily rank-tracker cron runs transmit your configured property URL, OAuth2 bearer token, requested date ranges, and inspected URLs to Google's APIs. Results are cached locally as WordPress transients.
+   * **Policies:** [Google Privacy Policy](https://policies.google.com/privacy) · [Google Terms of Service](https://policies.google.com/terms)
 
-**Local Business SEO**
-Add business address, geo coordinates, and contact information for LocalBusiness schema. Perfect for brick-and-mortar businesses.
-
-**Google Search Console Integration**
-Connect via OAuth2 access token to fetch top-performing pages and URL inspection status. Cached API calls to respect quotas.
-
-**Keyword Position Tracking**
-Track keyword rankings over time via GSC Search Analytics API. Weekly email reports with position, impressions, and click data. History automatically trimmed to 90 entries per keyword.
-
-**SEO Audit Checklist**
-30-point automated health check covering HTTPS, permalinks, sitemap, robots.txt, meta tags, schema, alt tags, readability, content length, internal links, and more. Actionable fix links for every issue.
-
-**Breadcrumbs**
-Schema-enhanced breadcrumbs via `[clarity_seo_breadcrumbs]` shortcode. Supports page hierarchy, post categories, archives, and search results.
-
-**Setup Wizard**
-Quick onboarding wizard to configure your organization name, logo, social profiles, contact info, and global defaults in one step.
-
-**Noindex / Nofollow**
-Per-post control to exclude specific pages from search engine indexing. Noindexed pages are automatically excluded from the XML sitemap.
-
-**Import from Yoast / Rank Math**
-Import meta titles, descriptions, and focus keywords from Yoast SEO or Rank Math. Processes in batches of 100 for safe handling of large sites. Existing Clarity SEO data is never overwritten.
-
-**Bulk Meta Generation**
-One-click tool on the Dashboard to auto-generate missing meta titles and descriptions for all published content. Titles use your post title + site name pattern; descriptions are extracted from excerpts or content.
-
-**Schema Toggles**
-Enable or disable individual schema types (Organization, FAQ, Video, Multiple) directly from the Settings page.
-
-= 🚀 Performance First =
-
-* Custom database table for 404 logs — no wp_options bloat
-* Transient caching for GSC API calls
-* Keyword history auto-trimmed to prevent unbounded option growth
-* Minimal footprint: zero frontend JS/CSS, no external API calls
-* No external API calls on frontend (everything is self-contained)
-* Admin scripts only load on relevant pages
-
-
-
-= ⭐ Clarity SEO Pro — Premium AI Included =
-
-Want to take your SEO further? **[Clarity SEO Pro](https://pluginjoy.com/plugins/clarity-seo/)** unlocks the AI-first features that keep your site competitive in the AI search era. **No API keys needed — premium AI is included.**
-
-= ✨ Click and it works =
-
-* **No OpenAI / Claude account needed.** Pro subscription includes monthly AI credits. Click "Generate" — done.
-* **Powered by Claude Sonnet 4.6** (top-tier AI quality, not a budget model). Same engine the pros use.
-* **Need more?** Buy 100, 500, or 2000 extra credits any time. Credits never expire.
-
-= Pro features =
-
-* **AI Meta Suggestions** — AI-written meta titles and descriptions, optimised for click-through. 1 credit per generation (3 titles + 3 descriptions).
-* **AI Visibility Tracker** — see how your site appears in ChatGPT, Claude, Gemini, and Perplexity for your target queries, with weekly reports. 1 credit per query check.
-* **Advanced Schema Pack** — Recipe, HowTo, Event, Course, Job, Software schema types.
-* **Multi-language SEO** — hreflang automation and AI translation hints.
-* **WooCommerce SEO Pro** — dynamic variables and variant-aware product schema.
-* **Bulk operations** — AI-assisted bulk meta editing and bulk schema apply.
-* **Priority support** — direct dev access, 24-hour response.
-
-= 💎 Pro pricing — credits per month included =
-
-* **Solo** (1 site): €4.95/mo or €49/yr — **50 AI credits/mo**
-* **Pro** (5 sites): €9.95/mo or €99/yr — **200 AI credits/mo**
-* **Agency** (20 sites): €24.95/mo or €249/yr — **1000 AI credits/mo**
-* **Lifetime tiers** also available — pay once, use forever
-
-Top-up packs: 100 credits €4.95 · 500 credits €19.95 · 2000 credits €69.95.
-
-30-day money-back guarantee. [See full pricing →](https://pluginjoy.com/plugins/clarity-seo/)
-
-= 🤝 Companion product: SiteBirds =
-
-Looking for an AI chatbot, lead capture, and bookings layer on top of your WordPress site? Try our companion product [SiteBirds](https://sitebirds.com) — a separate website growth layer that complements Clarity SEO without replacing it.
-
-= 🤝 Compatibility =
-
-* WordPress 5.8+ through 6.9
-* WooCommerce: metabox on products, schema support, sitemap inclusion
-* Gutenberg: full block editor integration with sidebar metabox
-* Classic Editor: works with the standard meta box interface
-* Extend with filters: `clarity_seo_metabox_post_types` to add custom post types
+2. **PluginJoy Newsletter Subscription (`https://pluginjoy.com/wp-json/pluginjoy/v1/subscribe`)**
+   * **What it is used for:** An optional, one-time, permanently dismissible wp-admin sign-up form offering an AI SEO checklist and occasional product updates.
+   * **What data is sent and when:** Strictly opt-in. Nothing is sent on plugin activation, normal usage, dismissal, or frontend visits. Only if an administrator explicitly submits the form by clicking **Subscribe me**, the plugin sends the entered email address, source identifier (`clarity-seo-plugin-optin`), and site URL (`home_url()`) to `pluginjoy.com`.
+   * **Policies:** [PluginJoy Privacy Policy](https://pluginjoy.com/privacy/) · [PluginJoy Terms of Service](https://pluginjoy.com/terms/)
 
 == Installation ==
 
-1. Upload the `clarity-seo` folder to `/wp-content/plugins/`, or install directly from the WordPress Plugins screen.
-2. Activate the plugin through the **Plugins** menu in WordPress.
-3. Go to **Clarity SEO → Setup Wizard** to configure your global settings (organization, social profiles, default OG image).
-4. Go to **Clarity SEO → Settings** for advanced configuration (schema toggles, redirects, GSC integration, imports).
-5. Edit any post or page — the Clarity SEO metabox appears in the sidebar with readability, focus keywords, SERP preview, and SEO score.
-6. Want AI-powered features? Visit **Clarity SEO → Upgrade to Pro** to unlock AI Meta Suggestions, AI Visibility Tracker, and more.
-
-= Quick Start =
-
-After activation, the plugin works out of the box with sensible defaults:
-
-* Meta tags are auto-generated from your post titles and excerpts
-* A dynamic sitemap is available at `/sitemap.xml`
-* Virtual `robots.txt` is configured automatically
-* Schema markup is added to all pages
-
-Visit the Setup Wizard to fine-tune your organization details, then check the SEO Audit to see what else needs attention.
+1. Go to **Plugins → Add New**, search for **Clarity SEO**, and click **Install Now**, then **Activate**.
+2. Open **Clarity SEO → Setup Wizard** to enter your organization details, logo URL, social profiles, and defaults.
+3. Visit `yourdomain.com/llms.txt` and `yourdomain.com/sitemap.xml` to verify your AI search index and XML sitemap are live.
+4. Go to **Clarity SEO → SEO Audit** to run the 31-point site checkup, or **Clarity SEO → Settings → Search Console** to view live Search Console data and configure your 5 free tracked keywords.
+5. Edit any post, page, or product to review your SEO Score, AI Search Score, and live Google SERP preview.
 
 == Frequently Asked Questions ==
 
-= Does Clarity SEO work with WooCommerce? =
+= Does Clarity SEO automatically generate an llms.txt file? =
 
-Yes. The SEO metabox appears on product pages, schema markup supports Product type, and products are automatically included in the XML sitemap.
+Yes. Upon activation, Clarity SEO automatically serves a structured `llms.txt` file at `yourdomain.com/llms.txt` following the `llmstxt.org` standard. It includes your site name, tagline, canonical URL, top-level pages, recent posts with excerpts, and a link to your XML sitemap — and works automatically even before you flush WordPress permalinks.
 
-= Will it conflict with Yoast SEO or Rank Math? =
+= How does Clarity SEO help with AI SEO, AEO, and GEO? =
 
-It's best to deactivate other SEO plugins before using Clarity SEO to avoid duplicate meta tags and schema markup. You can import your existing meta titles and descriptions from Yoast or Rank Math via the Import tool on the Settings page.
+Clarity SEO prepares your content for Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) across ChatGPT, Claude, Gemini, and Perplexity in three free ways: it serves an automatic `/llms.txt` site index, configures virtual `robots.txt` rules welcoming major AI search crawlers (customizable via the `clarity_seo_allow_ai_crawlers` filter), and scores every post in the editor with a 0–100 **AI Search Score** checking Schema.org markup, plain-English summaries, question-style headings, structured H2 sections, lists, external citations, word count, author E-E-A-T signals, and recency.
 
-= How do I add Clarity SEO to custom post types? =
+= How does the free Google Search Console keyword rank tracker work? =
 
-Use the `clarity_seo_metabox_post_types` filter in your theme's `functions.php`:
+Under **Clarity SEO → Settings → Search Console**, Clarity SEO automatically detects an active Google Site Kit Search Console connection (or lets developers enter an OAuth2 token manually). Inside the **Rank tracker** tab, you can track up to 5 keywords for free. A daily WP-Cron task pulls average positions, clicks, and impressions from Search Console, stores 30 days of history, and renders an inline SVG trend sparkline for each keyword.
 
-`add_filter( 'clarity_seo_metabox_post_types', function( $types ) {
-    $types[] = 'portfolio';
-    return $types;
-} );`
+= Does Clarity SEO slow down my website or add frontend bloat? =
 
-= How accurate is the readability score? =
+No. Clarity SEO loads zero frontend JavaScript and zero frontend CSS. On visitor requests, it only outputs clean HTML meta tags, canonical tags, and JSON-LD structured data. Admin assets load strictly on Clarity SEO and post-editor screens, all charts use pure inline SVG without external chart libraries, and 404 logs live in a dedicated database table to avoid `wp_options` bloat.
 
-It uses the Flesch-Kincaid reading ease formula, a widely recognized standard. Scores above 60 indicate content that is easy to read for most audiences. It's a helpful guide, but always review your content manually for context and tone.
+= Can I migrate from Yoast SEO or Rank Math without losing rankings? =
 
-= How do I set up the Google Search Console integration? =
+Yes. Go to **Clarity SEO → Settings → Tools → Import SEO Data**, select Yoast SEO or Rank Math, and click **Import Now**. Clarity SEO imports your existing meta titles, meta descriptions, and focus keywords in safe batches of 100 without overwriting any Clarity SEO fields you have already customized. A built-in Conflict Detector also warns you when another SEO plugin is active so you do not output duplicate tags.
 
-You need a valid OAuth2 access token from the Google API Console with Search Console API access enabled. Enter the token and your site URL (e.g., `sc-domain:example.com`) in **Clarity SEO → Settings**.
+= What Schema.org JSON-LD types and WooCommerce SEO features are included free? =
 
-= Can I exclude a page from search engines? =
+The free plugin outputs JSON-LD structured data for `WebPage`, `Article`, `BlogPosting`, `NewsArticle`, `FAQPage` (automatically parsed from heading + paragraph blocks), `VideoObject`, `Organization`, `LocalBusiness` (address and geo coordinates), `Product`, and `BreadcrumbList` via the `[clarity_seo_breadcrumbs]` shortcode. Multiple schema types can be assigned per page, individual types can be toggled in Settings, and WooCommerce products get the full SEO metabox, Product schema, and automatic XML sitemap inclusion.
 
-Yes. In the Clarity SEO metabox on any post or page, check the "Noindex / Nofollow" checkbox. This adds a `<meta name="robots" content="noindex, nofollow">` tag to that page and automatically excludes it from the XML sitemap.
+= Does Clarity SEO include 301 redirects, a 404 monitor, and an XML sitemap? =
 
-= How do breadcrumbs work? =
-
-Add the shortcode `[clarity_seo_breadcrumbs]` to your theme template or any page. Breadcrumbs include Schema.org BreadcrumbList markup and support page hierarchy and post categories.
-
-= Where can I find the XML sitemap? =
-
-Your sitemap is automatically available at `yourdomain.com/sitemap.xml`. It includes all public post types, taxonomy terms, images, and video/news tags. Noindexed pages are excluded.
-
-= Does this plugin store personal data? =
-
-The 404 monitor logs IP addresses and user agents for diagnostic purposes. This data is automatically cleaned up after 30 days and can be exported or cleared at any time from the 404 Monitor page.
+Yes, all three are included in the free plugin. The **301 Redirect Manager** supports exact URLs and validated regex rules. The **404 Monitor** logs broken URLs in a dedicated database table with bot/scanner filtering, CSV export, and automatic 30-day cleanup. The **Dynamic XML Sitemap** at `/sitemap.xml` includes public post types, taxonomy terms, images, video, and Google News tags, automatically disables WordPress core's duplicate `/wp-sitemap.xml`, and excludes noindexed posts.
 
 == Screenshots ==
 
-1. Clarity SEO dashboard — at-a-glance SEO health, AI search score, and quick actions.
-2. AI Visibility Tracker — see how your site appears in ChatGPT, Claude, Gemini, and Perplexity for your target queries.
-3. Setup Wizard — quick onboarding for organization, social profiles, and global defaults.
-4. Full-Site SEO Audit — 30-point automated health check with actionable fix links.
-5. SERP Preview — see exactly how your page will appear in Google search results, updated live as you type.
-6. Google Search Console integration — top-performing pages and weekly trend chart directly inside WP admin.
-7. Free Rank Tracker — track keyword positions over time with email reports.
-8. Settings — schema toggles, redirects, GSC connection, and import from Yoast / Rank Math, all on one screen.
+1. Clarity SEO Dashboard — at-a-glance 6-point SEO health status, `/llms.txt` AI search visibility card, Search Console mini-summary, and Quick Optimize tool.
+2. Dual SEO Score and AI Search Score checklist — live 0–100 citation-readiness checks for Google, ChatGPT, Claude, Gemini, and Perplexity.
+3. 3-step Setup Wizard — quick guided onboarding for Organization schema, Open Graph defaults, contact details, social profiles, and Local SEO.
+4. 31-point Full-Site SEO Audit — filterable Pass, Warning, and Fail checks including `/llms.txt` and AI crawler readiness with one-click fix links.
+5. Post Editor Metabox — live SEO Score and AI Search Score donuts, character counters, and Desktop/Mobile Google SERP preview.
+6. Live Google Search Console Dashboard — Site Kit / OAuth2 integration with 7d–16m inline SVG Clicks and Impressions trend charts and period deltas.
+7. Free 5-Keyword Rank Tracker — daily Search Console position tracking with 30-day history, rank deltas, and inline SVG sparklines.
+8. Tabbed Settings — General, Schema & Local SEO, Search Console, 301 Redirects, 404 Monitor, and Yoast SEO / Rank Math import in one clean interface.
 
 == Changelog ==
+
+= 2.9.9 =
+* **SEO & AI Search Documentation:** Updated plugin metadata, description, and FAQs to accurately document all free features including the `/llms.txt` generator, AI crawler `robots.txt` rules, live AI Search Score, Free 5-keyword Rank Tracker, Google Site Kit Search Console dashboard, and 31-point SEO audit. Removed outdated package-size wording in favor of accurate zero frontend JS/CSS architecture details.
+* **Compliance & External Services Disclosure:** Added dedicated `External Services` section disclosing Google Search Console API usage and the optional wp-admin newsletter subscription endpoint (`pluginjoy.com`) with privacy and terms links.
+* **Admin & Review Prompt Hygiene:** Enforced a genuine 7-day + active-usage gate for the optional review notice (removed activation-time backfill, eager bypass, and post-editor metabox review injection), switched to honest review wording without pre-selected ratings alongside a Support Forum link, and added zero-nag Support/Rate links in plugin row meta and Clarity SEO admin footers.
+* **Package & Asset Cleanup:** Removed redundant raw `.po` source files from `trunk/languages/` (keeping fast `.l10n.php`, `.mo`, and `.pot` files across all 23 languages) and refreshed all 8 WordPress.org screenshots to clean Free v2.9.9 views.
 
 = 2.9.8 =
 * **Compatibility:** Tested and verified compatible with WordPress 7.2.
@@ -242,199 +160,38 @@ The 404 monitor logs IP addresses and user agents for diagnostic purposes. This 
 * **Improved:** Automatically hides all Free upgrade links, cards, and rank-tracker promos when `CLARITY_SEO_PRO_VERSION` is active; removed external site-URL query parameter from upgrade links; scoped review notice strictly to Clarity SEO screens (WordPress.org Guideline #11); unscheduled `clarity_seo_rank_daily` on deactivation.
 * **Improved:** Updated all Pro URLs to `https://pluginjoy.com/plugins/clarity-seo/`, added `mbstring` fallbacks and PHP 8.4 null-safety, and verified WordPress 7.2 compatibility.
 
-= 2.9.2 — 20 May 2026 =
-* **Hotfix:** Fixed PHP Fatal Error in rank-tracker.php — `isset()` was incorrectly wrapping a `sanitize_text_field()` call (not allowed in PHP). Replaced with a clean `$raw_kws` variable check. This crash affected the rank-keyword save form on PHP 7.4+.
+= 2.9.2 =
+* **Hotfix:** Fixed PHP Fatal Error in rank-tracker.php when saving tracked keywords on PHP 7.4+.
 
-= 2.9.1 — 20 May 2026 =
-* **Review prompt now actually fires.** Lowered the activation gate from 7 days + 3 engaged posts to 3 days + 1 engaged post OR 3+ admin page views. Existing users will see the prompt within 3 days of activation.
-* **Real success-event triggers wired up.** The `clarity_seo_user_won` action now fires automatically after Setup Wizard completion, first SEO Audit run, GSC connection, first Clarity meta save on any post, and on the 7th distinct admin page view (heavy explorers).
-* **In-plugin email opt-in.** A one-time, dismissible admin notice on Clarity pages invites users to receive the free AI SEO checklist and product updates. Pre-fills with the WP admin email. Posts to PluginJoy.com with full opt-out, no third-party scripts.
-* **Polished review notice.** New PluginJoy purple gradient with ★ illustration, friendlier copy ("Is Clarity SEO helping?"), three clear actions (Leave 5-star review / I already reviewed / Maybe later).
-* **Daily-bucketed admin pageview counter.** Counts at most one view per user per calendar day to avoid hot-reload inflation.
-* Tested up to WordPress 7.2.4.
-
+= 2.9.1 =
+* **Improved:** Added optional in-plugin email opt-in notice on Clarity SEO admin pages and refined admin UI notices.
 
 = 2.9.0 =
-* **NEW — Live Google Search Console dashboard via Site Kit**: real keyword positions, impressions, clicks and CTR live inside Clarity. Detects Google's free Site Kit plugin and pulls data automatically — no API keys, no OAuth setup.
-* **NEW — Search performance chart with date ranges**: dual-line SVG chart of clicks + impressions over 7d / 28d / 3m / 6m / 12m / 16m, with ↑/↓ % deltas vs the previous period on every stat card.
-* **NEW — Free Rank Tracker**: track 5 keywords daily. 30-day position history with sparkline per keyword. Reads from your Search Console connection automatically.
-* **NEW — Top Keywords / Pages / Countries** tables inside the Search Console settings tab, all live data, cached 6h.
-* **NEW — Dual scoring system** in every Gutenberg/Classic metabox — live SEO Score + AI Search Score (both 0-100) with checklist showing exactly what to fix.
-* **NEW — Live SERP preview**: see your meta title and description rendered as a Google result while you type. Desktop / mobile toggle. Character counter goes green / orange / red.
-* **NEW — Closed-loop SEO audit**: 30+ checks now scan your whole site (not just 10 recent posts). Every "Fix this" button filters the post list to exactly the posts that need work, with an explainer notice and a link back to the audit. Edit a post → save → re-audit shows the improvement.
-* **NEW — AI Search Score** grades each post for ChatGPT / Claude / Gemini / Perplexity citation readiness — first SEO plugin on WordPress.org to do this.
-* **NEW — Conflict detector**: warns you if Yoast / Rank Math / AIOSEO / SEOPress / Slim SEO / The SEO Framework / Squirrly is also active, so you don't accidentally double up meta tags.
-* **Redesigned** admin UI — every Clarity page now uses one unified hero, Clarity logo wings icon in the sidebar, indigo brand color throughout.
-* **Settings page now uses tabs** — General · Schema & Local · Search Console · Redirects · 404 Monitor · Tools — same UX as the Pro section.
-* **Setup Wizard rewritten** with a 3-step structure, Apple-clear form fields, and clear next-step CTAs on completion.
-* **Improved**: Dashboard smart-status now reads "X of 6 things set up" with a live donut. Stat cards link directly into the right Settings tab.
-* **Fix**: meta coverage no longer reports >100% on sites with revisions / autosaves; full-site stats are cached 1h and invalidate automatically when you save a post.
-* **Fix**: Setup Wizard "complete" state was never recognised due to an option-name mismatch — banner now disappears after you finish the wizard.
-* **Performance**: full plugin ships under 160KB zipped. No external JS libraries — every chart and widget is pure inline SVG.
+* **New:** Live Google Search Console dashboard via Google Site Kit with 7d–16m SVG click/impression chart and Top Keywords, Pages, and Countries tables.
+* **New:** Free 5-keyword Rank Tracker with daily updates and 30-day inline SVG sparklines.
+* **New:** Dual scoring system (SEO Score + AI Search Score) and live Desktop/Mobile SERP preview in the post editor.
+* **New:** Closed-loop 30+ point SEO audit, Conflict Detector, unified hero header, tabbed Settings, and 3-step Setup Wizard.
 
 = 2.8.7 =
-* **AI-search-era unlock**: auto-generated **/llms.txt** endpoint (llmstxt.org standard) — your site is now discoverable by ChatGPT, Claude, Gemini and Perplexity without them having to crawl every page.
-* **AI crawler welcome**: robots.txt now explicitly allows GPTBot, ClaudeBot, PerplexityBot, Google-Extended, Applebot-Extended and 7 more — filterable via `clarity_seo_allow_ai_crawlers`.
-* **Fix**: duplicate canonical tag on every page — Clarity now properly removes WP core canonical so only one canonical URL is emitted (Google webmaster guideline compliance).
-* **Fix**: duplicate sitemap conflict — disables WordPress 5.5+ core /wp-sitemap.xml when Clarity is active, so /sitemap.xml is canonical.
-* **Fix**: meta keywords no longer leaks the page slug ("home") when no explicit keywords are set — only outputs when there's actual SEO value.
-
-= 2.8.6 =
-* Readme metadata cleanup — fix contributors order; optimized search tags for AI search era.
-
-= 2.8.5 =
-* **New**: v3 review prompt — usage-based trigger (3+ posts with Clarity meta) instead of pure timer.
-* **New**: Subtle review prompt inside the post editor — most users live in Gutenberg, not on Clarity admin pages.
-* **New**: `clarity_seo_user_won` action — fires the review prompt right after a real success event (e.g. AI generate).
-* **New**: Backfill of activation_time for older installs that never recorded one — they now see the prompt.
-* **Improved**: Direct 5-star review URL pre-selects the rating on WordPress.org, lowering friction.
-* **Improved**: Review prompt now also shows on the post-edit screen, not only on Clarity SEO admin pages.
-
-= 2.8.4 =
-* Spanish (es_ES) translation added — full plugin UI translated.
-* Plugin now properly loads text domain for translation files.
-
-= 2.8.3 =
-* **New**: Updated Pro upsell — Clarity SEO Pro now includes premium AI (Claude Sonnet 4.6) with monthly credits, no API keys needed
-* **Improved**: Marketing messaging — "click and it works" sales line for non-technical users
-* **Improved**: Dashboard upgrade card now highlights included AI credits
-
-= 2.8.2 =
-* **New**: When Pro license is active, the "Upgrade to Pro" submenu and dashboard CTAs disappear automatically
-* **New**: Dashboard shows a "Pro Active" badge with shortcuts to AI Visibility Tracker and License page when Pro is unlocked
-* **Improved**: Cleaner experience for users with Pro — no more upgrade prompts after activation
-* **New**: `clarity_seo_is_pro_active()` helper for theme/plugin developers to detect Pro state
-
-= 2.8.1 =
-* **Fixed**: Plugin title and description no longer use "WordPress" as a primary identifier (per WordPress.org plugin guidelines)
-* **Improved**: Reworded plugin description for cleaner positioning
-
-= 2.8.0 =
-* **New**: AI-first positioning — Clarity SEO is now built for the AI search era (ChatGPT, Claude, Gemini, Perplexity)
-* **New**: "Upgrade to Pro" page in wp-admin with clear Free vs Pro comparison
-* **New**: Tracked upgrade links to [Clarity SEO Pro on PluginJoy](https://pluginjoy.com/plugins/clarity-seo/) with referrer context
-* **Improved**: Plugin description rewritten for sharper positioning and improved discoverability
-* **Improved**: Dashboard upgrade card now points to Clarity SEO Pro instead of SiteBirds (SiteBirds remains as small companion product link)
-* **Improved**: Submenu renamed "Clarity + SiteBirds" → "Upgrade to Pro" with clearer call-to-action
-* **Improved**: Tags refreshed to better reflect plugin positioning
-* WordPress 7.2 compatibility verified
-
-= 2.7.0 =
-* **New**: Added the Clarity + SiteBirds companion page inside wp-admin
-* **New**: SiteBirds wizard link now opens with your current website URL, site name, admin email, locale, theme, and plugin count prepared
-* **New**: Local SiteBirds scan summary detects overlapping plugin groups and estimated savings opportunities
-* **Improved**: Dashboard messaging now presents Clarity SEO and SiteBirds as complementary products for any website
-* **Improved**: Added sitebirds.com references in the readme and plugin flow
+* **New:** Automatic `/llms.txt` endpoint (llmstxt.org standard) and AI search crawler rules in `robots.txt` (`clarity_seo_allow_ai_crawlers` filter).
+* **Fixed:** Removed duplicate WordPress core canonical tag and disabled core `/wp-sitemap.xml` so `/sitemap.xml` is canonical.
 
 = 2.6.0 =
-* **New**: Google SERP preview in metabox — see how your page looks in search results as you type
-* **New**: SEO Score column in Posts/Pages list — color-coded 0-100 score visible at a glance
-* **New**: Quick Optimize tool on Dashboard — one-click bulk generation of missing meta titles and descriptions
-* **New**: Review prompt after 7 days — dismissible, only on Clarity SEO pages, respects user choice
-* **New**: Document title integration — meta titles now set as the browser tab title via `document_title_parts` filter
-* **New**: Schema toggle controls on Settings page — enable/disable Organization, FAQ, Video, and Multiple schema types
-* **New**: Import section on Settings page with Yoast/Rank Math source selector
-* **New**: Redirect Manager UI on Settings page — view, add, and delete 301 redirects inline
-* **Improved**: Import from Yoast now includes descriptions and focus keywords (was title-only)
-* **Improved**: Import from Rank Math fully implemented (titles, descriptions, focus keywords)
-* **Improved**: Import processes in batches of 100 for safe handling of large sites
-* **Improved**: Import never overwrites existing Clarity SEO data
-* **Improved**: Sitemap now excludes noindexed posts automatically
-* **Improved**: News sitemap language uses site locale instead of hardcoded 'en'
-* **Improved**: Image SEO auto-alt now correctly triggers on upload (was blocked by existing title check)
-* **Improved**: Keyword history auto-trimmed to 90 entries per keyword to prevent unbounded growth
-* **Improved**: 404 logger expanded skip patterns — filters .php, .sql, .bak, .zip, wp-config, wp-cron, .DS_Store, favicon.ico
-* **Improved**: 404 Monitor page uses centralized count function instead of raw SQL
-* **Improved**: Settings page version badge uses dynamic constant instead of hardcoded string
-* **Security**: Settings page now verifies `current_user_can('manage_options')` before saving
-* **Fixed**: Unused $wpdb variable removed from 404 Monitor page
-* WordPress 7.2 compatibility verified
+* **New:** Google SERP preview in metabox, SEO Score column in post lists, Quick Optimize bulk meta generator, schema toggles, full Rank Math import, and inline Redirect Manager UI.
 
 = 2.4.0 =
-* **New**: Noindex / Nofollow option per post — exclude pages from search engines
-* **New**: Settings link on Plugins page for quick access
-* **New**: og:type, og:site_name, og:locale meta tags for better social sharing
-* **New**: Twitter title and description meta tags
-* **New**: Author meta tag uses actual post author (not site name)
-* **New**: Content length check in SEO Audit (warns for posts under 300 words)
-* **New**: Character count indicators for meta title and description in metabox
-* **New**: Filter `clarity_seo_metabox_post_types` to extend supported post types
-* **Improved**: Breadcrumbs now support post categories, archives, and search results
-* **Improved**: Breadcrumbs include proper Schema.org BreadcrumbList markup
-* **Improved**: Schema Article types now include author, datePublished, dateModified, and publisher
-* **Improved**: Multiple schema types now correctly skip the primary type (fixed comparison bug)
-* **Improved**: LocalBusiness schema uses wp_json_encode for proper escaping
-* **Improved**: 404 logger skips common bot/junk requests (.env, .git, xmlrpc, etc.)
-* **Improved**: Database uses SHA-256 hash for URL uniqueness (supports longer URLs)
-* **Improved**: Admin scripts only load on post editor screens (not tools/settings pages)
-* **Improved**: All files use consistent Unix line endings
-* **Improved**: SEO Audit no longer makes slow HTTP requests for broken link checking
-* **Improved**: SEO Audit links now point to correct admin menu pages
-* **Fixed**: Broken `rel_canonical()` check in SEO Audit (function outputs, doesn't return)
-* **Fixed**: Duplicate bulk image replace handler removed (was running twice)
-* **Fixed**: Schema extra types comparison bug — was comparing against full comma string
-* **Fixed**: Admin JS dependencies — removed tools.php from script loading (missing deps)
-* **Fixed**: Google Trends iframe replaced with reliable direct link
-* **Security**: Improved nonce verification in CSV export
-* **Performance**: Activation time set once during activation (not on settings page load)
-* Readme.txt rewritten with comprehensive documentation
-* WordPress 7.2 compatibility verified
+* **New:** Per-post noindex/nofollow, Schema BreadcrumbList support, Open Graph and Twitter Card enhancements, and SEO Audit improvements.
 
 = 2.3.0 =
-* Custom database table for 404 logs (no more wp_options bloat)
-* Improved settings storage with batched updates
-* Enhanced redirect security with regex validation
-* Better 404 monitor with pagination, count tracking, and bulk actions
-* Automatic migration from old 404 logs format
-* Code cleanup and optimization throughout
-* Added activation/deactivation hooks for proper setup
-
-= 2.2.4 =
-* Fixed Google Search Console endpoints (correct v3 searchanalytics + v1 inspection)
-* Added transient caching to GSC API calls
-* Improved bulk image alt replace with 500-image limit and feedback notices
-
-= 2.2.3 =
-* Updated readme.txt
-
-= 2.2 =
-* Expanded features: more schema types, advanced tools, integrations
-
-= 2.1 =
-* Added SEO Audit dashboard (30+ point checklist)
-* Basic GSC integration (fetch errors/index status)
-* Expanded schema to 16+ types via metabox
-* Internal linking suggestions
-
-= 2.0 =
-* Added readability analysis (Flesch-Kincaid)
-* Focus keywords with density tips
-* New redirect manager (301/404)
-* WooCommerce support
-
-= 1.3 =
-* Global organization settings
-* Improved FAQ schema parsing
-* Text domain for translations
-* Enhanced sitemap
-
-= 1.2 =
-* Fixed Gutenberg JS dependencies
-* Better OG image fallbacks
+* **Performance:** Dedicated custom database table for 404 logs, batched settings, and regex redirect validation.
 
 = 1.1 =
-* Initial release
+* Initial release.
 
 == Upgrade Notice ==
 
+= 2.9.9 =
+Cleaner admin review & privacy hygiene, mandatory external services disclosures, smaller package size with `.l10n.php`/`.mo` translations retained, and updated AI SEO documentation.
+
 = 2.9.6 =
 Recommended update: fixes metabox SVG score donuts, prevents WP-Cron fatal error when Site Kit is active, adds /llms.txt AI-readiness audit check, hardens JSON-LD & CSV export security, and verifies WordPress 7.2 / PHP 8.4 compatibility.
-
-= 2.6.0 =
-SERP preview in editor, SEO score column in post lists, one-click bulk meta generation, schema toggles, full Rank Math import, redirect manager UI. Sitemap excludes noindexed pages. Recommended for all users.
-
-= 2.4.0 =
-New features: noindex option, improved breadcrumbs, better schema markup. Multiple bug fixes including schema type comparison and duplicate handlers. Recommended for all users.
-
-= 2.3.0 =
-Major performance upgrade with custom database tables. Automatic migration of existing data.

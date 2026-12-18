@@ -1,8 +1,8 @@
 <?php
 /**
- * Plugin Name: Clarity SEO
- * Description: Lightweight SEO plugin built for the AI search era — meta tags, Schema.org, sitemap, redirects, and AI-readiness, all under 100KB.
- * Version:     2.9.8
+ * Plugin Name: Clarity SEO – Lightweight AI SEO, llms.txt, Schema & Rank Tracker
+ * Description: Lightweight SEO plugin with llms.txt generator, AI Search Score, Schema JSON-LD, XML sitemap, 301 redirects & free Search Console rank tracker.
+ * Version:     2.9.9
  * Author: PluginJoy
  * Author URI: https://pluginjoy.com
  * Contributors: aacers
@@ -29,7 +29,7 @@ function clarity_seo_load_textdomain() {
 
 
 // Plugin constants
-define( 'CLARITY_SEO_VERSION', '2.9.8' );
+define( 'CLARITY_SEO_VERSION', '2.9.9' );
 
 /**
  * Helper: is the Pro plugin or license active right now?
@@ -510,218 +510,149 @@ function clarity_seo_plugin_action_links( $links ) {
 add_filter( 'plugin_action_links_' . plugin_basename( __FILE__ ), 'clarity_seo_plugin_action_links' );
 
 /**
- * v3 review system (since 2.8.5):
- *  - Backfills activation_time for installs that pre-date the field.
- *  - Usage gate: 7 days passed AND user has saved Clarity meta on 3+ posts.
- *  - Shows on Clarity SEO admin pages OR post edit screens (Gutenberg metabox prompt).
- *  - Success-event hook: do_action('clarity_seo_user_won') → trigger immediate prompt.
- *  - Direct rate=5 review URL.
+ * Add zero-nag Support and Rate links in the Plugins list row meta.
+ *
+ * @since 2.9.9
+ * @param array  $links Existing row meta links.
+ * @param string $file  Plugin basename.
+ * @return array Modified row meta links.
+ */
+function clarity_seo_plugin_row_meta( $links, $file ) {
+    if ( plugin_basename( __FILE__ ) !== $file ) {
+        return $links;
+    }
+
+    $links[] = '<a href="https://wordpress.org/support/plugin/clarity-seo/" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Support', 'clarity-seo' ) . '</a>';
+    $links[] = '<a href="https://wordpress.org/support/plugin/clarity-seo/reviews/#new-post" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Rate this plugin', 'clarity-seo' ) . '</a>';
+
+    return $links;
+}
+add_filter( 'plugin_row_meta', 'clarity_seo_plugin_row_meta', 10, 2 );
+
+/**
+ * Subtle admin footer text strictly on Clarity SEO's own admin screens.
+ *
+ * @since 2.9.9
+ * @param string $text Existing admin footer text.
+ * @return string Filtered footer text.
+ */
+function clarity_seo_admin_footer_text( $text ) {
+    $screen = function_exists( 'get_current_screen' ) ? get_current_screen() : null;
+    if ( ! $screen || false === strpos( (string) $screen->id, 'clarity-seo' ) ) {
+        return $text;
+    }
+
+    return sprintf(
+        /* translators: 1: WordPress.org reviews link, 2: WordPress.org support forum link */
+        esc_html__( 'Enjoying Clarity SEO? %1$s or visit the %2$s if you need help.', 'clarity-seo' ),
+        '<a href="https://wordpress.org/support/plugin/clarity-seo/reviews/#new-post" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Leave an honest review on WordPress.org', 'clarity-seo' ) . '</a>',
+        '<a href="https://wordpress.org/support/plugin/clarity-seo/" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Support Forum', 'clarity-seo' ) . '</a>'
+    );
+}
+add_filter( 'admin_footer_text', 'clarity_seo_admin_footer_text' );
+
+/**
+ * Guideline #11 compliant review prompt:
+ *  - Records genuine activation time (never backdates installs).
+ *  - Requires >= 7 days since activation AND >= 1 engaged post or completed SEO audit.
+ *  - Shows strictly on Clarity SEO's own admin pages (never in post editor or unrelated screens).
+ *  - Uses honest review wording alongside a Support Forum link (never pre-selects rating).
+ *  - Permanently dismissible per user via AJAX.
  */
 
 /**
- * Backfill activation_time for installs upgraded from versions that didn't track it well,
- * and bump the meta-save counter when a post saves a Clarity meta field.
+ * Record genuine activation time if not yet stored (never backdated).
  *
  * @since 2.8.5
  */
 function clarity_seo_v3_init() {
-    // If activation_time is missing OR set to "0", and this isn't a brand-new install
-    // (we have any saved meta indicating real usage), backfill 30 days ago.
     $activation_time = (int) get_option( 'clarity_seo_activation_time', 0 );
     if ( ! $activation_time ) {
-        // If any post has Clarity meta, the install has been used → backfill to 30d ago.
-        $any = get_posts( array(
-            'post_type'   => 'any',
-            'post_status' => 'any',
-            'numberposts' => 1,
-            'fields'      => 'ids',
-            'meta_query'  => array( // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_query -- intentional, scoped admin call
-                'relation' => 'OR',
-                array( 'key' => '_clarity_seo_meta_title', 'compare' => 'EXISTS' ),
-                array( 'key' => '_clarity_seo_meta_description', 'compare' => 'EXISTS' ),
-                array( 'key' => '_clarity_seo_focus_keywords', 'compare' => 'EXISTS' ),
-            ),
-        ) );
-        if ( ! empty( $any ) ) {
-            update_option( 'clarity_seo_activation_time', time() - ( 30 * DAY_IN_SECONDS ) );
-        } else {
-            update_option( 'clarity_seo_activation_time', time() );
-        }
+        update_option( 'clarity_seo_activation_time', time(), false );
     }
 }
 add_action( 'admin_init', 'clarity_seo_v3_init', 5 );
 
 /**
- * Increment "posts with meta" counter on save.
+ * Increment distinct posts-with-Clarity-meta counter on save.
  *
  * @since 2.8.5
  */
 function clarity_seo_v3_track_meta_save( $meta_id, $object_id, $meta_key, $_meta_value ) {
     if ( ! is_string( $meta_key ) ) { return; }
     if ( strpos( $meta_key, '_clarity_seo_' ) !== 0 ) { return; }
-    // Track at the per-post level so we count distinct posts, not edits.
-    $seen = (array) get_post_meta( $object_id, '_clarity_seo_v3_engaged', true );
+    if ( '_clarity_seo_v3_engaged' === $meta_key ) { return; }
+    $seen = get_post_meta( $object_id, '_clarity_seo_v3_engaged', true );
     if ( empty( $seen ) ) {
         update_post_meta( $object_id, '_clarity_seo_v3_engaged', 1 );
         $count = (int) get_option( 'clarity_seo_engaged_posts', 0 );
-        update_option( 'clarity_seo_engaged_posts', $count + 1 );
+        update_option( 'clarity_seo_engaged_posts', $count + 1, false );
     }
 }
 add_action( 'updated_post_meta', 'clarity_seo_v3_track_meta_save', 10, 4 );
 add_action( 'added_post_meta', 'clarity_seo_v3_track_meta_save', 10, 4 );
 
 /**
- * Track Clarity admin pageviews per user (heavy-user detection without engaged-posts).
- *
- * @since 2.9.1
- */
-function clarity_seo_v3_track_admin_pageview() {
-    if ( ! is_admin() ) { return; }
-    if ( ! current_user_can( 'manage_options' ) ) { return; }
-    $screen = function_exists( 'get_current_screen' ) ? get_current_screen() : null;
-    $is_clarity_page = false;
-    if ( $screen && ! empty( $screen->id ) && strpos( $screen->id, 'clarity-seo' ) !== false ) {
-        $is_clarity_page = true;
-    } elseif ( isset( $_GET['page'] ) && strpos( (string) $_GET['page'], 'clarity-seo' ) !== false ) {
-        $is_clarity_page = true;
-    }
-    if ( ! $is_clarity_page ) { return; }
-    $uid    = get_current_user_id();
-    $count  = (int) get_user_meta( $uid, 'clarity_seo_admin_pageviews', true );
-    $today  = wp_date( 'Y-m-d' );
-    $last   = (string) get_user_meta( $uid, 'clarity_seo_admin_pageviews_day', true );
-    // Only count one pageview per calendar day to avoid hot-reload inflation.
-    if ( $last === $today ) { return; }
-    update_user_meta( $uid, 'clarity_seo_admin_pageviews', $count + 1 );
-    update_user_meta( $uid, 'clarity_seo_admin_pageviews_day', $today );
-    // Heavy explorer: 7+ days of distinct Clarity admin visits = automatic eager prompt.
-    if ( $count + 1 >= 7 ) {
-        do_action( 'clarity_seo_user_won' );
-    }
-}
-add_action( 'current_screen', 'clarity_seo_v3_track_admin_pageview' );
-
-/**
- * Real success events that fire clarity_seo_user_won.
- * Listen on a few action hooks the plugin already emits or that WP fires naturally.
- *
- * @since 2.9.1
- */
-
-// Fire on first time the user saves Clarity meta on a post (after meta tracker).
-add_action( 'clarity_seo_first_engaged_post', function () { do_action( 'clarity_seo_user_won' ); } );
-
-// Wrap the meta tracker: detect transition from 0 to 1 engaged posts and fire the success event.
-function clarity_seo_v3_detect_first_engagement( $meta_id, $object_id, $meta_key, $_meta_value ) {
-    if ( ! is_string( $meta_key ) ) { return; }
-    if ( strpos( $meta_key, '_clarity_seo_' ) !== 0 ) { return; }
-    $seen = get_post_meta( $object_id, '_clarity_seo_v3_engaged', true );
-    if ( ! empty( $seen ) ) { return; }
-    $count_before = (int) get_option( 'clarity_seo_engaged_posts', 0 );
-    if ( $count_before === 0 ) {
-        // This save will tick the counter to 1 — trigger the "user won" path.
-        do_action( 'clarity_seo_first_engaged_post' );
-    }
-}
-add_action( 'updated_post_meta', 'clarity_seo_v3_detect_first_engagement', 9, 4 );
-add_action( 'added_post_meta', 'clarity_seo_v3_detect_first_engagement', 9, 4 );
-
-// Setup wizard completion → user_won.
-add_action( 'updated_option', function ( $option, $old_value, $value ) {
-    if ( $option === 'clarity_seo_wizard_complete' && empty( $old_value ) && ! empty( $value ) ) {
-        do_action( 'clarity_seo_user_won' );
-    }
-    if ( $option === 'clarity_seo_audit_last_run' && empty( $old_value ) ) {
-        do_action( 'clarity_seo_user_won' );
-    }
-    if ( $option === 'clarity_seo_gsc_connected' && empty( $old_value ) && ! empty( $value ) ) {
-        do_action( 'clarity_seo_user_won' );
-    }
-}, 10, 3 );
-add_action( 'added_option', function ( $option, $value ) {
-    if ( $option === 'clarity_seo_wizard_complete' && ! empty( $value ) ) {
-        do_action( 'clarity_seo_user_won' );
-    }
-    if ( $option === 'clarity_seo_audit_last_run' && ! empty( $value ) ) {
-        do_action( 'clarity_seo_user_won' );
-    }
-    if ( $option === 'clarity_seo_gsc_connected' && ! empty( $value ) ) {
-        do_action( 'clarity_seo_user_won' );
-    }
-}, 10, 2 );
-
-
-/**
- * Trigger an "instant" review prompt right after a success event (e.g. AI Generate).
+ * Determine whether the subtle review prompt may appear on Clarity SEO screens.
  *
  * @since 2.8.5
- */
-function clarity_seo_user_won_handler() {
-    if ( ! current_user_can( 'manage_options' ) ) { return; }
-    update_user_meta( get_current_user_id(), 'clarity_seo_v3_review_eager', 1 );
-}
-add_action( 'clarity_seo_user_won', 'clarity_seo_user_won_handler' );
-
-/**
- * Should we show the review prompt to this admin right now?
- * Returns true / false. Centralized so admin notice + metabox use the same logic.
- *
- * @since 2.8.5
+ * @return bool
  */
 function clarity_seo_v3_should_show_review() {
     if ( ! current_user_can( 'manage_options' ) ) { return false; }
     $uid = get_current_user_id();
     if ( get_user_meta( $uid, 'clarity_seo_review_dismissed', true ) ) { return false; }
-    // Eager mode: success event fired → show immediately, regardless of timer/usage.
-    if ( get_user_meta( $uid, 'clarity_seo_v3_review_eager', true ) ) { return true; }
-    // Usage gate: 3+ days since activation, then any one of these unlocks the prompt.
+
     $activation_time = (int) get_option( 'clarity_seo_activation_time', 0 );
     if ( ! $activation_time ) { return false; }
+
     $age_days = ( time() - $activation_time ) / DAY_IN_SECONDS;
-    if ( $age_days < 3 ) { return false; }
+    if ( $age_days < 7 ) { return false; }
+
     $engaged   = (int) get_option( 'clarity_seo_engaged_posts', 0 );
-    $pageviews = (int) get_user_meta( $uid, 'clarity_seo_admin_pageviews', true );
-    // Path 1: user has saved Clarity meta on at least one post.
-    if ( $engaged >= 1 ) { return true; }
-    // Path 2: user has visited Clarity admin pages 3+ times (active explorer).
-    if ( $pageviews >= 3 ) { return true; }
-    return false;
+    $audit_run = (int) get_option( 'clarity_seo_audit_last_run', 0 );
+    return ( $engaged >= 1 || $audit_run > 0 );
 }
 
+/**
+ * Render permanently dismissible review notice strictly on Clarity SEO admin pages.
+ */
 function clarity_seo_review_notice() {
     if ( ! clarity_seo_v3_should_show_review() ) { return; }
 
     // Show strictly on Clarity SEO's own admin pages (WP.org Guideline #11).
-    $screen = get_current_screen();
-    if ( ! $screen ) { return; }
-    $on_clarity = strpos( (string) $screen->id, 'clarity-seo' ) !== false;
-    if ( ! $on_clarity ) { return; }
+    $screen = function_exists( 'get_current_screen' ) ? get_current_screen() : null;
+    if ( ! $screen || false === strpos( (string) $screen->id, 'clarity-seo' ) ) { return; }
 
-    $review_url = 'https://wordpress.org/support/plugin/clarity-seo/reviews/?rate=5#new-post';
-    $nonce      = wp_create_nonce( 'clarity_seo_review_nonce' );
+    $review_url  = 'https://wordpress.org/support/plugin/clarity-seo/reviews/#new-post';
+    $support_url = 'https://wordpress.org/support/plugin/clarity-seo/';
+    $nonce       = wp_create_nonce( 'clarity_seo_review_nonce' );
     ?>
-    <div class="notice notice-info is-dismissible clarity-seo-review-notice" style="padding:20px 22px;border-left-color:#6852F4;border-left-width:5px;background:linear-gradient(135deg,#F5F3FF 0%,#fff 60%);box-shadow:0 1px 3px rgba(15,8,32,.04);">
+    <div class="notice notice-info is-dismissible clarity-seo-review-notice" style="padding:18px 22px;border-left-color:#6852F4;border-left-width:4px;background:linear-gradient(135deg,#F5F3FF 0%,#fff 60%);box-shadow:0 1px 3px rgba(15,8,32,.04);">
         <div style="display:flex;align-items:flex-start;gap:16px;">
-            <div style="flex-shrink:0;width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,#6852F4,#5841DD);display:flex;align-items:center;justify-content:center;color:#fff;font-size:24px;font-weight:700;">★</div>
+            <div style="flex-shrink:0;width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,#6852F4,#5841DD);display:flex;align-items:center;justify-content:center;color:#fff;font-size:20px;font-weight:700;" aria-hidden="true">&#9733;</div>
             <div style="flex:1;">
-        <p style="margin:0 0 12px;color:#4B5563;line-height:1.55;">
-            <strong style="display:block;font-size:15px;color:#0F0820;margin-bottom:4px;"><?php esc_html_e( 'Is Clarity SEO helping?', 'clarity-seo' ); ?></strong>
-            <span style="color:#475569;font-size:14px;line-height:1.5;"><?php esc_html_e( 'A 5-star review on WordPress.org takes 60 seconds and is the single biggest thing that helps other people discover the plugin. Thanks for considering it.', 'clarity-seo' ); ?></span>
-        </p>
-        <p style="margin:0;display:flex;gap:8px;flex-wrap:wrap;">
-            <a href="<?php echo esc_url( $review_url ); ?>" target="_blank" rel="noopener" class="button button-primary clarity-seo-review-cta" style="background:#6852F4;border-color:#6852F4;font-size:13px;padding:6px 16px;height:auto;line-height:1.4;">
-                ⭐ <?php esc_html_e( 'Leave a 5-star review', 'clarity-seo' ); ?>
-            </a>
-            <button type="button" class="button button-secondary clarity-seo-already-reviewed">
-                <?php esc_html_e( 'I already reviewed', 'clarity-seo' ); ?>
-            </button>
-            <button type="button" class="button button-link clarity-seo-dismiss-review" style="color:#6B7280;">
-                <?php esc_html_e( 'Maybe later', 'clarity-seo' ); ?>
-            </button>
-        </p>
-            </div><!-- /.content -->
-        </div><!-- /.flex-wrapper -->
-    </div><!-- /.notice -->
+                <p style="margin:0 0 12px;color:#4B5563;line-height:1.55;">
+                    <strong style="display:block;font-size:15px;color:#0F0820;margin-bottom:4px;"><?php esc_html_e( 'Enjoying Clarity SEO?', 'clarity-seo' ); ?></strong>
+                    <span style="color:#475569;font-size:13.5px;line-height:1.5;"><?php esc_html_e( 'If Clarity SEO has been helpful for your site, sharing an honest review on WordPress.org helps other site owners evaluate it. Run into a question or issue? Visit our Support Forum and we will be glad to help.', 'clarity-seo' ); ?></span>
+                </p>
+                <p style="margin:0;display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+                    <a href="<?php echo esc_url( $review_url ); ?>" target="_blank" rel="noopener noreferrer" class="button button-primary clarity-seo-review-cta" style="background:#6852F4;border-color:#6852F4;font-size:13px;padding:6px 14px;height:auto;line-height:1.4;">
+                        <?php esc_html_e( 'Leave a review', 'clarity-seo' ); ?>
+                    </a>
+                    <a href="<?php echo esc_url( $support_url ); ?>" target="_blank" rel="noopener noreferrer" class="button button-secondary">
+                        <?php esc_html_e( 'Support Forum', 'clarity-seo' ); ?>
+                    </a>
+                    <button type="button" class="button button-link clarity-seo-already-reviewed" style="color:#6B7280;margin-left:4px;">
+                        <?php esc_html_e( 'I already reviewed', 'clarity-seo' ); ?>
+                    </button>
+                    <button type="button" class="button button-link clarity-seo-dismiss-review" style="color:#6B7280;">
+                        <?php esc_html_e( 'Dismiss', 'clarity-seo' ); ?>
+                    </button>
+                </p>
+            </div>
+        </div>
+    </div>
     <script>
     (function(){
         var notice = document.querySelector('.clarity-seo-review-notice');
@@ -734,29 +665,21 @@ function clarity_seo_review_notice() {
             var data = new FormData();
             data.append('action', 'clarity_seo_dismiss_review');
             data.append('_ajax_nonce', '<?php echo esc_js( $nonce ); ?>');
-            fetch(ajaxurl, {method:'POST', body:data});
+            fetch(ajaxurl, {method:'POST', credentials:'same-origin', body:data});
         }
 
-        // Auto-dismiss when user clicks "Leave a review" — they're going to do it now
         var cta = notice.querySelector('.clarity-seo-review-cta');
         if (cta) cta.addEventListener('click', function(){ setTimeout(dismiss, 200); });
 
-        // "Already reviewed" — dismiss permanently
         var already = notice.querySelector('.clarity-seo-already-reviewed');
         if (already) already.addEventListener('click', dismiss);
 
-        // "Maybe later" — dismiss permanently
         var later = notice.querySelector('.clarity-seo-dismiss-review');
         if (later) later.addEventListener('click', dismiss);
 
-        // The X button (WP core) triggers the same dismiss
-        var observer = new MutationObserver(function(){
-            if (notice.style.display === 'none' || !document.contains(notice)) {
-                dismiss();
-                observer.disconnect();
-            }
+        notice.addEventListener('click', function(e){
+            if (e.target && e.target.closest('.notice-dismiss')) { dismiss(); }
         });
-        observer.observe(notice.parentNode, {childList:true, attributes:true, subtree:true});
     })();
     </script>
     <?php
@@ -764,49 +687,9 @@ function clarity_seo_review_notice() {
 add_action( 'admin_notices', 'clarity_seo_review_notice' );
 
 /**
- * Subtle review prompt link inside the Clarity SEO Gutenberg metabox / classic editor sidebar.
- * This is the highest-leverage placement because most users live in the editor, not on
- * Clarity admin pages. Shown only when usage gate has been crossed.
- *
- * @since 2.8.5
- */
-function clarity_seo_v3_metabox_review_prompt() {
-    if ( ! clarity_seo_v3_should_show_review() ) { return; }
-    if ( get_user_meta( get_current_user_id(), 'clarity_seo_review_dismissed', true ) ) { return; }
-    $url   = 'https://wordpress.org/support/plugin/clarity-seo/reviews/?rate=5#new-post';
-    $nonce = wp_create_nonce( 'clarity_seo_review_nonce' );
-    ?>
-    <div id="clarity-seo-metabox-review" style="margin-top:14px;padding:10px 12px;background:linear-gradient(135deg,#eef2ff,#fff);border:1px solid #e9d5ff;border-radius:8px;font-size:12px;color:#4B5563;line-height:1.5;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
-        <span>
-            <span style="display:inline-block;margin-right:4px;" aria-hidden="true">&#11088;</span>
-            <?php esc_html_e( 'Helpful? A review on WordPress.org helps other site owners discover Clarity SEO.', 'clarity-seo' ); ?>
-            <a href="<?php echo esc_url( $url ); ?>" target="_blank" rel="noopener noreferrer" style="color:#6366F1;font-weight:600;text-decoration:none;margin-left:4px;">
-                <?php esc_html_e( 'Leave a review →', 'clarity-seo' ); ?>
-            </a>
-        </span>
-        <button type="button" class="button-link clarity-seo-metabox-dismiss" style="color:#6B7280;font-size:11px;"><?php esc_html_e( 'Dismiss', 'clarity-seo' ); ?></button>
-    </div>
-    <script>
-    (function(){
-        var btn = document.querySelector('.clarity-seo-metabox-dismiss');
-        if (!btn) return;
-        btn.addEventListener('click', function(){
-            var box = document.getElementById('clarity-seo-metabox-review');
-            if (box) box.style.display = 'none';
-            var fd = new FormData();
-            fd.append('action', 'clarity_seo_dismiss_review');
-            fd.append('_ajax_nonce', '<?php echo esc_js( $nonce ); ?>');
-            fetch(ajaxurl, {method:'POST', credentials:'same-origin', body:fd});
-        });
-    })();
-    </script>
-    <?php
-}
-add_action( 'clarity_seo_after_metabox', 'clarity_seo_v3_metabox_review_prompt' );
-
-/**
- * Email opt-in: one-time admin notice asking the user to subscribe to AI SEO updates.
- * Only shows on Clarity admin pages, only once per user, only after 1 day of activation.
+ * Email opt-in: one-time, strictly optional admin notice asking the user to subscribe to AI SEO updates.
+ * Only shows on Clarity SEO admin pages, only once per user, only after 1 day of activation.
+ * Discloses transmission to pluginjoy.com prior to opt-in.
  *
  * @since 2.9.1
  */
@@ -814,28 +697,32 @@ function clarity_seo_v3_should_show_email_optin() {
     if ( ! current_user_can( 'manage_options' ) ) { return false; }
     $uid = get_current_user_id();
     if ( get_user_meta( $uid, 'clarity_seo_email_optin_done', true ) ) { return false; }
-    // Don't compete with review prompt — if review is showing, skip email opt-in.
     if ( clarity_seo_v3_should_show_review() ) { return false; }
     $activation_time = (int) get_option( 'clarity_seo_activation_time', 0 );
     if ( ! $activation_time || ( time() - $activation_time ) < DAY_IN_SECONDS ) { return false; }
-    // Only show on Clarity admin pages so we don't pollute the whole wp-admin.
-    if ( ! isset( $_GET['page'] ) || strpos( (string) $_GET['page'], 'clarity-seo' ) !== 0 ) { return false; }
+    $screen = function_exists( 'get_current_screen' ) ? get_current_screen() : null;
+    if ( ! $screen || false === strpos( (string) $screen->id, 'clarity-seo' ) ) { return false; }
     return true;
 }
 
 function clarity_seo_v3_email_optin_notice() {
     if ( ! clarity_seo_v3_should_show_email_optin() ) { return; }
-    $uid    = get_current_user_id();
-    $user   = wp_get_current_user();
-    $email  = $user ? $user->user_email : '';
-    $nonce  = wp_create_nonce( 'clarity_seo_email_optin_nonce' );
+    $user  = wp_get_current_user();
+    $email = $user ? $user->user_email : '';
+    $nonce = wp_create_nonce( 'clarity_seo_email_optin_nonce' );
     ?>
-    <div class="notice notice-info is-dismissible clarity-seo-email-optin" style="padding:18px 20px;border-left-color:#6852F4;border-left-width:5px;background:linear-gradient(135deg,#F5F3FF 0%,#fff 60%);">
+    <div class="notice notice-info is-dismissible clarity-seo-email-optin" style="padding:18px 20px;border-left-color:#6852F4;border-left-width:4px;background:linear-gradient(135deg,#F5F3FF 0%,#fff 60%);">
         <div style="display:flex;align-items:flex-start;gap:14px;">
-            <div style="flex-shrink:0;width:42px;height:42px;border-radius:10px;background:linear-gradient(135deg,#6852F4,#5841DD);display:flex;align-items:center;justify-content:center;color:#fff;font-size:20px;">✉</div>
+            <div style="flex-shrink:0;width:42px;height:42px;border-radius:10px;background:linear-gradient(135deg,#6852F4,#5841DD);display:flex;align-items:center;justify-content:center;color:#fff;font-size:20px;" aria-hidden="true">&#9993;</div>
             <div style="flex:1;">
-                <strong style="display:block;font-size:14px;color:#0F0820;margin-bottom:4px;"><?php esc_html_e( 'Get the free AI SEO checklist + product updates', 'clarity-seo' ); ?></strong>
-                <span style="color:#475569;font-size:13.5px;line-height:1.5;display:block;margin-bottom:10px;"><?php esc_html_e( 'Roughly one email per month. Unsubscribe anytime, no spam. We will also let you know when new features ship.', 'clarity-seo' ); ?></span>
+                <strong style="display:block;font-size:14px;color:#0F0820;margin-bottom:4px;"><?php esc_html_e( 'Get the free AI SEO checklist + product updates (optional)', 'clarity-seo' ); ?></strong>
+                <span style="color:#475569;font-size:13.5px;line-height:1.5;display:block;margin-bottom:10px;"><?php
+                    printf(
+                        /* translators: %s: Privacy Policy link */
+                        esc_html__( 'Optional newsletter (~1 email/month, unsubscribe anytime). Submitting sends your email address and site URL to pluginjoy.com. %s', 'clarity-seo' ),
+                        '<a href="https://pluginjoy.com/privacy/" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Privacy Policy', 'clarity-seo' ) . '</a>'
+                    );
+                ?></span>
                 <form class="clarity-seo-optin-form" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
                     <input type="email" class="clarity-seo-optin-email regular-text" value="<?php echo esc_attr( $email ); ?>" placeholder="you@example.com" style="min-width:240px;" />
                     <button type="submit" class="button button-primary clarity-seo-optin-submit" style="background:#6852F4;border-color:#6852F4;">
@@ -851,9 +738,9 @@ function clarity_seo_v3_email_optin_notice() {
     (function(){
         var box = document.querySelector('.clarity-seo-email-optin');
         if (!box) return;
-        var form  = box.querySelector('.clarity-seo-optin-form');
+        var form   = box.querySelector('.clarity-seo-optin-form');
         var emailEl = box.querySelector('.clarity-seo-optin-email');
-        var skip  = box.querySelector('.clarity-seo-optin-skip');
+        var skip   = box.querySelector('.clarity-seo-optin-skip');
         var status = box.querySelector('.clarity-seo-optin-status');
         function done(msg, ok){
             status.textContent = msg;
@@ -864,6 +751,15 @@ function clarity_seo_v3_email_optin_notice() {
                 setTimeout(function(){ box.style.display='none'; }, 2500);
             }
         }
+        function dismissSkip(){
+            if (box.dataset.skipped) return;
+            box.dataset.skipped = '1';
+            var data = new FormData();
+            data.append('action', 'clarity_seo_email_optin_skip');
+            data.append('_ajax_nonce', '<?php echo esc_js( $nonce ); ?>');
+            fetch(ajaxurl, {method:'POST', credentials:'same-origin', body:data});
+            box.style.display = 'none';
+        }
         form.addEventListener('submit', function(e){
             e.preventDefault();
             var email = (emailEl.value || '').trim();
@@ -872,17 +768,14 @@ function clarity_seo_v3_email_optin_notice() {
             data.append('action', 'clarity_seo_email_optin');
             data.append('email', email);
             data.append('_ajax_nonce', '<?php echo esc_js( $nonce ); ?>');
-            fetch(ajaxurl, {method:'POST', body:data}).then(function(r){ return r.json(); }).then(function(j){
+            fetch(ajaxurl, {method:'POST', credentials:'same-origin', body:data}).then(function(r){ return r.json(); }).then(function(j){
                 if (j && j.success) { done('<?php echo esc_js( __( 'Thanks! Check your inbox for the AI SEO checklist.', 'clarity-seo' ) ); ?>', true); }
                 else { done('<?php echo esc_js( __( 'Could not subscribe right now. Try again later.', 'clarity-seo' ) ); ?>', false); }
             }).catch(function(){ done('<?php echo esc_js( __( 'Network error. Try again later.', 'clarity-seo' ) ); ?>', false); });
         });
-        skip.addEventListener('click', function(){
-            var data = new FormData();
-            data.append('action', 'clarity_seo_email_optin_skip');
-            data.append('_ajax_nonce', '<?php echo esc_js( $nonce ); ?>');
-            fetch(ajaxurl, {method:'POST', body:data});
-            box.style.display = 'none';
+        skip.addEventListener('click', dismissSkip);
+        box.addEventListener('click', function(e){
+            if (e.target && e.target.closest('.notice-dismiss')) { dismissSkip(); }
         });
     })();
     </script>
